@@ -1,0 +1,9 @@
+614911 quiet final states; fitted on 300000, tested on 314911. tape piece wrong in 0.1596 of the test states
+features                        AUC  correct  flagged  precision  recall
+position of S                 0.722    0.840    0.000        nan   0.000
+positions of M, S             0.785    0.860    0.053      0.680   0.227
++ S/M                         0.874    0.890    0.093      0.768   0.448
++ position and value of T     0.962    0.932    0.131      0.849   0.697
++ x8, x9                      0.972    0.940    0.132      0.876   0.726
++ all ten inputs              0.981    0.947    0.136      0.893   0.759
+always 'right':                        0.840

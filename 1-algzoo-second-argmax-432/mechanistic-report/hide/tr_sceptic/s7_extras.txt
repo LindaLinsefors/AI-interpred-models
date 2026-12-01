@@ -1,0 +1,13 @@
+(a) S_pos pairs (runner-up swapped with another old position), hybrid = rest of A + tape of B
+   a_M = 0, a_S >= 2, S > 0                   n =  61105  intact right 0.947   hybrid names donor's runner-up 0.675, recipient's 0.011, the maximum 0.092   |  reverse (rest of B + tape of A) names A's runner-up 0.675
+   a_M = 1, a_S >= 2, S > 0                   n =  61662  intact right 0.974   hybrid names donor's runner-up 0.662, recipient's 0.018, the maximum 0.140   |  reverse (rest of B + tape of A) names A's runner-up 0.662
+   quiet, a_M = 2                             n =  54158  intact right 0.963   hybrid names donor's runner-up 0.887, recipient's 0.003, the maximum 0.011   |  reverse (rest of B + tape of A) names A's runner-up 0.889
+   quiet, a_M >= 3                            n = 377557  intact right 0.963   hybrid names donor's runner-up 0.855, recipient's 0.009, the maximum 0.046   |  reverse (rest of B + tape of A) names A's runner-up 0.855
+   quiet, a_S = 2 (donor's runner-up older)   n =  54031  intact right 0.949   hybrid names donor's runner-up 0.739, recipient's 0.008, the maximum 0.095   |  reverse (rest of B + tape of A) names A's runner-up 0.592
+
+(b) intervention: one old input set to S - d M in quiet final states; per-state slope between d = 0.01 and d = 0.05
+   full score: quantiles 5 25 50 75 95 %:   17.4    55.7    78.0    99.7   165.5   mean 82.0
+   tape piece: quantiles 5 25 50 75 95 %:   12.7    48.5    76.5    99.3   164.8   mean 79.5
+   share of states with the tape slope within 72 +- 15: 0.324;  full score within 74 +- 15: 0.383
+   correlation of the two per-state slopes: 0.953
+   entry was the third before the move (share 0.125): tape slope quantiles   13.0    47.6    75.7    99.3   163.0;  otherwise   12.6    48.7    76.5    99.3   165.1

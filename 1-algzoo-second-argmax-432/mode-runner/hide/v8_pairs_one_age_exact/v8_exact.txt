@@ -1,0 +1,490 @@
+max |l - real(LEFT['runner'])| = 8.88e-16; ORD equal: True
+eigenvalue 0.973486, w[4] = 10.1570, groups = 400000, K = 16
+natural reference (8000000 states): mean y = 5.6026, Var(y) = 16.4724 +- 0.0078
+natural shares of cases (below, new runner-up, new maximum): 0.6430 0.1784 0.1786
+
+=== pair 1 (M_t, S_t); fixed: values, age of maximum
+V = 1.3066 +- 0.0036   V/Var(y) = 0.0793 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.2524 +- 0.0041 (n=256593); new runner-up 0.9319 +- 0.0066 (n=71504); new maximum 1.8726 +- 0.0115 (n=71903)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6067 +- 0.0062 (natural 5.6026), Var y 16.4722 +- 0.0321 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4722 +- 0.0321   (Var(y) natural 16.4724 +- 0.0078; z = -0.01)
+max |z| fresh against natural: mean y 0.64, Var y 0.01, t 2.50, cases 1.84, free age(s) 2.03, all four ages 2.33, value means 2.41, mean y by t 1.43, joint cells (t, case) and (t, each age) 4.10
+  t distribution fresh:   0.1244 0.1251 0.1249 0.1248 0.1249 0.1250 0.1252 0.1256
+  cases fresh / natural:  0.6423 0.1779 0.1798  /  0.6430 0.1784 0.1786
+  free age aS fresh:   0.1779 0.1786 0.1789 0.1370 0.1058 0.0809 0.0599 0.0420 0.0265 0.0125
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2647 0.6239 1.1421 0.4280 0.0025 0.1407  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=9 & aM=0 z=+4.10 (fresh 0.01275, natural 0.01241); t=9 & case 2 z=+4.10 (fresh 0.01275, natural 0.01241); t=4 & aSp=4 z=-3.15 (fresh 0.03112, natural 0.03143)
+
+=== pair 1 (M_t, S_t); fixed: values, age of runner-up
+V = 1.8792 +- 0.0042   V/Var(y) = 0.1141 +- 0.0003   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 2.0772 +- 0.0057 (n=257525); new runner-up 1.4249 +- 0.0078 (n=71104); new maximum 1.6174 +- 0.0089 (n=71371)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6118 +- 0.0061 (natural 5.6026), Var y 16.4940 +- 0.0312 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4940 +- 0.0312   (Var(y) natural 16.4724 +- 0.0078; z = +0.67)
+max |z| fresh against natural: mean y 1.46, Var y 0.68, t 2.06, cases 1.02, free age(s) 1.93, all four ages 1.93, value means 1.73, mean y by t 2.14, joint cells (t, case) and (t, each age) 2.30
+  t distribution fresh:   0.1247 0.1249 0.1248 0.1250 0.1250 0.1250 0.1250 0.1255
+  cases fresh / natural:  0.6434 0.1778 0.1788  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1788 0.1784 0.1784 0.1369 0.1056 0.0807 0.0600 0.0422 0.0265 0.0126
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2653 0.6234 1.1432 0.4280 0.0004 0.1402  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=6 & aMp=4 z=+2.30 (fresh 0.02089, natural 0.02071); t=9 & aMp=8 z=+2.29 (fresh 0.01402, natural 0.01387); t=4 & aSp=2 z=-2.23 (fresh 0.03109, natural 0.03134)
+
+=== pair 1 (M_t, S_t); fixed: values, age of maximum, t
+V = 1.2443 +- 0.0038   V/Var(y) = 0.0755 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.2198 +- 0.0043 (n=256671); new runner-up 0.8046 +- 0.0063 (n=71430); new maximum 1.7685 +- 0.0126 (n=71899)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6060 +- 0.0062 (natural 5.6026), Var y 16.4904 +- 0.0322 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4904 +- 0.0322   (Var(y) natural 16.4724 +- 0.0078; z = +0.55)
+max |z| fresh against natural: mean y 0.52, Var y 0.55, t 0.88, cases 1.78, free age(s) 2.09, all four ages 2.29, value means 1.51, mean y by t 1.14, joint cells (t, case) and (t, each age) 2.92
+  t distribution fresh:   0.1248 0.1254 0.1250 0.1254 0.1255 0.1243 0.1249 0.1248
+  cases fresh / natural:  0.6420 0.1783 0.1797  /  0.6430 0.1784 0.1786
+  free age aS fresh:   0.1783 0.1787 0.1790 0.1370 0.1057 0.0807 0.0599 0.0419 0.0264 0.0125
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2641 0.6225 1.1417 0.4265 0.0014 0.1390  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=7 & aMp=5 z=+2.92 (fresh 0.01842, natural 0.01782); t=7 & aM=5 z=+2.79 (fresh 0.01617, natural 0.01560); aMp=5 z=+2.29 (fresh 0.09418, natural 0.09316)
+
+=== pair 1 (M_t, S_t); fixed: values, age of runner-up, t
+V = 1.8182 +- 0.0044   V/Var(y) = 0.1104 +- 0.0003   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 2.0177 +- 0.0059 (n=256634); new runner-up 1.3749 +- 0.0084 (n=71841); new maximum 1.5479 +- 0.0093 (n=71525)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6031 +- 0.0061 (natural 5.6026), Var y 16.4475 +- 0.0314 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4475 +- 0.0314   (Var(y) natural 16.4724 +- 0.0078; z = -0.77)
+max |z| fresh against natural: mean y 0.07, Var y 0.77, t 2.00, cases 2.52, free age(s) 1.81, all four ages 2.18, value means 2.60, mean y by t 2.47, joint cells (t, case) and (t, each age) 2.57
+  t distribution fresh:   0.1259 0.1250 0.1249 0.1239 0.1254 0.1246 0.1252 0.1253
+  cases fresh / natural:  0.6416 0.1796 0.1788  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1788 0.1785 0.1791 0.1368 0.1056 0.0807 0.0597 0.0419 0.0264 0.0125
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2631 0.6226 1.1413 0.4260 0.0019 0.1389  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: mean x0 z=+2.60 (fresh 0.00194, natural -0.00036); t=8 & aSp=5 z=-2.57 (fresh 0.01526, natural 0.01570); t=8 & aS=5 z=-2.56 (fresh 0.01349, natural 0.01397)
+
+=== pair 1 (M_t, S_t); fixed: values
+V = 2.1733 +- 0.0043   V/Var(y) = 0.1319 +- 0.0003   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 2.3159 +- 0.0055 (n=257376); new runner-up 1.9257 +- 0.0096 (n=71017); new maximum 1.9063 +- 0.0093 (n=71607)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6083 +- 0.0060 (natural 5.6026), Var y 16.5036 +- 0.0303 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5036 +- 0.0303   (Var(y) natural 16.4724 +- 0.0078; z = +1.00)
+max |z| fresh against natural: mean y 0.91, Var y 1.00, t 2.55, cases 0.89, free age(s) 1.75, all four ages 2.57, value means 1.77, mean y by t 2.44, joint cells (t, case) and (t, each age) 3.08
+  t distribution fresh:   0.1247 0.1248 0.1250 0.1250 0.1251 0.1252 0.1251 0.1251
+  cases fresh / natural:  0.6432 0.1784 0.1785  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1785 0.1788 0.1783 0.1369 0.1056 0.0809 0.0600 0.0420 0.0265 0.0126
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  free age aS fresh:   0.1784 0.1786 0.1786 0.1370 0.1059 0.0806 0.0599 0.0421 0.0263 0.0125
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2631 0.6239 1.1417 0.4282 0.0004 0.1403  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=7 & aM=1 z=+3.08 (fresh 0.01574, natural 0.01554); t=7 & aMp=1 z=+3.05 (fresh 0.01797, natural 0.01776); t=9 & aS=2 z=+2.71 (fresh 0.01256, natural 0.01240)
+
+=== pair 1 (M_t, S_t); fixed: values, age of maximum, age of runner-up
+V = 0.5698 +- 0.0024   V/Var(y) = 0.0346 +- 0.0001   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 0.3902 +- 0.0022 (n=257057); new runner-up 0.8216 +- 0.0064 (n=71563); new maximum 0.9640 +- 0.0084 (n=71380)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5967 +- 0.0063 (natural 5.6026), Var y 16.5076 +- 0.0339 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5076 +- 0.0339   (Var(y) natural 16.4724 +- 0.0078; z = +1.01)
+max |z| fresh against natural: mean y 0.92, Var y 1.01, t 1.95, cases 0.83, free age(s) nan, all four ages 2.50, value means 1.00, mean y by t 1.49, joint cells (t, case) and (t, each age) 2.60
+  t distribution fresh:   0.1252 0.1256 0.1248 0.1248 0.1249 0.1249 0.1249 0.1250
+  cases fresh / natural:  0.6426 0.1789 0.1784  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2628 0.6215 1.1406 0.4259 -0.0001 0.1380  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=8 & aSp=6 z=-2.60 (fresh 0.01539, natural 0.01568); aMp=4 z=-2.50 (fresh 0.12307, natural 0.12440); t=4 & aMp=4 z=-2.50 (fresh 0.03079, natural 0.03125)
+
+=== pair 1 (M_t, S_t); fixed: values, t
+V = 2.1097 +- 0.0044   V/Var(y) = 0.1281 +- 0.0003   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 2.3329 +- 0.0058 (n=257129); new runner-up 1.7104 +- 0.0090 (n=71501); new maximum 1.7055 +- 0.0090 (n=71370)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5980 +- 0.0060 (natural 5.6026), Var y 16.4421 +- 0.0303 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4421 +- 0.0303   (Var(y) natural 16.4724 +- 0.0078; z = -0.97)
+max |z| fresh against natural: mean y 0.75, Var y 0.96, t 1.75, cases 0.58, free age(s) 2.14, all four ages 2.61, value means 0.85, mean y by t 1.54, joint cells (t, case) and (t, each age) 2.44
+  t distribution fresh:   0.1254 0.1241 0.1254 0.1244 0.1255 0.1252 0.1250 0.1249
+  cases fresh / natural:  0.6430 0.1785 0.1785  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1785 0.1787 0.1785 0.1367 0.1057 0.0809 0.0600 0.0420 0.0264 0.0125
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  free age aS fresh:   0.1785 0.1786 0.1788 0.1368 0.1060 0.0807 0.0598 0.0420 0.0263 0.0125
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2632 0.6213 1.1414 0.4258 -0.0010 0.1382  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: aMp=3 z=-2.61 (fresh 0.16585, natural 0.16648); t=3 & aS=3 z=-2.44 (fresh 0.03094, natural 0.03132); t=3 & aM=0 z=-2.39 (fresh 0.03094, natural 0.03131)
+
+=== pair 1 (M_t, S_t); fixed: values, age of maximum, age of runner-up, t
+V = 0.5458 +- 0.0024   V/Var(y) = 0.0331 +- 0.0001   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 0.3771 +- 0.0022 (n=257394); new runner-up 0.7763 +- 0.0063 (n=71242); new maximum 0.9245 +- 0.0082 (n=71364)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5989 +- 0.0063 (natural 5.6026), Var y 16.4354 +- 0.0339 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4354 +- 0.0339   (Var(y) natural 16.4724 +- 0.0078; z = -1.06)
+max |z| fresh against natural: mean y 0.58, Var y 1.06, t 2.42, cases 0.67, free age(s) nan, all four ages 1.43, value means 0.72, mean y by t 2.23, joint cells (t, case) and (t, each age) 2.49
+  t distribution fresh:   0.1244 0.1251 0.1247 0.1250 0.1246 0.1260 0.1253 0.1248
+  cases fresh / natural:  0.6435 0.1781 0.1784  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2631 0.6213 1.1408 0.4261 -0.0008 0.1390  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=9 & aSp=6 z=+2.49 (fresh 0.01442, natural 0.01398); t=7 z=+2.42 (fresh 0.12603, natural 0.12473); t=7 & aM=6 z=+2.32 (fresh 0.01605, natural 0.01558)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values, age of maximum
+V = 1.8279 +- 0.0041   V/Var(y) = 0.1110 +- 0.0003   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.3388 +- 0.0038 (n=257086); new runner-up 1.3426 +- 0.0061 (n=71331); new maximum 4.0682 +- 0.0146 (n=71583)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5979 +- 0.0061 (natural 5.6026), Var y 16.4479 +- 0.0318 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4479 +- 0.0318   (Var(y) natural 16.4724 +- 0.0078; z = -0.75)
+max |z| fresh against natural: mean y 0.76, Var y 0.75, t 1.51, cases 1.06, free age(s) 1.70, all four ages 1.70, value means 1.34, mean y by t 1.60, joint cells (t, case) and (t, each age) 2.30
+  t distribution fresh:   0.1248 0.1248 0.1251 0.1250 0.1250 0.1251 0.1251 0.1251
+  cases fresh / natural:  0.6423 0.1787 0.1790  /  0.6430 0.1784 0.1786
+  free age aSp fresh:   0.0000 0.2286 0.2282 0.1661 0.1245 0.0932 0.0685 0.0474 0.0295 0.0138
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2629 0.6221 1.1408 0.4261 0.0012 0.1392  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=9 & aS=2 z=+2.30 (fresh 0.01254, natural 0.01240); t=6 & aMp=1 z=+2.17 (fresh 0.02097, natural 0.02075); t=6 & aM=1 z=+2.14 (fresh 0.01798, natural 0.01778)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values, age of runner-up
+V = 2.0096 +- 0.0039   V/Var(y) = 0.1220 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.7810 +- 0.0045 (n=257017); new runner-up 2.4232 +- 0.0102 (n=71320); new maximum 2.4179 +- 0.0102 (n=71663)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5879 +- 0.0060 (natural 5.6026), Var y 16.4429 +- 0.0314 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4429 +- 0.0314   (Var(y) natural 16.4724 +- 0.0078; z = -0.91)
+max |z| fresh against natural: mean y 2.38, Var y 0.90, t 2.07, cases 2.15, free age(s) 1.90, all four ages 2.48, value means 2.48, mean y by t 2.21, joint cells (t, case) and (t, each age) 2.64
+  t distribution fresh:   0.1254 0.1254 0.1252 0.1251 0.1246 0.1246 0.1247 0.1250
+  cases fresh / natural:  0.6420 0.1789 0.1792  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1792 0.1785 0.1785 0.1370 0.1056 0.0806 0.0597 0.0420 0.0263 0.0125
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2610 0.6200 1.1387 0.4240 -0.0002 0.1371  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=9 & aS=2 z=+2.64 (fresh 0.01260, natural 0.01240); t=8 & aSp=3 z=-2.50 (fresh 0.01544, natural 0.01567); mean Mp z=-2.48 (fresh 1.13874, natural 1.14147)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values, age of maximum, t
+V = 1.7413 +- 0.0040   V/Var(y) = 0.1057 +- 0.0003   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.2814 +- 0.0040 (n=256928); new runner-up 1.3264 +- 0.0062 (n=71536); new maximum 3.8079 +- 0.0141 (n=71536)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6002 +- 0.0061 (natural 5.6026), Var y 16.4307 +- 0.0318 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4307 +- 0.0318   (Var(y) natural 16.4724 +- 0.0078; z = -1.27)
+max |z| fresh against natural: mean y 0.40, Var y 1.27, t 1.24, cases 0.98, free age(s) 1.08, all four ages 1.84, value means 0.64, mean y by t 1.22, joint cells (t, case) and (t, each age) 2.34
+  t distribution fresh:   0.1245 0.1257 0.1246 0.1249 0.1244 0.1250 0.1259 0.1250
+  cases fresh / natural:  0.6424 0.1788 0.1788  /  0.6430 0.1784 0.1786
+  free age aSp fresh:   0.0000 0.2288 0.2286 0.1658 0.1245 0.0932 0.0682 0.0474 0.0297 0.0139
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2628 0.6219 1.1412 0.4257 -0.0004 0.1384  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=8 & aMp=1 z=+2.34 (fresh 0.01613, natural 0.01568); t=8 & aM=1 z=+2.23 (fresh 0.01436, natural 0.01393); t=4 & aSp=2 z=-2.20 (fresh 0.03096, natural 0.03134)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values, age of runner-up, t
+V = 1.9443 +- 0.0039   V/Var(y) = 0.1180 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.7199 +- 0.0046 (n=257363); new runner-up 2.3531 +- 0.0100 (n=71421); new maximum 2.3451 +- 0.0101 (n=71216)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6086 +- 0.0061 (natural 5.6026), Var y 16.5161 +- 0.0316 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5161 +- 0.0316   (Var(y) natural 16.4724 +- 0.0078; z = +1.34)
+max |z| fresh against natural: mean y 0.96, Var y 1.34, t 1.91, cases 0.45, free age(s) 2.20, all four ages 2.22, value means 1.13, mean y by t 1.74, joint cells (t, case) and (t, each age) 2.96
+  t distribution fresh:   0.1246 0.1244 0.1248 0.1260 0.1251 0.1250 0.1249 0.1251
+  cases fresh / natural:  0.6429 0.1785 0.1786  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1786 0.1786 0.1784 0.1368 0.1058 0.0811 0.0598 0.0420 0.0264 0.0125
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2631 0.6230 1.1416 0.4275 -0.0004 0.1401  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=5 & aSp=3 z=+2.96 (fresh 0.02572, natural 0.02496); t=5 & aS=3 z=+2.96 (fresh 0.02140, natural 0.02084); t=9 & aS=7 z=-2.77 (fresh 0.01202, natural 0.01245)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values
+V = 2.2005 +- 0.0040   V/Var(y) = 0.1336 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 2.0256 +- 0.0046 (n=256803); new runner-up 2.5151 +- 0.0103 (n=71383); new maximum 2.5132 +- 0.0103 (n=71814)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6101 +- 0.0060 (natural 5.6026), Var y 16.5469 +- 0.0311 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5469 +- 0.0311   (Var(y) natural 16.4724 +- 0.0078; z = +2.33)
+max |z| fresh against natural: mean y 1.20, Var y 2.33, t 1.35, cases 0.81, free age(s) 1.52, all four ages 2.23, value means 1.38, mean y by t 1.81, joint cells (t, case) and (t, each age) 3.42
+  t distribution fresh:   0.1251 0.1250 0.1249 0.1250 0.1248 0.1250 0.1250 0.1252
+  cases fresh / natural:  0.6426 0.1786 0.1788  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1788 0.1787 0.1786 0.1369 0.1057 0.0806 0.0598 0.0421 0.0264 0.0125
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  free age aSp fresh:   0.0000 0.2285 0.2286 0.1659 0.1245 0.0932 0.0684 0.0474 0.0295 0.0139
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2646 0.6234 1.1425 0.4274 0.0006 0.1395  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=9 & aS=2 z=+3.42 (fresh 0.01260, natural 0.01240); t=9 & aSp=2 z=+2.71 (fresh 0.01397, natural 0.01380); (y-mu)^2 z=+2.33 (fresh 16.54700, natural 16.47236)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values, age of maximum, age of runner-up
+V = 1.4103 +- 0.0038   V/Var(y) = 0.0856 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 0.7626 +- 0.0028 (n=257229); new runner-up 1.1820 +- 0.0059 (n=71118); new maximum 3.9619 +- 0.0147 (n=71653)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6012 +- 0.0062 (natural 5.6026), Var y 16.4765 +- 0.0329 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4765 +- 0.0329   (Var(y) natural 16.4724 +- 0.0078; z = +0.12)
+max |z| fresh against natural: mean y 0.22, Var y 0.12, t 1.16, cases 1.19, free age(s) nan, all four ages 3.36, value means 0.77, mean y by t 1.85, joint cells (t, case) and (t, each age) 3.36
+  t distribution fresh:   0.1252 0.1249 0.1250 0.1250 0.1250 0.1249 0.1249 0.1251
+  cases fresh / natural:  0.6423 0.1786 0.1791  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2637 0.6228 1.1421 0.4269 0.0004 0.1396  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: aS=9 z=+3.36 (fresh 0.01302, natural 0.01246); t=9 & aS=9 z=+3.36 (fresh 0.01302, natural 0.01246); t=9 & aSp=6 z=-3.29 (fresh 0.01360, natural 0.01398)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values, t
+V = 2.1272 +- 0.0040   V/Var(y) = 0.1291 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.9459 +- 0.0046 (n=257567); new runner-up 2.4564 +- 0.0102 (n=71168); new maximum 2.4536 +- 0.0103 (n=71265)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6039 +- 0.0060 (natural 5.6026), Var y 16.4876 +- 0.0312 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4876 +- 0.0312   (Var(y) natural 16.4724 +- 0.0078; z = +0.48)
+max |z| fresh against natural: mean y 0.20, Var y 0.48, t 2.56, cases 0.74, free age(s) 1.11, all four ages 1.41, value means 0.48, mean y by t 2.28, joint cells (t, case) and (t, each age) 3.25
+  t distribution fresh:   0.1243 0.1249 0.1265 0.1246 0.1244 0.1256 0.1246 0.1251
+  cases fresh / natural:  0.6429 0.1786 0.1785  /  0.6430 0.1784 0.1786
+  free age aM fresh:   0.1785 0.1786 0.1786 0.1372 0.1058 0.0805 0.0600 0.0420 0.0263 0.0125
+  free age aM natural: 0.1786 0.1786 0.1786 0.1371 0.1057 0.0806 0.0598 0.0420 0.0264 0.0126
+  free age aSp fresh:   0.0000 0.2286 0.2286 0.1662 0.1246 0.0930 0.0682 0.0474 0.0295 0.0139
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2633 0.6224 1.1416 0.4270 -0.0000 0.1393  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=4 & aSp=1 z=+3.25 (fresh 0.03170, natural 0.03119); t=4 & aS=2 z=+2.77 (fresh 0.02532, natural 0.02495); t=6 & aM=0 z=-2.63 (fresh 0.01763, natural 0.01793)
+
+=== pair 2 (M_t, S_(t-1)); fixed: values, age of maximum, age of runner-up, t
+V = 1.3536 +- 0.0037   V/Var(y) = 0.0822 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 0.7440 +- 0.0027 (n=257225); new runner-up 1.1759 +- 0.0060 (n=71326); new maximum 3.7257 +- 0.0143 (n=71449)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6035 +- 0.0062 (natural 5.6026), Var y 16.5549 +- 0.0332 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5549 +- 0.0332   (Var(y) natural 16.4724 +- 0.0078; z = +2.42)
+max |z| fresh against natural: mean y 0.14, Var y 2.42, t 1.95, cases 0.38, free age(s) nan, all four ages 1.93, value means 1.17, mean y by t 1.36, joint cells (t, case) and (t, each age) 2.56
+  t distribution fresh:   0.1259 0.1250 0.1252 0.1249 0.1252 0.1251 0.1246 0.1240
+  cases fresh / natural:  0.6428 0.1785 0.1786  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2630 0.6219 1.1410 0.4258 -0.0009 0.1377  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=7 & aSp=6 z=+2.56 (fresh 0.01838, natural 0.01782); (y-mu)^2 z=+2.42 (fresh 16.55487, natural 16.47236); t=7 & aS=6 z=+2.37 (fresh 0.01606, natural 0.01563)
+
+=== pair 3 (M_(t-1), S_t); fixed: values, age of maximum
+V = 1.1453 +- 0.0033   V/Var(y) = 0.0695 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.2532 +- 0.0041 (n=256437); new runner-up 0.9350 +- 0.0067 (n=72063); new maximum 0.9700 +- 0.0084 (n=71500)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5975 +- 0.0062 (natural 5.6026), Var y 16.4953 +- 0.0321 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4953 +- 0.0321   (Var(y) natural 16.4724 +- 0.0078; z = +0.69)
+max |z| fresh against natural: mean y 0.80, Var y 0.69, t 1.98, cases 1.82, free age(s) 1.82, all four ages 1.82, value means 1.54, mean y by t 2.66, joint cells (t, case) and (t, each age) 2.45
+  t distribution fresh:   0.1256 0.1251 0.1252 0.1247 0.1248 0.1248 0.1249 0.1249
+  cases fresh / natural:  0.6424 0.1789 0.1787  /  0.6430 0.1784 0.1786
+  free age aS fresh:   0.1789 0.1786 0.1790 0.1369 0.1057 0.0804 0.0597 0.0421 0.0265 0.0124
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2633 0.6209 1.1413 0.4249 -0.0007 0.1375  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: y*[t=2] z=+2.66 (fresh 0.28328, natural 0.28086); t=8 & aSp=3 z=-2.45 (fresh 0.01550, natural 0.01567); t=8 & aS=3 z=-2.42 (fresh 0.01377, natural 0.01394)
+
+=== pair 3 (M_(t-1), S_t); fixed: values, age of runner-up
+V = 1.1418 +- 0.0031   V/Var(y) = 0.0693 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.1155 +- 0.0037 (n=257097); new runner-up 1.4145 +- 0.0078 (n=71559); new maximum 0.9634 +- 0.0083 (n=71344)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6002 +- 0.0062 (natural 5.6026), Var y 16.4725 +- 0.0326 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4725 +- 0.0326   (Var(y) natural 16.4724 +- 0.0078; z = +0.00)
+max |z| fresh against natural: mean y 0.39, Var y 0.00, t 2.04, cases 0.81, free age(s) 2.39, all four ages 2.39, value means 0.88, mean y by t 1.53, joint cells (t, case) and (t, each age) 2.97
+  t distribution fresh:   0.1247 0.1249 0.1250 0.1249 0.1251 0.1252 0.1254 0.1248
+  cases fresh / natural:  0.6427 0.1789 0.1784  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2286 0.2287 0.1663 0.1246 0.0926 0.0682 0.0474 0.0296 0.0139
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2624 0.6219 1.1407 0.4264 -0.0003 0.1392  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=6 & case 2 z=-2.97 (fresh 0.01761, natural 0.01793); t=6 & aM=0 z=-2.97 (fresh 0.01761, natural 0.01793); t=9 & aSp=3 z=-2.53 (fresh 0.01372, natural 0.01393)
+
+=== pair 3 (M_(t-1), S_t); fixed: values, age of maximum, t
+V = 1.0855 +- 0.0033   V/Var(y) = 0.0659 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.2078 +- 0.0042 (n=256929); new runner-up 0.8009 +- 0.0065 (n=71448); new maximum 0.9305 +- 0.0083 (n=71623)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5932 +- 0.0062 (natural 5.6026), Var y 16.4099 +- 0.0322 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4099 +- 0.0322   (Var(y) natural 16.4724 +- 0.0078; z = -1.89)
+max |z| fresh against natural: mean y 1.48, Var y 1.88, t 1.51, cases 1.20, free age(s) 2.50, all four ages 2.50, value means 1.76, mean y by t 1.52, joint cells (t, case) and (t, each age) 3.05
+  t distribution fresh:   0.1254 0.1259 0.1252 0.1245 0.1252 0.1244 0.1252 0.1242
+  cases fresh / natural:  0.6423 0.1786 0.1791  /  0.6430 0.1784 0.1786
+  free age aS fresh:   0.1786 0.1791 0.1788 0.1371 0.1058 0.0802 0.0599 0.0418 0.0264 0.0124
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2627 0.6209 1.1408 0.4245 -0.0002 0.1374  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=8 & aM=1 z=-3.05 (fresh 0.01336, natural 0.01393); t=8 & aMp=1 z=-2.96 (fresh 0.01509, natural 0.01568); t=9 & aS=3 z=-2.83 (fresh 0.01225, natural 0.01252)
+
+=== pair 3 (M_(t-1), S_t); fixed: values, age of runner-up, t
+V = 1.0987 +- 0.0033   V/Var(y) = 0.0667 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.0619 +- 0.0038 (n=257489); new runner-up 1.3862 +- 0.0086 (n=71415); new maximum 0.9432 +- 0.0085 (n=71096)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6072 +- 0.0062 (natural 5.6026), Var y 16.5365 +- 0.0329 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5365 +- 0.0329   (Var(y) natural 16.4724 +- 0.0078; z = +1.90)
+max |z| fresh against natural: mean y 0.72, Var y 1.90, t 2.60, cases 1.45, free age(s) 1.65, all four ages 2.86, value means 1.60, mean y by t 2.63, joint cells (t, case) and (t, each age) 2.95
+  t distribution fresh:   0.1249 0.1254 0.1246 0.1250 0.1248 0.1261 0.1250 0.1241
+  cases fresh / natural:  0.6437 0.1785 0.1777  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2287 0.2290 0.1660 0.1245 0.0928 0.0686 0.0474 0.0293 0.0139
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2639 0.6235 1.1426 0.4283 -0.0002 0.1399  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=7 & aM=1 z=+2.95 (fresh 0.01583, natural 0.01554); t=7 & aSp=7 z=+2.89 (fresh 0.01840, natural 0.01783); t=7 & aS=7 z=+2.88 (fresh 0.01615, natural 0.01556)
+
+=== pair 3 (M_(t-1), S_t); fixed: values
+V = 1.6058 +- 0.0037   V/Var(y) = 0.0975 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.6290 +- 0.0043 (n=256637); new runner-up 1.2779 +- 0.0071 (n=71830); new maximum 1.8515 +- 0.0114 (n=71533)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5999 +- 0.0061 (natural 5.6026), Var y 16.4775 +- 0.0311 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4775 +- 0.0311   (Var(y) natural 16.4724 +- 0.0078; z = +0.16)
+max |z| fresh against natural: mean y 0.43, Var y 0.16, t 2.04, cases 0.98, free age(s) 2.36, all four ages 2.36, value means 0.59, mean y by t 1.66, joint cells (t, case) and (t, each age) 2.88
+  t distribution fresh:   0.1252 0.1249 0.1250 0.1248 0.1254 0.1248 0.1248 0.1250
+  cases fresh / natural:  0.6425 0.1786 0.1788  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2289 0.2286 0.1661 0.1244 0.0931 0.0682 0.0474 0.0296 0.0138
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  free age aS fresh:   0.1786 0.1785 0.1786 0.1369 0.1057 0.0808 0.0599 0.0420 0.0264 0.0124
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2630 0.6216 1.1408 0.4258 0.0001 0.1386  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=9 & aS=2 z=+2.88 (fresh 0.01257, natural 0.01240); t=6 & aMp=1 z=+2.57 (fresh 0.02095, natural 0.02075); t=6 & aM=1 z=+2.50 (fresh 0.01796, natural 0.01778)
+
+=== pair 3 (M_(t-1), S_t); fixed: values, age of maximum, age of runner-up
+V = 0.5724 +- 0.0024   V/Var(y) = 0.0347 +- 0.0001   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 0.3903 +- 0.0022 (n=256992); new runner-up 0.8231 +- 0.0064 (n=71855); new maximum 0.9767 +- 0.0084 (n=71153)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6015 +- 0.0063 (natural 5.6026), Var y 16.4920 +- 0.0339 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4920 +- 0.0339   (Var(y) natural 16.4724 +- 0.0078; z = +0.57)
+max |z| fresh against natural: mean y 0.18, Var y 0.57, t 2.39, cases 2.00, free age(s) nan, all four ages 2.04, value means 0.55, mean y by t 1.81, joint cells (t, case) and (t, each age) 2.64
+  t distribution fresh:   0.1251 0.1247 0.1250 0.1248 0.1248 0.1253 0.1251 0.1252
+  cases fresh / natural:  0.6425 0.1796 0.1779  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2632 0.6216 1.1420 0.4260 -0.0011 0.1387  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=5 & aSp=1 z=-2.64 (fresh 0.02477, natural 0.02509); t=7 & aMp=1 z=+2.58 (fresh 0.01803, natural 0.01776); t=4 & aS=3 z=-2.57 (fresh 0.02474, natural 0.02510)
+
+=== pair 3 (M_(t-1), S_t); fixed: values, t
+V = 1.5530 +- 0.0039   V/Var(y) = 0.0943 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.6105 +- 0.0045 (n=256911); new runner-up 1.1513 +- 0.0069 (n=71678); new maximum 1.7494 +- 0.0125 (n=71411)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6090 +- 0.0061 (natural 5.6026), Var y 16.5058 +- 0.0316 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5058 +- 0.0316   (Var(y) natural 16.4724 +- 0.0078; z = +1.03)
+max |z| fresh against natural: mean y 1.01, Var y 1.03, t 1.38, cases 0.50, free age(s) 2.21, all four ages 2.21, value means 1.44, mean y by t 2.48, joint cells (t, case) and (t, each age) 2.28
+  t distribution fresh:   0.1250 0.1253 0.1244 0.1247 0.1243 0.1246 0.1259 0.1257
+  cases fresh / natural:  0.6432 0.1782 0.1785  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2286 0.2283 0.1659 0.1244 0.0932 0.0683 0.0476 0.0297 0.0139
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  free age aS fresh:   0.1782 0.1788 0.1787 0.1367 0.1057 0.0807 0.0599 0.0422 0.0265 0.0126
+  free age aS natural: 0.1784 0.1787 0.1784 0.1372 0.1059 0.0808 0.0600 0.0419 0.0264 0.0125
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2642 0.6235 1.1424 0.4279 0.0003 0.1402  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: y*[t=8] z=+2.48 (fresh 0.93329, natural 0.92226); t=9 & aMp=5 z=+2.28 (fresh 0.01400, natural 0.01381); t=9 & aSp=2 z=+2.25 (fresh 0.01399, natural 0.01380)
+
+=== pair 3 (M_(t-1), S_t); fixed: values, age of maximum, age of runner-up, t
+V = 0.5462 +- 0.0024   V/Var(y) = 0.0332 +- 0.0001   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 0.3762 +- 0.0022 (n=256893); new runner-up 0.7859 +- 0.0064 (n=71608); new maximum 0.9173 +- 0.0082 (n=71499)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5994 +- 0.0063 (natural 5.6026), Var y 16.5178 +- 0.0341 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5178 +- 0.0341   (Var(y) natural 16.4724 +- 0.0078; z = +1.30)
+max |z| fresh against natural: mean y 0.50, Var y 1.30, t 1.47, cases 1.01, free age(s) nan, all four ages 2.88, value means 1.12, mean y by t 1.51, joint cells (t, case) and (t, each age) 3.06
+  t distribution fresh:   0.1250 0.1251 0.1256 0.1243 0.1252 0.1249 0.1244 0.1255
+  cases fresh / natural:  0.6422 0.1790 0.1787  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2622 0.6212 1.1401 0.4253 -0.0002 0.1383  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=5 & aMp=3 z=-3.06 (fresh 0.02427, natural 0.02503); t=5 & aM=3 z=-3.05 (fresh 0.02016, natural 0.02086); aS=6 z=-2.88 (fresh 0.05889, natural 0.05999)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values, age of maximum
+V = 1.6091 +- 0.0031   V/Var(y) = 0.0977 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.6909 +- 0.0040 (n=257496); new runner-up 2.1142 +- 0.0078 (n=71104); new maximum 0.8111 +- 0.0045 (n=71400)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6080 +- 0.0061 (natural 5.6026), Var y 16.5189 +- 0.0321 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.5189 +- 0.0321   (Var(y) natural 16.4724 +- 0.0078; z = +1.41)
+max |z| fresh against natural: mean y 0.84, Var y 1.41, t 1.37, cases 2.04, free age(s) 2.09, all four ages 3.02, value means 1.16, mean y by t 1.48, joint cells (t, case) and (t, each age) 2.60
+  t distribution fresh:   0.1248 0.1250 0.1248 0.1247 0.1251 0.1250 0.1252 0.1253
+  cases fresh / natural:  0.6428 0.1791 0.1781  /  0.6430 0.1784 0.1786
+  free age aSp fresh:   0.0000 0.2283 0.2288 0.1662 0.1242 0.0932 0.0684 0.0476 0.0294 0.0140
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2642 0.6229 1.1429 0.4273 0.0001 0.1397  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: aS=7 z=+3.02 (fresh 0.04228, natural 0.04191); aS=4 z=-2.88 (fresh 0.10536, natural 0.10591); t=3 & case 1 z=+2.60 (fresh 0.03148, natural 0.03115)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values, age of runner-up
+V = 1.8107 +- 0.0033   V/Var(y) = 0.1099 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.8816 +- 0.0042 (n=256782); new runner-up 2.4524 +- 0.0083 (n=71763); new maximum 0.9117 +- 0.0048 (n=71455)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5999 +- 0.0061 (natural 5.6026), Var y 16.4942 +- 0.0319 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4942 +- 0.0319   (Var(y) natural 16.4724 +- 0.0078; z = +0.67)
+max |z| fresh against natural: mean y 0.44, Var y 0.67, t 2.43, cases 1.89, free age(s) 2.03, all four ages 2.03, value means 0.87, mean y by t 1.63, joint cells (t, case) and (t, each age) 3.09
+  t distribution fresh:   0.1254 0.1253 0.1248 0.1249 0.1251 0.1250 0.1246 0.1250
+  cases fresh / natural:  0.6423 0.1790 0.1787  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2288 0.2287 0.1664 0.1243 0.0931 0.0682 0.0474 0.0293 0.0139
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2625 0.6220 1.1407 0.4256 0.0001 0.1382  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=4 & aS=3 z=-3.09 (fresh 0.02478, natural 0.02510); t=8 & case 0 z=-2.45 (fresh 0.09691, natural 0.09743); t=8 z=-2.43 (fresh 0.12461, natural 0.12521)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values, age of maximum, t
+V = 1.5620 +- 0.0032   V/Var(y) = 0.0948 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.6255 +- 0.0042 (n=257390); new runner-up 2.1051 +- 0.0079 (n=71236); new maximum 0.7907 +- 0.0046 (n=71374)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6029 +- 0.0061 (natural 5.6026), Var y 16.4740 +- 0.0322 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4740 +- 0.0322   (Var(y) natural 16.4724 +- 0.0078; z = +0.05)
+max |z| fresh against natural: mean y 0.04, Var y 0.05, t 2.31, cases 0.63, free age(s) 1.35, all four ages 1.71, value means 1.50, mean y by t 2.38, joint cells (t, case) and (t, each age) 4.10
+  t distribution fresh:   0.1250 0.1242 0.1259 0.1262 0.1240 0.1248 0.1250 0.1248
+  cases fresh / natural:  0.6428 0.1786 0.1786  /  0.6430 0.1784 0.1786
+  free age aSp fresh:   0.0000 0.2279 0.2290 0.1662 0.1247 0.0933 0.0681 0.0473 0.0295 0.0139
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2636 0.6223 1.1418 0.4268 0.0004 0.1392  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=4 & aMp=1 z=+4.10 (fresh 0.03245, natural 0.03127); t=4 & aM=1 z=+3.94 (fresh 0.02596, natural 0.02502); t=4 & aSp=3 z=+2.83 (fresh 0.03170, natural 0.03120)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values, age of runner-up, t
+V = 1.7488 +- 0.0033   V/Var(y) = 0.1062 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.8177 +- 0.0043 (n=257228); new runner-up 2.3853 +- 0.0083 (n=71363); new maximum 0.8643 +- 0.0047 (n=71409)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6017 +- 0.0061 (natural 5.6026), Var y 16.4324 +- 0.0319 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4324 +- 0.0319   (Var(y) natural 16.4724 +- 0.0078; z = -1.22)
+max |z| fresh against natural: mean y 0.15, Var y 1.22, t 0.87, cases 1.34, free age(s) 1.20, all four ages 1.82, value means 0.46, mean y by t 0.95, joint cells (t, case) and (t, each age) 2.71
+  t distribution fresh:   0.1249 0.1249 0.1250 0.1249 0.1250 0.1252 0.1254 0.1247
+  cases fresh / natural:  0.6428 0.1788 0.1784  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2284 0.2284 0.1663 0.1245 0.0932 0.0683 0.0475 0.0296 0.0138
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2633 0.6225 1.1419 0.4268 -0.0003 0.1391  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=8 & aSp=7 z=-2.71 (fresh 0.01509, natural 0.01563); t=9 & aSp=6 z=-2.39 (fresh 0.01353, natural 0.01398); t=8 & aSp=3 z=+2.39 (fresh 0.01615, natural 0.01567)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values
+V = 2.0012 +- 0.0034   V/Var(y) = 0.1215 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 2.1241 +- 0.0043 (n=257317); new runner-up 2.5846 +- 0.0086 (n=71148); new maximum 0.9791 +- 0.0049 (n=71535)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5975 +- 0.0060 (natural 5.6026), Var y 16.4421 +- 0.0312 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4421 +- 0.0312   (Var(y) natural 16.4724 +- 0.0078; z = -0.94)
+max |z| fresh against natural: mean y 0.83, Var y 0.94, t 1.65, cases 1.32, free age(s) 2.55, all four ages 2.55, value means 1.46, mean y by t 2.48, joint cells (t, case) and (t, each age) 2.61
+  t distribution fresh:   0.1249 0.1249 0.1253 0.1252 0.1252 0.1249 0.1249 0.1247
+  cases fresh / natural:  0.6424 0.1788 0.1788  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2287 0.2289 0.1660 0.1245 0.0932 0.0681 0.0475 0.0294 0.0139
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  free age aSp fresh:   0.0000 0.2284 0.2287 0.1662 0.1245 0.0933 0.0683 0.0473 0.0294 0.0139
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2631 0.6217 1.1412 0.4259 0.0004 0.1387  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=4 & aSp=4 z=-2.61 (fresh 0.03119, natural 0.03143); aMp=3 z=-2.55 (fresh 0.16597, natural 0.16648); t=5 & aSp=4 z=+2.53 (fresh 0.02516, natural 0.02495)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values, age of maximum, age of runner-up
+V = 1.1789 +- 0.0027   V/Var(y) = 0.0716 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.1063 +- 0.0032 (n=257382); new runner-up 1.9668 +- 0.0079 (n=71052); new maximum 0.6579 +- 0.0041 (n=71566)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6178 +- 0.0062 (natural 5.6026), Var y 16.4932 +- 0.0332 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4932 +- 0.0332   (Var(y) natural 16.4724 +- 0.0078; z = +0.61)
+max |z| fresh against natural: mean y 2.38, Var y 0.62, t 2.44, cases 1.24, free age(s) nan, all four ages 1.61, value means 2.47, mean y by t 3.30, joint cells (t, case) and (t, each age) 2.40
+  t distribution fresh:   0.1245 0.1246 0.1250 0.1249 0.1251 0.1254 0.1252 0.1254
+  cases fresh / natural:  0.6434 0.1784 0.1782  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2653 0.6243 1.1440 0.4289 0.0001 0.1409  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: y*[t=7] z=+3.30 (fresh 0.87237, natural 0.86532); mean S z=+2.47 (fresh 0.62434, natural 0.62208); t=7 z=+2.44 (fresh 0.12536, natural 0.12473)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values, t
+V = 1.9355 +- 0.0034   V/Var(y) = 0.1175 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 2.0451 +- 0.0044 (n=256970); new runner-up 2.5332 +- 0.0085 (n=71695); new maximum 0.9400 +- 0.0049 (n=71335)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.5898 +- 0.0061 (natural 5.6026), Var y 16.4784 +- 0.0313 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4784 +- 0.0313   (Var(y) natural 16.4724 +- 0.0078; z = +0.19)
+max |z| fresh against natural: mean y 2.07, Var y 0.19, t 1.65, cases 2.75, free age(s) 1.95, all four ages 2.66, value means 2.72, mean y by t 1.43, joint cells (t, case) and (t, each age) 2.83
+  t distribution fresh:   0.1253 0.1250 0.1260 0.1246 0.1255 0.1242 0.1245 0.1248
+  cases fresh / natural:  0.6418 0.1793 0.1790  /  0.6430 0.1784 0.1786
+  free age aMp fresh:   0.0000 0.2290 0.2286 0.1664 0.1245 0.0931 0.0680 0.0472 0.0294 0.0138
+  free age aMp natural: 0.0000 0.2286 0.2284 0.1665 0.1244 0.0932 0.0682 0.0473 0.0295 0.0139
+  free age aSp fresh:   0.0000 0.2290 0.2287 0.1661 0.1245 0.0931 0.0681 0.0472 0.0295 0.0139
+  free age aSp natural: 0.0000 0.2284 0.2288 0.1660 0.1246 0.0932 0.0683 0.0473 0.0295 0.0139
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2621 0.6201 1.1401 0.4231 -0.0003 0.1363  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: t=4 & aS=1 z=+2.83 (fresh 0.02535, natural 0.02497); case below z=-2.75 (fresh 0.64176, natural 0.64297); mean Sp z=-2.72 (fresh 0.42314, natural 0.42649)
+
+=== pair 4 (M_(t-1), S_(t-1)); fixed: values, age of maximum, age of runner-up, t
+V = 1.1703 +- 0.0027   V/Var(y) = 0.0710 +- 0.0002   (400000 groups, K = 16)
+V by case of the natural state: below S_(t-1) 1.0981 +- 0.0032 (n=257097); new runner-up 1.9481 +- 0.0078 (n=71493); new maximum 0.6517 +- 0.0041 (n=71410)
+exactness, number of fresh states that differ from q: {'values': 0, 'ageM': 0, 'ageS': 0, 't': 0}
+pooled fresh: mean y 5.6025 +- 0.0062 (natural 5.6026), Var y 16.4806 +- 0.0332 (natural 16.4724 +- 0.0078)
+Var(group means) - V/K + V = 16.4806 +- 0.0332   (Var(y) natural 16.4724 +- 0.0078; z = +0.24)
+max |z| fresh against natural: mean y 0.02, Var y 0.24, t 1.25, cases 0.54, free age(s) nan, all four ages 3.39, value means 1.09, mean y by t 1.52, joint cells (t, case) and (t, each age) 3.39
+  t distribution fresh:   0.1253 0.1252 0.1245 0.1255 0.1250 0.1251 0.1250 0.1245
+  cases fresh / natural:  0.6427 0.1785 0.1787  /  0.6430 0.1784 0.1786
+  value means fresh / natural (M, S, Mp, Sp, x0, T3): 1.2632 0.6217 1.1412 0.4259 0.0002 0.1386  /  1.2634 0.6221 1.1415 0.4265 -0.0004 0.1389
+  three largest |z|: aMp=9 z=-3.39 (fresh 0.01332, natural 0.01395); t=9 & aMp=9 z=-3.39 (fresh 0.01332, natural 0.01395); aM=9 z=-3.25 (fresh 0.01201, natural 0.01256)
+
+SUMMARY
+pair               set                             V      se   V/Var |          below  new runner-up    new maximum | bad  max|z|  total-var check
+M_t, S_t           (a) age of max             1.3066  0.0036  0.0793 |  1.252+-0.004  0.932+-0.007  1.873+-0.012 |   0   4.10  16.472+-0.032
+M_t, S_t           (b) age of runner-up       1.8792  0.0042  0.1141 |  2.077+-0.006  1.425+-0.008  1.617+-0.009 |   0   2.30  16.494+-0.031
+M_t, S_t           (c) age of max, t          1.2443  0.0038  0.0755 |  1.220+-0.004  0.805+-0.006  1.769+-0.013 |   0   2.92  16.490+-0.032
+M_t, S_t           (d) age of runner-up, t    1.8182  0.0044  0.1104 |  2.018+-0.006  1.375+-0.008  1.548+-0.009 |   0   2.60  16.448+-0.031
+M_t, S_t           values only                2.1733  0.0043  0.1319 |  2.316+-0.006  1.926+-0.010  1.906+-0.009 |   0   3.08  16.504+-0.030
+M_t, S_t           both ages                  0.5698  0.0024  0.0346 |  0.390+-0.002  0.822+-0.006  0.964+-0.008 |   0   2.60  16.508+-0.034
+M_t, S_t           values, t                  2.1097  0.0044  0.1281 |  2.333+-0.006  1.710+-0.009  1.705+-0.009 |   0   2.61  16.442+-0.030
+M_t, S_t           both ages, t               0.5458  0.0024  0.0331 |  0.377+-0.002  0.776+-0.006  0.924+-0.008 |   0   2.49  16.435+-0.034
+M_t, S_(t-1)       (a) age of max             1.8279  0.0041  0.1110 |  1.339+-0.004  1.343+-0.006  4.068+-0.015 |   0   2.30  16.448+-0.032
+M_t, S_(t-1)       (b) age of runner-up       2.0096  0.0039  0.1220 |  1.781+-0.004  2.423+-0.010  2.418+-0.010 |   0   2.64  16.443+-0.031
+M_t, S_(t-1)       (c) age of max, t          1.7413  0.0040  0.1057 |  1.281+-0.004  1.326+-0.006  3.808+-0.014 |   0   2.34  16.431+-0.032
+M_t, S_(t-1)       (d) age of runner-up, t    1.9443  0.0039  0.1180 |  1.720+-0.005  2.353+-0.010  2.345+-0.010 |   0   2.96  16.516+-0.032
+M_t, S_(t-1)       values only                2.2005  0.0040  0.1336 |  2.026+-0.005  2.515+-0.010  2.513+-0.010 |   0   3.42  16.547+-0.031
+M_t, S_(t-1)       both ages                  1.4103  0.0038  0.0856 |  0.763+-0.003  1.182+-0.006  3.962+-0.015 |   0   3.36  16.476+-0.033
+M_t, S_(t-1)       values, t                  2.1272  0.0040  0.1291 |  1.946+-0.005  2.456+-0.010  2.454+-0.010 |   0   3.25  16.488+-0.031
+M_t, S_(t-1)       both ages, t               1.3536  0.0037  0.0822 |  0.744+-0.003  1.176+-0.006  3.726+-0.014 |   0   2.56  16.555+-0.033
+M_(t-1), S_t       (a) age of max             1.1453  0.0033  0.0695 |  1.253+-0.004  0.935+-0.007  0.970+-0.008 |   0   2.66  16.495+-0.032
+M_(t-1), S_t       (b) age of runner-up       1.1418  0.0031  0.0693 |  1.115+-0.004  1.414+-0.008  0.963+-0.008 |   0   2.97  16.473+-0.033
+M_(t-1), S_t       (c) age of max, t          1.0855  0.0033  0.0659 |  1.208+-0.004  0.801+-0.006  0.930+-0.008 |   0   3.05  16.410+-0.032
+M_(t-1), S_t       (d) age of runner-up, t    1.0987  0.0033  0.0667 |  1.062+-0.004  1.386+-0.009  0.943+-0.008 |   0   2.95  16.536+-0.033
+M_(t-1), S_t       values only                1.6058  0.0037  0.0975 |  1.629+-0.004  1.278+-0.007  1.851+-0.011 |   0   2.88  16.477+-0.031
+M_(t-1), S_t       both ages                  0.5724  0.0024  0.0347 |  0.390+-0.002  0.823+-0.006  0.977+-0.008 |   0   2.64  16.492+-0.034
+M_(t-1), S_t       values, t                  1.5530  0.0039  0.0943 |  1.611+-0.004  1.151+-0.007  1.749+-0.012 |   0   2.48  16.506+-0.032
+M_(t-1), S_t       both ages, t               0.5462  0.0024  0.0332 |  0.376+-0.002  0.786+-0.006  0.917+-0.008 |   0   3.06  16.518+-0.034
+M_(t-1), S_(t-1)   (a) age of max             1.6091  0.0031  0.0977 |  1.691+-0.004  2.114+-0.008  0.811+-0.005 |   0   3.02  16.519+-0.032
+M_(t-1), S_(t-1)   (b) age of runner-up       1.8107  0.0033  0.1099 |  1.882+-0.004  2.452+-0.008  0.912+-0.005 |   0   3.09  16.494+-0.032
+M_(t-1), S_(t-1)   (c) age of max, t          1.5620  0.0032  0.0948 |  1.626+-0.004  2.105+-0.008  0.791+-0.005 |   0   4.10  16.474+-0.032
+M_(t-1), S_(t-1)   (d) age of runner-up, t    1.7488  0.0033  0.1062 |  1.818+-0.004  2.385+-0.008  0.864+-0.005 |   0   2.71  16.432+-0.032
+M_(t-1), S_(t-1)   values only                2.0012  0.0034  0.1215 |  2.124+-0.004  2.585+-0.009  0.979+-0.005 |   0   2.61  16.442+-0.031
+M_(t-1), S_(t-1)   both ages                  1.1789  0.0027  0.0716 |  1.106+-0.003  1.967+-0.008  0.658+-0.004 |   0   3.30  16.493+-0.033
+M_(t-1), S_(t-1)   values, t                  1.9355  0.0034  0.1175 |  2.045+-0.004  2.533+-0.009  0.940+-0.005 |   0   2.83  16.478+-0.031
+M_(t-1), S_(t-1)   both ages, t               1.1703  0.0027  0.0710 |  1.098+-0.003  1.948+-0.008  0.652+-0.004 |   0   3.39  16.481+-0.033
+
+all z-scores of the distribution checks: 8991 non-trivial, rms 1.016, share |z| > 2: 0.0485, share |z| > 3: 0.0026, max 4.10
+total time 499 s

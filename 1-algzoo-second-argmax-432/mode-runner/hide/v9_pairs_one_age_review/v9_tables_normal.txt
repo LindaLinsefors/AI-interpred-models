@@ -1,0 +1,39 @@
+######## inputs iid normal; 3,000,000 natural states, one fresh state each; Var(y) = 16.4698 ########
+
+THE LEAD'S resample
+| pair | fixed | largest change of a fixed quantity | chi2 / df: step t | age that is not fixed | case | joint (t, free age, case) | y: largest abs z over strata (p of the sum of z^2) | y^2: same |
+|---|---|---|---|---|---|---|---|---|
+| M_t, S_t | age of M_t | 0.0e+00 | 332 / 336 (p 0.554) | 715 / 640 (p 0.0206) | 85 / 72 (p 0.147) | 337 / 318 (p 0.219) | 2.23 of 80 (p 0.439; all states z +1.51) | 2.12 of 80 (p 0.492; all states z +1.41) |
+| M_t, S_t | age of M_t and t | 0.0e+00 | - | 2213 / 2208 (p 0.464) | 316 / 352 (p 0.919) | 263 / 276 (p 0.71) | 3.09 of 416 (p 0.691; all states z +0.59) | 3.07 of 416 (p 0.501; all states z +0.73) |
+| M_t, S_t | age of S_t | 0.0e+00 | 333 / 336 (p 0.534) | 652 / 640 (p 0.364) | 65 / 72 (p 0.712) | 359 / 318 (p 0.0557) | 2.25 of 80 (p 0.731; all states z +0.07) | 2.40 of 80 (p 0.691; all states z +0.91) |
+| M_t, S_t | age of S_t and t | 0.0e+00 | - | 2382 / 2208 (p 0.00517) | 367 / 352 (p 0.278) | 300 / 276 (p 0.149) | 2.92 of 416 (p 0.592; all states z +0.27) | 2.92 of 416 (p 0.445; all states z +0.48) |
+| M_t, S_{t-1} | age of M_t | 0.0e+00 | 293 / 336 (p 0.955) | 575 / 568 (p 0.415) | 98 / 72 (p 0.0228) | 489 / 514 (p 0.776) | 2.36 of 79 (p 0.988; all states z -0.68) | 2.27 of 79 (p 0.996; all states z -0.44) |
+| M_t, S_{t-1} | age of M_t and t | 0.0e+00 | - | 1814 / 1856 (p 0.754) | 366 / 352 (p 0.292) | 468 / 472 (p 0.541) | 3.12 of 404 (p 0.825; all states z -0.90) | 3.02 of 404 (p 0.72; all states z +0.14) |
+| M_t, S_{t-1} | age of S_{t-1} | 0.0e+00 | 269 / 280 (p 0.67) | 597 / 576 (p 0.261) | 135 / 144 (p 0.7) | 502 / 515 (p 0.653) | 2.66 of 72 (p 0.268; all states z +0.65) | 2.43 of 72 (p 0.447; all states z +0.68) |
+| M_t, S_{t-1} | age of S_{t-1} and t | 0.0e+00 | - | 1914 / 1920 (p 0.535) | 658 / 704 (p 0.893) | 495 / 480 (p 0.31) | 3.44 of 352 (p 0.873; all states z -1.11) | 3.36 of 352 (p 0.91; all states z -0.10) |
+| M_{t-1}, S_t | age of M_{t-1} | 0.0e+00 | 453 / 455 (p 0.517) | 558 / 576 (p 0.698) | 74 / 72 (p 0.417) | 307 / 310 (p 0.542) | 3.73 of 116 (p 0.397; all states z -0.12) | 3.57 of 116 (p 0.307; all states z +0.03) |
+| M_{t-1}, S_t | age of M_{t-1} and t | 0.0e+00 | - | 1980 / 1920 (p 0.165) | 351 / 352 (p 0.502) | 260 / 240 (p 0.176) | 3.61 of 561 (p 0.469; all states z +0.77) | 3.69 of 561 (p 0.639; all states z +0.20) |
+| M_{t-1}, S_t | age of S_t | 0.0e+00 | 490 / 511 (p 0.742) | 576 / 568 (p 0.401) | - | 334 / 309 (p 0.159) | 1.93 of 123 (p 0.991; all states z +0.38) | 2.07 of 123 (p 0.989; all states z +0.62) |
+| M_{t-1}, S_t | age of S_t and t | 0.0e+00 | - | 1953 / 1856 (p 0.0578) | - | 302 / 232 (p 0.00138) | 2.93 of 609 (p 0.737; all states z -0.01) | 2.96 of 609 (p 0.705; all states z +0.88) |
+| M_{t-1}, S_{t-1} | age of M_{t-1} | 0.0e+00 | 242 / 280 (p 0.953) | 508 / 504 (p 0.436) | 120 / 144 (p 0.93) | 719 / 711 (p 0.407) | 2.85 of 71 (p 0.454; all states z -1.11) | 2.60 of 71 (p 0.623; all states z -0.62) |
+| M_{t-1}, S_{t-1} | age of M_{t-1} and t | 0.0e+00 | - | 1598 / 1568 (p 0.291) | 688 / 704 (p 0.658) | 649 / 676 (p 0.766) | 3.04 of 346 (p 0.377; all states z +0.14) | 2.71 of 346 (p 0.516; all states z +0.39) |
+| M_{t-1}, S_{t-1} | age of S_{t-1} | 0.0e+00 | 275 / 280 (p 0.581) | 495 / 504 (p 0.607) | 145 / 144 (p 0.467) | 647 / 711 (p 0.958) | 3.91 of 71 (p 0.503; all states z -0.39) | 2.98 of 71 (p 0.826; all states z -0.33) |
+| M_{t-1}, S_{t-1} | age of S_{t-1} and t | 0.0e+00 | - | 1578 / 1568 (p 0.422) | 671 / 704 (p 0.812) | 645 / 676 (p 0.796) | 2.91 of 345 (p 0.533; all states z -0.85) | 2.91 of 345 (p 0.728; all states z -0.41) |
+
+86 p-values for the lead's resample: smallest 0.00138, 2 below 0.01 (by chance 0.9); Bonferroni 5% level 5.8e-04
+
+MUTANTS (broken on purpose; the test must reject them)
+| pair | fixed | largest change of a fixed quantity | chi2 / df: step t | age that is not fixed | case | joint (t, free age, case) | y: largest abs z over strata (p of the sum of z^2) | y^2: same |
+|---|---|---|---|---|---|---|---|---|
+| M_{t-1}, S_t | age of S_t: counting factor t instead of (t or t - 1) | 0.0e+00 | 13323 / 511 (p 0) | 5440 / 568 (p 0) | - | 10656 / 309 (p 0) | 21.05 of 123 (p 1.91e-232; all states z -0.31) | 13.12 of 123 (p 7.78e-160; all states z -0.45) |
+| M_{t-1}, S_t | age of S_t: power t - 2 instead of t - 1 (NOT an error: a constant factor F cancels in P(t); must pass) | 0.0e+00 | 472 / 511 (p 0.894) | 531 / 568 (p 0.868) | - | 300 / 309 (p 0.639) | 2.44 of 123 (p 0.736; all states z +0.70) | 2.83 of 123 (p 0.744; all states z +0.13) |
+| M_{t-1}, S_t | age of S_t: power t / 2 instead of t - 1 | 0.0e+00 | 155258 / 511 (p 0) | 61501 / 568 (p 0) | - | 105512 / 309 (p 0) | 92.29 of 123 (p 0; all states z -11.61) | 49.69 of 123 (p 0; all states z -1.02) |
+| M_{t-1}, S_t | age of M_{t-1}: S_t = M_{t-1} branch: counting factor t instead of 1 | 0.0e+00 | 32901 / 455 (p 0) | 592 / 576 (p 0.313) | 71 / 72 (p 0.504) | 26141 / 310 (p 0) | 44.51 of 116 (p 0; all states z +4.30) | 18.20 of 116 (p 1.09e-208; all states z +4.95) |
+| M_t, S_{t-1} | age of M_t: M_t older branch: counting factor 1 instead of t - 1 | 0.0e+00 | 228696 / 336 (p 0) | 96723 / 568 (p 0) | 85 / 72 (p 0.134) | 186085 / 514 (p 0) | 32.37 of 79 (p 0; all states z +16.37) | 27.35 of 79 (p 0; all states z +6.28) |
+| M_{t-1}, S_t | age of S_t: other() excludes age 1 when S_t has age 0 | 0.0e+00 | 495 / 511 (p 0.681) | 180284 / 568 (p 0) | - | 183879 / 309 (p 0) | 153.87 of 123 (p 0; all states z +51.15) | 129.19 of 123 (p 0; all states z +31.60) |
+| M_t, S_{t-1} | age of M_t: counting factor t - 1 instead of t (t - 1) | 0.0e+00 | 33995 / 336 (p 0) | 11232 / 568 (p 0) | 82 / 72 (p 0.202) | 22389 / 514 (p 0) | 21.00 of 79 (p 1.45e-291; all states z +21.64) | 15.49 of 79 (p 5.99e-147; all states z +12.05) |
+| M_t, S_{t-1} | age of S_{t-1}: odds 1 : 1 instead of F(M_t) : F(M_t) - F(S_{t-1}) | 0.0e+00 | 339 / 280 (p 0.00911) | 829115 / 576 (p 0) | 829337 / 144 (p 0) | 749195 / 515 (p 0) | 25.21 of 72 (p 0; all states z -23.77) | 21.97 of 72 (p 0; all states z +0.30) |
+| M_t, S_t | age of M_t: no counting factor (1 instead of t) | 0.0e+00 | 186039 / 336 (p 0) | 63995 / 640 (p 0) | 8741 / 72 (p 0) | 151463 / 318 (p 0) | 54.73 of 80 (p 0; all states z +2.97) | 27.78 of 80 (p 0; all states z -14.56) |
+| M_t, S_t | age of S_t: no counting factor (1 instead of t) | 0.0e+00 | 185095 / 336 (p 0) | 64000 / 640 (p 0) | 8878 / 72 (p 0) | 150717 / 318 (p 0) | 38.02 of 80 (p 0; all states z -45.54) | 37.27 of 80 (p 0; all states z -40.58) |
+| M_{t-1}, S_{t-1} | age of S_{t-1}: no counting factor (1 instead of t - 1) | 0.0e+00 | 272588 / 280 (p 0) | 115944 / 504 (p 0) | 141 / 144 (p 0.566) | 219402 / 711 (p 0) | 38.12 of 71 (p 0; all states z +22.46) | 25.89 of 71 (p 0; all states z +9.79) |
+| M_{t-1}, S_{t-1} | age of M_{t-1}: lower limit of t ignored | 8.0e+00 | 875109 / 501 (p 0) | 112923 / 503 (p 0) | 72241 / 144 (p 0) | 843450 / 1026 (p 0) | 74.18 of 71 (p 0; all states z -106.68) | 65.79 of 71 (p 0; all states z -94.08) |

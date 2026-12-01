@@ -1,0 +1,12 @@
+runner eigenvalue 0.973486;  |eigenvalues| sorted: [1.0099e+00 9.7350e-01 9.5090e-01 9.5090e-01 9.3700e-01 9.3700e-01
+ 9.2830e-01 8.3730e-01 8.3730e-01 7.3500e-01 7.3500e-01 2.3100e-01
+ 1.0000e-03]
+w[4] = 10.1570;  l @ W[o, 4] = 1.000000000000;  l @ A - lam l: max |.| = 6.22e-15
+l = [-1.65813  1.35479  5.08055  0.4532  -0.18694 -4.15328  3.38101 -0.10633
+ -0.54632 -0.76161 -0.05331 -0.466   -0.0939 ]
+max |l - real(LEFT['runner'])| = 0.00e+00
+max |y - y from modes.coords| = 1.60e-14
+G4, case and the forward pass agree with the reference code: OK
+shares below / new max / new runner-up: 0.64201 0.17916 0.17883   exact: 0.64276 0.17862 0.17862   (se 0.00034, 0.00027, 0.00027)
+share of each t: 0.1251 0.1253 0.1251 0.1251 0.1248 0.1249 0.1249 0.1247  (exact 0.1250)
+mean y = 5.5968, var y = 16.4463; R^2 of the report's law 1.9 M_t + 5.5 max(S_t, 0): 0.8441

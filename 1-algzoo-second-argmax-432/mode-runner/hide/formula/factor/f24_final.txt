@@ -1,0 +1,75 @@
+refit on seed 3 (cell statistics) and comparison with the constants written in cand_factor.py
+
+clock5 (5 parameters, plateau True):
+   refit:   a=1.7137, b=5.3054, kap=0.2904, e0=2.7625, delta=1.0419
+   written: a=1.714, b=5.305, kap=0.2904, e0=2.762, delta=1.042
+   validation (seed 4), share of Var(y) left: refit 4.1480%, written 4.1480%
+
+clock6 (6 parameters, plateau True):
+   refit:   a=1.8714, b=4.9183, c=5.5865, kap=0.3256, e0=2.8597, delta=1.0037
+   written: a=1.871, b=4.918, c=5.587, kap=0.3256, e0=2.86, delta=1.004
+   validation (seed 4), share of Var(y) left: refit 3.9605%, written 3.9605%
+
+clock7 (7 parameters, plateau True):
+   refit:   a=2.0328, b=5.0800, c=5.8278, kap=0.2959, e0=2.9110, delta=1.0991, gA=-0.0654
+   written: a=2.033, b=5.08, c=5.828, kap=0.2959, e0=2.911, delta=1.099, gA=-0.06544
+   validation (seed 4), share of Var(y) left: refit 3.8424%, written 3.8425%
+
+clock10 (10 parameters, plateau False):
+   refit:   a=2.0522, b=5.2910, c=5.7485, kap=0.3282, kapR=0.2606, e0=2.8304, delta=1.2087, eta=0.9759, jb=-0.2305, gA=-0.0662
+   written: a=2.052, b=5.291, c=5.749, kap=0.3282, kapR=0.2606, e0=2.83, delta=1.209, eta=0.9759, jb=-0.2305, gA=-0.06621
+   validation (seed 4), share of Var(y) left: refit 3.7747%, written 3.7747%
+
+
+==== the written formulas, state by state ====
+values only: 1.631 Mp+ + 5.673 S+ (aS != aMp), 6.162 Mp+ (aS = aMp): validation 9.8450%
+
+values only (3 parameters)   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    1.0606 ± 0.0065             1.6363      3.49%         9.93%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.9027 ± 0.0130             1.8775      1.06%         2.05%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    1.2963 ± 0.0162             2.1264      0.89%         2.28%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.8153 ± 0.0080             1.1906      0.73%         2.33%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    1.2649 ± 0.0146             1.6788      0.81%         3.28%
+
+free cells A(aMp, aS) Mp+ + B(aMp, aS) S+ (about 170 parameters): validation 3.6737%, bench 3.7109%
+
+clock5: 5 parameters; validation (seed 4) MSE / Var(y) = 4.1480%
+
+clock5 on the bench   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.1140 ± 0.0007             0.6897      3.49%         4.19%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.1571 ± 0.0018             1.1320      1.06%         1.23%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1127 ± 0.0015             0.9428      0.89%         1.01%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.1180 ± 0.0011             0.4933      0.73%         0.96%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0867 ± 0.0011             0.5006      0.81%         0.98%
+
+clock6: 6 parameters; validation (seed 4) MSE / Var(y) = 3.9605%
+
+clock6 on the bench   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0824 ± 0.0005             0.6581      3.49%         3.99%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0471 ± 0.0010             1.0220      1.06%         1.11%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1036 ± 0.0014             0.9337      0.89%         1.00%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.1136 ± 0.0011             0.4888      0.73%         0.96%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0592 ± 0.0009             0.4731      0.81%         0.92%
+
+clock7: 7 parameters; validation (seed 4) MSE / Var(y) = 3.8425%
+
+clock7 on the bench   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0628 ± 0.0006             0.6385      3.49%         3.88%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0204 ± 0.0011             0.9952      1.06%         1.09%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1002 ± 0.0016             0.9303      0.89%         1.00%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0888 ± 0.0010             0.4640      0.73%         0.91%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0401 ± 0.0010             0.4539      0.81%         0.89%
+
+clock10: 10 parameters; validation (seed 4) MSE / Var(y) = 3.7747%
+
+clock10 on the bench   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0518 ± 0.0005             0.6275      3.49%         3.81%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0195 ± 0.0009             0.9943      1.06%         1.08%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.0850 ± 0.0016             0.9151      0.89%         0.98%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0711 ± 0.0008             0.4463      0.73%         0.87%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0325 ± 0.0009             0.4463      0.81%         0.87%

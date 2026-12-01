@@ -1,0 +1,8 @@
+seed 2: 5,000,000 states, Var(y) 16.4913; best possible 4.06%, scale-free 17.28%
+   by configuration (share of the total variance): below (S_t < M_{t-2}): 1.73%  one over (S_t = M_{t-2}): 2.16%  two over (S_t > M_{t-2}): 0.17%
+   shares of states: below (S_t < M_{t-2}): 0.643  one over (S_t = M_{t-2}): 0.257  two over (S_t > M_{t-2}): 0.100
+   k = 1 .. 8 raw: [0.041 0.041 0.041 0.041]
+seed 5: 5,000,000 states, Var(y) 16.4605; best possible 4.05%, scale-free 17.25%
+   by configuration (share of the total variance): below (S_t < M_{t-2}): 1.73%  one over (S_t = M_{t-2}): 2.15%  two over (S_t > M_{t-2}): 0.17%
+   shares of states: below (S_t < M_{t-2}): 0.643  one over (S_t = M_{t-2}): 0.257  two over (S_t > M_{t-2}): 0.100
+   k = 1 .. 8 raw: [0.041 0.041 0.041 0.041]

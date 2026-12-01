@@ -1,0 +1,14 @@
+runner dual vector on the comparators, times |w_n| / w_4 (the c_n of the update rule): [ 1.409 -0.202 -5.385  4.098]
+
+launch (e = 1): neuron 4's pulse sets the thresholds directly; the write with all comparators off is -l_runner[C] . W[C, 4] = 4.419 per unit of the pulse / w_4;
+the clock-driven write has amplitude 4.450 per unit |z| / w_4, and z = h[4] one step after the pulse; so g(1) = 0.993 (the peak is 1)
+
+level   kappa_C = -0.4058;  write per unit coordinate: +0.4098
+runner  kappa_C = -0.0015;  write per unit coordinate: +0.0015
+clock   kappa_C = 2.3400 at   108.2 deg;  write per unit |z|/w_4: 4.450;  psi = 71.8 deg  (peak at e = 2.68)
+h2      kappa_C = 0.0835 at    79.6 deg;  write per unit |z|/w_4: 0.156;  psi = 100.4 deg  (peak at e = 3.35)
+alt     kappa_C = +0.0096;  write per unit coordinate: +0.0089
+h3      kappa_C = 0.0106 at    15.5 deg;  write per unit |z|/w_4: 0.018;  psi = 164.5 deg  (peak at e = 4.85)
+short   kappa_C = 1.3624 at     1.9 deg;  write per unit |z|/w_4: 2.003;  psi = 178.1 deg  (peak at e = 5.17)
+trans   kappa_C = -5.3453;  write per unit coordinate: +1.2347
+echo    kappa_C = +0.0092;  write per unit coordinate: -0.0000

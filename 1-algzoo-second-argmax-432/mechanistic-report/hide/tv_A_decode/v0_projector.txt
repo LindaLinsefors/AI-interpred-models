@@ -1,5 +1,6 @@
 eigenvalues used (|lam|, angle in deg): {'alt': (np.float64(0.9283), 180.0), 'short': (np.float64(0.735), 42.99), 'h2': (np.float64(0.937), 83.28), 'h3': (np.float64(0.8373), 124.78), 'level': (np.float64(1.0099), 0.0), 'runner': (np.float64(0.9735), 0.0), 'clock': (np.float64(0.9509), 42.75), 'trans': (np.float64(0.231), 0.0), 'echo': (np.float64(0.001), 0.0)}
 my projector vs tape_common.P_TAPE, max abs difference: 0.0  rank 7
+projector built from the eigenvalues alone (7 tape eigenvalues, product formula) vs tape_common.P_TAPE: max abs difference 2.8316128874676597e-13  imaginary part 1.3000711618360583e-13
 my tape coordinates vs tape_common.tape_coords: 0.0
 my rest coordinates vs modes.coords (level, runner, clock, trans, echo): 0.0
 my set_tape vs tape_common.set_tape (random coordinates): 8.881784197001252e-14

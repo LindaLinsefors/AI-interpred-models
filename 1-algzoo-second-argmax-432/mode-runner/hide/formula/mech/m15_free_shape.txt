@@ -1,0 +1,14 @@
+cosine (6-parameter model)                            6 par  validation 3.893%  (diag 1.11%, after 1.86%, before 0.93%)
+      a 2.01, b 4.94, ad 5.58, dA 1.17, k 0.149, G 1.78
+cosine + shared second harmonic                       8 par  validation 3.892%  (diag 1.11%, after 1.86%, before 0.93%)
+      a 2.01, b 4.94, ad 5.59, dA 1.18, k 0.15, G 1.77, G2 -0.0234, p2 -45.2
+free shared shape g(1..9)                            14 par  validation 3.860%  (diag 1.10%, after 1.85%, before 0.91%)
+      a 1.96, b 5.54, ad 6.19, dA 1.16, k 0.192, g1 -0.224, g2 0.905, g3 1.17, g4 0.573, g5 -0.823, g6 -2, g7 -2.35, g8 -2, g9 -1.17
+free shape per configuration                         32 par  validation 3.827%  (diag 1.10%, after 1.83%, before 0.90%)
+      a 2.01, b 5.07, ad -12.2, dA 1.17, k 0.171, gd1 18.2, gd2 19.3, gd3 19.7, gd4 19.1, gd5 17.7, gd6 16.3, gd7 15.8, gd8 16.3, gd9 17.3, ga1 0.211, ga2 1.37, ga3 1.71, ga4 1.21, ga5 -0.281, ga6 -1.27, ga7 -1.45, ga8 -1.23, ga9 -0.682, gb1 0.207, gb2 1.32, gb3 1.46, gb4 0.81, gb5 -0.472, gb6 -1.65, gb7 -2.01, gb8 -1.71, gb9 491
+launch: cosine (6-parameter launch model)             6 par  validation 3.924%  (diag 1.12%, after 1.87%, before 0.93%)
+      a 1.98, b 4.95, ad 5.58, dA 1.17, k 0.115, G 1.67
+launch: free shared shape                            14 par  validation 3.863%  (diag 1.10%, after 1.85%, before 0.91%)
+      a 1.97, b 5.4, ad 6.06, dA 1.16, k 0.186, g1 1.09, g2 1.03, g3 1.29, g4 0.7, g5 -0.691, g6 -1.86, g7 -2.21, g8 -1.86, g9 -1.03
+launch: free shape per configuration                 32 par  validation 3.801%  (diag 1.10%, after 1.80%, before 0.90%)
+      a 2.06, b 1.13, ad -64.7, dA 1.18, k 0.0653, gd1 71.9, gd2 71.8, gd3 72.2, gd4 71.5, gd5 70.1, gd6 68.7, gd7 68.3, gd8 68.8, gd9 69.8, ga1 5.23, ga2 5.41, ga3 5.69, ga4 5.27, ga5 4, ga6 3.2, ga7 3.05, ga8 3.22, ga9 3.67, gb1 5.25, gb2 5.19, gb3 5.33, gb4 4.68, gb5 3.4, gb6 2.22, gb7 1.86, gb8 2.17, gb9 119

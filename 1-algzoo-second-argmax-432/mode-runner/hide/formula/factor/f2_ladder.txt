@@ -1,0 +1,26 @@
+free cells (fit on seed 3): fit 3.6777%  val 3.6737%  bench 3.7109%   (24 s)
+free cells fitted on the validation set itself (floor of this family): val 3.6721%
+
+ladder (variance left as a share of Var(y))
+V2: a Mp+ + b S+                                        k= 2  fit 10.5474%  val 10.5396%  bench 10.6106%
+      a=1.766, b=5.315
+V3: + own diag coefficient                              k= 3  fit 9.8552%  val 9.8450%  bench 9.9320%
+      a=1.631, b=5.673, c=6.162
+F5: V3, S term and diag x g(e), om 42.75                k= 5  fit 6.7242%  val 6.7205%  bench 6.7548%
+      a=1.614, b=5, c=5.616, kap=0.2936, e0=2.441
+F6: F5 with omega free                                  k= 6  fit 6.5254%  val 6.5213%  bench 6.5545%
+      a=1.601, b=4.778, c=5.384, kap=0.3336, e0=2.328, om=35.02
+F5s: shared diag: (a + b g) Mp+ on diag                 k= 4  fit 7.2195%  val 7.2189%  bench 7.2401%
+      a=1.717, b=4.683, kap=0.3289, e0=2.422
+F7: F5 + A x (1 - dA [aMp=1]) + B x (1 - dB [after, m<=1]) k= 7  fit 4.6227%  val 4.6216%  bench 4.6576%
+      a=1.876, b=5.192, c=5.661, kap=0.2724, e0=2.415, dA=0.4955, dB=0.1796
+F8: F7 + B x rho^(m-2) for m >= 2                       k= 8  fit 4.4227%  val 4.4201%  bench 4.4573%
+      a=1.892, b=5.394, c=5.649, kap=0.2765, e0=2.362, dA=0.5493, dB=0.2124, rho=0.9655
+F9: F8 + A x rhoA^(aMp-2) for aMp >= 2                  k= 9  fit 4.4122%  val 4.4099%  bench 4.4471%
+      a=1.933, b=5.398, c=5.664, kap=0.27, e0=2.375, dA=0.5562, dB=0.2112, rho=0.9707, rhoA=0.9879
+F12: F9 with own kappa, e0 for diag / after / before    k=13  fit 4.2306%  val 4.2284%  bench 4.2676%
+      a=1.925, b=5.464, c=5.52, kapd=0.3556, e0d=2.834, kapa=0.242, e0a=2.27, kapb=0.2582, e0b=2.174, dA=0.5673, dB=0.2092, rho=0.9691, rhoA=0.9879
+F13: F12 with own b for before                          k=14  fit 4.1313%  val 4.1317%  bench 4.1674%
+      a=2.023, b=5.932, bb=5.175, c=5.52, kapd=0.3556, e0d=2.834, kapa=0.1646, e0a=2.399, kapb=0.3024, e0b=2.206, dA=0.5412, dB=0.244, rho=0.9836, rhoA=0.9482
+
+total 24 s

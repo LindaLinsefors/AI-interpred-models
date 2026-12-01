@@ -1,0 +1,40 @@
+== 1, 3, 4: the printed formulas on the two test sets ==
+
+seed 2: 200,000 states;  S_t > M_(t-1) anywhere: False;  (S_t == M_(t-1)) == (a_S == a_M) everywhere: True
+  off the diagonal, [a_S <= 1] == [a_S <= 1 and a_S < a_M] on every state: True
+  values only    printed (formula.md) against formula_final.py: max |difference| 0.000e+00, states that differ: 0
+  with the ages  printed (formula.md) against formula_final.py: max |difference| 0.000e+00, states that differ: 0
+  printed with the ages against cand_mech mech5 (unrounded): max 0.0211 (Mp = 2.86, S = 2.86, a_M = 5, a_S = 5), mean 0.0018
+  best possible: left 3.494%;  per configuration 1.063%, 0.890%, 0.734%, 0.808%;  scale-free 18.43%
+  values only (printed)    left 9.932%;  per configuration (new max, new runner-up, after, before) 2.047%, 2.272%, 2.332%, 3.281% (sum 9.932%);  scale-free 46.18%
+  with the ages (printed)  left 4.028%;  per configuration (new max, new runner-up, after, before) 1.141%, 1.020%, 0.923%, 0.943% (sum 4.028%);  scale-free 21.99%
+  cand_mech mech5          left 4.027%;  per configuration (new max, new runner-up, after, before) 1.141%, 1.020%, 0.924%, 0.942% (sum 4.027%);  scale-free 21.99%
+
+seed 5: 200,000 states;  S_t > M_(t-1) anywhere: False;  (S_t == M_(t-1)) == (a_S == a_M) everywhere: True
+  off the diagonal, [a_S <= 1] == [a_S <= 1 and a_S < a_M] on every state: True
+  values only    printed (formula.md) against formula_final.py: max |difference| 0.000e+00, states that differ: 0
+  with the ages  printed (formula.md) against formula_final.py: max |difference| 0.000e+00, states that differ: 0
+  printed with the ages against cand_mech mech5 (unrounded): max 0.0216 (Mp = 2.92, S = 2.92, a_M = 5, a_S = 5), mean 0.0018
+  best possible: left 3.448%;  per configuration 1.047%, 0.894%, 0.704%, 0.804%;  scale-free 18.11%
+  values only (printed)    left 9.847%;  per configuration (new max, new runner-up, after, before) 2.023%, 2.308%, 2.283%, 3.233% (sum 9.847%);  scale-free 45.46%
+  with the ages (printed)  left 3.971%;  per configuration (new max, new runner-up, after, before) 1.124%, 1.021%, 0.894%, 0.932% (sum 3.971%);  scale-free 21.61%
+  cand_mech mech5          left 3.970%;  per configuration (new max, new runner-up, after, before) 1.124%, 1.021%, 0.895%, 0.930% (sum 3.970%);  scale-free 21.60%
+
+== 2: every possible pair of ages off the diagonal (a_M = 1..9, a_S = 0..9, a_S != a_M) ==
+  pairs where [a_S <= 1] and [a_S <= 1 and a_S < a_M] differ: []
+
+== 5: arithmetic quoted in formula.md ==
+  seed 2: share of the gap (values only -> best) closed: 91.7%;  scale-free 87.2%
+  seed 5: share of the gap (values only -> best) closed: 91.8%;  scale-free 87.2%
+  cos(42.75 (1 - 2.84)) = 0.1966;  1.59 (1 - 0.20) = 1.2720;  1.59 (1 - cos) = 1.2774
+  3 - (78.8 - 71.8)/42.75 = 2.8363;  3 - (78.75 - 71.83)/42.75 = 2.8381;  interpolating 42.75 -> 78.75 deg at 71.83: e = 2.8078
+  360 / 42.75 = 8.421;  1.59 / 5.04 = 0.3155;  2 * 0.9509 * 2.340 = 4.450;  4.27 / 4.95 = 0.863
+  (1 + cos(42.75 (e - 2.84))) / 2 for e = 1..7: 0.598 0.905 0.996 0.824 0.480 0.146 0.000
+  formula's coefficient of S+ by e = 1..9 from the printed numbers:
+    a_new >= 2 and 'before, a_M = 1':  6.52 6.33 6.62 6.07 4.98 3.91 3.45 3.83 4.86
+    a_S = 0 and 'after, a_S = 1':      5.35 5.16 5.45 4.90 3.81 2.74 2.28 2.66 3.69
+    diagonal (of M_(t-1)+):            5.96 6.94 7.23 6.68 5.59 4.52 4.06 4.44 5.47
+  exact shares (t uniform on 2..9): new maximum 0.1786, a_S = 0 0.1786, after (a_S < a_M) 0.5000, before 0.3214
+  check_R runner-up after, a_new >= 2: share S/(S+R) 0.938 0.936 0.920 0.849 0.596 0.335 0.244;  sum S+R 6.11 6.67 6.96 6.61 6.36 5.73 5.61
+  check_R runner-up before, a_new >= 2: share S/(S+R) 0.951 0.928 0.927 0.799 0.497 0.169 0.107;  sum S+R 6.10 6.36 6.41 6.21 5.83 5.51 5.81
+  eval_candidates.txt: 18 formulas; seed 2 minus seed 5: variance left +0.04 to +0.08 points, scale-free +0.32 to +0.71;  same order on both sets: True

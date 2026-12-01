@@ -1,0 +1,64 @@
+quiet final states 245615 (seed 202); S before M 0.501
+
+A. lock(m, a)
+  all                          a_S     a_M     min     max     a_T
+              short          0.822   0.066   0.400   0.425   0.060
+              h2             0.625   0.299   0.622   0.302   0.064
+              h3             0.555   0.370   0.809   0.130   0.033
+              alt            0.506   0.275   0.559   0.222   0.080
+              clock (rest)   0.110   0.944   0.441   0.516   0.098
+  S before M                   a_S     a_M     min     max     a_T
+              short          0.834   0.372   0.372   0.834   0.121
+              h2             0.472   0.464   0.464   0.472   0.079
+              h3             0.222   0.740   0.740   0.222   0.050
+              alt            0.338   0.444   0.444   0.338   0.100
+              clock (rest)   0.495   0.927   0.927   0.495   0.165
+  S after M                    a_S     a_M     min     max     a_T
+              short          0.814   0.262   0.814   0.262   0.098
+              h2             0.781   0.133   0.781   0.133   0.048
+              h3             0.893   0.069   0.893   0.069   0.017
+              alt            0.674   0.106   0.674   0.106   0.061
+              clock (rest)   0.389   0.962   0.389   0.962   0.123
+
+B. short coordinate against a_S, by order of arrival
+  S before M: a_S              3      4      5      6      7      8      9
+             R(a)         0.83   0.83   0.86   0.87   0.84   0.82   0.82
+             phase - w a    161    151    153    157    158    163    168
+             med |z|/M     3.53   2.90   2.34   1.88   1.55   1.25   1.09   ratio per step: [0.82 0.81 0.8  0.82 0.81 0.87]  (|lambda_short| = 0.735)
+  S after M: a_S              2      3      4      5      6      7      8
+             R(a)         0.86   0.83   0.81   0.80   0.77   0.80   0.78
+             phase - w a    145    149    154    162    162    156    150
+             med |z|/M     2.78   1.89   1.37   1.02   0.87   0.86   0.71   ratio per step: [0.68 0.73 0.75 0.85 0.98 0.83]  (|lambda_short| = 0.735)
+  nearest-mean-phase decoder of a_S from the phase of short alone: accuracy 0.526 (majority 0.126)
+  nearest-mean-phase decoder of a_S from the phase of h2 alone: accuracy 0.305 (majority 0.126)
+  nearest-mean-phase decoder of a_S from the phase of h3 alone: accuracy 0.322 (majority 0.126)
+
+C. CONTROL: rate (deg per step) that maximises the lock, and the lock there / at the mode's own eigenvalue angle
+  short        vs a_S : best rate   45.5 deg, lock 0.827;  own angle  42.99 deg, lock 0.822;  lock at rate 0: 0.007
+  h3           vs min : best rate  124.0 deg, lock 0.810;  own angle 124.78 deg, lock 0.809;  lock at rate 0: 0.160
+  h2           vs min : best rate   89.5 deg, lock 0.632;  own angle  83.28 deg, lock 0.622;  lock at rate 0: 0.123
+  clock (rest) vs a_M : best rate   42.5 deg, lock 0.944;  own angle  42.75 deg, lock 0.944;  lock at rate 0: 0.097
+
+D. alt:  P(sign zeta_alt = (-1)^a)   all | S before M | S after M
+  a_S   0.753 | 0.669 | 0.837
+  a_M   0.638 | 0.722 | 0.553
+  min   0.780 | 0.722 | 0.837
+  max   0.611 | 0.669 | 0.553
+  a_T   0.540 | 0.550 | 0.530
+
+E. kNN (k = 25, train 100000, test 61404) on subsets, each divided by its own norm: accuracy for a_S, a_M, (a_M, a_S)
+  coordinates                      a_S         a_M   (a_M,a_S)
+  majority class                 0.126       0.126       0.019
+  alt (sign only)                0.207       0.201       0.035
+  short                          0.515       0.156       0.106
+  h2                             0.374       0.284       0.164
+  h3                             0.341       0.281       0.141
+  short + h3                     0.804       0.615       0.584
+  short + h2                     0.808       0.622       0.595
+  h2 + h3                        0.748       0.660       0.621
+  short + alt                    0.681       0.344       0.309
+  h2 + h3 + alt                  0.839       0.784       0.748
+  short + h3 + alt               0.870       0.748       0.717
+  short + h2 + alt               0.883       0.775       0.753
+  short + h2 + h3                0.930       0.854       0.832
+  alt + short + h2 + h3          0.942       0.889       0.865

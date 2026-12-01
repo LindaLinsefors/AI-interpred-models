@@ -1,0 +1,38 @@
+P6: plateau (a, b, c, kap, e0, delta)                   k= 6  fit 3.9616%  val 3.9605%  bench 3.9943%
+      a=1.871, b=4.918, c=5.587, kap=0.3256, e0=2.86, delta=1.004
+P5: diagonal level c = a + b                            k= 5  fit 4.8609%  val 4.8641%  bench 4.9153%
+      a=1.895, b=4.523, kap=0.3709, e0=3.087, delta=0.8534
+P5: diagonal level c = b                                k= 5  fit 4.1511%  val 4.1480%  bench 4.1864%
+      a=1.714, b=5.305, kap=0.2904, e0=2.763, delta=1.042
+P5: no young deficit                                    k= 5  fit 6.6015%  val 6.6021%  bench 6.6388%
+      a=1.617, b=4.635, c=5.541, kap=0.3485, e0=2.879
+P6: plateau also on the diagonal                        k= 6  fit 4.1342%  val 4.1288%  bench 4.1637%
+      a=1.862, b=4.951, c=5.242, kap=0.3152, e0=2.929, delta=1.008
+P6: no decay (rho = 1)                                  k= 6  fit 4.2174%  val 4.2155%  bench 4.2497%
+      a=1.859, b=4.788, c=5.607, kap=0.3174, e0=2.884, delta=0.892
+P7: rho fitted                                          k= 7  fit 3.9299%  val 3.9291%  bench 3.9635%
+      a=1.888, b=4.967, c=5.576, kap=0.33, e0=2.849, delta=1.059, rho=0.9601
+P6: + rhoA = 0.9735 (A decays with aMp)                 k= 6  fit 4.0124%  val 4.0112%  bench 4.0467%
+      a=1.95, b=5.035, c=5.627, kap=0.3064, e0=2.862, delta=1.092
+P7: + own amplitude for after                           k= 7  fit 3.9587%  val 3.9575%  bench 3.9912%
+      a=1.869, b=4.93, c=5.577, kap=0.3296, e0=2.854, delta=1.001, kapR=0.3166
+P7: om fitted                                           k= 7  fit 3.9616%  val 3.9604%  bench 3.9942%
+      a=1.871, b=4.917, c=5.583, kap=0.3259, e0=2.857, delta=1.004, om=42.63
+P7: + gamma max(aMp, aS)                                k= 7  fit 3.8408%  val 3.8424%  bench 3.8757%
+      a=2.033, b=5.08, c=5.828, kap=0.2959, e0=2.911, delta=1.099, gA=-0.06544
+P6: diagonal c = a + b, + gamma max(aMp, aS)            k= 6  fit 4.8133%  val 4.8189%  bench 4.8713%
+      a=2.002, b=4.602, kap=0.3534, e0=3.144, delta=0.9092, gA=-0.04158
+P8: + gamma, + own amplitude for after                  k= 8  fit 3.8362%  val 3.8377%  bench 3.8708%
+      a=2.031, b=5.096, c=5.818, kap=0.3005, e0=2.904, delta=1.097, gA=-0.06599, kapR=0.2846
+
+frequency scan, P6 (om fixed at each value)
+  om = 36.00 deg: val 4.0349%
+  om = 38.00 deg: val 3.9983%
+  om = 40.00 deg: val 3.9729%
+  om = 41.00 deg: val 3.9651%
+  om = 42.00 deg: val 3.9610%
+  om = 42.75 deg: val 3.9605%
+  om = 43.50 deg: val 3.9623%
+  om = 44.00 deg: val 3.9647%
+  om = 46.00 deg: val 3.9856%
+  om = 48.00 deg: val 4.0243%

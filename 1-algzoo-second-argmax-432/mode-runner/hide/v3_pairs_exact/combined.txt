@@ -1,0 +1,27 @@
+pairs_exact_seed_20261125.txt: SUMMARY   (Mp = M_{t-1}, Sp = S_{t-1}, M = M_t, S = S_t;  Var(y) = 16.4725 +- 0.0078;  G = 200000, K = 16, seed 20261125)
+pairs_exact_seed_4242.txt: SUMMARY   (Mp = M_{t-1}, Sp = S_{t-1}, M = M_t, S = S_t;  Var(y) = 16.4762 +- 0.0078;  G = 200000, K = 16, seed 4242)
+pairs_exact_seed_777.txt: SUMMARY   (Mp = M_{t-1}, Sp = S_{t-1}, M = M_t, S = S_t;  Var(y) = 16.4771 +- 0.0078;  G = 200000, K = 16, seed 777)
+
+3 runs combined.   Var(y) = 16.4753 +- 0.0045
+Mp = M_{t-1}, Sp = S_{t-1}, M = M_t, S = S_t.   V = E[Var(y | fixed)].   check d and total: see pairs_exact.py
+fixed              V    s.e.  V/Var(y)    s.e.  check d    s.e.    total    s.e.   chi2 max|z1| max|z2|  bad
+Mp            5.7977  0.0064    0.3519  0.0004   5.7958  0.0127  16.4452  0.0174   6.53    3.23    2.56    0
+Sp            3.3904  0.0031    0.2058  0.0002   3.3914  0.0110  16.4587  0.0239   2.77    2.22    2.75    0
+M             7.4825  0.0078    0.4542  0.0005   7.4738  0.0164  16.4900  0.0160   0.65    3.25    3.06    0
+S             2.6951  0.0033    0.1636  0.0002   2.7077  0.0094  16.4614  0.0238   5.64    2.36    2.19    0
+Mp,Sp         2.0059  0.0028    0.1218  0.0002   2.0023  0.0078  16.4820  0.0254   0.50    2.45    2.56    0
+Mp,M          5.5961  0.0064    0.3397  0.0004   5.5781  0.0128  16.4622  0.0177   1.31    2.49    2.65    0
+Mp,S          1.6075  0.0030    0.0976  0.0002   1.6088  0.0077  16.5009  0.0256   1.75    1.96    2.32    0
+Sp,M          2.1968  0.0032    0.1333  0.0002   2.1895  0.0083  16.4475  0.0251   0.87    3.42    3.51    0
+Sp,S          2.1000  0.0027    0.1275  0.0002   2.0943  0.0076  16.5212  0.0250   1.48    2.73    2.21    0
+M,S           2.1672  0.0035    0.1315  0.0002   2.1599  0.0089  16.4912  0.0247   0.32    2.49    2.74    0
+Mp,Sp,M,S     1.3525  0.0028    0.0821  0.0002   1.3601  0.0071  16.4602  0.0260   2.00    2.63    2.15    0
+(chi2: scatter of V between the runs, 2 degrees of freedom; max|z|: largest over the runs)
+
+Rise of V when one value is removed from a fixed pair, and each pair against all four fixed:
+  Mp,Sp  V = 2.006   only Mp: 5.798   only Sp: 3.390   pair minus all four: +0.653  (+3.97% of Var(y))
+  Mp,M   V = 5.596   only Mp: 5.798   only M: 7.483   pair minus all four: +4.244  (+25.76% of Var(y))
+  Mp,S   V = 1.607   only Mp: 5.798   only S: 2.695   pair minus all four: +0.255  (+1.55% of Var(y))
+  Sp,M   V = 2.197   only Sp: 3.390   only M: 7.483   pair minus all four: +0.844  (+5.12% of Var(y))
+  Sp,S   V = 2.100   only Sp: 3.390   only S: 2.695   pair minus all four: +0.747  (+4.54% of Var(y))
+  M,S    V = 2.167   only M: 7.483   only S: 2.695   pair minus all four: +0.815  (+4.94% of Var(y))

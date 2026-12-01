@@ -1,0 +1,2 @@
+normal: Var(y) = 16.4765;  V(four values) = 1.3573 +- 0.0034;  variance left 0.0824 +- 0.0002
+uniform: Var(y) = 5.1137;  V(four values) = 0.4492 +- 0.0009;  variance left 0.0878 +- 0.0002

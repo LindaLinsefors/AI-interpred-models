@@ -1,0 +1,206 @@
+runner eigenvalue 0.973486   w[4] = 10.1570   groups G = 200000, K = 16, seed 20261125
+max |L - LEFT['runner'] of modes.py| = 0.00e+00
+natural states (8000000): mean y = 5.6015, Var(y) = 16.4725 +- 0.0078
+natural shares minus exact:  t [-0.00018  0.00007 -0.00002  0.00026  0.00002 -0.0001  -0.00008  0.00003]  cases [-0.00023 -0.00002  0.00026]
+
+=== fixed: Mp ===
+V = 5.7750 +- 0.0110    V/Var(y) = 0.3506 +- 0.0007
+(a) fixed values that differ from q: 0 of 3200000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.5840 (natural 5.6015), Var y 16.4094 +- 0.0300 (natural 16.4725)
+    t shares      [0.12538 0.12525 0.12505 0.12503 0.12523 0.12452 0.12492 0.12463]  exact 0.125
+    case shares   [0.17954 0.17864 0.64182]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1375 0.4242 1.2599 0.6204]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y -2.31, y^2 -2.67 | values [-2.23 -2.05 -2.17 -1.61] | t [ 1.66  0.69  0.31 -1.    0.92 -1.61 -0.03 -1.6 ] | cases [ 2.59  0.16 -2.55]
+       y by t [ 0.67 -0.22 -0.94 -1.8  -0.25 -2.91 -1.   -1.69] | y^2 by t [ 0.22 -0.33 -1.51 -2.11 -0.74 -3.23 -1.74 -1.51] | y by case [ 2.19 -0.76 -2.84]
+       largest |z|: 3.23 (E y^2 1[t=7])
+    z paired with the natural states that gave q: y -1.22, y^2 -1.66 | values [ 0.   -0.95  0.53  0.1 ] | t [ 1.58 -0.65 -0.48  1.77  0.12  0.59 -0.82 -2.03] | cases [ 0.2   1.09 -1.08]
+       y by t [ 1.5  -1.39  0.47  0.97 -0.39  0.45 -0.24 -1.85] | y^2 by t [ 1.27 -1.48  0.14  0.05 -0.62  0.35 -0.06 -1.59] | y by case [ 0.83  1.33 -2.18]
+       largest |z|: 2.18 (E y 1[below])
+(c) total variance: 16.4092 +- 0.0301   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 5.8001 +- 0.0218   (should equal V)
+
+=== fixed: Sp ===
+V = 3.3977 +- 0.0054    V/Var(y) = 0.2063 +- 0.0003
+(a) fixed values that differ from q: 0 of 3200000
+    largest |fresh group mean - natural| of the fixed values: 1.3e-15
+(b) pooled fresh: mean y 5.6034 (natural 5.6015), Var y 16.4495 +- 0.0412 (natural 16.4725)
+    t shares      [0.12475 0.12488 0.12486 0.12497 0.12507 0.12494 0.12515 0.12536]  exact 0.125
+    case shares   [0.1782  0.17848 0.64332]  exact [0.17862 0.17862 0.64276]
+    value means   [1.142  0.427  1.2637 0.6227]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y 0.24, y^2 -0.01 | values [0.63 0.18 0.75 0.45] | t [-0.15 -0.66 -0.47 -1.2   0.22  0.18  0.86  1.12] | cases [-0.53 -0.32  0.51]
+       y by t [ 0.19 -0.32 -0.75 -0.87 -0.2   0.27  0.84  0.77] | y^2 by t [-0.53 -0.6  -0.9  -0.69 -0.45  0.2   0.7   0.51] | y by case [-0.11 -0.45  0.33]
+       largest |z|: 1.20 (P(t=5))
+    z paired with the natural states that gave q: y -0.37, y^2 -1.19 | values [ 0.47  0.    0.75 -0.46] | t [-0.1  -0.39 -0.07 -0.73 -0.33 -0.21  0.78  1.09] | cases [ 0.6  -1.29  0.61]
+       y by t [-1.7   0.43 -0.11  0.07 -0.62  0.11  0.06  0.7 ] | y^2 by t [-2.75  0.85 -0.09  0.31 -0.61 -0.19 -0.4   0.41] | y by case [-0.16 -1.31  1.07]
+       largest |z|: 2.75 (E y^2 1[t=2])
+(c) total variance: 16.4496 +- 0.0412   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 3.4176 +- 0.0191   (should equal V)
+
+=== fixed: M ===
+V = 7.4873 +- 0.0135    V/Var(y) = 0.4545 +- 0.0008
+(a) fixed values that differ from q: 0 of 3200000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.6051 (natural 5.6015), Var y 16.4944 +- 0.0278 (natural 16.4725)
+    t shares      [0.12466 0.12526 0.12512 0.12501 0.12504 0.12483 0.12531 0.12477]  exact 0.125
+    case shares   [0.17818 0.17812 0.6437 ]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1426 0.427  1.2641 0.6223]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y 0.51, y^2 0.68 | values [0.88 0.3  0.76 0.21] | t [-0.54  0.79  0.64 -1.1   0.08 -0.32  1.64 -1.08] | cases [-0.82 -1.82  2.03]
+       y by t [ 0.49  0.93  0.51 -0.44 -0.27 -0.    1.61 -0.41] | y^2 by t [ 0.97  1.16  0.26 -0.3  -0.11  0.25  1.45  0.06] | y by case [ 0.32 -1.04  0.85]
+       largest |z|: 2.03 (P(below))
+    z paired with the natural states that gave q: y 2.10, y^2 1.63 | values [0.6  1.82 0.   2.78] | t [-0.72 -1.66  1.77  0.06  0.46 -0.22  0.18  0.1 ] | cases [-0.25 -2.01  1.82]
+       y by t [ 0.88 -1.    1.78  0.35 -0.98  0.69  0.47  0.46] | y^2 by t [ 1.17 -0.75  1.46  0.15 -1.46  1.43  0.83  0.29] | y by case [-0.27 -0.3   1.8 ]
+       largest |z|: 2.78 (E S)
+(c) total variance: 16.4944 +- 0.0278   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 7.4650 +- 0.0284   (should equal V)
+
+=== fixed: S ===
+V = 2.6887 +- 0.0057    V/Var(y) = 0.1632 +- 0.0003
+(a) fixed values that differ from q: 0 of 3200000
+    largest |fresh group mean - natural| of the fixed values: 8.9e-16
+(b) pooled fresh: mean y 5.5945 (natural 5.6015), Var y 16.3833 +- 0.0408 (natural 16.4725)
+    t shares      [0.12495 0.12499 0.12516 0.12516 0.125   0.12505 0.12457 0.12512]  exact 0.125
+    case shares   [0.17845 0.17886 0.64269]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1409 0.4259 1.2626 0.6214]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y -0.83, y^2 -1.43 | values [-0.24 -0.55 -0.34 -0.48] | t [ 0.36 -0.32  0.78 -0.42 -0.09  0.6  -1.36  0.32] | cases [ 0.25  0.98 -0.91]
+       y by t [ 1.64  0.22  0.22 -1.38 -1.05 -0.35 -1.54  0.14] | y^2 by t [ 0.63  0.1  -0.68 -2.06 -1.3  -0.94 -1.81 -0.14] | y by case [ 0.01 -0.16 -0.99]
+       largest |z|: 2.06 (E y^2 1[t=5])
+    z paired with the natural states that gave q: y 1.50, y^2 0.45 | values [1.73 0.58 1.25 0.  ] | t [ 0.72 -1.05 -1.51 -0.54  1.69  0.87  0.21 -0.33] | cases [-0.99 -0.76  1.4 ]
+       y by t [ 0.25  0.49 -1.8   0.49  1.    0.5  -0.04  0.11] | y^2 by t [ 0.11  1.47 -1.98  0.65  0.29  0.29 -0.38  0.3 ] | y by case [-0.76 -0.97  1.77]
+       largest |z|: 1.98 (E y^2 1[t=4])
+(c) total variance: 16.3833 +- 0.0409   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 2.7004 +- 0.0164   (should equal V)
+
+=== fixed: Mp,Sp ===
+V = 2.0036 +- 0.0048    V/Var(y) = 0.1216 +- 0.0003
+(a) fixed values that differ from q: 0 of 6400000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.5964 (natural 5.6015), Var y 16.4688 +- 0.0440 (natural 16.4725)
+    t shares      [0.12508 0.12506 0.1254  0.1252  0.12478 0.12486 0.12469 0.12492]  exact 0.125
+    case shares   [0.17824 0.17909 0.64268]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1422 0.4252 1.2638 0.6214]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y -0.59, y^2 -0.50 | values [ 0.55 -0.89  0.6  -0.55] | t [ 0.56 -0.04  1.72 -0.24 -0.97 -0.14 -0.84 -0.4 ] | cases [-0.34  1.09 -0.57]
+       y by t [ 0.57  0.05  0.96 -1.44 -0.8  -0.05 -0.73 -0.31] | y^2 by t [-0.05  0.13  0.61 -1.68 -0.33  0.12 -0.82 -0.14] | y by case [-1.2   0.78 -0.58]
+       largest |z|: 1.72 (P(t=4))
+    z paired with the natural states that gave q: y -1.33, y^2 -0.99 | values [0.   0.   0.36 1.05] | t [ 0.45 -2.1   1.39 -0.76  0.7   0.39 -1.59  1.59] | cases [-0.03 -0.59  0.51]
+       y by t [ 0.75 -1.37  0.24 -1.46  1.09  0.4  -1.92  1.43] | y^2 by t [ 0.49 -1.18 -0.03 -1.05  1.4   0.08 -1.95  1.21] | y by case [-1.44  0.77 -0.28]
+       largest |z|: 2.10 (P(t=3))
+(c) total variance: 16.4688 +- 0.0440   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 2.0027 +- 0.0135   (should equal V)
+
+=== fixed: Mp,M ===
+V = 5.6056 +- 0.0111    V/Var(y) = 0.3403 +- 0.0007
+(a) fixed values that differ from q: 0 of 6400000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.6017 (natural 5.6015), Var y 16.4695 +- 0.0307 (natural 16.4725)
+    t shares      [0.12523 0.12503 0.12468 0.12486 0.12476 0.12499 0.12553 0.12492]  exact 0.125
+    case shares   [0.17725 0.17898 0.64377]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1415 0.4265 1.2622 0.6216]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y 0.03, y^2 -0.00 | values [ 0.15 -0.17 -0.49 -0.49] | t [ 1.23 -0.16 -1.34 -1.79 -1.13  0.39  2.49 -0.47] | cases [-1.32  1.2   1.04]
+       y by t [ 0.57  0.08 -0.93 -1.86 -0.37  0.51  1.83 -0.16] | y^2 by t [ 0.09 -0.15 -0.92 -1.74 -0.13  0.48  1.27  0.13] | y by case [-1.06  0.53  0.52]
+       largest |z|: 2.49 (P(t=8))
+    z paired with the natural states that gave q: y 0.77, y^2 1.10 | values [ 0.    1.17  0.   -0.53] | t [ 0.26  0.48 -0.59 -0.56 -1.96  0.54  1.03  0.84] | cases [ 0.   -2.33  2.33]
+       y by t [-0.14  0.84  0.37 -0.75 -0.84 -0.17  0.28  1.21] | y^2 by t [-0.31  0.63  0.39 -0.11 -0.02 -0.2  -0.09  1.3 ] | y by case [-0.24 -1.88  1.89]
+       largest |z|: 2.33 (P(new runner-up))
+(c) total variance: 16.4696 +- 0.0307   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 5.5547 +- 0.0219   (should equal V)
+
+=== fixed: Mp,S ===
+V = 1.6079 +- 0.0052    V/Var(y) = 0.0976 +- 0.0003
+(a) fixed values that differ from q: 0 of 6400000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.5939 (natural 5.6015), Var y 16.5173 +- 0.0444 (natural 16.4725)
+    t shares      [0.12558 0.12512 0.12481 0.12499 0.12484 0.12495 0.12511 0.12461]  exact 0.125
+    case shares   [0.17911 0.17853 0.64236]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1395 0.4247 1.2618 0.6208]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y -0.86, y^2 -0.33 | values [-1.05 -1.3  -0.77 -0.89] | t [ 1.96  0.16 -0.71 -1.18 -0.77  0.2   0.7  -1.51] | cases [ 0.83 -0.2  -0.9 ]
+       y by t [ 0.83 -1.24 -0.53 -1.45 -1.49  0.35  0.19 -0.58] | y^2 by t [ 0.75 -0.41 -0.37 -1.31 -1.22  0.36  0.11  0.24] | y by case [-0.27 -0.65 -0.61]
+       largest |z|: 1.96 (P(t=2))
+    z paired with the natural states that gave q: y 1.09, y^2 1.62 | values [0.   0.65 1.1  0.  ] | t [-0.28  1.04 -0.26  2.19 -0.82 -0.31 -0.2  -1.39] | cases [ 0.   -0.83  0.83]
+       y by t [ 0.31  1.24 -0.3   1.96 -0.8  -0.94  0.19 -0.37] | y^2 by t [ 0.6   0.9  -0.19  2.02 -0.34 -1.23  0.33  0.18] | y by case [-0.55 -0.93  1.39]
+       largest |z|: 2.19 (P(t=5))
+(c) total variance: 16.5173 +- 0.0444   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 1.6124 +- 0.0134   (should equal V)
+
+=== fixed: Sp,M ===
+V = 2.1934 +- 0.0056    V/Var(y) = 0.1332 +- 0.0003
+(a) fixed values that differ from q: 0 of 6400000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.5918 (natural 5.6015), Var y 16.4243 +- 0.0434 (natural 16.4725)
+    t shares      [0.12562 0.12536 0.12481 0.12497 0.12458 0.125   0.1252  0.12446]  exact 0.125
+    case shares   [0.17892 0.17889 0.64219]  exact [0.17862 0.17862 0.64276]
+    value means   [1.14   0.4238 1.2618 0.6203]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y -1.12, y^2 -1.29 | values [-0.84 -1.7  -0.71 -1.44] | t [ 1.74  0.99 -0.69 -1.21 -1.82  0.41  1.01 -1.97] | cases [ 1.39  0.78 -1.27]
+       y by t [-0.05  0.75 -0.3  -1.2  -2.07  0.51  0.16 -1.76] | y^2 by t [-0.41  0.44 -0.66 -1.52 -2.09  0.31 -0.47 -1.56] | y by case [ 0.85 -0.65 -1.12]
+       largest |z|: 2.09 (E y^2 1[t=6])
+    z paired with the natural states that gave q: y -1.57, y^2 -1.72 | values [ 0.29  0.    0.   -1.69] | t [-0.35  1.24  1.4   0.23 -1.91  0.1  -0.6  -0.13] | cases [ 0.17 -1.34  1.05]
+       y by t [ 0.26  0.49  1.08 -0.93 -3.11  1.    0.07  0.56] | y^2 by t [ 0.56 -0.1   0.26 -0.98 -3.51  1.35  0.2   0.98] | y by case [-1.32 -0.96  0.98]
+       largest |z|: 3.51 (E y^2 1[t=6])
+(c) total variance: 16.4243 +- 0.0434   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 2.1840 +- 0.0139   (should equal V)
+
+=== fixed: Sp,S ===
+V = 2.1043 +- 0.0047    V/Var(y) = 0.1277 +- 0.0003
+(a) fixed values that differ from q: 0 of 6400000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.6213 (natural 5.6015), Var y 16.5777 +- 0.0437 (natural 16.4725)
+    t shares      [0.12466 0.12443 0.12456 0.12523 0.12543 0.1251  0.12533 0.12527]  exact 0.125
+    case shares   [0.17823 0.17806 0.64371]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1443 0.43   1.2659 0.6248]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y 2.29, y^2 2.68 | values [2.39 1.9  2.69 1.9 ] | t [-0.35 -2.23 -1.71 -0.12  1.7   0.8   1.5   0.8 ] | cases [-0.28 -0.93  0.64]
+       y by t [-0.87 -0.94  0.39  0.42  2.06  1.82  2.05  2.18] | y^2 by t [-1.03 -0.23  1.15  0.77  2.28  2.29  2.32  2.73] | y by case [-0.89 -1.2   2.71]
+       largest |z|: 2.73 (E y^2 1[t=9])
+    z paired with the natural states that gave q: y 0.09, y^2 0.59 | values [-0.56  0.    0.01  0.  ] | t [-0.87 -0.76  0.19  1.19  0.43  1.11 -0.74 -0.74] | cases [ 1.45 -1.45  0.  ]
+       y by t [ 0.01 -1.64 -0.08  0.72  0.92  0.56 -1.08  0.19] | y^2 by t [ 0.35 -1.77 -0.32  0.99  1.15 -0.22 -1.13  0.96] | y by case [ 1.39 -1.85  1.05]
+       largest |z|: 1.85 (E y 1[new runner-up])
+(c) total variance: 16.5774 +- 0.0435   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 2.1140 +- 0.0134   (should equal V)
+
+=== fixed: M,S ===
+V = 2.1645 +- 0.0060    V/Var(y) = 0.1314 +- 0.0004
+(a) fixed values that differ from q: 0 of 6400000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.5942 (natural 5.6015), Var y 16.4926 +- 0.0428 (natural 16.4725)
+    t shares      [0.12519 0.12498 0.12535 0.12501 0.12463 0.12515 0.1248  0.12489]  exact 0.125
+    case shares   [0.17903 0.17855 0.64242]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1402 0.4255 1.2624 0.6211]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y -0.85, y^2 -0.51 | values [-0.72 -0.82 -0.36 -0.71] | t [ 0.98 -0.34  1.57 -1.08 -1.67  1.01 -0.46 -0.51] | cases [ 2.4  -0.18 -1.64]
+       y by t [-0.92 -0.93 -0.05 -1.59 -1.79  0.73 -0.45  0.23] | y^2 by t [-1.31 -0.48 -0.65 -1.44 -1.47  0.45 -0.31  0.72] | y by case [ 0.45 -0.83 -0.94]
+       largest |z|: 2.40 (P(new max))
+    z paired with the natural states that gave q: y -1.44, y^2 -1.02 | values [-1.85  0.28  0.    0.  ] | t [ 0.9  -1.66  1.26 -0.53 -0.3   0.18  0.49 -0.27] | cases [ 1.33 -2.74  1.15]
+       y by t [-0.15 -1.93  0.84 -0.83  0.66  0.14  0.16 -0.33] | y^2 by t [-0.37 -1.99  0.27 -0.55  0.98  0.12  0.19 -0.57] | y by case [ 0.75 -2.24  0.43]
+       largest |z|: 2.74 (P(new runner-up))
+(c) total variance: 16.4926 +- 0.0428   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 2.1510 +- 0.0152   (should equal V)
+
+=== fixed: Mp,Sp,M,S ===
+V = 1.3556 +- 0.0048    V/Var(y) = 0.0823 +- 0.0003
+(a) fixed values that differ from q: 0 of 12800000
+    largest |fresh group mean - natural| of the fixed values: 1.8e-15
+(b) pooled fresh: mean y 5.5884 (natural 5.6015), Var y 16.4410 +- 0.0451 (natural 16.4725)
+    t shares      [0.12482 0.12511 0.12488 0.12509 0.12472 0.12557 0.12511 0.1247 ]  exact 0.125
+    case shares   [0.17743 0.17958 0.64298]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1397 0.425  1.2605 0.6195]  natural [1.1412 0.4267 1.2629 0.6221]  (order Mp Sp M S)
+    z against the natural reference: y -1.48, y^2 -1.44 | values [-0.92 -1.02 -1.6  -1.82] | t [ 0.01  0.13 -0.41 -0.72 -1.22  2.63  0.69 -1.15] | cases [-1.11  1.14 -0.03]
+       y by t [-0.8  -0.32  0.36 -1.79 -2.24  0.9  -0.79 -1.45] | y^2 by t [-0.98 -0.19 -0.13 -1.98 -1.97  0.45 -1.23 -1.24] | y by case [-0.86  0.63 -1.26]
+       largest |z|: 2.63 (P(t=7))
+    z paired with the natural states that gave q: y -0.79, y^2 -0.24 | values [0. 0. 0. 0.] | t [-1.42  0.32 -0.46 -0.39 -0.18  1.44 -0.31  0.81] | cases [0. 0. 0.]
+       y by t [-0.06 -0.29  0.43 -0.45 -0.82  0.89 -0.6   0.42] | y^2 by t [ 0.76  0.03  0.54 -0.32 -1.05  1.18 -0.61 -0.08] | y by case [-1.16  0.53 -0.57]
+       largest |z|: 1.44 (P(t=7))
+(c) total variance: 16.4409 +- 0.0452   (Var(y) = 16.4725 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 1.3531 +- 0.0123   (should equal V)
+
+
+SUMMARY   (Mp = M_{t-1}, Sp = S_{t-1}, M = M_t, S = S_t;  Var(y) = 16.4725 +- 0.0078;  G = 200000, K = 16, seed 20261125)
+fixed              V    s.e.  V/Var(y)    s.e.  check d    s.e.    total    s.e. max|z1| max|z2|  bad
+Mp            5.7750  0.0110    0.3506  0.0007   5.8001  0.0218  16.4092  0.0301    3.23    2.18    0
+Sp            3.3977  0.0054    0.2063  0.0003   3.4176  0.0191  16.4496  0.0412    1.20    2.75    0
+M             7.4873  0.0135    0.4545  0.0008   7.4650  0.0284  16.4944  0.0278    2.03    2.78    0
+S             2.6887  0.0057    0.1632  0.0003   2.7004  0.0164  16.3833  0.0409    2.06    1.98    0
+Mp,Sp         2.0036  0.0048    0.1216  0.0003   2.0027  0.0135  16.4688  0.0440    1.72    2.10    0
+Mp,M          5.6056  0.0111    0.3403  0.0007   5.5547  0.0219  16.4696  0.0307    2.49    2.33    0
+Mp,S          1.6079  0.0052    0.0976  0.0003   1.6124  0.0134  16.5173  0.0444    1.96    2.19    0
+Sp,M          2.1934  0.0056    0.1332  0.0003   2.1840  0.0139  16.4243  0.0434    2.09    3.51    0
+Sp,S          2.1043  0.0047    0.1277  0.0003   2.1140  0.0134  16.5774  0.0435    2.73    1.85    0
+M,S           2.1645  0.0060    0.1314  0.0004   2.1510  0.0152  16.4926  0.0428    2.40    2.74    0
+Mp,Sp,M,S     1.3556  0.0048    0.0823  0.0003   1.3531  0.0123  16.4409  0.0452    2.63    1.44    0

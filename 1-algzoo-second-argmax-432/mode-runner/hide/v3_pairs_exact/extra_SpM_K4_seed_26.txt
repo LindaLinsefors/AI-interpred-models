@@ -1,0 +1,26 @@
+runner eigenvalue 0.973486   w[4] = 10.1570   groups G = 1000000, K = 4, seed 26
+max |L - LEFT['runner'] of modes.py| = 0.00e+00
+natural states (8000000): mean y = 5.6022, Var(y) = 16.4701 +- 0.0078
+natural shares minus exact:  t [ 0.00013  0.0001   0.00002 -0.00015  0.00003  0.0001  -0.00019 -0.00003]  cases [ 0.00003  0.00015 -0.00017]
+
+=== fixed: Sp,M ===
+V = 2.1979 +- 0.0039    V/Var(y) = 0.1334 +- 0.0002
+(a) fixed values that differ from q: 0 of 8000000
+    largest |fresh group mean - natural| of the fixed values: 0.0e+00
+(b) pooled fresh: mean y 5.6039 (natural 5.6022), Var y 16.4651 +- 0.0201 (natural 16.4701)
+    t shares      [0.12508 0.12503 0.12479 0.12495 0.12528 0.12497 0.12501 0.12488]  exact 0.125
+    case shares   [0.17865 0.17912 0.64223]  exact [0.17862 0.17862 0.64276]
+    value means   [1.1424 0.4263 1.2643 0.6224]  natural [1.1415 0.4265 1.2631 0.6223]  (order Mp Sp M S)
+    z against the natural reference: y 0.40, y^2 0.23 | values [ 1.24 -0.25  1.7   0.27] | t [-0.19 -0.29 -1.09  0.51  1.19 -0.6   0.96 -0.43] | cases [-0.    1.37 -0.96]
+       y by t [-0.74  0.52 -0.26  0.84  1.45 -0.93  0.78 -0.7 ] | y^2 by t [-0.8   0.4   0.66  0.66  0.93 -1.09  0.71 -0.66] | y by case [ 0.81  1.88 -0.52]
+       largest |z|: 1.88 (E y 1[new runner-up])
+    z paired with the natural states that gave q: y -0.21, y^2 -0.52 | values [-0.49  0.    0.   -0.37] | t [ 0.64  0.34  0.25 -0.85  0.46 -0.82  0.67 -0.59] | cases [-0.05 -0.52  0.51]
+       y by t [ 0.16  1.32  0.25 -0.43  0.55 -1.32  0.44 -0.49] | y^2 by t [-0.16  0.95  0.44  0.43  0.14 -1.84  0.43 -0.24] | y by case [-0.64  0.    0.38]
+       largest |z|: 1.84 (E y^2 1[t=7])
+(c) total variance: 16.4651 +- 0.0201   (Var(y) = 16.4701 +- 0.0078)
+(d) E[(y of the natural state - group mean)^2] K/(K+1) = 2.2026 +- 0.0060   (should equal V)
+
+
+SUMMARY   (Mp = M_{t-1}, Sp = S_{t-1}, M = M_t, S = S_t;  Var(y) = 16.4701 +- 0.0078;  G = 1000000, K = 4, seed 26)
+fixed              V    s.e.  V/Var(y)    s.e.  check d    s.e.    total    s.e. max|z1| max|z2|  bad
+Sp,M          2.1979  0.0039    0.1334  0.0002   2.2026  0.0060  16.4651  0.0201    1.88    1.84    0

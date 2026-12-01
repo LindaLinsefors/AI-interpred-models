@@ -1,0 +1,14 @@
+
+normal inputs, 1000000 sequences, quiet final states: 0.616 (616107)
+piece         all 10 entries  old entries only
+full score            0.9637            0.9738
+tape piece            0.8404            0.8404
+rest piece            0.0568            0.1505
+tape piece, all 10 entries: names the maximum 0.0344, the newest input (age 0) 0.0000, age 1 0.0000, another old input 0.1252
+
+uniform inputs, 1000000 sequences, quiet final states: 0.615 (615077)
+piece         all 10 entries  old entries only
+full score            0.9525            0.9634
+tape piece            0.8256            0.8256
+rest piece            0.0708            0.1714
+tape piece, all 10 entries: names the maximum 0.0584, the newest input (age 0) 0.0000, age 1 0.0000, another old input 0.1161

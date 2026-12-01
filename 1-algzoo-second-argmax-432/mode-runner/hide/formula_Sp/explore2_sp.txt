@@ -1,0 +1,12 @@
+one group (A, B, cos) + bump                                 5 par (e0 2.7): left 10.00%, scale-free 31.30%;  2.80%  1.69%  3.28%  2.23%
+     coefficients [2.306 3.976 1.767 1.279]
+young vs old                                                 8 par (e0 2.7): left 8.61%, scale-free 25.43%;  2.62%  1.48%  2.60%  1.91%
+     coefficients [2.205 3.39  1.636 2.458 4.397 1.499 1.099]
+after vs before                                              8 par (e0 2.7): left 9.88%, scale-free 31.33%;  2.78%  1.66%  3.09%  2.35%
+     coefficients [2.46  3.894 1.537 2.151 4.058 1.999 1.279]
+four groups                                                 14 par (e0 2.7): left 8.17%, scale-free 24.87%;  2.44%  1.45%  2.42%  1.87%
+     coefficients [2.665 2.947 1.443 2.272 4.759 1.265 1.743 3.835 1.83  2.643 4.038 1.731 1.098]
+four groups, second harmonic                                18 par (e0 2.6): left 8.15%, scale-free 24.74%;  2.45%  1.43%  2.41%  1.86%
+     coefficients [ 2.664  2.975  1.458 -0.115  2.273  4.859  1.145  0.066  1.74   3.85   1.874 -0.257  2.643  4.147  1.581  0.076  0.94 ]
+young groups separate, old shared                           11 par (e0 2.7): left 8.25%, scale-free 25.13%;  2.44%  1.48%  2.42%  1.91%
+     coefficients [2.665 2.947 1.443 1.743 3.835 1.83  2.458 4.397 1.499 1.099]

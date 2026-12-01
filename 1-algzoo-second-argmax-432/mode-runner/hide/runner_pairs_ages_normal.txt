@@ -1,0 +1,21 @@
+
+
+######## inputs iid normal; 4,000,000 natural states, 200,000 groups of K = 32 ########
+y over natural states: mean 5.6028, variance 16.4750
+ratio = y / M_t on the states whose runner-up value of the pair is positive (variance of the ratio there in brackets)
+
+| pair | also fixed | V = E[Var(y given fixed)] | s.e. | V / Var(y) | where x_t is below S_{t-1} | new runner-up | new maximum | ratio: variance left | check: between + V | check: largest change of a fixed quantity | check: largest abs z | which |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M_t, S_t | nothing | 2.1656 | 0.0054 | 0.1314 | 2.316 | 1.883 | 1.905 | 0.3286 (3.596) | 16.4956 | 0.0e+00 | 2.71 | aMp |
+| M_t, S_t | their ages | 0.5728 | 0.0033 | 0.0348 | 0.391 | 0.824 | 0.976 | 0.0993 (3.596) | 16.5384 | 0.0e+00 | 1.76 | Sp |
+| M_t, S_t | their ages and t | 0.5474 | 0.0033 | 0.0332 | 0.378 | 0.776 | 0.928 | 0.0940 (3.596) | 16.5364 | 0.0e+00 | 1.36 | y |
+| M_t, S_{t-1} | nothing | 2.1921 | 0.0050 | 0.1331 | 2.016 | 2.490 | 2.531 | 0.3208 (3.138) | 16.5241 | 0.0e+00 | 2.72 | aMp |
+| M_t, S_{t-1} | their ages | 1.4108 | 0.0052 | 0.0856 | 0.759 | 1.165 | 3.999 | 0.1845 (3.138) | 16.5416 | 0.0e+00 | 2.44 | y |
+| M_t, S_{t-1} | their ages and t | 1.3564 | 0.0050 | 0.0823 | 0.746 | 1.160 | 3.745 | 0.1748 (3.138) | 16.5357 | 0.0e+00 | 1.92 | y |
+| M_{t-1}, S_t | nothing | 1.6037 | 0.0047 | 0.0973 | 1.627 | 1.270 | 1.852 | 0.3150 (3.596) | 16.5149 | 0.0e+00 | 2.44 | aM |
+| M_{t-1}, S_t | their ages | 0.5722 | 0.0033 | 0.0347 | 0.392 | 0.817 | 0.978 | 0.1571 (3.596) | 16.5364 | 0.0e+00 | 1.55 | Sp |
+| M_{t-1}, S_t | their ages and t | 0.5471 | 0.0032 | 0.0332 | 0.377 | 0.776 | 0.933 | 0.1545 (3.596) | 16.5379 | 0.0e+00 | 1.48 | y |
+| M_{t-1}, S_{t-1} | nothing | 2.0035 | 0.0042 | 0.1216 | 2.131 | 2.573 | 0.981 | 0.4131 (3.138) | 16.5312 | 0.0e+00 | 2.24 | aMp |
+| M_{t-1}, S_{t-1} | their ages | 1.1793 | 0.0036 | 0.0716 | 1.113 | 1.951 | 0.651 | 0.2644 (3.138) | 16.5412 | 0.0e+00 | 1.64 | y |
+| M_{t-1}, S_{t-1} | their ages and t | 1.1673 | 0.0036 | 0.0708 | 1.099 | 1.937 | 0.646 | 0.2606 (3.138) | 16.5412 | 0.0e+00 | 2.06 | y |
+checks: 103 values of z, 9 above 2 and 0 above 3 (by chance about 5 and 0.3; values for one quantity share the natural states).  'between + V' must equal the variance of y over the 200,000 states of the groups, 16.5375.

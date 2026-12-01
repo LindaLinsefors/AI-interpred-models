@@ -1,0 +1,15 @@
+615548 quiet final states (seed 47). tape piece wrong: 0.1610
+when wrong, the named input is older than the runner-up: tape piece 0.871, full network 0.413
+when wrong, the named input is x0: tape piece 0.525, x0 or x1: 0.694
+
+condition                            share of states  tape piece wrong  share of errors
+1 S at x7, M at x0 or x1                       0.036             0.768            0.171
+2 S at x7, T at x0..x2, g < 0.16               0.018             0.887            0.101
+3 T older than S, g < 0.05                     0.061             0.577            0.217
+4 M older than S, r > 0.98                     0.018             0.642            0.070
+5 r < 0.2                                      0.028             0.482            0.084
+any of 1-5                                     0.140             0.623            0.542
+none, S at x7                                  0.066             0.235            0.096
+none, S older                                  0.794             0.073            0.362
+
+rule 'wrong iff any of 1-5': correct in 0.873 of states (always 'right': 0.839)

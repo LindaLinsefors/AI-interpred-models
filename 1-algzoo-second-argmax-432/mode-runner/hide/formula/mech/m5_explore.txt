@@ -1,0 +1,22 @@
+dec+ph3                                      13 par  val 4.236%  (diag 1.10%, after 2.09%, before 1.05%)
+      a 1.905, b 5.475, ad 5.525, Gd 1.958, Ga 1.202, Gb 1.415, dA 1.078, dB 1.247, pd 78.29, pa 53.11, pb 50.4, rA 0.985, rB 0.9716
+dec+ph3+ydiag                                13 par  val 4.319%  (diag 1.18%, after 2.09%, before 1.05%)
+      a 1.889, b 5.473, ad 5.75, Gd 1.871, Ga 1.209, Gb 1.409, dA 1.026, dB 1.235, pd 66.28, pa 53.68, pb 50.34, rA 0.9881, rB 0.9716
+dAd+dec+ph3+ydiag                            14 par  val 4.235%  (diag 1.10%, after 2.09%, before 1.05%)
+      a 1.905, b 5.475, ad 5.497, Gd 1.975, Ga 1.202, Gb 1.415, dA 1.078, dB 1.247, pd 79.7, pa 53.11, pb 50.4, rA 0.985, rB 0.9716, dAd -0.129
+dec+kink+ph3                                 13 par  val 4.164%  (diag 1.10%, after 2.05%, before 1.02%)
+      a 1.905, b 5.418, ad 5.476, Gd 1.986, Ga 1.246, Gb 1.449, dA 1.079, dB 1.237, pd 74.01, pa 50.35, pb 47.28, rA 0.9839, rB 0.9718
+dec+kink+ph3+ydiag                           13 par  val 4.222%  (diag 1.15%, after 2.05%, before 1.02%)
+      a 1.892, b 5.417, ad 5.698, Gd 1.908, Ga 1.252, Gb 1.444, dA 1.036, dB 1.227, pd 62.29, pa 50.83, pb 47.22, rA 0.9865, rB 0.9719
+dec+om+ph3+ydiag                             14 par  val 4.105%  (diag 1.15%, after 1.99%, before 0.97%)
+      a 1.904, b 5.247, ad 5.557, Gd 1.89, Ga 1.353, Gb 1.54, dA 1.079, dB 1.208, pd 42.79, pa 36.71, pb 31.62, om 33.81, rA 0.9804, rB 0.9719
+dec+e1+ph3+ydiag                             14 par  val 4.074%  (diag 1.18%, after 1.86%, before 1.03%)
+      a 1.89, b 5.325, ad 5.751, Gd 1.87, Ga 1.275, Gb 1.573, dA 1.032, dB 1.339, pd 66.21, pa 77.88, pb 51.65, rA 0.9849, rB 0.9697, e1 1.043
+dec+e1+om+ph3+ydiag                          15 par  val 3.983%  (diag 1.14%, after 1.89%, before 0.96%)
+      a 1.901, b 5.171, ad 5.619, Gd 1.891, Ga 1.329, Gb 1.663, dA 1.068, dB 1.296, pd 50.47, pa 61.41, pb 40.56, om 36.71, rA 0.9798, rB 0.9707, e1 0.8116
+dec+e1+kink+ph3+ydiag                        14 par  val 4.014%  (diag 1.16%, after 1.86%, before 1.00%)
+      a 1.895, b 5.282, ad 5.701, Gd 1.908, Ga 1.297, Gb 1.597, dA 1.047, dB 1.315, pd 62.16, pa 71.6, pb 48.59, rA 0.9832, rB 0.9702, e1 0.933
+dec+e1+ydiag                                 12 par  val 4.191%  (diag 1.19%, after 1.92%, before 1.08%)
+      a 1.901, b 5.368, ad 5.772, Gd 1.833, Ga 1.165, Gb 1.572, dA 1.069, dB 1.285, psi 61.23, rA 0.9853, rB 0.9704, e1 0.6735
+dec+e1+om+ydiag                              13 par  val 4.047%  (diag 1.15%, after 1.92%, before 0.98%)
+      a 1.913, b 5.173, ad 5.623, Gd 1.868, Ga 1.273, Gb 1.667, dA 1.11, dB 1.211, psi 44.69, om 35.53, rA 0.9781, rB 0.9721, e1 0.4954

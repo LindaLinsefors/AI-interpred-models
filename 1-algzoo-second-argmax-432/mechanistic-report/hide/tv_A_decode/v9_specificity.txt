@@ -1,0 +1,37 @@
+quiet final states 245867 of 400000 (seed 1001); train 184400, test 61467; majority class of a_S 0.127
+
+A. accuracy for a_S, linear | flexible   (62 fits, 57 s)
+   tape, 7 coordinates                0.901 | 0.950
+   rest, 9 numbers                    0.344 | 0.628
+   rest, its 6 mode coordinates       0.342 | 0.623
+   comparators 1,6,7,8 (4 units)      0.204 |   -
+   wave units (9 units)               0.656 |   -
+   all 13 non-pulse units             0.977 |   -
+   all 16 units                       0.977 |   -
+   20 random 7-dim views of the 13 units:  linear min 0.388, median 0.437, max 0.501 | flexible (6 of them) min 0.721, median 0.768, max 0.805
+   20 random sets of 7 of the 13 units:    linear min 0.367, median 0.485, max 0.526 | flexible (6 of them) min 0.754, median 0.826, max 0.833
+
+B. tape decoders of a_S by cell (a_M, a_S), test states: accuracy linear / flexible; rows a_M = 2..9, columns a_S = 2..9
+   a_M = 2:     -        0.91/0.97  0.92/0.96  0.99/0.99  0.97/0.98  0.90/0.94  0.73/0.91  0.09/0.66
+   a_M = 3: 0.84/0.93      -        0.86/0.97  0.97/0.98  0.94/0.98  0.97/0.99  0.88/0.95  0.59/0.82
+   a_M = 4: 0.86/0.95  0.87/0.93      -        0.88/0.96  0.97/0.99  0.94/0.99  0.93/0.97  0.81/0.92
+   a_M = 5: 0.82/0.93  0.89/0.96  0.91/0.95      -        0.88/0.95  0.94/0.98  0.95/0.98  0.94/0.96
+   a_M = 6: 0.92/0.96  0.90/0.95  0.96/0.97  0.93/0.96      -        0.90/0.95  0.90/0.98  0.91/0.96
+   a_M = 7: 0.97/0.95  0.94/0.97  0.97/0.97  0.96/0.97  0.91/0.95      -        0.94/0.94  0.91/0.93
+   a_M = 8: 0.97/0.94  0.97/0.97  0.97/0.96  0.97/0.97  0.95/0.97  0.93/0.95      -        0.82/0.89
+   a_M = 9: 0.95/0.94  0.95/0.95  0.96/0.97  0.98/0.98  0.99/0.98  0.96/0.96  0.92/0.94      -      
+   by a_S - a_M (negative: the runner-up arrived after the maximum): -7: 0.95/0.94  -4: 0.95/0.97  -2: 0.93/0.96  -1: 0.90/0.94  +1: 0.88/0.95  +2: 0.94/0.97  +4: 0.95/0.98  +7: 0.09/0.66
+   worst five cells (linear): (a_M 2, a_S 9) 0.09/0.66; (a_M 3, a_S 9) 0.59/0.82; (a_M 2, a_S 8) 0.73/0.91; (a_M 4, a_S 9) 0.81/0.92; (a_M 5, a_S 2) 0.82/0.93
+   flexible decoder: worst cell 0.66, median cell 0.96
+
+C. top entry among the eight entries of age >= 2 (all quiet final states)
+   tape piece : top = runner-up 0.839 | top = maximum 0.035 | lowest = maximum 0.013 | entry at the runner-up minus the mean of the eight, in units of M: median 16.1, quartiles [11.8 21.6]
+   rest piece : top = runner-up 0.152 | top = maximum 0.212 | lowest = maximum 0.050 | entry at the runner-up minus the mean of the eight, in units of M: median 0.1, quartiles [-2.4  3.1]
+   full score : top = runner-up 0.973 | top = maximum 0.007 | lowest = maximum 0.001 | entry at the runner-up minus the mean of the eight, in units of M: median 15.7, quartiles [11.7 22.2]
+
+D. counts: boosting (60,000 train), test accuracy from the tape (T), from the true V = (a_M, a_S, S/M), from V and T together
+   other inputs within 0.10 M of S (0/1/2+)       majority 0.559 | tape 0.712 | true V 0.696 | V and tape 0.794
+   the same, maximum not counted                  majority 0.698 | tape 0.779 | true V 0.697 | V and tape 0.798
+   number of records (1..4+)                      majority 0.325 | tape 0.781 | true V 0.768 | V and tape 0.877
+   age of the last overtaken maximum, S after M   majority 0.532 | tape 0.787 | true V 0.532 | V and tape 0.834
+   (16 s)

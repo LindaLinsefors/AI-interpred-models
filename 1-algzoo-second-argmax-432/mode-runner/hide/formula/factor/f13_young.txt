@@ -1,0 +1,29 @@
+=== (1) strict base + correction: base 1.631 Mp+ + 5.673 S+ (S < Mp), 6.162 Mp+ (S = Mp) frozen ===
+frozen base + kap S+ cos(om (e - e0))                   k= 2  fit 7.9915%  val 7.9948%  bench 8.0255%
+      kap=0.8857, e0=2.367
+frozen base x (1 + kap cos) on the S term               k= 2  fit 7.9686%  val 7.9715%  bench 8.0026%
+      kap=0.1553, e0=2.377
+frozen base x (1 + kap cos) on the whole                k= 2  fit 8.1310%  val 8.1359%  bench 8.1685%
+      kap=0.1072, e0=2.338
+
+=== (2) one shared deficit delta for the input that arrived last (age <= 1) ===
+delta                                                   k= 6  fit 4.5100%  val 4.5086%  bench 4.5461%
+      a=1.972, b=5.474, c=5.712, kap=1.328, e0=2.376, delta=1.176
+delta, no decay                                         k= 6  fit 4.6681%  val 4.6676%  bench 4.7022%
+      a=1.873, b=5.223, c=5.705, kap=1.35, e0=2.402, delta=0.9697
+delta + b_b                                             k= 7  fit 4.5000%  val 4.4996%  bench 4.5350%
+      a=1.977, b=5.513, c=5.712, kap=1.33, e0=2.375, delta=1.182, b_b=5.407
+delta + b_b, no decay                                   k= 7  fit 4.6681%  val 4.6675%  bench 4.7022%
+      a=1.873, b=5.221, c=5.705, kap=1.35, e0=2.402, delta=0.9695, b_b=5.225
+delta + one                                             k= 7  fit 4.0708%  val 4.0695%  bench 4.1084%
+      a=1.956, b=5.149, c=5.665, kap=1.515, e0=2.82, delta=1.176, one=1.081
+delta + one, no decay                                   k= 7  fit 4.2344%  val 4.2329%  bench 4.2692%
+      a=1.868, b=4.888, c=5.656, kap=1.547, e0=2.832, delta=0.9694, one=1.055
+delta + b_b + one                                       k= 8  fit 4.0554%  val 4.0554%  bench 4.0920%
+      a=1.962, b=5.196, c=5.664, kap=1.518, e0=2.821, delta=1.184, b_b=5.064, one=1.088
+delta + b_b + one, no decay                             k= 8  fit 4.2340%  val 4.2328%  bench 4.2688%
+      a=1.868, b=4.896, c=5.656, kap=1.548, e0=2.832, delta=0.9705, b_b=4.875, one=1.057
+delta + b_b + one + kapR                                k= 9  fit 3.9138%  val 3.9166%  bench 3.9477%
+      a=1.973, b=5.347, c=5.553, kap=1.844, e0=2.781, delta=1.195, b_b=4.915, one=1.031, kapR=1.158
+delta + b_b + one + kapR, no decay                      k= 9  fit 4.1365%  val 4.1378%  bench 4.1697%
+      a=1.871, b=5.022, c=5.564, kap=1.82, e0=2.81, delta=0.9789, b_b=4.755, one=1.022, kapR=1.256

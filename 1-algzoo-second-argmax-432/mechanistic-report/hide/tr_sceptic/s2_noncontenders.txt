@@ -1,0 +1,38 @@
+369272 quiet final states; contenders per state 3.56; maximum and runner-up always contenders: True
+
+(I) one old non-contender moved from -M to f * max(S_(p-1), 0); 350079 states; it arrived after maximum and runner-up in 0.602
+   f = 0.5:
+      all                                    n = 350079  unit 5 fires 0.096   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.049  0.075  0.117  0.185  0.599   network's answer changes 0.0142   rest(low)+tape(moved) changes answer 0.0195   rest(moved)+tape(low) 0.0215
+      arrived after maximum and runner-up    n = 210833  unit 5 fires 0.082   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.064  0.092  0.142  0.224  0.736   network's answer changes 0.0171   rest(low)+tape(moved) changes answer 0.0231   rest(moved)+tape(low) 0.0267
+      arrived before one of them             n = 139246  unit 5 fires 0.118   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.035  0.053  0.080  0.116  0.233   network's answer changes 0.0099   rest(low)+tape(moved) changes answer 0.0142   rest(moved)+tape(low) 0.0136
+      gap to third (S - T+)/M < 0.05         n =  57315  unit 5 fires 0.081   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.062  0.093  0.143  0.218  0.775   network's answer changes 0.0664   rest(low)+tape(moved) changes answer 0.0829   rest(moved)+tape(low) 0.0769
+      S/M < 0.3                              n =  21375  unit 5 fires 0.415   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.106  0.175  0.317  0.621  1.289   network's answer changes 0.0568   rest(low)+tape(moved) changes answer 0.0827   rest(moved)+tape(low) 0.0819
+      unit 5 fires one step later            n =  33710  unit 5 fires 1.000   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.070  0.143  0.316  0.605  1.222   network's answer changes 0.0314   rest(low)+tape(moved) changes answer 0.0645   rest(moved)+tape(low) 0.0976
+      unit 5 silent                          n = 316369  unit 5 fires 0.000   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.048  0.072  0.109  0.161  0.309   network's answer changes 0.0124   rest(low)+tape(moved) changes answer 0.0147   rest(moved)+tape(low) 0.0134
+      own entry minus runner-up's entry, change per unit change of the input (logits per unit): tape piece mean 0.99, full score 1.18   (sd of the change: tape 1.46 M, full 2.01 M)
+   f = 0.74:
+      all                                    n = 350079  unit 5 fires 0.476   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.069  0.111  0.198  0.369  0.999   network's answer changes 0.0180   rest(low)+tape(moved) changes answer 0.0319   rest(moved)+tape(low) 0.0346
+      arrived after maximum and runner-up    n = 210833  unit 5 fires 0.443   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.091  0.149  0.268  0.504  1.096   network's answer changes 0.0223   rest(low)+tape(moved) changes answer 0.0407   rest(moved)+tape(low) 0.0462
+      arrived before one of them             n = 139246  unit 5 fires 0.524   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.048  0.075  0.117  0.175  0.340   network's answer changes 0.0114   rest(low)+tape(moved) changes answer 0.0185   rest(moved)+tape(low) 0.0169
+      gap to third (S - T+)/M < 0.05         n =  57315  unit 5 fires 0.392   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.082  0.128  0.206  0.345  0.979   network's answer changes 0.0750   rest(low)+tape(moved) changes answer 0.1113   rest(moved)+tape(low) 0.1004
+      S/M < 0.3                              n =  21375  unit 5 fires 0.788   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.186  0.334  0.602  0.938  1.661   network's answer changes 0.0908   rest(low)+tape(moved) changes answer 0.1380   rest(moved)+tape(low) 0.1308
+      unit 5 fires one step later            n = 166506  unit 5 fires 1.000   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.090  0.167  0.317  0.572  1.145   network's answer changes 0.0205   rest(low)+tape(moved) changes answer 0.0466   rest(moved)+tape(low) 0.0543
+      unit 5 silent                          n = 183573  unit 5 fires 0.000   |tape change|/|tape| quantiles 25 50 75 90 99 %: 0.059  0.088  0.131  0.189  0.339   network's answer changes 0.0157   rest(low)+tape(moved) changes answer 0.0186   rest(moved)+tape(low) 0.0167
+      own entry minus runner-up's entry, change per unit change of the input (logits per unit): tape piece mean 1.67, full score 2.03   (sd of the change: tape 3.08 M, full 3.67 M)
+
+(II) all non-contenders redrawn once: tape variance explained by the contenders 0.988; answers changed by the transplant 0.047  (V_all = 60.9)
+   stratum                                   share   explained (global V_all)   explained (V_all of the stratum)   answers changed   intact network right
+   S/M in [0, 0.15)                           0.016   0.979                      0.898                              0.213             0.809
+   S/M in [0.15, 0.3)                         0.049   0.987                      0.962                              0.080             0.916
+   S/M in [0.3, 0.6)                          0.282   0.990                      0.985                              0.040             0.963
+   S/M in [0.6, 0.85)                         0.394   0.989                      0.989                              0.030             0.979
+   S/M in [0.85, 1.01)                        0.258   0.985                      0.990                              0.065             0.956
+   closest old non-contender / S in [-99, 0)  0.433   0.986                      0.989                              0.048             0.956
+   closest old non-contender / S in [0, 0.4)  0.313   0.992                      0.992                              0.041             0.968
+   closest old non-contender / S in [0.4, 0.6) 0.152   0.990                      0.984                              0.051             0.967
+   closest old non-contender / S in [0.6, 0.751) 0.102   0.979                      0.960                              0.059             0.970
+   (S - T+)/M in [0, 0.02)                    0.068   0.993                      0.990                              0.196             0.687
+   (S - T+)/M in [0.02, 0.1)                  0.239   0.993                      0.990                              0.068             0.956
+   (S - T+)/M in [0.1, 9)                     0.693   0.986                      0.988                              0.026             0.992
+   number of contenders = 2                   0.162   0.972                      0.971                              0.051             0.987
+   number of contenders >= 5                  0.183   0.995                      0.995                              0.043             0.937

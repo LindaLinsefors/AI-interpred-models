@@ -1,0 +1,45 @@
+
+values only (3 parameters; m1_cells.py)  (3 parameters), bench seed 2   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    1.0606 ± 0.0065             1.6363      3.49%         9.93%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.9026 ± 0.0131             1.8775      1.06%         2.05%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    1.2961 ± 0.0162             2.1262      0.89%         2.28%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.8154 ± 0.0080             1.1907      0.73%         2.33%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    1.2649 ± 0.0146             1.6788      0.81%         3.28%
+  second test set (seed 5): variance left 9.85%  (best possible 3.45%)
+
+mech5, launch variant g(1) = 1  (5 parameters), bench seed 2   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0877 ± 0.0006             0.6634      3.49%         4.03%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0742 ± 0.0014             1.0491      1.06%         1.14%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1242 ± 0.0017             0.9543      0.89%         1.02%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0957 ± 0.0009             0.4709      0.73%         0.92%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0673 ± 0.0009             0.4812      0.81%         0.94%
+  second test set (seed 5): variance left 3.97%  (best possible 3.45%)
+
+mech5: values + clock-phase write + neuron-5 pulse step  (5 parameters), bench seed 2   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0877 ± 0.0006             0.6634      3.49%         4.03%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0719 ± 0.0014             1.0468      1.06%         1.14%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1220 ± 0.0016             0.9521      0.89%         1.02%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0973 ± 0.0009             0.4726      0.73%         0.92%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0682 ± 0.0009             0.4821      0.81%         0.94%
+  second test set (seed 5): variance left 3.97%  (best possible 3.45%)
+
+mech6: mech5 + Mp part of a new runner-up's write (k)  (6 parameters), bench seed 2   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0716 ± 0.0005             0.6473      3.49%         3.93%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0490 ± 0.0010             1.0239      1.06%         1.12%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.0954 ± 0.0013             0.9255      0.89%         0.99%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0800 ± 0.0007             0.4553      0.73%         0.89%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0628 ± 0.0008             0.4767      0.81%         0.93%
+  second test set (seed 5): variance left 3.88%  (best possible 3.45%)
+
+mech9: mech6 + own base and phase for 'before', own runner-up step  (9 parameters), bench seed 2   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0614 ± 0.0004             0.6371      3.49%         3.87%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0460 ± 0.0010             1.0209      1.06%         1.11%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.0953 ± 0.0013             0.9254      0.89%         0.99%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0699 ± 0.0006             0.4451      0.73%         0.87%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0430 ± 0.0006             0.4569      0.81%         0.89%
+  second test set (seed 5): variance left 3.82%  (best possible 3.45%)

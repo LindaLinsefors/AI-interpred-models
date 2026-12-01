@@ -1,0 +1,40 @@
+section 5 table: fixed | variance left normal % | best R2 | variance left uniform %
+  Mp,Sp,M,S   8.184  0.9182   8.787
+  Mp,Sp,S     8.199  0.9180   8.764
+  Sp,M,S      9.164  0.9084   9.475
+  Mp,M,S      9.749  0.9025  10.697
+  Mp,Sp,M    10.247  0.8975  11.485
+  Mp,S        9.752  0.9025  10.750
+  Mp,Sp      12.135  0.8786  13.708
+  Sp,S       12.722  0.8728  10.940
+  M,S        13.166  0.8683  13.262
+  Sp,M       13.332  0.8667  14.785
+  Mp,M       33.933  0.6607  37.579
+  S          16.328  0.8367  14.560
+  Sp         20.606  0.7939  19.961
+  Mp         35.189  0.6481  39.010
+  M          45.380  0.5462  49.754
+
+section 1, rises in points of Var(y) = 16.4750 (rise, s.e. from runner_subsets_normal.txt):
+  without M_t      +0.015 +- 0.018
+  without M_(t-1)  +0.980 +- 0.021
+  without S_(t-1)  +1.565 +- 0.021
+  without S_t      +2.063 +- 0.022
+  bound for M_t: 0.1790 x 0.00523 = 0.00094 = 0.0057 points;  0.179 x 0.0052 = 0.00093
+
+section 4 (runner_given_four.txt):
+  four values / M_t alone: 0.0817 / 0.4544 = 0.180;  1.3462 / 7.4856 = 0.180
+  S_(t-1) > 0: 1.6557 / 13.1727 = 0.1257
+  by step, lead:      2.64, 3.99, 3.43, 4.69, 8.54, 13.13, 16.23, 17.73;  mean V = 1.2391
+  by step, agent v1:  2.71, 3.95, 3.43, 4.67, 8.66, 13.07, 16.19, 17.67
+  by step, agent v2:  2.71, 3.98, 3.44, 4.69, 8.62, 13.09, 16.18, 17.68
+  by case, lead: 8.25, 8.66, 12.59;  v1: 8.26, 8.78, 12.63;  v2: 8.29, 8.75, 12.63
+
+section 6 (runner_given_four.txt), points of Var(y):
+  both arrival steps remove 5.82;  M_(t-1)'s alone 3.42;  S_(t-1)'s alone 1.26
+  top 3: 0.458%, uniform 0.669%;  top 4: 0.067%, uniform 0.084%
+
+M_(t-1), S_(t-1) only, variance left: lead 1.9984 / 16.4750 = 12.13%, 1.9993 / 16.4750 = 12.14%; agent 2.0059 / 16.4753 = 12.18%
+  weighted mean of lead (1.9990 +- 0.0041) and agent (2.0059 +- 0.0028): 2.0037 = 12.17%
+fit of result 4 in a state where nothing changes: 2.421 + 3.385 = 5.806;  comparator coefficients 1.41 - 0.20 - 5.38 + 4.10 = -0.07
+readers' entries: 26 + 24 + 23 + 21 + 25 + 28 + 36 = 183

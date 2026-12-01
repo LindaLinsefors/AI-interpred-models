@@ -1,0 +1,14 @@
+1. LAWS: 8000000 fresh states (one per natural state) against 16000000 natural states, 384 cells (t, case, bin of S_(t-1), bin of M_t)
+   natural states against the exact table of (t, case): largest |z| = 2.00
+   all four           cells used 360: largest |z| = 3.10, sum z^2 = 332.0 (expect about 359 +- 27);   (t, case) against exact: largest |z| = 1.71, sum z^2 = 17.9 (expect about 23 +- 7)
+   without M_(t-1)    cells used 360: largest |z| = 3.46, sum z^2 = 327.5 (expect about 359 +- 27);   (t, case) against exact: largest |z| = 1.56, sum z^2 = 15.3 (expect about 23 +- 7)
+   without S_(t-1)    cells used 360: largest |z| = 2.52, sum z^2 = 304.1 (expect about 359 +- 27);   (t, case) against exact: largest |z| = 1.50, sum z^2 = 11.9 (expect about 23 +- 7)
+   without M_t        cells used 360: largest |z| = 3.10, sum z^2 = 320.0 (expect about 359 +- 27);   (t, case) against exact: largest |z| = 1.71, sum z^2 = 17.9 (expect about 23 +- 7)
+   without S_t        cells used 360: largest |z| = 2.91, sum z^2 = 361.1 (expect about 359 +- 27);   (t, case) against exact: largest |z| = 2.05, sum z^2 = 20.6 (expect about 23 +- 7)
+
+2. NEW-MAXIMUM STATES (179495 natural states, x_t redrawn 16 times above M_(t-1), all else kept)
+   mean within-group variance of x_t = 0.2916
+   mean within-group variance of y   = 0.00496 +- 0.00008
+   pooled within-group slope dy/dx_t = -0.00364
+   share of groups in which y does not change at all = 0.0000
+   times the share of new-maximum states (1/8 sum 1/(t+1) = 0.1786): upper bound on the rise = 0.00089

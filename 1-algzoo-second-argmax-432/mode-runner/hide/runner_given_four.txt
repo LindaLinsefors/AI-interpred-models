@@ -1,0 +1,117 @@
+self-check passed: the age layout reproduces h_t, and M, S, M_(t-1), S_(t-1), ages agree with sorting
+
+
+######## inputs iid normal; 4,000,000 natural states, 200,000 groups of K = 32 ########
+y over natural states: mean 5.6028, variance 16.4750, sd 4.0589   | with S_(t-1) > 0 (75.3% of states): mean 6.9426, variance 13.1727
+
+| fixed | V = E[Var(y given fixed)] | s.e. | sqrt(V) | V / Var(y) | largest R2 | same, S_(t-1) > 0: V | V / Var | check: between + V | check: group mean - own y |
+|---|---|---|---|---|---|---|---|---|---|
+| M_t | 7.4856 | 0.0126 | 2.736 | 0.4544 | 0.5456 | 8.5367 | 0.6481 | 16.4921 | +0.0073 ± 0.0062 |
+| M_t, S_t | 2.1695 | 0.0054 | 1.473 | 0.1317 | 0.8683 | 2.5722 | 0.1953 | 16.4912 | +0.0039 ± 0.0034 |
+| M_{t-1}, S_{t-1} | 1.9984 | 0.0041 | 1.414 | 0.1213 | 0.8787 | 2.0689 | 0.1571 | 16.5339 | +0.0067 ± 0.0032 |
+| four values | 1.3462 | 0.0043 | 1.160 | 0.0817 | 0.9183 | 1.6557 | 0.1257 | 16.5343 | +0.0051 ± 0.0026 |
+| four values, t | 1.2392 | 0.0044 | 1.113 | 0.0752 | 0.9248 | 1.5395 | 0.1169 | 16.5258 | +0.0033 ± 0.0025 |
+| four values, t, age of M_{t-1} | 0.6760 | 0.0034 | 0.822 | 0.0410 | 0.9590 | 0.8981 | 0.0682 | 16.5231 | +0.0017 ± 0.0019 |
+| four values, t, age of S_{t-1} | 1.0318 | 0.0044 | 1.016 | 0.0626 | 0.9374 | 1.2955 | 0.0983 | 16.5405 | +0.0046 ± 0.0023 |
+| four values, t, ages | 0.2806 | 0.0021 | 0.530 | 0.0170 | 0.9830 | 0.3721 | 0.0283 | 16.5387 | +0.0012 ± 0.0012 |
+| four values, t, ages, x_t | 0.2769 | 0.0021 | 0.526 | 0.0168 | 0.9832 | 0.3676 | 0.0279 | 16.5337 | +0.0008 ± 0.0012 |
+| top 3 of x_0..x_t with ages, t | 0.0755 | 0.0008 | 0.275 | 0.0046 | 0.9954 | 0.0997 | 0.0076 | 16.5315 | +0.0002 ± 0.0006 |
+| top 4 of x_0..x_t with ages, t | 0.0111 | 0.0001 | 0.106 | 0.0007 | 0.9993 | 0.0144 | 0.0011 | 16.5384 | +0.0003 ± 0.0002 |
+checks: 'between + V' = variance of the group means (minus V/K, their sampling noise) plus V; it must equal Var(y), which is 16.5375 over the 200,000 states that the groups were made from. 'group mean - own y' = mean over groups of (mean of the group - y of the natural state it was made from); it must be 0.
+  distribution of t among resampled states, M_t: [0.125 0.125 0.125 0.125 0.125 0.125 0.125 0.125]
+  distribution of t among resampled states, M_t, S_t: [0.125 0.125 0.125 0.125 0.125 0.125 0.125 0.125]
+  distribution of t among resampled states, M_{t-1}, S_{t-1}: [0.126 0.125 0.125 0.125 0.125 0.125 0.125 0.125]
+  distribution of t among resampled states, four values: [0.126 0.125 0.125 0.125 0.125 0.125 0.125 0.125]
+
+relative spread sd(y | four values) / |E[y | four values]| over groups with S_(t-1) > 0: quartiles [0.126 0.159 0.205]; sd(y | four values) itself, all groups: quartiles [0.496 0.859 1.291], 90% 1.8021
+
+ratio y / M_t over the natural states with S_(t-1) > 0: mean 4.9431, variance 3.1382
+  E[Var(y / M_t | M_t, S_t)] = 1.1858, which is 0.3779 of the variance of the ratio
+  E[Var(y / M_t | four values)] = 0.7889, which is 0.2514 of the variance of the ratio
+  E[Var(y / M_t | four values, t)] = 0.7211, which is 0.2298 of the variance of the ratio
+  E[Var(y / M_t | four values, t, ages)] = 0.1927, which is 0.0614 of the variance of the ratio
+
+| case | share of states | Var(y) in the case | V(four values) | sqrt(V) | V / Var(y in the case) | median relative spread, S_(t-1) > 0 | V(four values, t) | V(four values, t, ages) |
+|---|---|---|---|---|---|---|---|---|
+| x_t below S_{t-1} | 0.6430 | 16.4692 | 1.3581 | 1.165 | 0.0825 | 0.1519 | 1.3130 | 0.3790 |
+| x_t new runner-up | 0.1784 | 12.3280 | 1.0682 | 1.034 | 0.0867 | 0.1615 | 0.9374 | 0.1024 |
+| x_t new maximum | 0.1785 | 12.5440 | 1.5796 | 1.257 | 0.1259 | 0.2465 | 1.2737 | 0.1036 |
+
+| t | Var(y) at this t | V(four values, t) | sqrt(V) | V / Var(y at this t) | below | new runner-up | new maximum |
+|---|---|---|---|---|---|---|---|
+| 2 | 7.4521 | 0.1968 | 0.444 | 0.0264 | 0.2783 | 0.2606 | 0.0521 |
+| 3 | 11.1312 | 0.4445 | 0.667 | 0.0399 | 0.5934 | 0.4128 | 0.1745 |
+| 4 | 13.5676 | 0.4653 | 0.682 | 0.0343 | 0.5695 | 0.3969 | 0.2226 |
+| 5 | 14.7382 | 0.6908 | 0.831 | 0.0469 | 0.6279 | 0.7472 | 0.8898 |
+| 6 | 15.2208 | 1.2991 | 1.140 | 0.0853 | 1.0480 | 1.5215 | 2.3270 |
+| 7 | 15.1489 | 1.9892 | 1.410 | 0.1313 | 1.6986 | 2.0523 | 3.6218 |
+| 8 | 14.6609 | 2.3788 | 1.542 | 0.1623 | 2.1765 | 2.3029 | 3.8953 |
+| 9 | 13.8080 | 2.4481 | 1.565 | 0.1773 | 2.3607 | 2.1432 | 3.4432 |
+
+linear fits on the natural states (no intercept, centred R2), P = positive part:
+  y ~ M_t+, S_t+: R2 = 0.8671, coefficients [1.277 5.909]
+  y ~ M_(t-1)+, S_(t-1)+: R2 = 0.8755, coefficients [2.312 5.021]
+  y ~ M_(t-1)+, S_(t-1)+, M_t+, S_t+: R2 = 0.9162, coefficients [ 1.759  2.389 -0.092  3.425]
+  y ~ M_(t-1)+, S_(t-1)+, S_t+: R2 = 0.9161, coefficients [1.672 2.421 3.385]
+
+
+######## examples (inputs iid normal): y among states with exactly these four values ########
+| M_(t-1) | S_(t-1) | M_t | S_t | case | mean of y | sd of y | 5% | 95% | 1.67 M_(t-1) + 2.42 S_(t-1) + 3.39 S_t | 1.9 M_t + 5.5 S_t |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1.5 | 0.5 | 1.5 | 0.5 | x_t below S_{t-1} | 5.362 | 0.893 | 3.919 | 6.389 | 5.41 | 5.60 |
+| 1.5 | 0.5 | 1.5 | 1.0 | x_t new runner-up | 6.917 | 1.135 | 5.059 | 8.418 | 7.10 | 8.35 |
+| 1.0 | 0.5 | 1.5 | 1.0 | x_t new maximum | 5.901 | 1.775 | 2.473 | 7.713 | 6.27 | 8.35 |
+
+
+######## inputs iid uniform; 4,000,000 natural states, 200,000 groups of K = 32 ########
+y over natural states: mean 3.5562, variance 5.1154, sd 2.2617   | with S_(t-1) > 0 (75.3% of states): mean 4.3903, variance 3.4225
+
+| fixed | V = E[Var(y given fixed)] | s.e. | sqrt(V) | V / Var(y) | largest R2 | same, S_(t-1) > 0: V | V / Var | check: between + V | check: group mean - own y |
+|---|---|---|---|---|---|---|---|---|---|
+| M_t | 2.5437 | 0.0030 | 1.595 | 0.4973 | 0.5027 | 2.8374 | 0.8290 | 5.1155 | -0.0052 ± 0.0036 |
+| M_t, S_t | 0.6765 | 0.0012 | 0.823 | 0.1323 | 0.8677 | 0.7912 | 0.2312 | 5.1159 | -0.0019 ± 0.0019 |
+| M_{t-1}, S_{t-1} | 0.7016 | 0.0013 | 0.838 | 0.1371 | 0.8629 | 0.6730 | 0.1966 | 5.1185 | -0.0026 ± 0.0019 |
+| four values | 0.4500 | 0.0011 | 0.671 | 0.0880 | 0.9120 | 0.5409 | 0.1580 | 5.1158 | -0.0031 ± 0.0015 |
+| four values, t | 0.4096 | 0.0012 | 0.640 | 0.0801 | 0.9199 | 0.4990 | 0.1458 | 5.1157 | -0.0023 ± 0.0015 |
+| four values, t, age of M_{t-1} | 0.2429 | 0.0010 | 0.493 | 0.0475 | 0.9525 | 0.3216 | 0.0940 | 5.1097 | -0.0008 ± 0.0011 |
+| four values, t, age of S_{t-1} | 0.3428 | 0.0013 | 0.586 | 0.0670 | 0.9330 | 0.4221 | 0.1233 | 5.1154 | -0.0020 ± 0.0013 |
+| four values, t, ages | 0.1180 | 0.0008 | 0.344 | 0.0231 | 0.9769 | 0.1561 | 0.0456 | 5.1110 | +0.0001 ± 0.0008 |
+| four values, t, ages, x_t | 0.1166 | 0.0008 | 0.342 | 0.0228 | 0.9772 | 0.1544 | 0.0451 | 5.1111 | +0.0002 ± 0.0008 |
+| top 3 of x_0..x_t with ages, t | 0.0342 | 0.0003 | 0.185 | 0.0067 | 0.9933 | 0.0452 | 0.0132 | 5.1116 | -0.0002 ± 0.0004 |
+| top 4 of x_0..x_t with ages, t | 0.0043 | 0.0001 | 0.066 | 0.0008 | 0.9992 | 0.0056 | 0.0016 | 5.1127 | +0.0001 ± 0.0001 |
+checks: 'between + V' = variance of the group means (minus V/K, their sampling noise) plus V; it must equal Var(y), which is 5.1131 over the 200,000 states that the groups were made from. 'group mean - own y' = mean over groups of (mean of the group - y of the natural state it was made from); it must be 0.
+  distribution of t among resampled states, M_t: [0.125 0.125 0.125 0.125 0.125 0.125 0.125 0.125]
+  distribution of t among resampled states, M_t, S_t: [0.125 0.125 0.125 0.125 0.125 0.125 0.125 0.125]
+  distribution of t among resampled states, M_{t-1}, S_{t-1}: [0.125 0.125 0.125 0.125 0.125 0.125 0.125 0.125]
+  distribution of t among resampled states, four values: [0.125 0.125 0.125 0.125 0.125 0.125 0.125 0.126]
+
+relative spread sd(y | four values) / |E[y | four values]| over groups with S_(t-1) > 0: quartiles [0.117 0.151 0.197]; sd(y | four values) itself, all groups: quartiles [0.354 0.54  0.776], 90% 1.0335
+
+ratio y / M_t over the natural states with S_(t-1) > 0: mean 5.5569, variance 3.2572
+  E[Var(y / M_t | M_t, S_t)] = 1.2580, which is 0.3862 of the variance of the ratio
+  E[Var(y / M_t | four values)] = 0.8588, which is 0.2637 of the variance of the ratio
+  E[Var(y / M_t | four values, t)] = 0.7851, which is 0.2410 of the variance of the ratio
+  E[Var(y / M_t | four values, t, ages)] = 0.2428, which is 0.0745 of the variance of the ratio
+
+| case | share of states | Var(y) in the case | V(four values) | sqrt(V) | V / Var(y in the case) | median relative spread, S_(t-1) > 0 | V(four values, t) | V(four values, t, ages) |
+|---|---|---|---|---|---|---|---|---|
+| x_t below S_{t-1} | 0.6423 | 4.7571 | 0.4360 | 0.660 | 0.0916 | 0.1430 | 0.4197 | 0.1564 |
+| x_t new runner-up | 0.1788 | 4.1043 | 0.4067 | 0.638 | 0.0991 | 0.1625 | 0.3477 | 0.0496 |
+| x_t new maximum | 0.1789 | 4.7979 | 0.5435 | 0.737 | 0.1133 | 0.2218 | 0.4347 | 0.0481 |
+
+| t | Var(y) at this t | V(four values, t) | sqrt(V) | V / Var(y at this t) | below | new runner-up | new maximum |
+|---|---|---|---|---|---|---|---|
+| 2 | 2.8387 | 0.0633 | 0.252 | 0.0223 | 0.0759 | 0.0911 | 0.0238 |
+| 3 | 3.9526 | 0.1479 | 0.385 | 0.0374 | 0.1852 | 0.1419 | 0.0790 |
+| 4 | 4.4944 | 0.1552 | 0.394 | 0.0345 | 0.1795 | 0.1418 | 0.0943 |
+| 5 | 4.5400 | 0.2361 | 0.486 | 0.0520 | 0.2020 | 0.2821 | 0.3275 |
+| 6 | 4.4138 | 0.4517 | 0.672 | 0.1023 | 0.3410 | 0.6007 | 0.8680 |
+| 7 | 4.1664 | 0.6758 | 0.822 | 0.1622 | 0.5619 | 0.8101 | 1.2274 |
+| 8 | 3.7890 | 0.7839 | 0.885 | 0.2069 | 0.7079 | 0.8445 | 1.2444 |
+| 9 | 3.3556 | 0.7631 | 0.874 | 0.2274 | 0.7286 | 0.7574 | 1.0411 |
+
+linear fits on the natural states (no intercept, centred R2), P = positive part:
+  y ~ M_t+, S_t+: R2 = 0.8665, coefficients [1.077 6.24 ]
+  y ~ M_(t-1)+, S_(t-1)+: R2 = 0.8596, coefficients [2.561 4.905]
+  y ~ M_(t-1)+, S_(t-1)+, M_t+, S_t+: R2 = 0.9102, coefficients [ 1.685  2.361 -0.153  3.702]
+  y ~ M_(t-1)+, S_(t-1)+, S_t+: R2 = 0.9101, coefficients [1.537 2.396 3.659]

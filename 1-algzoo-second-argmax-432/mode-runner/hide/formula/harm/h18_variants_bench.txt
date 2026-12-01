@@ -1,0 +1,17 @@
+age-term variants in the skeleton, bench
+  no age term                               4 par  variance left 7.2415%
+  cos(42.75 (aS - aMp)), literal            5 par  variance left 7.1472%
+  cos(42.75 (aS - aM)), aM = age of M_t     5 par  variance left 7.2145%
+  cos(42.75 (aS - aM) - delta), signed      6 par  variance left 7.1846%   (delta, omega) = (43.3) deg
+  cos(42.75 e - delta), e = |aS - aM|       6 par  variance left 4.5270%   (delta, omega) = (100.4) deg
+  sin(42.75 e)                              5 par  variance left 4.6291%
+  cos(phi(e) - delta)                       6 par  variance left 4.4479%   (delta, omega) = (55.3) deg
+  cos(omega e - delta), omega fitted        7 par  variance left 4.3433%   (delta, omega) = (75.7, 34.6) deg
+
+diagonal alone (x_t new maximum): y = Mp+ (5.519 + 1.963 cos(42.75 deg (aMp - 2.83)))
+
+S+ age term as R cos(42.75 deg (e - e0)), by configuration; read off from cand_harm with S+ = 1, Mp+ = 0
+  harm H5:  new max: 5.62 + 1.28 cos(w(e - 2.11));  after, m=0: 4.28 + 1.28 cos(w(e - 2.11));  after, m>=2: 5.62 + 1.28 cos(w(e - 2.11));  before, m=1: 5.62 + 1.28 cos(w(e - 2.11));  before, m>=2: 5.62 + 1.28 cos(w(e - 2.11))
+  harm H7:  new max: 5.58 + 1.52 cos(w(e - 2.70));  after, m=0: 4.30 + 1.52 cos(w(e - 2.70));  after, m>=2: 5.58 + 1.52 cos(w(e - 2.70));  before, m=1: 5.58 + 1.52 cos(w(e - 2.70));  before, m>=2: 5.58 + 1.52 cos(w(e - 2.70))
+  harm H11:  new max: 5.60 + 1.84 cos(w(e - 2.81));  after, m=0: 3.99 + 1.43 cos(w(e - 3.05));  after, m>=2: 5.60 + 1.13 cos(w(e - 2.47));  before, m=1: 5.24 + 1.84 cos(w(e - 2.81));  before, m>=2: 5.24 + 1.61 cos(w(e - 2.36))
+  harm H14:  new max: 5.54 + 1.93 cos(w(e - 2.86));  after, m=0: 4.04 + 1.42 cos(w(e - 3.04));  after, m>=2: 5.54 + 1.14 cos(w(e - 2.74));  before, m=1: 5.10 + 1.93 cos(w(e - 2.86));  before, m>=2: 5.10 + 1.71 cos(w(e - 2.52))

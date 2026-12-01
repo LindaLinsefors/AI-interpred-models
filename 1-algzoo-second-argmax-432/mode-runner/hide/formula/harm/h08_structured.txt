@@ -1,0 +1,27 @@
+
+angle 42.75e
+  F1: S (b + c1 cos + s1 sin)        6 par  validation left 4.4967%
+  F1d: + own diag phase              8 par  validation left 4.2774%
+  F2: + 2nd harmonic on S           10 par  validation left 4.0794%
+  F2e: + E1 on Mp, S                12 par  validation left 3.9073%
+  F2b: + B1 on S                    13 par  validation left 3.9041%
+  F2y: + young harmonics            15 par  validation left 3.8684%
+  F2m: + harmonics on Mp            17 par  validation left 3.8659%
+
+angle phi
+  F1: S (b + c1 cos + s1 sin)        6 par  validation left 4.4170%
+  F1d: + own diag phase              8 par  validation left 4.2156%
+  F2: + 2nd harmonic on S           10 par  validation left 4.0750%
+  F2e: + E1 on Mp, S                12 par  validation left 3.9114%
+  F2b: + B1 on S                    13 par  validation left 3.9080%
+  F2y: + young harmonics            15 par  validation left 3.8731%
+  F2m: + harmonics on Mp            17 par  validation left 3.8710%
+
+angle w fit
+  F1: S (b + c1 cos + s1 sin)        7 par  validation left 4.3143%   omega 34.59
+  F1d: + own diag phase              9 par  validation left 4.1593%   omega 36.37
+  F2: + 2nd harmonic on S           11 par  validation left 4.0138%   omega 35.19
+  F2e: + E1 on Mp, S                13 par  validation left 3.9068%   omega 41.64
+  F2b: + B1 on S                    14 par  validation left 3.9032%   omega 41.30
+  F2y: + young harmonics            16 par  validation left 3.8672%   omega 41.00
+  F2m: + harmonics on Mp            18 par  validation left 3.8648%   omega 41.10

@@ -1,0 +1,17 @@
+share of states with T_t = R (both inputs at least two steps old), by e = 1..7: [0.25 0.4  0.5  0.57 0.64 0.7  0.75]
+per cell, Mp+, S+: variance left on held-out states 3.69%
+per cell, Mp+, S+, T+: variance left on held-out states 1.24%
+per cell, Mp+, S+, R+: variance left on held-out states 1.03%
+
+coefficients with R+ in the fit, averaged over the cells of each group; columns e = 1..7
+  runner-up after, a_new >= 2    Mp+   1.96   1.61   1.45   1.63   1.74   2.19   2.24
+  runner-up after, a_new >= 2    S+    5.73   6.24   6.40   5.61   3.79   1.92   1.37
+  runner-up after, a_new >= 2    R+    0.38   0.43   0.56   1.00   2.57   3.81   4.24
+  runner-up before, a_new >= 2   Mp+   1.85   1.86   1.87   1.87   1.91   1.96   1.76
+  runner-up before, a_new >= 2   S+    5.80   5.90   5.94   4.96   2.90   0.93   0.62
+  runner-up before, a_new >= 2   R+    0.30   0.46   0.47   1.25   2.93   4.58   5.19
+  x_t new runner-up (a_S = 0)    Mp+   0.95   1.89   1.78   1.75   1.65   2.08   2.09
+  x_t new runner-up (a_S = 0)    S+    4.14   3.97   4.98   3.92   1.22  -1.31  -1.37
+  x_t new runner-up (a_S = 0)    R+    1.84   1.99   1.12   2.50   5.07   6.74   6.42
+  x_t new maximum (diagonal)     Mp+   5.29   6.44   6.98   5.35   2.26  -0.67  -1.64
+  x_t new maximum (diagonal)     R+    1.62   1.48   1.00   2.78   5.50   7.81   8.37

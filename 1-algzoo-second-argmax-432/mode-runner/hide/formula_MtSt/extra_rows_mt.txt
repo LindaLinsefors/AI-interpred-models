@@ -1,0 +1,6 @@
+values, new maximum separate: 3 fitted numbers [1.63 5.67 6.17]
+   seed 2: left 9.94%, scale-free 33.23%
+   seed 5: left 9.84%, scale-free 32.60%
+e phase: 5 fitted numbers [ 1.61  4.99  5.66 -0.36  1.45]
+   seed 2: left 6.77%, scale-free 23.00%
+   seed 5: left 6.73%, scale-free 22.71%

@@ -1,0 +1,21 @@
+additive corrections (amplitudes refitted jointly); variance left on val, at 42.75 deg and at the best omega on train
+
+  phase variable u = aS - aMp (user's form; 0 on the diagonal)
+    P, Q                                           2 amplitudes: val 10.540%   coefficients [1.766 5.315]
+    P, Q, cos on Q                                 3 amplitudes: val 10.474% at 42.75 deg (coefficients [ 1.748  5.363 -0.175]);  best omega 55.00 deg: val 9.537%
+    P, Q, cos and sin on Q                         4 amplitudes: val 7.558% at 42.75 deg (coefficients [ 1.624  4.962 -0.302  1.437]);  best omega 36.25 deg: val 7.431%
+    P, Q, cos and sin on P and Q                   6 amplitudes: val 7.547% at 42.75 deg (coefficients [ 1.647  4.941 -0.441  1.519  0.106 -0.066]);  best omega 35.75 deg: val 7.409%
+    P, Q off diag, P on diag, cos and sin on Q     5 amplitudes: val 7.538% at 42.75 deg (coefficients [ 1.606  5.035  6.399 -0.237  1.385]);  best omega 32.25 deg: val 7.324%
+
+  phase variable e (aMp on the diagonal)
+    P, Q                                           2 amplitudes: val 10.540%   coefficients [1.766 5.315]
+    P, Q, cos on Q                                 3 amplitudes: val 10.536% at 42.75 deg (coefficients [1.765 5.319 0.047]);  best omega 30.00 deg: val 8.740%
+    P, Q, cos and sin on Q                         4 amplitudes: val 7.216% at 42.75 deg (coefficients [ 1.717  4.684 -0.358  1.496]);  best omega 33.75 deg: val 6.942%
+    P, Q, cos and sin on P and Q                   6 amplitudes: val 7.193% at 42.75 deg (coefficients [ 1.801  4.571 -0.548  1.722  0.138 -0.167]);  best omega 33.75 deg: val 6.929%
+    P, Q off diag, P on diag, cos and sin on Q     5 amplitudes: val 6.739% at 42.75 deg (coefficients [ 1.607  4.999  5.656 -0.36   1.452]);  best omega 34.50 deg: val 6.527%
+
+multiplicative correction (a P + b Q)(1 + c cos(omega x) + d sin(omega x)); val at 42.75 deg, then at the best omega
+  x = u, cos only   : 3 parameters: val 10.494% at 42.75 deg (a, b, c, d = [ 1.753  5.349 -0.019]);  best omega 55.0 deg: val 9.603%
+  x = u, cos and sin: 4 parameters: val 7.620% at 42.75 deg (a, b, c, d = [ 1.454  5.193 -0.044  0.197]);  best omega 36.0 deg: val 7.505%
+  x = e, cos only   : 3 parameters: val 10.534% at 42.75 deg (a, b, c, d = [1.763 5.321 0.007]);  best omega 30.0 deg: val 8.803%
+  x = e, cos and sin: 4 parameters: val 7.320% at 42.75 deg (a, b, c, d = [ 1.518  4.968 -0.048  0.208]);  best omega 33.0 deg: val 7.030%

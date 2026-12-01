@@ -1,0 +1,47 @@
+=== (1) factor on the whole formula vs term on S+ (both: own diagonal level c, om = 42.75) ===
+whole: (a Mp+ + b S+) g(e); diag c g(e) Mp+             k= 5  fit 6.8521%  val 6.8532%  bench 6.8782%
+      a=1.429, b=5.239, c=5.798, kap=0.2074, e0=2.412
+S term: a Mp+ + b g(e) S+; diag c g(e) Mp+              k= 5  fit 6.7242%  val 6.7205%  bench 6.7548%
+      a=1.614, b=5, c=5.616, kap=0.2936, e0=2.441
+whole + dA: (a(1-dA[aMp=1]) Mp+ + b S+) g(e)            k= 6  fit 5.6792%  val 5.6911%  bench 5.7062%
+      a=1.634, b=5.17, c=5.82, kap=0.1956, e0=2.336, dA=0.4776
+S term + dA: a(1-dA[aMp=1]) Mp+ + b g(e) S+             k= 6  fit 5.5008%  val 5.5117%  bench 5.5330%
+      a=1.84, b=4.917, c=5.628, kap=0.2866, e0=2.391, dA=0.4739
+
+=== (2) signed difference d = aS - aMp vs e = |aS - aM| (aM = age of M_t: 0 on the diagonal) ===
+signed: a Mp+ + b [1 + kap cos(om (aS - aMp - e0))] S+ everywhere k= 4  fit 10.4803%  val 10.4700%  bench 10.5410%
+      a=1.748, b=5.363, kap=0.03266, e0=4.159
+e:      a Mp+ + b [1 + kap cos(om (e - e0))] S+ everywhere k= 4  fit 7.2195%  val 7.2189%  bench 7.2401%
+      a=1.717, b=4.683, kap=0.3289, e0=2.422
+signed, own c on diag                                   k= 5  fit 9.8166%  val 9.8081%  bench 9.8970%
+      a=1.629, b=5.682, c=6.162, kap=-0.02719, e0=12.85
+
+=== (3)-(4) natural models: e0 shared; kap shared by diagonal and before (new-maximum events), own kap for after ===
+N10: om, rho fixed (42.75, 0.9735)                      k=10  fit 3.8959%  val 3.8958%  bench 3.9284%
+      a=1.873, dA=0.5542, c=5.549, kapM=1.858, kapR=1.266, e0=2.786, b_a=4.006, b_b=4.896, jump=1.243, one=1.082
+N10 + rho fitted                                        k=11  fit 3.8685%  val 3.8681%  bench 3.9014%
+      a=1.886, dA=0.5723, c=5.542, kapM=-1.874, kapR=-1.274, e0=6.988, b_a=3.982, b_b=4.947, jump=1.337, one=1.116, rho=0.9608
+N10 + om fitted                                         k=11  fit 3.8951%  val 3.8948%  bench 3.9274%
+      a=1.873, dA=0.5537, c=5.53, kapM=-1.865, kapR=-1.265, e0=7.045, b_a=4.001, b_b=4.879, jump=1.243, one=1.053, om=42.15
+N10 + om, rho fitted                                    k=12  fit 3.8678%  val 3.8672%  bench 3.9006%
+      a=1.886, dA=0.5718, c=5.526, kapM=1.881, kapR=1.274, e0=2.767, b_a=3.978, b_b=4.931, jump=1.336, one=1.088, rho=0.9608, om=42.21
+N10 with own kap_b                                      k=11  fit 3.8922%  val 3.8911%  bench 3.9256%
+      a=1.874, dA=0.555, c=5.518, kapM=-1.951, kapB=-1.79, kapR=-1.263, e0=6.995, b_a=4.009, b_b=4.929, jump=1.244, one=1.072
+N10 with own e0_d                                       k=11  fit 3.8941%  val 3.8944%  bench 3.9261%
+      a=1.872, dA=0.5536, c=5.554, kapM=-1.855, kapR=-1.253, e0d=7.037, e0=6.97, b_a=4.017, b_b=4.9, jump=1.245, one=1.047
+N10 with own one_b                                      k=11  fit 3.8829%  val 3.8827%  bench 3.9151%
+      a=1.869, dA=0.5458, c=5.539, kapM=1.892, kapR=1.248, e0=2.8, b_a=4.041, b_b=4.824, jump=1.264, one=0.9796, oneB=1.26
+N10 with rhoA = 0.9735                                  k=10  fit 3.8843%  val 3.8849%  bench 3.9173%
+      a=1.954, dA=0.5685, c=5.552, kapM=1.845, kapR=1.128, e0=2.772, b_a=4.098, b_b=4.909, jump=1.404, one=0.9884
+N10 with rhoA fitted                                    k=11  fit 3.8780%  val 3.8783%  bench 3.9107%
+      a=1.926, dA=0.5629, c=5.551, kapM=1.85, kapR=1.179, e0=2.778, b_a=4.059, b_b=4.9, jump=1.344, one=1.024, rhoA=0.9835
+N10 + lam                                               k=11  fit 3.8893%  val 3.8878%  bench 3.9225%
+      a=1.916, dA=0.5432, c=5.52, kapM=1.947, kapR=1.385, e0=2.79, b_a=3.945, b_b=4.869, jump=1.241, one=1.077, lam=0.05661
+N9: N10 without one                                     k= 9  fit 4.3659%  val 4.3640%  bench 4.4004%
+      a=1.869, dA=0.5243, c=5.6, kapM=-1.659, kapR=-1.111, e0=6.597, b_a=4.296, b_b=5.234, jump=1.35
+N9': N10 with one kap for all                           k= 9  fit 4.0012%  val 3.9989%  bench 4.0361%
+      a=1.873, dA=0.558, c=5.645, kapM=1.573, e0=2.808, b_a=3.893, b_b=5.021, jump=1.197, one=1.122
+N9'': N10 without jump                                  k= 9  fit 4.6868%  val 4.6959%  bench 4.7223%
+      a=1.892, dA=0.5951, c=5.543, kapM=1.881, kapR=1.454, e0=2.806, b_a=4.43, b_b=4.853, one=1.252
+N9''': N10 with b_a = b_b                               k= 9  fit 4.2611%  val 4.2678%  bench 4.2955%
+      a=1.848, dA=0.5059, c=5.442, kapM=-2.167, kapR=-1.022, e0=6.958, b_b=4.458, jump=0.9468, one=1.069

@@ -1,0 +1,67 @@
+
+H5: 5 parameters, validation left 4.6003%
+   a   Mp+ N                +1.8574
+   a_J Mp+ N J              -1.0856
+   b   S+                   +5.6218
+   b_Y S+ Y                 -1.3400
+   s   S+ sin               +1.2821
+   by configuration (validation): {'new max (aS = aMp)': '1.4021%', 'new runner-up (aS = 0)': '1.1028%', 'after (0 < aS < aMp)': '1.0089%', 'before (aS > aMp)': '1.0865%'}
+   check: rho fitted, shared     validation left 4.6001%  rho [0.9727]  (S first)
+   check: rho_M, rho_S fitted    validation left 4.5967%  rho [0.9637 0.9937]  (S first)
+
+H7: 7 parameters, validation left 4.0332%
+   a   Mp+ N                +1.6477
+   a_J Mp+ N J              -1.1374
+   b   S+                   +5.5809
+   b_Y S+ Y                 -1.2783
+   s   S+ sin               +1.3730
+   c   S+ cos               -0.6533
+   a_E Mp+ N E1             +0.5909
+   by configuration (validation): {'new max (aS = aMp)': '1.1584%', 'new runner-up (aS = 0)': '1.0236%', 'after (0 < aS < aMp)': '0.8622%', 'before (aS > aMp)': '0.9890%'}
+   check: rho fitted, shared     validation left 4.0325%  rho [0.9721]  (S first)
+   check: rho_M, rho_S fitted    validation left 4.0324%  rho [0.9707 0.9752]  (S first)
+
+H11: 11 parameters, validation left 3.7907%
+   a   Mp+ N                +1.8212
+   a_J Mp+ N J              -1.2353
+   b   S+                   +5.5996
+   b_Y S+ Y                 -1.6051
+   s   S+ sin               +1.5862
+   c   S+ cos               -0.9283
+   a_E Mp+ N E1             +0.3525
+   b_B S+ [aS>aMp]          -0.3549
+   c_2 S+ cos [m>=2]        +0.6271
+   s_A S+ sin [aS<aMp]      -0.4958
+   b_E S+ E1 [m<=1]         +0.9681
+   by configuration (validation): {'new max (aS = aMp)': '1.1078%', 'new runner-up (aS = 0)': '0.9836%', 'after (0 < aS < aMp)': '0.8167%', 'before (aS > aMp)': '0.8825%'}
+   check: rho fitted, shared     validation left 3.7906%  rho [0.974]  (S first)
+   check: rho_M, rho_S fitted    validation left 3.7900%  rho [0.9778 0.9655]  (S first)
+
+H14: 14 parameters, validation left 3.7323%
+   a   Mp+ N                +1.8638
+   a_J Mp+ N J              -1.2136
+   b   S+                   +5.5424
+   b_Y S+ Y                 -1.5713
+   s   S+ sin               +1.6302
+   c   S+ cos               -1.0306
+   a_E Mp+ N E1             +0.1755
+   b_B S+ [aS>aMp]          -0.4471
+   c_2 S+ cos [m>=2]        +0.5085
+   s_A S+ sin [aS<aMp]      -0.6189
+   b_E S+ E1 [m<=1]         +0.9325
+   s2Y S+ sin2 Y            -0.2554
+   c_A Mp+ cos [aS<aMp]     +0.1630
+   b_E' S+ E1 N             +0.4341
+   by configuration (validation): {'new max (aS = aMp)': '1.1040%', 'new runner-up (aS = 0)': '0.9648%', 'after (0 < aS < aMp)': '0.7989%', 'before (aS > aMp)': '0.8645%'}
+   check: rho fitted, shared     validation left 3.7323%  rho [0.9735]  (S first)
+   check: rho_M, rho_S fitted    validation left 3.7318%  rho [0.9772 0.9653]  (S first)
+
+ladder (values only first, then the age terms one at a time; decay D in all but the first two rows)
+   values only, a Mp+ N + b S+ N + c Mp+ (1 - N), no decay   3 par  validation left 9.8831%
+   a Mp+ N + b S+, no decay                                   2 par  validation left 9.9677%
+   + b   S+                 (with D)                           2 par  validation left 10.8133%
+   + s   S+ sin             (with D)                           3 par  validation left 7.6151%
+   + b_Y S+ Y               (with D)                           4 par  validation left 6.4813%
+   + a_J Mp+ N J            (with D)                           5 par  validation left 4.6003%
+   + c   S+ cos             (with D)                           6 par  validation left 4.4967%
+   + a_E Mp+ N E1           (with D)                           7 par  validation left 4.0332%

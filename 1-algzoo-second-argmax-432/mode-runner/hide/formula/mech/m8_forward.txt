@@ -1,0 +1,19 @@
+start: 7 parameters, validation 3.890%
+  free bb: 8 parameters, validation 3.863%  (-0.026%)
+      k 0.1882, bb 4.779
+  free dB: 9 parameters, validation 3.850%  (-0.014%)
+      dB 1.313, k 0.1902, bb 4.787
+  free pb: 10 parameters, validation 3.833%  (-0.016%)
+      pb 73.04, dB 1.329, k 0.1911, bb 4.769
+  free Ga: 11 parameters, validation 3.829%  (-0.004%)
+      pb 72.93, Ga 1.653, dB 1.337, k 0.1546, bb 4.792
+  free Gb: 12 parameters, validation 3.824%  (-0.005%)
+      pb 72.74, Ga 1.653, Gb 1.799, dB 1.338, k 0.1548, bb 4.821
+  free e1d: 13 parameters, validation 3.822%  (-0.002%)
+      pb 72.79, Ga 1.662, Gb 1.799, dB 1.34, k 0.1571, bb 4.819, e1d 0.1252
+  free ab: 14 parameters, validation 3.822%  (-0.000%)
+      pb 72.74, Ga 1.69, Gb 1.799, dB 1.341, k 0.1663, bb 4.842, e1d 0.1258, ab 1.972
+  free sA: 15 parameters, validation 3.821%  (-0.001%)
+      pb 72.69, Ga 1.69, Gb 1.716, dB 1.341, k 0.1662, bb 4.882, e1d 0.1257, ab 1.944, sA -0.05718
+  free rB: 16 parameters, validation 3.821%  (-0.000%)
+      rB 0.972, pb 72.64, Ga 1.692, Gb 1.721, dB 1.352, k 0.1663, bb 4.888, e1d 0.1244, ab 1.945, sA -0.05679

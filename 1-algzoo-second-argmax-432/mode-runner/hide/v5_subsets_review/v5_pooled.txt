@@ -1,0 +1,66 @@
+
+## A. resample() uses only q: output with everything else poisoned (NaN, relabelled case, t = 2) against the output on the true states, same seed
+| fixed | strata (cases that q cannot tell apart) | rows that differ, case label = lowest of stratum | same, label = highest | NaN in output |
+|---|---|---|---|---|
+| M_{t-1}, S_{t-1}, M_t, S_t | [(0,), (1,), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, S_{t-1}, M_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, S_{t-1}, S_t | [(0,), (1,), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, M_t, S_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| S_{t-1}, M_t, S_t | [(0,), (1, 2)] | 0 | 0 | 0 |
+| M_{t-1}, S_{t-1} | [(0, 1, 2)] | 0 | 0 | 0 |
+| M_{t-1}, M_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, S_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| S_{t-1}, M_t | [(0, 1, 2)] | 0 | 0 | 0 |
+| S_{t-1}, S_t | [(0,), (1, 2)] | 0 | 0 | 0 |
+| M_t, S_t | [(0, 1, 2)] | 0 | 0 | 0 |
+| M_{t-1} | [(0, 1, 2)] | 0 | 0 | 0 |
+| S_{t-1} | [(0, 1, 2)] | 0 | 0 | 0 |
+| M_t | [(0, 1, 2)] | 0 | 0 | 0 |
+| S_t | [(0, 1, 2)] | 0 | 0 | 0 |
+
+## E. y at a new maximum as a function of x_t alone (prefix x_0..x_{t-1} held, x_t redrawn above M_(t-1), K = 16 per state)
+new maximum: x_t redrawn above M_(t-1): 71,171 states; Var(y) over these states 12.5478; mean over states of Var(y | prefix) 0.00489; pooled slope dy/dx_t -0.0037; share of states where y changes by more than 0.01 over the draws: 1.0000
+below: x_t redrawn below S_(t-1): 257,380 states; Var(y) over these states 16.4524; mean over states of Var(y | prefix) 0.00679; pooled slope dy/dx_t +0.1084; share of states where y changes by more than 0.01 over the draws: 1.0000
+
+## B. fresh states (one per natural state, 2,000,000 natural states) against 4,000,000 independent natural states (reviewer's generator)
+p = chi-square two-sample test on the joint cells named in the header; z = difference of mean / variance of y in s.e.
+| fixed | largest change of a fixed value | p: t, case, ages of M_(t-1), S_(t-1) | p: t, case, y (20 bins) | p: t, M_(t-1), S_(t-1), x_t (5 bins each) | p: case, M_t, S_t (6 bins each), y (8 bins) | z mean y | z var y |
+|---|---|---|---|---|---|---|---|
+| M_{t-1}, S_{t-1}, M_t, S_t | 0.0e+00 | 0.169 | 0.449 | 0.276 | 0.271 | +1.50 | +0.23 |
+| M_{t-1}, S_{t-1}, M_t | 0.0e+00 | 0.119 | 0.683 | 0.139 | 0.521 | +1.36 | +0.57 |
+| M_{t-1}, S_{t-1}, S_t | 0.0e+00 | 0.256 | 0.985 | 0.632 | 0.479 | +1.46 | +0.47 |
+| M_{t-1}, M_t, S_t | 0.0e+00 | 0.413 | 0.940 | 0.330 | 0.999 | +1.79 | +0.33 |
+| S_{t-1}, M_t, S_t | 0.0e+00 | 0.092 | 0.665 | 0.193 | 0.712 | +1.41 | +0.14 |
+| M_{t-1}, S_{t-1} | 0.0e+00 | 0.678 | 0.926 | 0.824 | 0.897 | +1.52 | -0.11 |
+| M_{t-1}, M_t | 0.0e+00 | 0.456 | 0.638 | 0.742 | 0.495 | +1.19 | -1.08 |
+| M_{t-1}, S_t | 0.0e+00 | 0.139 | 0.984 | 0.381 | 0.761 | +1.96 | +0.82 |
+| S_{t-1}, M_t | 0.0e+00 | 0.197 | 0.869 | 0.579 | 0.509 | +2.36 | +0.39 |
+| S_{t-1}, S_t | 0.0e+00 | 0.214 | 0.912 | 0.856 | 0.731 | +2.21 | +0.97 |
+| M_t, S_t | 0.0e+00 | 0.001 | 0.642 | 0.179 | 0.741 | +1.87 | -0.25 |
+| M_{t-1} | 0.0e+00 | 0.077 | 0.049 | 0.700 | 0.752 | +1.73 | -0.18 |
+| S_{t-1} | 0.0e+00 | 0.094 | 0.804 | 0.064 | 0.798 | +0.97 | -0.14 |
+| M_t | 0.0e+00 | 0.513 | 0.471 | 0.380 | 0.991 | +1.82 | -0.32 |
+| S_t | 0.0e+00 | 0.093 | 0.494 | 0.469 | 0.460 | +1.53 | -0.99 |
+60 p-values: smallest 0.0006 (Bonferroni: 0.037), 2 below 0.05 (expected 3.0)
+
+## D. rise of V when one value is removed: paired over the same 100,000 natural states (lead's groups(), K = 32)
+| removed | V without it | V all four | rise | s.e. as the lead computes it (hypot) | s.e. of the paired difference | correlation of the two per-group variances |
+|---|---|---|---|---|---|---|
+| M_{t-1} | 1.5113 | 1.3528 | +0.1585 | 0.0086 | 0.0048 | 0.694 |
+| S_{t-1} | 1.6099 | 1.3528 | +0.2571 | 0.0090 | 0.0049 | 0.709 |
+| M_t | 1.3484 | 1.3528 | -0.0044 | 0.0085 | 0.0042 | 0.756 |
+| S_t | 1.6926 | 1.3528 | +0.3399 | 0.0087 | 0.0053 | 0.630 |
+
+## C. deliberately wrong samplers: does test B reject them, and what do the lead's own checks (groups(), 100,000 groups of 32; the lead's full run has 200,000, so its z would be 1.4 times larger) say?
+| what is wrong | fixed | test B: smallest of the four p | test B: z var y | V of the wrong sampler | V of the lead's sampler | lead's check 'between + V' wrong / right | lead's check: largest abs z (which), wrong | same, right |
+|---|---|---|---|---|---|---|---|---|
+| coin 0.53 : 0.47 instead of 1 : 1 | S_{t-1}, M_t, S_t | 1.1e-226 | -1.7 | 1.5103 | 1.5163 | 16.4291 / 16.4654 | 10.4 (case1) | 1.7 (y) |
+| coin 0.53 : 0.47 instead of 1 : 1 | S_{t-1}, S_t | 4.4e-225 | -0.9 | 2.1002 | 2.0975 | 16.4175 / 16.4537 | 10.2 (case1) | 0.8 (aSp) |
+| window piece with M_t in the prefix: P(t) with (t+1) places for M_t instead of t | M_{t-1}, M_t, S_t | 0.0e+00 | -1.1 | 1.5919 | 1.6045 | 16.4530 / 16.4809 | 18.0 (t) | 1.0 (aSp) |
+| {S_(t-1), M_t}: odds 1 : 1 instead of F(M_t) : F(M_t) - F(S_(t-1)) | S_{t-1}, M_t | 0.0e+00 | +17.0 | 2.6846 | 2.1932 | 16.8124 / 16.4788 | 240.0 (case2) | 1.2 (case0) |
+| prefix piece: P(t) with (t+1) t places instead of t (t-1) | M_{t-1}, S_{t-1}, M_t, S_t | 0.0e+00 | -3.9 | 1.2678 | 1.3508 | 16.3926 / 16.4710 | 57.1 (t) | 1.5 (y) |
+| prefix piece: F(S_(t-1))^(t-1) instead of ^(t-2)  (NOT an error: a factor F that is the same for every t) | M_{t-1}, S_{t-1}, M_t, S_t | 1.7e-01 | +0.2 | 1.3508 | 1.3508 | 16.4710 / 16.4710 | 1.5 (y) | 1.5 (y) |
+| prefix piece with M_(t-1) only: (t+1) places instead of t | M_{t-1}, M_t | 0.0e+00 | -6.6 | 5.6654 | 5.5967 | 16.4064 / 16.5192 | 24.2 (t) | 1.0 (y) |
+| {M_(t-1), S_(t-1), M_t}, M_t = M_(t-1): x_t below S_(t-1) instead of below M_(t-1) | M_{t-1}, S_{t-1}, M_t | 0.0e+00 | +5.9 | 1.2891 | 1.6909 | 16.5833 / 16.4789 | 147.7 (case0) | 1.7 (case0) |
+| window piece: S_t never at age 0 | M_t, S_t | 0.0e+00 | +28.6 | 2.0113 | 2.1557 | 17.0161 / 16.4591 | 147.7 (case1) | 1.0 (case0) |
+(variance of y over the 100,000 natural states of these groups: 16.5153)

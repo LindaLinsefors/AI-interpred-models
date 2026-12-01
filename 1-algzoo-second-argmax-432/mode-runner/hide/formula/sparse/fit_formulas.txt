@@ -1,0 +1,52 @@
+
+sparse_3: 3 amplitudes
+  at omega = 42.75 deg: train 6.8287%, val 6.8220%
+  best omega on train 37.65 deg: train 6.5607%, val 6.5567%
+  constants used in cand_sparse.py (omega = 42.75 deg; 3 parameters): train 6.8287%, val 6.8220%
+    +1.3766  Mp+ * Mp2 * 1
+    +0.8232  Mp+ * all * sin(1*42.75*e)
+    +6.2498  S+ * all * 0.9735^aMp
+
+sparse_5: 5 amplitudes
+  at omega = 42.75 deg: train 4.7884%, val 4.7784%
+  best omega on train 38.25 deg: train 4.5903%, val 4.5812%
+  constants used in cand_sparse.py (omega = 42.75 deg; 5 parameters): train 4.7884%, val 4.7784%
+    +1.8443  Mp+ * all * 1
+    -0.7697  Mp+ * Mp1 * 0.9735^m
+    +1.1645  S+ * all * 0.9735^m*sin(42.75*e)
+    +5.9333  S+ * m2 * 0.9735^m
+    +4.7901  S+ * young * 0.9735^aMp
+
+sparse_9: 8 amplitudes
+  at omega = 42.75 deg: train 4.2500%, val 4.2382%
+  best omega on train 38.30 deg: train 3.9483%, val 3.9380%
+  constants used in cand_sparse.py (omega = 38.3 deg; 9 parameters): train 3.9483%, val 3.9380%
+    -0.2434  1 * all * 1
+    +0.9050  Mp+ * all * 1
+    +1.1451  Mp+ * Mp2 * 0.9735^m
+    +0.2137  Mp+ * all * sin(3*38.3*e)
+    +1.6085  S+ * all * 0.9735^m*sin(38.3*e)
+    +1.3369  S+ * before1 * 1
+    +5.6019  S+ * m2 * 0.9735^m
+    +3.9967  S+ * young * 1
+
+sparse_16: 16 amplitudes
+  at omega = 42.75 deg: train 3.7066%, val 3.6972%
+  best omega on train 41.95 deg: train 3.7013%, val 3.6918%
+  constants used in cand_sparse.py (omega = 42.75 deg; 16 parameters): train 3.7066%, val 3.6972%
+    -0.2527  1 * all * 1
+    -1.2975  Mp+ * Mp1 * 1
+    +2.0814  Mp+ * all * 0.9735^m
+    +0.1846  Mp+ * after * 0.9735^m*cos(42.75*e)
+    +0.3560  Mp+ * beforeD * 0.9735^m*sin(42.75*e)
+    +0.1863  Mp+ * young * sin(3*42.75*e)
+    +1.4672  S+ * Mp1 * 0.9735^m*sin(42.75*e)
+    +1.0516  S+ * Mp2 * sin(1*42.75*e)
+    +0.2981  S+ * all * cos(2*42.75*e)
+    -0.3687  S+ * before * 1
+    +1.0647  S+ * before1 * 1
+    +0.4006  S+ * before1 * sin(2*42.75*e)
+    -0.3889  S+ * m0 * 1
+    +6.1915  S+ * m2 * 0.9735^m
+    +4.9423  S+ * young * 0.9735^aMp
+    -0.5796  S+ * young * 0.9735^m*cos(42.75*e)

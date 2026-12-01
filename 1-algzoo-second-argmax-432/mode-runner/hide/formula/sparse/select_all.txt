@@ -1,0 +1,145 @@
+train 16,000,000 states, val 8,000,000 states; whitened dimension 432
+
+references (variance left on train / val)
+  values only: Mp+, S+                                    2 parameters   train 10.5546%   val 10.5405%
+  values only: Mp+, S+ off the diagonal, Mp+ on it        3 parameters   train 9.8629%   val 9.8477%
+  per cell: Mp+, S+                                     171 parameters   train 3.6848%   val 3.6765%
+  per cell: Mp+, S+, 1                                  261 parameters   train 3.5810%   val 3.5741%
+  per cell: Mp+, S+, Mp, S, 1 (floor of the form)       432 parameters   train 3.5735%   val 3.5666%
+
+dictionary: 14,510 terms;  omegas (32, 36, 40, 42.75, 46, 50, 56);  rhos (0.6, 0.8, 0.9, 0.95, 0.9735, 0.99)
+greedy path (number of amplitudes, variance left on train and val, term added):
+    1  train 14.8095%  val 14.7849%   + S+ * all * 0.95^e
+    2  train 7.8851%  val 7.8681%   + Mp+ * off * 0.95^e
+    3  train 6.2625%  val 6.2504%   + Mp * m2 * 0.8^m
+    4  train 4.9129%  val 4.9013%   + S+ * all * 0.8^m*cos(56*e)
+    5  train 4.6004%  val 4.5914%   + Mp+ * off * [aMp=1]
+    6  train 4.2637%  val 4.2548%   + S+ * m01 * cos(1*50*aS)
+    7  train 4.0596%  val 4.0530%   + Mp * m01 * 0.9735^aS
+    8  train 3.9638%  val 3.9575%   + S+ * m1 * [e=2]
+    9  train 3.9056%  val 3.8998%   + 1 * all * 1
+   10  train 3.8513%  val 3.8460%   + S+ * m01 * cos(2*42.75*aS)
+   11  train 3.8134%  val 3.8082%   + Mp * m0 * cos(1*32*(aS-aMp))
+   12  train 3.7823%  val 3.7768%   + 1 * all * 0.6^m*cos(36*e)
+   13  train 3.7528%  val 3.7472%   + S+ * before2 * cos(2*32*e)
+   14  train 3.7276%  val 3.7214%   + S+ * m0 * cos(2*50*(aS-aMp))
+   15  train 3.6997%  val 3.6927%   + S * m2 * sin(1*32*aS)
+   16  train 3.6828%  val 3.6761%   + S+ * beforeD * cos(2*36*(aS-aMp))
+   17  train 3.6713%  val 3.6643%   + Mp+ * after1 * sin(3*40*e)
+   18  train 3.6620%  val 3.6551%   + Mp * m01 * cos(1*56*aS)
+   19  train 3.6545%  val 3.6477%   + S+ * after * sin(2*36*e)
+   20  train 3.6435%  val 3.6368%   + Mp+ * after * 0.9^m*cos(50*e)
+   21  train 3.6353%  val 3.6288%   + 1 * m01 * 0.8^m*cos(56*e)
+   22  train 3.6272%  val 3.6205%   + S+ * after * cos(1*50*e)
+   23  train 3.6199%  val 3.6127%   + S+ * off * [aMp=1]
+   24  train 3.6153%  val 3.6077%   + Mp * off * sin(1*36*aS)
+   25  train 3.6116%  val 3.6041%   + S * before * sin(1*56*aMp)
+   26  train 3.6084%  val 3.6010%   + Mp * m01 * cos(1*56*(aS-aMp))
+   27  train 3.6060%  val 3.5985%   + S+ * before1 * sin(3*40*e)
+   28  train 3.6038%  val 3.5965%   + S * after0 * sin(3*42.75*e)
+   29  train 3.6014%  val 3.5939%   + Mp+ * m0 * sin(1*50*e)
+   30  train 3.5999%  val 3.5924%   + S * after0 * cos(2*40*e)
+   31  train 3.5986%  val 3.5913%   + S * m2 * sin(2*42.75*e)
+   32  train 3.5974%  val 3.5901%   + Mp * m01 * cos(2*36*aS)
+   33  train 3.5965%  val 3.5892%   + 1 * m1 * cos(3*56*e)
+   34  train 3.5957%  val 3.5885%   + Mp * after * sin(2*32*e)
+   35  train 3.5941%  val 3.5867%   + S+ * after12 * 0.9735^m*sin(50*e)
+   36  train 3.5925%  val 3.5850%   + Mp * after12 * 0.99^m*sin(50*e)
+   37  train 3.5913%  val 3.5839%   + S+ * diag * [e=2]
+   38  train 3.5904%  val 3.5830%   + Mp * m01 * cos(2*56*aMp)
+   39  train 3.5895%  val 3.5821%   + S * m1 * sin(2*42.75*aMp)
+   40  train 3.5887%  val 3.5812%   + 1 * after * [e=4]
+   41  train 3.5880%  val 3.5805%   + 1 * all * sin(1*36*aS)
+   42  train 3.5874%  val 3.5799%   + S+ * m0 * sin(1*56*e)
+   43  train 3.5866%  val 3.5791%   + 1 * all * 0.6^m*cos(50*e)
+   44  train 3.5858%  val 3.5783%   + Mp * m0 * [e=1]
+   45  train 3.5850%  val 3.5777%   + S+ * m1 * sin(2*46*(aS-aMp))
+   46  train 3.5843%  val 3.5771%   + S * m01 * [e=4]
+   47  train 3.5837%  val 3.5765%   + S+ * beforeD * sin(1*50*aMp)
+   48  train 3.5831%  val 3.5758%   + S * m2 * 0.6^aS
+   49  train 3.5826%  val 3.5753%   + Mp * after * [aMp=3]
+   50  train 3.5821%  val 3.5748%   + 1 * off * sin(1*32*aMp)
+   51  train 3.5816%  val 3.5742%   + Mp+ * after2 * e^2
+   52  train 3.5812%  val 3.5738%   + S * off * cos(2*40*aMp)
+   53  train 3.5808%  val 3.5733%   + Mp * after * [e=5]
+   54  train 3.5804%  val 3.5728%   + Mp+ * off * 0.8^m*sin(40*e)
+   55  train 3.5800%  val 3.5725%   + S+ * after * sin(2*46*aMp)
+   56  train 3.5798%  val 3.5723%   + 1 * m01 * aS
+   57  train 3.5796%  val 3.5721%   + Mp * before * sin(2*50*e)
+   58  train 3.5793%  val 3.5719%   + S * after * 0.9^m*cos(50*e)
+   59  train 3.5791%  val 3.5717%   + S+ * before * 0.95^m*sin(42.75*e)
+   60  train 3.5790%  val 3.5715%   + Mp * all * m^2
+
+with the fitted nonlinear constants (frequencies, decay rates other than 42.75 deg and 0.9735) counted:
+    1 amplitudes + 1 constants =   2 parameters: val 14.7849%
+    2 amplitudes + 1 constants =   3 parameters: val 7.8681%
+    3 amplitudes + 2 constants =   5 parameters: val 6.2504%
+    4 amplitudes + 3 constants =   7 parameters: val 4.9013%
+    5 amplitudes + 3 constants =   8 parameters: val 4.5914%
+    6 amplitudes + 4 constants =  10 parameters: val 4.2548%
+    7 amplitudes + 4 constants =  11 parameters: val 4.0530%
+    8 amplitudes + 4 constants =  12 parameters: val 3.9575%
+    9 amplitudes + 4 constants =  13 parameters: val 3.8998%
+   10 amplitudes + 4 constants =  14 parameters: val 3.8460%
+   11 amplitudes + 5 constants =  16 parameters: val 3.8082%
+   12 amplitudes + 7 constants =  19 parameters: val 3.7768%
+   13 amplitudes + 7 constants =  20 parameters: val 3.7472%
+   14 amplitudes + 7 constants =  21 parameters: val 3.7214%
+   15 amplitudes + 7 constants =  22 parameters: val 3.6927%
+   16 amplitudes + 7 constants =  23 parameters: val 3.6761%
+   17 amplitudes + 8 constants =  25 parameters: val 3.6643%
+   18 amplitudes + 8 constants =  26 parameters: val 3.6551%
+   19 amplitudes + 8 constants =  27 parameters: val 3.6477%
+   20 amplitudes + 9 constants =  29 parameters: val 3.6368%
+   21 amplitudes + 9 constants =  30 parameters: val 3.6288%
+   22 amplitudes + 9 constants =  31 parameters: val 3.6205%
+   23 amplitudes + 9 constants =  32 parameters: val 3.6127%
+   24 amplitudes + 9 constants =  33 parameters: val 3.6077%
+   25 amplitudes + 9 constants =  34 parameters: val 3.6041%
+   26 amplitudes + 9 constants =  35 parameters: val 3.6010%
+   27 amplitudes + 9 constants =  36 parameters: val 3.5985%
+   28 amplitudes + 9 constants =  37 parameters: val 3.5965%
+   29 amplitudes + 9 constants =  38 parameters: val 3.5939%
+   30 amplitudes + 9 constants =  39 parameters: val 3.5924%
+   31 amplitudes + 9 constants =  40 parameters: val 3.5913%
+   32 amplitudes + 9 constants =  41 parameters: val 3.5901%
+   33 amplitudes + 9 constants =  42 parameters: val 3.5892%
+   34 amplitudes + 9 constants =  43 parameters: val 3.5885%
+   35 amplitudes + 9 constants =  44 parameters: val 3.5867%
+   36 amplitudes + 10 constants =  46 parameters: val 3.5850%
+   37 amplitudes + 10 constants =  47 parameters: val 3.5839%
+   38 amplitudes + 10 constants =  48 parameters: val 3.5830%
+   39 amplitudes + 10 constants =  49 parameters: val 3.5821%
+   40 amplitudes + 10 constants =  50 parameters: val 3.5812%
+
+the first 30 terms with their coefficients:
+    +6.6522  S+ * all * 0.95^e
+    +1.5240  Mp+ * off * 0.95^e
+    +1.3430  Mp * m2 * 0.8^m
+    -0.4949  S+ * all * 0.8^m*cos(56*e)
+    -0.9651  Mp+ * off * [aMp=1]
+    -0.9556  S+ * m01 * cos(1*50*aS)
+    +0.6519  Mp * m01 * 0.9735^aS
+    -0.4661  S+ * m1 * [e=2]
+    -0.2597  1 * all * 1
+    -0.0959  S+ * m01 * cos(2*42.75*aS)
+    -0.4263  Mp * m0 * cos(1*32*(aS-aMp))
+    +0.1922  1 * all * 0.6^m*cos(36*e)
+    -0.7885  S+ * before2 * cos(2*32*e)
+    +0.1225  S+ * m0 * cos(2*50*(aS-aMp))
+    +0.3159  S * m2 * sin(1*32*aS)
+    +0.4026  S+ * beforeD * cos(2*36*(aS-aMp))
+    +0.1404  Mp+ * after1 * sin(3*40*e)
+    +0.0015  Mp * m01 * cos(1*56*aS)
+    -0.0816  S+ * after * sin(2*36*e)
+    +0.3468  Mp+ * after * 0.9^m*cos(50*e)
+    -0.1074  1 * m01 * 0.8^m*cos(56*e)
+    -0.4682  S+ * after * cos(1*50*e)
+    +0.2647  S+ * off * [aMp=1]
+    -0.0858  Mp * off * sin(1*36*aS)
+    -0.0938  S * before * sin(1*56*aMp)
+    -0.0859  Mp * m01 * cos(1*56*(aS-aMp))
+    +0.1143  S+ * before1 * sin(3*40*e)
+    +0.0811  S * after0 * sin(3*42.75*e)
+    +0.1186  Mp+ * m0 * sin(1*50*e)
+    +0.0819  S * after0 * cos(2*40*e)

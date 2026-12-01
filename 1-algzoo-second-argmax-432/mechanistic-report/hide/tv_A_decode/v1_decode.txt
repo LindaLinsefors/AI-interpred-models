@@ -1,5 +1,5 @@
 quiet final states 246327 of 400000 (seed 101); train 184745, flexible decoder 100000, test 61582; S before M 0.500
-(96 fits, 237 s)   accuracy (cls), R2 (reg), ROC AUC (auc)
+(96 fits, 78 s)   accuracy (cls), R2 (reg), ROC AUC (auc)
 target                         majority |   T lin  T flex |   R lin  R flex |   F lin  F flex
 a_S                               0.126 |   0.901   0.949 |   0.349   0.646 |   0.976   0.976
 a_M                               0.128 |   0.348   0.894 |   0.904   0.907 |   0.992   0.993
@@ -32,5 +32,3 @@ B. ATTACK: does the tape hold the TRUE runner-up's age or the network's ANSWER? 
    network right on 0.962 of the test states (2358 wrong)
    decoder trained on a_S:        names a_S 0.901 overall; where the network is wrong: names a_S 0.474, names the network's answer 0.378
    decoder trained on the answer: names the answer 0.898 overall; where the network is wrong: names a_S 0.464, names the network's answer 0.388
-
-C. ATTACK on 'the rest lacks a_S': stronger decoders of a_S from the rest (9 numbers / own norm + clock modulus and phase)

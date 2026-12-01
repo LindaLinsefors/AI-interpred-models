@@ -1,0 +1,25 @@
+configurations: ['below (S_t < M_{t-2})', 'one over (S_t = M_{t-2})', 'two over (S_t > M_{t-2})']
+values only, fitted numbers (below: M+, S+; one over: S+; two over: M+, S+): [1.9  5.51 6.71 1.6  5.49]
+
+seed 2: best function of the two values 8.87%
+   values only: left 8.99%, scale-free 32.12%;  by configuration 4.91%  3.77%  0.31%
+   translated, no fitted number: left 4.81%, scale-free 20.86%;  by configuration 2.10%  2.31%  0.39%
+   final formula: left 4.53%, scale-free 18.81%;  by configuration 2.10%  2.18%  0.25%
+
+seed 5: best function of the two values 8.85%
+   values only: left 8.97%, scale-free 32.10%;  by configuration 4.90%  3.75%  0.31%
+   translated, no fitted number: left 4.80%, scale-free 20.87%;  by configuration 2.10%  2.31%  0.40%
+   final formula: left 4.53%, scale-free 18.81%;  by configuration 2.10%  2.18%  0.25%
+
+'one over': coefficient of S+ by aM: free (seed 1) / final formula / translated
+   aM = 2: 7.56 / 7.55 / 7.11
+   aM = 3: 7.52 / 7.55 / 7.16
+   aM = 4: 7.44 / 7.39 / 7.03
+   aM = 5: 6.42 / 6.38 / 6.21
+   aM = 6: 5.04 / 5.06 / 5.13
+   aM = 7: 4.11 / 4.12 / 4.37
+   aM = 8: 4.10 / 4.07 / 4.33
+   aM = 9: 4.80 / 4.93 / 5.03
+
+'one over': share with x_t the new maximum 0.5004
+'one over', the mean excess of the new maximum over S_t, per unit of S_t (S_t > 0.2): 0.662

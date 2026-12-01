@@ -1,0 +1,33 @@
+1. entry x0 minus mean of the entries x1..x7, / M (entries of inputs outside the top three only)
+piece          all    pS=7    pS=6    pS=5   pS<=4
+tape         -6.37   11.69   -4.76  -12.24   -9.83
+level         0.03    0.09   -0.00    0.06    0.01
+runner       -4.10   -3.87   -3.82   -3.92   -4.27
+clock        -1.04   -1.99   -0.92   -0.04   -1.09
+trans        -0.39  -17.22   -1.15    2.12    3.39
+echo         -1.48   -1.37   -1.47   -1.51   -1.50
+pulse         0.03    0.03    0.02    0.01    0.03
+rest         -6.96  -24.34   -7.34   -3.27   -3.43
+full        -13.33  -12.65  -12.10  -15.51  -13.26
+
+readout vector of the transient mode, U r_trans, entries x0..x9 (largest entry scaled to -1):
+    -1.00  -0.21  -0.02   0.10   0.23   0.02   0.12   0.18   0.42   0.21
+
+2. error rate of the tape piece with a term of the rest piece added
+added                          all    pS=7    pS=6    pS=5   pS<=4
+(nothing)                    0.160   0.496   0.178   0.164   0.088
+level, at x0 only            0.147   0.426   0.148   0.143   0.092
+level, at all entries        0.838   0.976   0.950   0.961   0.763
+runner, at x0 only           0.164   0.505   0.183   0.168   0.091
+runner, at all entries       0.126   0.382   0.075   0.066   0.097
+clock, at x0 only            0.161   0.504   0.179   0.163   0.088
+clock, at all entries        0.138   0.495   0.183   0.159   0.053
+trans, at x0 only            0.140   0.274   0.163   0.174   0.101
+trans, at all entries        0.123   0.167   0.163   0.169   0.097
+echo, at x0 only             0.160   0.494   0.177   0.164   0.090
+echo, at all entries         0.330   0.583   0.371   0.396   0.258
+pulse, at x0 only            0.160   0.496   0.177   0.164   0.088
+pulse, at all entries        0.162   0.497   0.183   0.170   0.089
+whole rest piece, at x0 only   0.115   0.250   0.129   0.144   0.079
+whole rest piece, at all entries   0.037   0.049   0.043   0.043   0.031
+x0 left out of the argmax    0.094   0.226   0.106   0.123   0.051   (states with pS != 0)

@@ -1,0 +1,62 @@
+115277 quiet states from 40000 sequences (seed 51); 24748 at t = 9; unswapped accuracy 96.01%
+
+(C) FU of the tape coordinates, K = 2, no transplants
+  V0                                             kept 2.00   FU 0.1838
+  V0 + D (largest before the last record event)  kept 2.86   FU 0.0489
+  V0 + third largest overall                     kept 3.00   FU 0.0571
+  V0 + largest after the last record event       kept 3.00   FU 0.1601
+  V0 + input of age 0                            kept 3.00   FU 0.1735
+  V0 + input of age 1                            kept 3.00   FU 0.1752
+  V0 + input of age 2                            kept 2.61   FU 0.1674
+  V0 + input of age 3                            kept 2.61   FU 0.1588
+  V0 + input of age 4                            kept 2.61   FU 0.1603
+  V0 + input of age 5                            kept 2.58   FU 0.1481
+  V0 + input of age 6                            kept 2.52   FU 0.1548
+  V0 + input of age 7                            kept 2.42   FU 0.1598
+  V0 + input of age 8                            kept 2.30   FU 0.1671
+  V0 + input of age 9                            kept 2.16   FU 0.1733
+  V0 + D + largest after the last record event   kept 3.86   FU 0.0285
+  V0 + D + third largest overall                 kept 3.46   FU 0.0310
+  V0 + two largest before the last record event  kept 3.54   FU 0.0297
+  V0 + D + largest after + 2nd largest before    kept 4.54   FU 0.0103
+
+(D-G) ALL STEPS 3..9
+V                                             kept |    alt  sh.re  sh.im  h2.re  h2.im  h3.re  h3.im | FUtape FUscor FUrest | answer changed %: tape   rest  whole |  acc%  | clip   neg%
+unrelated quiet state, any step               0.00 |  1.001  1.001  1.002  1.001  0.999  0.998  1.000 |  1.000  1.001  1.001 |             63.48  36.26  74.69 |  36.13 | 62.78  53.7
+unrelated quiet state, same step t            0.00 |  0.982  0.881  0.813  0.962  0.982  0.956  0.996 |  0.957  0.839  0.992 |             62.59  34.77  73.64 |  37.01 | 61.72  55.0
+V0 = max and runner-up                        2.00 |  0.212  0.140  0.107  0.223  0.179  0.165  0.144 |  0.182  0.144  0.707 |              6.62   5.84   4.38 |  93.06 |  6.74  47.4
+V0 + random other inputs (matched number)     3.02 |  0.179  0.116  0.091  0.184  0.153  0.136  0.122 |  0.154  0.116  0.430 |              5.88   5.19   3.91 |  93.43 |  5.98  45.8
+record history, no floor (V4)                 3.75 |  0.024  0.034  0.015  0.038  0.035  0.040  0.038 |  0.030  0.031  0.514 |              3.62   3.72   3.00 |  94.71 |  3.59  45.9
+V5 = V4 + inputs that fired unit 5            3.96 |  0.007  0.019  0.003  0.022  0.013  0.018  0.010 |  0.011  0.026  0.741 |              2.39   2.80   1.92 |  95.10 |  2.36  45.3
+contenders c = 0.75                           3.03 |  0.011  0.015  0.004  0.021  0.015  0.017  0.012 |  0.013  0.020  0.441 |              2.24   2.25   1.43 |  95.21 |  2.22  45.0
+contenders c = 0.5                            3.33 |  0.010  0.018  0.004  0.024  0.017  0.023  0.012 |  0.013  0.028  0.826 |              1.96   1.90   1.26 |  95.33 |  1.95  44.7
+top 5                                         4.96 |  0.010  0.005  0.002  0.009  0.006  0.005  0.004 |  0.007  0.007  0.109 |              1.48   1.28   0.92 |  95.55 |  1.47  37.1
+contenders 0.75 + inputs of age 0, 1          4.89 |  0.008  0.004  0.003  0.008  0.009  0.006  0.006 |  0.007  0.003  0.000 |              1.06   0.83   0.90 |  95.84 |  1.04  37.6
+contenders 0.75 + all inputs of age >= 2      5.94 |  0.006  0.013  0.001  0.015  0.007  0.013  0.006 |  0.008  0.019  0.513 |              1.74   1.90   0.96 |  95.32 |  1.71  45.1
+all positive + inputs of age 0, 1             5.37 |  0.006  0.002  0.002  0.007  0.005  0.004  0.003 |  0.005  0.002  0.000 |              0.76   0.54   0.65 |  95.93 |  0.75  36.4
+
+t = 9 ONLY (FU relative to all quiet states)
+V                                             kept |    alt  sh.re  sh.im  h2.re  h2.im  h3.re  h3.im | FUtape FUscor FUrest | answer changed %: tape   rest  whole |  acc%  | clip   neg%
+unrelated quiet state, any step               0.00 |  1.042  1.076  0.939  1.135  1.119  1.049  1.064 |  1.058  1.021  0.638 |             87.17  25.16  87.71 |  12.23 | 86.42  37.5
+unrelated quiet state, same step t            0.00 |  1.179  1.069  0.683  1.530  1.473  1.210  1.255 |  1.215  0.897  0.424 |             87.24  23.28  87.74 |  12.31 | 86.42  38.2
+V0 = max and runner-up                        2.00 |  0.329  0.249  0.161  0.424  0.331  0.259  0.250 |  0.304  0.218  0.305 |             11.12   9.69   6.69 |  90.27 | 11.81  32.7
+V0 + random other inputs (matched number)     3.03 |  0.292  0.223  0.143  0.377  0.297  0.232  0.223 |  0.271  0.196  0.280 |             10.29   8.94   6.24 |  90.86 | 10.93  32.6
+record history, no floor (V4)                 4.44 |  0.041  0.046  0.026  0.047  0.058  0.052  0.061 |  0.046  0.029  0.315 |              7.23   7.42   4.61 |  92.26 |  7.25  31.0
+V5 = V4 + inputs that fired unit 5            4.76 |  0.006  0.013  0.004  0.017  0.010  0.010  0.007 |  0.008  0.015  0.323 |              5.00   5.76   2.90 |  93.14 |  5.01  30.1
+contenders c = 0.75                           3.56 |  0.014  0.016  0.006  0.021  0.020  0.017  0.017 |  0.016  0.015  0.282 |              4.57   4.37   1.72 |  93.71 |  4.58  29.9
+contenders c = 0.5                            3.99 |  0.009  0.010  0.003  0.016  0.012  0.010  0.008 |  0.010  0.012  0.236 |              3.97   3.52   1.54 |  94.05 |  3.98  29.8
+top 5                                         5.00 |  0.019  0.007  0.004  0.016  0.011  0.008  0.006 |  0.013  0.010  0.129 |              3.38   2.80   1.45 |  94.67 |  3.40  29.6
+contenders 0.75 + inputs of age 0, 1          5.42 |  0.012  0.008  0.005  0.011  0.015  0.011  0.012 |  0.011  0.004  0.000 |              1.67   1.11   1.24 |  95.81 |  1.67  28.4
+contenders 0.75 + all inputs of age >= 2      8.14 |  0.002  0.008  0.001  0.009  0.005  0.006  0.004 |  0.004  0.012  0.321 |              3.71   3.83   0.93 |  93.88 |  3.72  29.8
+all positive + inputs of age 0, 1             6.28 |  0.005  0.002  0.002  0.007  0.006  0.004  0.003 |  0.005  0.002  0.000 |              1.10   0.59   0.94 |  96.09 |  1.14  28.1
+
+V5: rejection sampler failed (original kept) for 0.008% of states; unit 5 fired after 3.00 inputs per state, of which 0.21 not already in the record history; of which not contenders (c = 0.75): 0.07; contenders that did not fire unit 5 (age >= 1): 0.03
+random control: kept 3.02 (contenders 0.75 keep 3.03)
+
+(H) FU with numerator and denominator from the same group
+V                                            | all states | t = 9 only | M_t > 0.5 | per coordinate on M_t > 0.5 (alt, sh.re, sh.im, h2.re, h2.im, h3.re, h3.im)
+V0 = max and runner-up                       |   0.1823   |   0.2500   |  0.1808   | 0.2143 0.1337 0.1090 0.2101 0.1768 0.1541 0.1444
+V0 + random other inputs (matched number)    |   0.1537   |   0.2228   |  0.1545   | 0.1824 0.1146 0.0925 0.1792 0.1541 0.1321 0.1232
+contenders c = 0.75                          |   0.0128   |   0.0129   |  0.0073   | 0.0064 0.0089 0.0027 0.0116 0.0084 0.0090 0.0074
+contenders 0.75 + inputs of age 0, 1         |   0.0071   |   0.0093   |  0.0042   | 0.0044 0.0028 0.0019 0.0046 0.0054 0.0042 0.0044
+top 5                                        |   0.0071   |   0.0108   |  0.0058   | 0.0087 0.0034 0.0018 0.0067 0.0042 0.0038 0.0028

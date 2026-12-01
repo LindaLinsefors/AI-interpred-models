@@ -1,0 +1,3 @@
+F5 + gap                    6 par: left 7.99%, scale-free 24.26%;  coefficients [2.332 4.389 1.604 1.252 0.917 0.54 ]
+F5 + pmax gap               6 par: left 7.80%, scale-free 24.10%;  coefficients [2.368 4.339 1.626 1.278 0.921 6.486]
+F5 + pmax gap + prun gap    7 par: left 7.68%, scale-free 23.79%;  coefficients [2.226 4.529 1.629 1.281 0.891 5.078 0.931]

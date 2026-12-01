@@ -1,0 +1,27 @@
+1. states at t = 4 with x = (-1, eps, -0.5, eps / 2, -0.8): y, and y / M_t
+   eps = 1.0: y = 3.5008, y / M_t = 3.50
+   eps = 0.1: y = 0.2402, y / M_t = 2.40
+   eps = 0.01: y = -0.0946, y / M_t = -9.46
+   eps = 0.001: y = -0.1227, y / M_t = -122.72
+   natural states with S_t > 0, by M_t: mean of y^2 and of (y / M_t)^2
+   0 <= M_t < 0.03: 458 states, E[y^2] = 0.026, E[(y / M_t)^2] = 644.1
+   0.03 <= M_t < 0.1: 5,297 states, E[y^2] = 0.061, E[(y / M_t)^2] = 11.8
+   0.1 <= M_t < 0.3: 55,568 states, E[y^2] = 0.895, E[(y / M_t)^2] = 16.6
+   0.3 <= M_t < 1: 882,715 states, E[y^2] = 14.779, E[(y / M_t)^2] = 25.4
+   1 <= M_t < 9: 2,437,606 states, E[y^2] = 72.730, E[(y / M_t)^2] = 26.1
+
+2. (M_{t-1}, S_t) with ages, steps free: within-group variance of y / M_t, 100,000 groups of K = 16, by case of the group and by S_t
+   mean over groups with S_t > 0: 0.5686 ± 0.0067
+   below, 0 <= S_t < 0.03: 612 groups (0.0073), mean variance 1.214, share of the numerator 0.015
+   below, 0.03 <= S_t < 0.1: 1,494 groups (0.0177), mean variance 0.155, share of the numerator 0.005
+   below, 0.1 <= S_t < 0.3: 5,514 groups (0.0653), mean variance 0.108, share of the numerator 0.012
+   below, 0.3 <= S_t < 9: 49,013 groups (0.5807), mean variance 0.239, share of the numerator 0.244
+   new runner-up, 0 <= S_t < 0.03: 217 groups (0.0026), mean variance 0.378, share of the numerator 0.002
+   new runner-up, 0.03 <= S_t < 0.1: 557 groups (0.0066), mean variance 0.137, share of the numerator 0.002
+   new runner-up, 0.1 <= S_t < 0.3: 1,833 groups (0.0217), mean variance 0.206, share of the numerator 0.008
+   new runner-up, 0.3 <= S_t < 9: 11,078 groups (0.1313), mean variance 0.645, share of the numerator 0.149
+   new maximum, 0 <= S_t < 0.03: 239 groups (0.0028), mean variance 1.419, share of the numerator 0.007
+   new maximum, 0.03 <= S_t < 0.1: 572 groups (0.0068), mean variance 0.728, share of the numerator 0.009
+   new maximum, 0.1 <= S_t < 0.3: 1,856 groups (0.0220), mean variance 1.558, share of the numerator 0.060
+   new maximum, 0.3 <= S_t < 9: 11,415 groups (0.1352), mean variance 2.046, share of the numerator 0.487
+   five largest groups: variance 484, S_t = 0.0013, M_(t-1) = 0.0044, case 0; variance 54, S_t = 0.0045, M_(t-1) = 0.0045, case 2; variance 45, S_t = 0.0010, M_(t-1) = 0.0010, case 2; variance 42, S_t = 0.0041, M_(t-1) = 0.0147, case 0; variance 33, S_t = 0.0140, M_(t-1) = 0.0140, case 1

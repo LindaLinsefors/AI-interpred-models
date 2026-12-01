@@ -1,0 +1,37 @@
+configurations: ['below (S_t < M_{t-2})', 'one over (S_t = M_{t-2})', 'two over (S_t > M_{t-2})'] 
+
+old formula with the true M_{t-1}, aMp (oracle): left 4.00%, scale-free 14.26%;  2.10%  1.64%  0.26%
+translated (M_t replaced by S_t where unknown): left 4.81%, scale-free 20.86%;  2.10%  2.31%  0.39%
+translated, 'one over' with the true case and M_t (oracle): left 4.13%, scale-free 15.21%;  2.10%  1.64%  0.39%
+free M+, S+ per cell: left 4.29%, scale-free 18.21%;  1.87%  2.18%  0.23%
+free M+, S+, constant per cell (not degree 1): left 4.17%, scale-free 17.52%;  1.82%  2.17%  0.18%
+
+'one over' (S_t = M_{t-2}): free coefficient of S+ per aM, against the translated one
+   aM = 2: free 7.557, translated 7.110, share 0.1000
+   aM = 3: free 7.523, translated 7.158, share 0.0583
+   aM = 4: free 7.438, translated 7.030, share 0.0374
+   aM = 5: free 6.418, translated 6.208, share 0.0250
+   aM = 6: free 5.039, translated 5.130, share 0.0167
+   aM = 7: free 4.106, translated 4.368, share 0.0107
+   aM = 8: free 4.101, translated 4.327, share 0.0062
+   aM = 9: free 4.801, translated 5.029, share 0.0028
+
+'two over' (S_t > M_{t-2}): free coefficients of M+, S+ per aS (and aM pooled), translated S+ coefficient
+   aS = 0: free M+ 1.589, S+ 5.702; translated S+ 6.113
+      aM = 2: M+ +2.113, S+ 5.770  (n 60845)
+      aM = 3: M+ +1.840, S+ 5.632  (n 19386)
+      aM = 4: M+ +2.408, S+ 5.545  (n 9004)
+      aM = 5: M+ +2.278, S+ 5.384  (n 4886)
+      aM = 6: M+ +1.242, S+ 5.274  (n 2835)
+      aM = 7: M+ +0.148, S+ 5.163  (n 1611)
+      aM = 8: M+ -0.436, S+ 5.147  (n 835)
+      aM = 9: M+ -0.301, S+ 5.068  (n 354)
+   aS = 1: free M+ 1.618, S+ 5.290; translated S+ 5.963
+      aM = 2: M+ +2.136, S+ 5.326  (n 61337)
+      aM = 3: M+ +1.790, S+ 5.244  (n 19602)
+      aM = 4: M+ +2.390, S+ 5.189  (n 9020)
+      aM = 5: M+ +2.116, S+ 5.113  (n 4835)
+      aM = 6: M+ +1.021, S+ 5.040  (n 2797)
+      aM = 7: M+ -0.261, S+ 5.044  (n 1577)
+      aM = 8: M+ +0.001, S+ 4.664  (n 826)
+      aM = 9: M+ +0.599, S+ 4.435  (n 380)

@@ -1,0 +1,85 @@
+114715 quiet states from 40000 sequences (seed 61); 24377 at t = 9
+
+(1) contenders (c = 0.75) against the inputs that fired unit 5 one step later; inputs of age >= 1 only
+    per state: contenders 2.95, fired unit 5 2.99, both 2.92, contender only 0.028, unit 5 only 0.070; the two sets are identical in 90.6% of states
+    c = 1.00: identical sets in  77.7% of states; contender only 0.007, unit 5 only 0.238 per state
+    c = 0.90: identical sets in  83.7% of states; contender only 0.008, unit 5 only 0.167 per state
+    c = 0.80: identical sets in  89.5% of states; contender only 0.014, unit 5 only 0.096 per state
+    c = 0.75: identical sets in  90.6% of states; contender only 0.028, unit 5 only 0.070 per state
+    c = 0.70: identical sets in  90.0% of states; contender only 0.053, unit 5 only 0.052 per state
+    c = 0.60: identical sets in  84.9% of states; contender only 0.127, unit 5 only 0.038 per state
+    c = 0.50: identical sets in  78.8% of states; contender only 0.210, unit 5 only 0.031 per state
+    unit 5 firing rate by x_j / R_(j-1) (inputs of age >= 1 that had two positive predecessors):
+      ratio in (-9.00,  0.00]  n =  204030   fired   0.08%
+      ratio in ( 0.00,  0.30]  n =   38301   fired   0.55%
+      ratio in ( 0.30,  0.50]  n =   23598   fired   2.24%
+      ratio in ( 0.50,  0.60]  n =   10264   fired   7.10%
+      ratio in ( 0.60,  0.65]  n =    5228   fired  11.57%
+      ratio in ( 0.65,  0.70]  n =    4837   fired  21.65%
+      ratio in ( 0.70,  0.75]  n =    4984   fired  41.91%
+      ratio in ( 0.75,  0.80]  n =    4609   fired  64.89%
+      ratio in ( 0.80,  0.85]  n =    4388   fired  86.60%
+      ratio in ( 0.85,  0.90]  n =    4400   fired  96.98%
+      ratio in ( 0.90,  1.00]  n =    8245   fired  99.39%
+      ratio in ( 1.00,  1.50]  n =   20793   fired  99.90%
+      ratio in ( 1.50, 99.00]  n =   65889   fired  99.98%
+    inputs with fewer than two positive predecessors: positive ones fired 99.65% (n = 229430), negative ones 1.92% (n = 139015)
+
+ALL STEPS 3..9
+V                                             kept |    alt  sh.re  sh.im  h2.re  h2.im  h3.re  h3.im | FUtape FUscor FUrest | answer changed %: tape   rest  whole |  acc%  | clip   neg%
+V0 = max and runner-up                        2.00 |  0.230  0.152  0.113  0.234  0.214  0.168  0.150 |  0.198  0.156  0.329 |              6.64   5.83   4.28 |  93.09 |  6.77  47.4
+top 3                                         3.00 |  0.101  0.056  0.037  0.129  0.086  0.072  0.044 |  0.084  0.070  0.267 |              3.70   3.22   2.10 |  94.55 |  3.76  46.2
+V0 + D                                        2.86 |  0.075  0.057  0.029  0.065  0.091  0.081  0.075 |  0.071  0.063  0.382 |              4.03   4.03   3.22 |  94.63 |  4.02  46.3
+contenders c = 1 (records above 0)            2.76 |  0.046  0.075  0.026  0.097  0.076  0.109  0.066 |  0.064  0.090  0.563 |              3.63   3.78   2.99 |  94.81 |  3.63  46.0
+contenders c = 0.75                           3.02 |  0.032  0.047  0.012  0.072  0.057  0.057  0.051 |  0.044  0.067  0.573 |              2.26   2.24   1.39 |  95.25 |  2.21  45.4
+V0 + inputs that fired unit 5                 3.00 |  0.035  0.047  0.011  0.060  0.058  0.064  0.057 |  0.045  0.056  0.349 |              2.42   2.77   1.90 |  95.14 |  2.37  45.7
+contenders c = 0 (all positive inputs)        4.06 |  0.021  0.072  0.021  0.109  0.032  0.054  0.027 |  0.040  0.097  0.602 |              1.51   1.42   0.96 |  95.65 |  1.48  44.0
+contenders 0.75 + input of age 0              3.95 |  0.030  0.022  0.010  0.044  0.039  0.033  0.020 |  0.030  0.021  0.000 |              1.41   1.31   1.14 |  95.82 |  1.39  44.2
+contenders 0.75 + input of age 1              3.95 |  0.029  0.046  0.008  0.065  0.071  0.081  0.042 |  0.045  0.076  0.714 |              2.01   1.92   1.17 |  95.37 |  1.98  45.7
+contenders 0.75 + inputs of age 0, 1          4.89 |  0.021  0.012  0.008  0.021  0.035  0.026  0.020 |  0.022  0.009  0.000 |              1.04   0.82   0.86 |  95.93 |  1.01  38.1
+contenders 0.75 + inputs of age 0..3          5.98 |  0.015  0.005  0.005  0.013  0.013  0.005  0.007 |  0.011  0.005  0.000 |              0.60   0.35   0.51 |  96.01 |  0.59  32.0
+
+t = 9 ONLY (FU relative to all quiet states)
+V                                             kept |    alt  sh.re  sh.im  h2.re  h2.im  h3.re  h3.im | FUtape FUscor FUrest | answer changed %: tape   rest  whole |  acc%  | clip   neg%
+V0 = max and runner-up                        2.00 |  0.327  0.236  0.164  0.353  0.320  0.230  0.222 |  0.288  0.200  0.082 |             11.44   9.57   6.50 |  90.11 | 12.11  32.9
+top 3                                         3.00 |  0.127  0.066  0.052  0.118  0.087  0.064  0.056 |  0.096  0.064  0.062 |              7.41   6.09   3.19 |  92.34 |  7.73  31.2
+V0 + D                                        2.96 |  0.103  0.063  0.050  0.085  0.085  0.067  0.070 |  0.084  0.050  0.079 |              8.32   7.81   5.21 |  91.82 |  8.41  31.3
+contenders c = 1 (records above 0)            3.20 |  0.044  0.044  0.028  0.041  0.057  0.047  0.056 |  0.046  0.027  0.077 |              7.50   7.47   4.66 |  92.16 |  7.55  30.9
+contenders c = 0.75                           3.55 |  0.013  0.015  0.006  0.016  0.017  0.013  0.014 |  0.013  0.013  0.067 |              4.82   4.34   1.73 |  93.67 |  4.79  30.0
+V0 + inputs that fired unit 5                 3.55 |  0.007  0.012  0.005  0.015  0.011  0.010  0.007 |  0.009  0.013  0.078 |              5.21   5.71   2.89 |  93.17 |  5.22  30.5
+contenders c = 0 (all positive inputs)        5.04 |  0.006  0.006  0.002  0.009  0.007  0.006  0.004 |  0.006  0.007  0.039 |              2.92   2.52   1.19 |  94.94 |  2.91  29.6
+contenders 0.75 + input of age 0              4.48 |  0.012  0.009  0.006  0.011  0.016  0.010  0.013 |  0.012  0.005  0.000 |              2.49   1.99   1.53 |  95.53 |  2.45  29.6
+contenders 0.75 + input of age 1              4.48 |  0.012  0.013  0.005  0.014  0.017  0.013  0.013 |  0.013  0.011  0.066 |              4.36   3.83   1.49 |  93.93 |  4.39  30.0
+contenders 0.75 + inputs of age 0, 1          5.41 |  0.011  0.007  0.005  0.009  0.014  0.009  0.011 |  0.010  0.004  0.000 |              1.81   1.09   1.25 |  95.92 |  1.81  28.6
+contenders 0.75 + inputs of age 0..3          6.78 |  0.005  0.002  0.001  0.005  0.005  0.002  0.002 |  0.004  0.002  0.000 |              1.08   0.50   0.87 |  96.20 |  1.07  28.1
+
+V0 + unit 5 set: rejection failed (original kept) for 0.009% of states
+
+(2) FU of the tape coordinates: divided by M (all states / M_t > 0.5) against raw units (all states / t = 9 only)
+    V0 = max and runner-up                   c/M all 0.1979   c/M, M > 0.5 0.1805   raw all 0.1831   raw t = 9 0.2491
+    top 3                                    c/M all 0.0842   c/M, M > 0.5 0.0566   raw all 0.0587   raw t = 9 0.0840
+    V0 + D                                   c/M all 0.0715   c/M, M > 0.5 0.0450   raw all 0.0447   raw t = 9 0.0707
+    contenders c = 1 (records above 0)       c/M all 0.0642   c/M, M > 0.5 0.0258   raw all 0.0232   raw t = 9 0.0347
+    contenders c = 0.75                      c/M all 0.0439   c/M, M > 0.5 0.0074   raw all 0.0056   raw t = 9 0.0081
+    V0 + inputs that fired unit 5            c/M all 0.0449   c/M, M > 0.5 0.0061   raw all 0.0042   raw t = 9 0.0042
+    contenders c = 0 (all positive inputs)   c/M all 0.0397   c/M, M > 0.5 0.0038   raw all 0.0024   raw t = 9 0.0021
+    contenders 0.75 + input of age 0         c/M all 0.0297   c/M, M > 0.5 0.0055   raw all 0.0045   raw t = 9 0.0076
+    contenders 0.75 + input of age 1         c/M all 0.0448   c/M, M > 0.5 0.0063   raw all 0.0050   raw t = 9 0.0079
+    contenders 0.75 + inputs of age 0, 1     c/M all 0.0218   c/M, M > 0.5 0.0043   raw all 0.0036   raw t = 9 0.0066
+    contenders 0.75 + inputs of age 0..3     c/M all 0.0111   c/M, M > 0.5 0.0017   raw all 0.0012   raw t = 9 0.0015
+    four further samples of 20,000 sequences (seeds 62..65), no transplants: c/M all | c/M, M > 0.5 | raw all
+    V0 = max and runner-up                   0.1789 0.1793 0.1786 0.1770 | 0.1799 0.1814 0.1807 0.1796 | 0.1809 0.1852 0.1808 0.1835
+    top 3                                    0.0594 0.0592 0.0582 0.0564 | 0.0575 0.0576 0.0572 0.0552 | 0.0588 0.0597 0.0583 0.0576
+    contenders c = 0.75                      0.0134 0.0144 0.0121 0.0144 | 0.0073 0.0072 0.0073 0.0075 | 0.0056 0.0056 0.0056 0.0057
+    contenders c = 0 (all positive inputs)   0.0103 0.0102 0.0090 0.0098 | 0.0038 0.0038 0.0037 0.0038 | 0.0024 0.0024 0.0023 0.0024
+
+(3) answer changed % by the gap (S - T)/M of the whole sequence: contenders 0.75 (tape, whole) | contenders 0.75 + ages 0, 1 (tape, whole)
+    gap in (0.00, 0.02]  n =   7918    10.96   9.07  |    6.15   5.76
+    gap in (0.02, 0.05]  n =  10992     5.67   3.71  |    2.81   2.31
+    gap in (0.05, 0.10]  n =  16472     1.99   0.85  |    0.74   0.53
+    gap in (0.10, 0.20]  n =  27022     1.01   0.37  |    0.33   0.21
+    gap in (0.20, 0.40]  n =  32493     0.82   0.38  |    0.33   0.21
+    gap in (0.40, 99.00]  n =  19818     1.19   0.56  |    0.40   0.33
+    M_t > 2                n =  19611     1.28   0.84  |    0.70   0.51
+    t = 9                  n =  24377     4.82   1.73  |    1.81   1.25
+    t = 9 and gap > 0.1    n =  17033     2.76   0.59  |    0.71   0.36

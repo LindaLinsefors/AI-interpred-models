@@ -1,0 +1,45 @@
+== 1. the printed formula against the agent's code (cand_mech mech5) ==
+  seed 2: max |printed - cand_mech| = 0.0211 (state Mp=2.86, S=2.86, aMp=5, aS=5); 99.9th percentile 0.0129; mean 0.0018
+           left: printed 4.028%, cand_mech 4.027%;  scale-free: printed 21.99%, cand_mech 21.99%
+           by configuration (new max, new runner-up, after, before): printed 1.141%, 1.020%, 0.923%, 0.943%  | best 1.063%, 0.890%, 0.734%, 0.808%
+           values only, printed: left 9.932%, scale-free 46.18%;  by configuration 2.047%, 2.272%, 2.332%, 3.281%
+  seed 5: max |printed - cand_mech| = 0.0216 (state Mp=2.92, S=2.92, aMp=5, aS=5); 99.9th percentile 0.0128; mean 0.0018
+           left: printed 3.971%, cand_mech 3.970%;  scale-free: printed 21.61%, cand_mech 21.60%
+           by configuration (new max, new runner-up, after, before): printed 1.124%, 1.021%, 0.894%, 0.932%  | best 1.047%, 0.894%, 0.704%, 0.804%
+           values only, printed: left 9.847%, scale-free 45.46%;  by configuration 2.023%, 2.308%, 2.283%, 3.233%
+
+== 2. two values, shares ==
+  best possible function of (M_(t-1), S_t), seed 2: 9.778%  (s.e. 0.029%)
+  best possible function of the four quantities: seed 2 3.494%, seed 5 3.448%
+  shares seed 2: x_t new maximum (aS = aMp): 0.1796, x_t new runner-up (aS = 0): 0.1765, S_t arrived after M_{t-1} (0 < aS < aMp): 0.3220, S_t arrived before M_{t-1} (aS > aMp): 0.3218;  aS < aMp (all 'after'): 0.4986
+  shares seed 5: x_t new maximum (aS = aMp): 0.1787, x_t new runner-up (aS = 0): 0.1781, S_t arrived after M_{t-1} (0 < aS < aMp): 0.3222, S_t arrived before M_{t-1} (aS > aMp): 0.3210;  aS < aMp (all 'after'): 0.5003
+  exact population shares (t uniform on 2..9): new maximum 0.1786; new runner-up 0.1786; 0 < aS < aMp 0.3214; before 0.3214; all 'after' 0.5000
+
+== 3. seed 2 against seed 5 for every candidate (variance left, scale-free), differences in points ==
+  cand_factor clock5                                        left 4.186% / 4.135% (diff +0.051);  scale-free 22.26% / 21.89% (diff +0.37)
+  cand_factor clock6                                        left 3.994% / 3.944% (diff +0.050);  scale-free 21.75% / 21.39% (diff +0.35)
+  cand_factor clock7                                        left 3.876% / 3.827% (diff +0.049);  scale-free 20.14% / 19.81% (diff +0.33)
+  cand_factor clock10                                       left 3.809% / 3.765% (diff +0.044);  scale-free 19.86% / 19.54% (diff +0.32)
+  cand_harm   harm H5                                       left 4.629% / 4.571% (diff +0.058);  scale-free 25.23% / 24.80% (diff +0.43)
+  cand_harm   harm H7                                       left 4.061% / 4.001% (diff +0.059);  scale-free 21.95% / 21.55% (diff +0.39)
+  cand_harm   harm H11                                      left 3.816% / 3.767% (diff +0.049);  scale-free 21.18% / 20.82% (diff +0.36)
+  cand_harm   harm H14                                      left 3.756% / 3.710% (diff +0.045);  scale-free 20.92% / 20.58% (diff +0.34)
+  cand_lead   values only                                   left 9.932% / 9.847% (diff +0.085);  scale-free 46.18% / 45.47% (diff +0.71)
+  cand_lead   free table per cell of the two ages           left 3.712% / 3.666% (diff +0.046);  scale-free 20.71% / 20.37% (diff +0.34)
+  cand_lead   harmonic, A harm1, B harm2, per group         left 3.930% / 3.881% (diff +0.049);  scale-free 21.31% / 20.97% (diff +0.33)
+  cand_mech   mech5: values + clock-phase write + neuron-5  left 4.027% / 3.970% (diff +0.057);  scale-free 21.99% / 21.60% (diff +0.38)
+  cand_mech   mech6: mech5 + Mp part of a new runner-up's w left 3.929% / 3.876% (diff +0.053);  scale-free 21.53% / 21.16% (diff +0.36)
+  cand_mech   mech9: mech6 + own base and phase for 'before left 3.867% / 3.818% (diff +0.049);  scale-free 21.26% / 20.91% (diff +0.35)
+  cand_sparse sparse_3                                      left 6.843% / 6.784% (diff +0.060);  scale-free 36.91% / 36.38% (diff +0.52)
+  cand_sparse sparse_5                                      left 4.808% / 4.752% (diff +0.056);  scale-free 26.36% / 25.95% (diff +0.41)
+  cand_sparse sparse_9                                      left 3.974% / 3.920% (diff +0.054);  scale-free 20.81% / 20.44% (diff +0.37)
+  cand_sparse sparse_16                                     left 3.733% / 3.685% (diff +0.048);  scale-free 19.85% / 19.49% (diff +0.36)
+  best possible: 3.494% / 3.448% (diff +0.047)
+  range of differences: variance left +0.044 to +0.085 points; scale-free +0.32 to +0.71 points
+
+== 4. from the weights ==
+  kappa_C = 2.3400 at 108.17 deg; clock eigenvalue 0.9509 at 42.748 deg; runner 0.9735
+  write largest at phase 71.83 deg;  clock write amplitude 2|lam kappa| = 4.450;  launch -l[C].W[C,4] = 4.419;  ratio 0.993
+  phase at the event: e = 2: 42.75, e = 3: 78.75 deg (difference 36.00 deg)
+  peak e, counting back from e = 3 at 42.75 deg/step: 2.838;  interpolating between e = 2 and 3: 2.808
+  cos(42.75 (1 - 2.84)) = 0.1966;  1.59 / 5.04 = 0.3155;  360 / 42.75 = 8.421

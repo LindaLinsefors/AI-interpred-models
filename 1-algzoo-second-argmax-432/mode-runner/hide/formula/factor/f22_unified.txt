@@ -1,0 +1,22 @@
+U5: plateau off the diagonal                            k= 5  fit 4.1511%  val 4.1480%  bench 4.1864%
+      a=1.714, b=5.305, kap=0.2904, e0=2.763, delta=1.042
+U5: plateau everywhere                                  k= 5  fit 4.1776%  val 4.1721%  bench 4.2118%
+      a=1.782, b=5.104, kap=0.3078, e0=2.93, delta=1.023
+U5: no plateau                                          k= 5  fit 4.4820%  val 4.4803%  bench 4.5204%
+      a=1.811, b=5.493, kap=0.2696, e0=2.366, delta=1.058
+U5: plateau off the diagonal, young deficit also on the diagonal k= 5  fit 4.3620%  val 4.3576%  bench 4.3862%
+      a=1.656, b=5.451, kap=0.2715, e0=2.623, delta=0.9928
+U6: no plateau, + eta [e = 1]                           k= 6  fit 4.0747%  val 4.0720%  bench 4.1110%
+      a=1.743, b=5.31, kap=0.3107, e0=2.764, delta=1.073, one=0.9332
+U6: + gamma max(aMp, aS)                                k= 6  fit 4.0666%  val 4.0655%  bench 4.1048%
+      a=1.834, b=5.476, kap=0.2645, e0=2.79, delta=1.124, gA=-0.05422
+U6: + own amplitude on the diagonal                     k= 6  fit 4.0280%  val 4.0224%  bench 4.0650%
+      a=1.778, b=5.249, kap=0.2728, e0=2.786, delta=1.039, kapD=0.4065
+U6: + own level on the diagonal (= P6)                  k= 6  fit 3.9616%  val 3.9605%  bench 3.9943%
+      a=1.871, b=4.918, kap=0.3256, e0=2.86, delta=1.004, cD=5.587
+U7: + own level on the diagonal, + gamma                k= 7  fit 3.8408%  val 3.8424%  bench 3.8757%
+      a=2.033, b=5.08, kap=0.2959, e0=2.911, delta=1.099, gA=-0.06544, cD=5.828
+U7: + eta, + gamma                                      k= 7  fit 4.0593%  val 4.0585%  bench 4.0980%
+      a=1.844, b=5.486, kap=0.2679, e0=2.779, delta=1.122, one=-0.0816, gA=-0.05625
+U8: + own level on the diagonal, + eta, + gamma         k= 8  fit 3.8408%  val 3.8424%  bench 3.8757%
+      a=2.033, b=5.08, kap=0.2959, e0=2.911, delta=1.099, one=-0.0001741, gA=-0.06545, cD=5.828

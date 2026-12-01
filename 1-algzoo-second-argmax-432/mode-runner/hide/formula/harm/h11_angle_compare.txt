@@ -1,0 +1,21 @@
+42.75 e     k7                       7 par  validation left 4.0332%   [ 5.581  1.373 -0.653  1.278  1.648  1.137  0.591]
+42.75 e     k8 (+ Md sin)            8 par  validation left 4.0059%   [ 5.556  1.315 -0.649  1.274  1.675  1.142  0.594  0.309]
+42.75 e     k8 (+ Md cos)            8 par  validation left 3.9974%   [ 5.567  1.368 -0.546  1.277  1.678  1.136  0.529 -0.413]
+42.75 e     k9 (+ Md cos, sin)       9 par  validation left 3.9580%   [ 5.535  1.297 -0.522  1.272  1.716  1.141  0.523  0.377 -0.484]
+42.75 e     k8 (+ S E1)              8 par  validation left 4.0015%   [ 5.463  1.367 -0.764  1.275  1.69   1.131  0.452  0.394]
+42.75 e     k9 (+ Md sin, S E1)      9 par  validation left 3.9772%   [ 5.445  1.312 -0.754  1.271  1.714  1.135  0.462  0.292  0.374]
+
+phi(e)      k7                       7 par  validation left 4.0136%   [5.543 1.434 0.561 1.277 1.664 1.135 0.539]
+phi(e)      k8 (+ Md sin)            8 par  validation left 3.9378%   [5.494 1.289 0.581 1.269 1.732 1.139 0.485 0.615]
+phi(e)      k8 (+ Md cos)            8 par  validation left 4.0136%   [5.542 1.434 0.559 1.277 1.664 1.135 0.54  0.008]
+phi(e)      k9 (+ Md cos, sin)       9 par  validation left 3.9360%   [ 5.495  1.283  0.598  1.27   1.733  1.138  0.475  0.631 -0.08 ]
+phi(e)      k8 (+ S E1)              8 par  validation left 4.0016%   [5.473 1.476 0.514 1.276 1.691 1.131 0.451 0.236]
+phi(e)      k9 (+ Md sin, S E1)      9 par  validation left 3.9195%   [5.405 1.335 0.524 1.267 1.769 1.134 0.374 0.642 0.293]
+
+phi_lin(e)  k7                       7 par  validation left 4.0130%   [5.536 1.433 0.571 1.277 1.664 1.135 0.537]
+phi_lin(e)  k8 (+ Md sin)            8 par  validation left 3.9369%   [5.486 1.288 0.591 1.269 1.734 1.139 0.483 0.615]
+phi_lin(e)  k8 (+ Md cos)            8 par  validation left 4.0129%   [5.535 1.434 0.569 1.277 1.665 1.135 0.538 0.008]
+phi_lin(e)  k9 (+ Md cos, sin)       9 par  validation left 3.9352%   [ 5.488  1.282  0.608  1.269  1.734  1.138  0.473  0.631 -0.079]
+phi_lin(e)  k8 (+ S E1)              8 par  validation left 4.0015%   [5.467 1.474 0.526 1.276 1.691 1.131 0.451 0.231]
+phi_lin(e)  k9 (+ Md sin, S E1)      9 par  validation left 3.9193%   [5.398 1.333 0.535 1.267 1.77  1.134 0.373 0.642 0.288]
+

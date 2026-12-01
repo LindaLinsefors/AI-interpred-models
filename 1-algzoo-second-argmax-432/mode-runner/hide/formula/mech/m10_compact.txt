@@ -1,0 +1,24 @@
+values only (a, b, ad)                                        3 par  validation 9.845%  (diag 2.05%, after 4.58%, before 3.22%)
+      a 1.631, b 5.673, ad 6.165
++ sinusoid, phase from the weights (G)                        4 par  validation 7.187%  (diag 1.16%, after 3.66%, before 2.36%)
+      a 1.619, b 5.064, ad 5.685, Gd 1.47
++ sinusoid, phase fitted (G, psi)                             5 par  validation 6.740%  (diag 1.22%, after 3.51%, before 2.01%)
+      a 1.607, b 4.997, ad 5.659, Gd 1.499, pd 61.29
++ pulse step on aMp = 1 and aS <= 1 (delta)                   5 par  validation 5.074%  (diag 1.19%, after 2.46%, before 1.42%)
+      a 1.943, b 5.459, ad 5.723, Gd 1.354, dA 1.144
++ the same step at e = 1                                      5 par  validation 3.990%  (diag 1.14%, after 1.92%, before 0.94%)
+      a 1.93, b 5.039, ad 5.646, Gd 1.591, dA 1.167
+   ... phase fitted                                           6 par  validation 3.985%  (diag 1.14%, after 1.93%, before 0.92%)
+      a 1.924, b 5.034, ad 5.643, Gd 1.586, pd 76.58, dA 1.15
++ k (after: sinusoid times S - k Mp)                          6 par  validation 3.893%  (diag 1.11%, after 1.86%, before 0.93%)
+      a 2.009, b 4.939, ad 5.584, Gd 1.781, dA 1.172, k 0.1492
+   ... phase fitted                                           7 par  validation 3.890%  (diag 1.11%, after 1.86%, before 0.92%)
+      a 2.005, b 4.934, ad 5.582, Gd 1.774, pd 77.09, dA 1.16, k 0.1472
++ own b for 'before'                                          7 par  validation 3.866%  (diag 1.10%, after 1.85%, before 0.92%)
+      a 2.036, b 4.989, ad 5.562, Gd 1.847, dA 1.184, k 0.1898, bb 4.784
++ own dB                                                      8 par  validation 3.855%  (diag 1.10%, after 1.84%, before 0.91%)
+      a 2.028, b 5.086, ad 5.566, Gd 1.835, dA 1.142, dB 1.315, k 0.192, bb 4.793
++ own phase for 'before'                                      9 par  validation 3.834%  (diag 1.10%, after 1.84%, before 0.89%)
+      a 2.015, b 5.121, ad 5.569, Gd 1.826, pb 72.98, dA 1.102, dB 1.327, k 0.1903, bb 4.77
+   ... phase of the others fitted too                        10 par  validation 3.833%  (diag 1.10%, after 1.84%, before 0.89%)
+      a 2.015, b 5.124, ad 5.57, Gd 1.829, pd 79.24, pb 73.04, dA 1.105, dB 1.329, k 0.1911, bb 4.769

@@ -1,0 +1,15 @@
+inputs iid uniform: reviewer's states; 100,000 groups of K = 16; Var(y) = 5.1126
+| pair | also fixed | V | s.e. | by case: below, new runner-up, new maximum | ratio: variance left (lead's definition) | same with groups and states of M_t > 0.3 only | largest change of a fixed quantity | z of (group mean of y - own y) |
+|---|---|---|---|---|---|---|---|---|
+| M_t, S_t | ages | 0.2425 | 0.0018 | 0.164 0.366 0.404 | 0.1164 (3.839) | 0.1211 | 0.0e+00 | +0.62 |
+| M_t, S_t | ages and t | 0.2327 | 0.0018 | 0.159 0.352 0.379 | 0.1118 (3.839) | 0.1166 | 0.0e+00 | +0.40 |
+| M_t, S_{t-1} | ages | 0.5326 | 0.0026 | 0.297 0.491 1.426 | 0.1960 (3.258) | 0.2021 | 0.0e+00 | +0.31 |
+| M_t, S_{t-1} | ages and t | 0.5134 | 0.0025 | 0.291 0.492 1.340 | 0.1858 (3.258) | 0.1917 | 0.0e+00 | +0.52 |
+| M_{t-1}, S_t | ages | 0.2438 | 0.0018 | 0.165 0.365 0.409 | 0.1460 (3.839) | (M_t not fixed) | 0.0e+00 | +0.61 |
+| M_{t-1}, S_t | ages and t | 0.2337 | 0.0018 | 0.160 0.349 0.386 | 0.1423 (3.839) | (M_t not fixed) | 0.0e+00 | +0.35 |
+| M_{t-1}, S_{t-1} | ages | 0.4523 | 0.0020 | 0.406 0.773 0.301 | 0.2308 (3.258) | (M_t not fixed) | 0.0e+00 | +0.94 |
+| M_{t-1}, S_{t-1} | ages and t | 0.4461 | 0.0019 | 0.399 0.765 0.299 | 0.2258 (3.258) | (M_t not fixed) | 0.0e+00 | +0.55 |
+
+Tails of the ratio y / M_t (natural states with S_t > 0, then with S_{t-1} > 0):
+  S > 0: 3,380,563 states, variance 3.8385; share of the variance from the 0.01% / 0.1% / 1% most extreme states: 0.012 / 0.023 / 0.090; largest abs ratio 184.9; variance in four quarters of the states: 3.818 3.845 3.839 3.852; variance where M_t < 0.1 / 0.1..0.3 / > 0.3: 18.11 (0.0028 of states) / 4.03 (0.0291 of states) / 3.70 (0.9681 of states)
+  Sp > 0: 3,011,886 states, variance 3.2584; share of the variance from the 0.01% / 0.1% / 1% most extreme states: 0.012 / 0.024 / 0.095; largest abs ratio 184.9; variance in four quarters of the states: 3.229 3.264 3.253 3.288; variance where M_t < 0.1 / 0.1..0.3 / > 0.3: 21.65 (0.0019 of states) / 3.64 (0.0228 of states) / 3.16 (0.9753 of states)

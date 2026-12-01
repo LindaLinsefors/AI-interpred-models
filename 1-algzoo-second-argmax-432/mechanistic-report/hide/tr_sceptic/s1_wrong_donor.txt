@@ -1,0 +1,98 @@
+
+==================== inputs: normal ====================
+
+(a) S_pos pairs, QUIET final states: 430725 states; network right on A 0.963, on B 0.963
+   all                                                        n =  430725   hyb=S_B 0.858  hyb=netans_B 0.877  hyb=S_A 0.008  hyb=M 0.041  hyb=T_B 0.069
+   all, hybrid clipped at zero                                n =  430725   hyb=S_B 0.825  hyb=netans_B 0.845  hyb=S_A 0.011  hyb=M 0.039  hyb=T_B 0.083
+   donor network RIGHT                                        n =  414704   hyb=S_B 0.884  hyb=netans_B 0.884  hyb=S_A 0.005  hyb=M 0.036  hyb=T_B 0.051
+   donor network WRONG                                        n =   16021   hyb=S_B 0.185  hyb=netans_B 0.699  hyb=S_A 0.092  hyb=M 0.178  hyb=T_B 0.546
+   donor WRONG, its answer is an old position                 n =   11241   hyb=S_B 0.142  hyb=netans_B 0.767  hyb=S_A 0.128  hyb=M 0.203  hyb=T_B 0.566
+   donor WRONG, its answer is a young position (age 0, 1)     n =    4780   hyb=S_B 0.284  hyb=netans_B 0.540  hyb=S_A 0.006  hyb=M 0.120  hyb=T_B 0.497
+   donor WRONG -> third; recipient RIGHT; third not moved     n =    4321   hyb=S_B 0.137  hyb=netans_B 0.760  hyb=S_A 0.005  hyb=M 0.064  hyb=T_B 0.760
+   donor WRONG -> maximum                                     n =    2645   hyb=S_B 0.185  hyb=netans_B 0.710  hyb=S_A 0.005  hyb=M 0.710  hyb=T_B 0.066
+   donor RIGHT, recipient WRONG                               n =   10415   hyb=S_B 0.712  hyb=netans_B 0.712  hyb=S_A 0.002  hyb=M 0.043  hyb=T_B 0.193
+   donor WRONG, recipient RIGHT                               n =   10655   hyb=S_B 0.182  hyb=netans_B 0.698  hyb=S_A 0.136  hyb=M 0.191  hyb=T_B 0.539
+   (S - T+)/M in [0, 0.02)                                    n =   29264   hyb=S_B 0.584  hyb=netans_B 0.766  hyb=S_A 0.039  hyb=M 0.028  hyb=T_B 0.331
+   (S - T+)/M in [0.02, 0.05)                                 n =   41081   hyb=S_B 0.764  hyb=netans_B 0.800  hyb=S_A 0.015  hyb=M 0.028  hyb=T_B 0.163
+   (S - T+)/M in [0.05, 0.1)                                  n =   61919   hyb=S_B 0.853  hyb=netans_B 0.860  hyb=S_A 0.008  hyb=M 0.029  hyb=T_B 0.084
+   (S - T+)/M in [0.1, 0.3)                                   n =  172770   hyb=S_B 0.897  hyb=netans_B 0.899  hyb=S_A 0.004  hyb=M 0.039  hyb=T_B 0.037
+   (S - T+)/M in [0.3, 9)                                     n =  125691   hyb=S_B 0.901  hyb=netans_B 0.906  hyb=S_A 0.003  hyb=M 0.058  hyb=T_B 0.016
+   S/M in [0, 0.15)                                           n =    7057   hyb=S_B 0.707  hyb=netans_B 0.822  hyb=S_A 0.037  hyb=M 0.024  hyb=T_B 0.124
+   S/M in [0.15, 0.3)                                         n =   21195   hyb=S_B 0.814  hyb=netans_B 0.858  hyb=S_A 0.018  hyb=M 0.021  hyb=T_B 0.100
+   S/M in [0.3, 0.6)                                          n =  121700   hyb=S_B 0.862  hyb=netans_B 0.883  hyb=S_A 0.010  hyb=M 0.023  hyb=T_B 0.079
+   S/M in [0.6, 1.01)                                         n =  280773   hyb=S_B 0.863  hyb=netans_B 0.877  hyb=S_A 0.006  hyb=M 0.051  hyb=T_B 0.062
+   hybrid = donor network's answer: 0.877;  hybrid = donor's true runner-up: 0.858
+
+(b) unrelated quiet donors with the same position of the maximum, normal: donor's runner-up elsewhere in 0.857
+   donor's runner-up elsewhere, all                           n =  369054   hyb=S_B 0.786  hyb=netans_B 0.788  hyb=S_A 0.015  hyb=M 0.069  hyb=T_B 0.048
+   ... donor network RIGHT                                    n =  355567   hyb=S_B 0.803  hyb=netans_B 0.803  hyb=S_A 0.013  hyb=M 0.064  hyb=T_B 0.039
+   ... donor network WRONG                                    n =   13487   hyb=S_B 0.338  hyb=netans_B 0.384  hyb=S_A 0.071  hyb=M 0.200  hyb=T_B 0.267
+   ... donor WRONG, its answer old, not S_A, not M            n =    5884   hyb=S_B 0.236  hyb=netans_B 0.484  hyb=S_A 0.019  hyb=M 0.076  hyb=T_B 0.455
+   ... donor WRONG -> its third (old), not S_A                n =    5331   hyb=S_B 0.243  hyb=netans_B 0.493  hyb=S_A 0.017  hyb=M 0.076  hyb=T_B 0.493
+   ... donor WRONG -> young position                          n =    4220   hyb=S_B 0.594  hyb=netans_B 0.040  hyb=S_A 0.033  hyb=M 0.166  hyb=T_B 0.052
+
+(a) S_pos pairs, NON-quiet: a_M <= 1, a_S >= 2, S > 0: 123238 states; network right on A 0.961, on B 0.960
+   all                                                        n =  123238   hyb=S_B 0.667  hyb=netans_B 0.677  hyb=S_A 0.014  hyb=M 0.117  hyb=T_B 0.098
+   all, hybrid clipped at zero                                n =  123238   hyb=S_B 0.611  hyb=netans_B 0.622  hyb=S_A 0.025  hyb=M 0.112  hyb=T_B 0.143
+   donor network RIGHT                                        n =  118290   hyb=S_B 0.684  hyb=netans_B 0.684  hyb=S_A 0.012  hyb=M 0.114  hyb=T_B 0.085
+   donor network WRONG                                        n =    4948   hyb=S_B 0.276  hyb=netans_B 0.523  hyb=S_A 0.074  hyb=M 0.172  hyb=T_B 0.404
+   donor WRONG, its answer is an old position                 n =    3241   hyb=S_B 0.273  hyb=netans_B 0.558  hyb=S_A 0.109  hyb=M 0.065  hyb=T_B 0.503
+   donor WRONG, its answer is a young position (age 0, 1)     n =    1707   hyb=S_B 0.282  hyb=netans_B 0.455  hyb=S_A 0.009  hyb=M 0.376  hyb=T_B 0.217
+   donor WRONG -> third; recipient RIGHT; third not moved     n =    1906   hyb=S_B 0.313  hyb=netans_B 0.513  hyb=S_A 0.006  hyb=M 0.068  hyb=T_B 0.513
+   donor WRONG -> maximum                                     n =    1082   hyb=S_B 0.240  hyb=netans_B 0.515  hyb=S_A 0.011  hyb=M 0.515  hyb=T_B 0.135
+   donor RIGHT, recipient WRONG                               n =    3682   hyb=S_B 0.559  hyb=netans_B 0.559  hyb=S_A 0.018  hyb=M 0.193  hyb=T_B 0.150
+   donor WRONG, recipient RIGHT                               n =    3793   hyb=S_B 0.298  hyb=netans_B 0.514  hyb=S_A 0.088  hyb=M 0.154  hyb=T_B 0.403
+   (S - T+)/M in [0, 0.02)                                    n =    8171   hyb=S_B 0.589  hyb=netans_B 0.680  hyb=S_A 0.037  hyb=M 0.062  hyb=T_B 0.251
+   (S - T+)/M in [0.02, 0.05)                                 n =   11668   hyb=S_B 0.689  hyb=netans_B 0.705  hyb=S_A 0.019  hyb=M 0.066  hyb=T_B 0.148
+   (S - T+)/M in [0.05, 0.1)                                  n =   17878   hyb=S_B 0.725  hyb=netans_B 0.731  hyb=S_A 0.016  hyb=M 0.065  hyb=T_B 0.118
+   (S - T+)/M in [0.1, 0.3)                                   n =   49405   hyb=S_B 0.701  hyb=netans_B 0.702  hyb=S_A 0.013  hyb=M 0.094  hyb=T_B 0.089
+   (S - T+)/M in [0.3, 9)                                     n =   36116   hyb=S_B 0.604  hyb=netans_B 0.607  hyb=S_A 0.008  hyb=M 0.203  hyb=T_B 0.051
+
+==================== inputs: uniform ====================
+
+(a) S_pos pairs, QUIET final states: 431537 states; network right on A 0.953, on B 0.953
+   all                                                        n =  431537   hyb=S_B 0.839  hyb=netans_B 0.862  hyb=S_A 0.007  hyb=M 0.055  hyb=T_B 0.076
+   all, hybrid clipped at zero                                n =  431537   hyb=S_B 0.806  hyb=netans_B 0.828  hyb=S_A 0.010  hyb=M 0.054  hyb=T_B 0.091
+   donor network RIGHT                                        n =  411248   hyb=S_B 0.871  hyb=netans_B 0.871  hyb=S_A 0.004  hyb=M 0.044  hyb=T_B 0.057
+   donor network WRONG                                        n =   20289   hyb=S_B 0.182  hyb=netans_B 0.672  hyb=S_A 0.076  hyb=M 0.282  hyb=T_B 0.461
+   donor WRONG, its answer is an old position                 n =   14774   hyb=S_B 0.153  hyb=netans_B 0.740  hyb=S_A 0.101  hyb=M 0.321  hyb=T_B 0.459
+   donor WRONG, its answer is a young position (age 0, 1)     n =    5515   hyb=S_B 0.259  hyb=netans_B 0.491  hyb=S_A 0.008  hyb=M 0.175  hyb=T_B 0.466
+   donor WRONG -> third; recipient RIGHT; third not moved     n =    4669   hyb=S_B 0.161  hyb=netans_B 0.715  hyb=S_A 0.005  hyb=M 0.079  hyb=T_B 0.715
+   donor WRONG -> maximum                                     n =    5937   hyb=S_B 0.175  hyb=netans_B 0.709  hyb=S_A 0.006  hyb=M 0.709  hyb=T_B 0.072
+   donor RIGHT, recipient WRONG                               n =   13682   hyb=S_B 0.692  hyb=netans_B 0.692  hyb=S_A 0.002  hyb=M 0.067  hyb=T_B 0.198
+   donor WRONG, recipient RIGHT                               n =   13625   hyb=S_B 0.180  hyb=netans_B 0.676  hyb=S_A 0.110  hyb=M 0.290  hyb=T_B 0.455
+   (S - T+)/M in [0, 0.02)                                    n =   33711   hyb=S_B 0.576  hyb=netans_B 0.750  hyb=S_A 0.038  hyb=M 0.051  hyb=T_B 0.324
+   (S - T+)/M in [0.02, 0.05)                                 n =   46411   hyb=S_B 0.755  hyb=netans_B 0.789  hyb=S_A 0.011  hyb=M 0.048  hyb=T_B 0.158
+   (S - T+)/M in [0.05, 0.1)                                  n =   66668   hyb=S_B 0.835  hyb=netans_B 0.846  hyb=S_A 0.005  hyb=M 0.045  hyb=T_B 0.088
+   (S - T+)/M in [0.1, 0.3)                                   n =  166614   hyb=S_B 0.880  hyb=netans_B 0.886  hyb=S_A 0.004  hyb=M 0.054  hyb=T_B 0.041
+   (S - T+)/M in [0.3, 9)                                     n =  118133   hyb=S_B 0.891  hyb=netans_B 0.898  hyb=S_A 0.003  hyb=M 0.067  hyb=T_B 0.017
+   S/M in [0, 0.15)                                           n =    4456   hyb=S_B 0.744  hyb=netans_B 0.840  hyb=S_A 0.032  hyb=M 0.022  hyb=T_B 0.094
+   S/M in [0.15, 0.3)                                         n =    9519   hyb=S_B 0.834  hyb=netans_B 0.867  hyb=S_A 0.017  hyb=M 0.023  hyb=T_B 0.085
+   S/M in [0.3, 0.6)                                          n =   59300   hyb=S_B 0.861  hyb=netans_B 0.880  hyb=S_A 0.010  hyb=M 0.024  hyb=T_B 0.077
+   S/M in [0.6, 1.01)                                         n =  358262   hyb=S_B 0.836  hyb=netans_B 0.859  hyb=S_A 0.007  hyb=M 0.062  hyb=T_B 0.076
+   hybrid = donor network's answer: 0.862;  hybrid = donor's true runner-up: 0.839
+
+(b) unrelated quiet donors with the same position of the maximum, uniform: donor's runner-up elsewhere in 0.856
+   donor's runner-up elsewhere, all                           n =  369373   hyb=S_B 0.765  hyb=netans_B 0.770  hyb=S_A 0.013  hyb=M 0.090  hyb=T_B 0.049
+   ... donor network RIGHT                                    n =  351953   hyb=S_B 0.788  hyb=netans_B 0.788  hyb=S_A 0.011  hyb=M 0.079  hyb=T_B 0.040
+   ... donor network WRONG                                    n =   17420   hyb=S_B 0.306  hyb=netans_B 0.414  hyb=S_A 0.053  hyb=M 0.305  hyb=T_B 0.225
+   ... donor WRONG, its answer old, not S_A, not M            n =    6393   hyb=S_B 0.239  hyb=netans_B 0.470  hyb=S_A 0.013  hyb=M 0.103  hyb=T_B 0.452
+   ... donor WRONG -> its third (old), not S_A                n =    6017   hyb=S_B 0.244  hyb=netans_B 0.473  hyb=S_A 0.012  hyb=M 0.103  hyb=T_B 0.473
+   ... donor WRONG -> young position                          n =    4652   hyb=S_B 0.545  hyb=netans_B 0.035  hyb=S_A 0.023  hyb=M 0.247  hyb=T_B 0.043
+
+(a) S_pos pairs, NON-quiet: a_M <= 1, a_S >= 2, S > 0: 122848 states; network right on A 0.938, on B 0.940
+   all                                                        n =  122848   hyb=S_B 0.613  hyb=netans_B 0.626  hyb=S_A 0.015  hyb=M 0.174  hyb=T_B 0.104
+   all, hybrid clipped at zero                                n =  122848   hyb=S_B 0.558  hyb=netans_B 0.571  hyb=S_A 0.026  hyb=M 0.166  hyb=T_B 0.152
+   donor network RIGHT                                        n =  115467   hyb=S_B 0.635  hyb=netans_B 0.635  hyb=S_A 0.012  hyb=M 0.168  hyb=T_B 0.088
+   donor network WRONG                                        n =    7381   hyb=S_B 0.269  hyb=netans_B 0.489  hyb=S_A 0.062  hyb=M 0.261  hyb=T_B 0.352
+   donor WRONG, its answer is an old position                 n =    4159   hyb=S_B 0.240  hyb=netans_B 0.537  hyb=S_A 0.100  hyb=M 0.150  hyb=T_B 0.484
+   donor WRONG, its answer is a young position (age 0, 1)     n =    3222   hyb=S_B 0.307  hyb=netans_B 0.428  hyb=S_A 0.013  hyb=M 0.404  hyb=T_B 0.182
+   donor WRONG -> third; recipient RIGHT; third not moved     n =    2336   hyb=S_B 0.268  hyb=netans_B 0.520  hyb=S_A 0.007  hyb=M 0.131  hyb=T_B 0.520
+   donor WRONG -> maximum                                     n =    2340   hyb=S_B 0.276  hyb=netans_B 0.485  hyb=S_A 0.015  hyb=M 0.485  hyb=T_B 0.144
+   donor RIGHT, recipient WRONG                               n =    5550   hyb=S_B 0.485  hyb=netans_B 0.485  hyb=S_A 0.017  hyb=M 0.288  hyb=T_B 0.137
+   donor WRONG, recipient RIGHT                               n =    5276   hyb=S_B 0.289  hyb=netans_B 0.491  hyb=S_A 0.076  hyb=M 0.230  hyb=T_B 0.362
+   (S - T+)/M in [0, 0.02)                                    n =    9672   hyb=S_B 0.525  hyb=netans_B 0.632  hyb=S_A 0.033  hyb=M 0.134  hyb=T_B 0.260
+   (S - T+)/M in [0.02, 0.05)                                 n =   13004   hyb=S_B 0.643  hyb=netans_B 0.656  hyb=S_A 0.020  hyb=M 0.128  hyb=T_B 0.146
+   (S - T+)/M in [0.05, 0.1)                                  n =   18908   hyb=S_B 0.658  hyb=netans_B 0.663  hyb=S_A 0.016  hyb=M 0.134  hyb=T_B 0.118
+   (S - T+)/M in [0.1, 0.3)                                   n =   47576   hyb=S_B 0.638  hyb=netans_B 0.642  hyb=S_A 0.014  hyb=M 0.161  hyb=T_B 0.094
+   (S - T+)/M in [0.3, 9)                                     n =   33688   hyb=S_B 0.566  hyb=netans_B 0.571  hyb=S_A 0.008  hyb=M 0.243  hyb=T_B 0.050

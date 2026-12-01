@@ -1,0 +1,34 @@
+regression (least squares on the features, then gradient-boosted trees on its residual); 8M training states, 8M test states
+fixed          linear  best config  test MSE    s.e.  / Var(y)
+Mp             5.9987         slow    5.8060  0.0066    0.3528
+Sp             3.4083         slow    3.3959  0.0035    0.2063
+M              7.7119         slow    7.4921  0.0078    0.4552
+S              2.7000         slow    2.6973  0.0042    0.1639
+Mp+Sp          2.0411        small    2.0042  0.0026    0.1218
+Mp+M           5.8791         slow    5.6048  0.0066    0.3405
+Mp+S           1.6601         slow    1.6117  0.0032    0.0979
+Sp+M           2.2182         slow    2.1988  0.0028    0.1336
+Sp+S           2.1161         slow    2.1026  0.0036    0.1278
+M+S            2.1767         slow    2.1721  0.0036    0.1320
+Mp+Sp+M        1.8924         slow    1.6978  0.0029    0.1032
+Mp+Sp+S        1.3752         slow    1.3547  0.0029    0.0823
+Mp+M+S         1.6567         slow    1.6117  0.0032    0.0979
+Sp+M+S         1.5926         slow    1.5207  0.0030    0.0924
+Mp+Sp+M+S      1.3751         slow    1.3546  0.0029    0.0823
+
+nearest neighbours, as stored (first entries of each level):
+Mp [(np.float64(8000000.0), np.float64(5.7936)), (np.float64(4000000.0), np.float64(5.7942)), (np.float64(2000000.0), np.float64(5.7959)), (np.float64(1000000.0), np.float64(5.7995)), (np.float64(500000.0), np.float64(5.8014)), (np.float64(250000.0), np.float64(5.7976))]
+Sp [(np.float64(8000000.0), np.float64(3.3916)), (np.float64(4000000.0), np.float64(3.3935)), (np.float64(2000000.0), np.float64(3.393)), (np.float64(1000000.0), np.float64(3.3968)), (np.float64(500000.0), np.float64(3.3943)), (np.float64(250000.0), np.float64(3.396))]
+M [(np.float64(8000000.0), np.float64(7.4862)), (np.float64(4000000.0), np.float64(7.486)), (np.float64(2000000.0), np.float64(7.4849)), (np.float64(1000000.0), np.float64(7.4877)), (np.float64(500000.0), np.float64(7.4887)), (np.float64(250000.0), np.float64(7.4834))]
+S [(np.float64(8000000.0), np.float64(2.6874)), (np.float64(4000000.0), np.float64(2.6908)), (np.float64(2000000.0), np.float64(2.6887)), (np.float64(1000000.0), np.float64(2.6878)), (np.float64(500000.0), np.float64(2.6869)), (np.float64(250000.0), np.float64(2.6863))]
+Mp+Sp [(np.float64(8000000.0), np.float64(1.9993)), (np.float64(4000000.0), np.float64(1.9983)), (np.float64(2000000.0), np.float64(2.0)), (np.float64(1000000.0), np.float64(2.0019)), (np.float64(500000.0), np.float64(2.0025)), (np.float64(250000.0), np.float64(2.0027))]
+Mp+M [(np.float64(8000000.0), np.float64(5.5911)), (np.float64(4000000.0), np.float64(5.5943)), (np.float64(2000000.0), np.float64(5.5946)), (np.float64(1000000.0), np.float64(5.5969)), (np.float64(500000.0), np.float64(5.6001)), (np.float64(250000.0), np.float64(5.596))]
+Mp+S [(np.float64(8000000.0), np.float64(1.6073)), (np.float64(4000000.0), np.float64(1.6045)), (np.float64(2000000.0), np.float64(1.6053)), (np.float64(1000000.0), np.float64(1.6069)), (np.float64(500000.0), np.float64(1.6067)), (np.float64(250000.0), np.float64(1.6047))]
+Sp+M [(np.float64(8000000.0), np.float64(2.1966)), (np.float64(4000000.0), np.float64(2.1915)), (np.float64(2000000.0), np.float64(2.1943)), (np.float64(1000000.0), np.float64(2.1957)), (np.float64(500000.0), np.float64(2.1953)), (np.float64(250000.0), np.float64(2.1937))]
+Sp+S [(np.float64(8000000.0), np.float64(2.0957)), (np.float64(4000000.0), np.float64(2.0981)), (np.float64(2000000.0), np.float64(2.096)), (np.float64(1000000.0), np.float64(2.0957)), (np.float64(500000.0), np.float64(2.0944)), (np.float64(250000.0), np.float64(2.0959))]
+M+S [(np.float64(8000000.0), np.float64(2.165)), (np.float64(4000000.0), np.float64(2.1639)), (np.float64(2000000.0), np.float64(2.1648)), (np.float64(1000000.0), np.float64(2.1668)), (np.float64(500000.0), np.float64(2.1648)), (np.float64(250000.0), np.float64(2.1653))]
+Mp+Sp+M [(np.float64(8000000.0), np.float64(1.6894)), (np.float64(4000000.0), np.float64(1.6881)), (np.float64(2000000.0), np.float64(1.6901)), (np.float64(1000000.0), np.float64(1.6921)), (np.float64(500000.0), np.float64(1.6927)), (np.float64(250000.0), np.float64(1.693))]
+Mp+Sp+S [(np.float64(8000000.0), np.float64(1.3488)), (np.float64(4000000.0), np.float64(1.3479)), (np.float64(2000000.0), np.float64(1.3492)), (np.float64(1000000.0), np.float64(1.3507)), (np.float64(500000.0), np.float64(1.349)), (np.float64(250000.0), np.float64(1.3489))]
+Mp+M+S [(np.float64(8000000.0), np.float64(1.6058)), (np.float64(4000000.0), np.float64(1.6046)), (np.float64(2000000.0), np.float64(1.606)), (np.float64(1000000.0), np.float64(1.6063)), (np.float64(500000.0), np.float64(1.607)), (np.float64(250000.0), np.float64(1.6063))]
+Sp+M+S [(np.float64(8000000.0), np.float64(1.5145)), (np.float64(4000000.0), np.float64(1.5128)), (np.float64(2000000.0), np.float64(1.5139)), (np.float64(1000000.0), np.float64(1.5146)), (np.float64(500000.0), np.float64(1.5151)), (np.float64(250000.0), np.float64(1.5145))]
+Mp+Sp+M+S [(np.float64(8000000.0), np.float64(1.3476)), (np.float64(4000000.0), np.float64(1.3465)), (np.float64(2000000.0), np.float64(1.348)), (np.float64(1000000.0), np.float64(1.3505)), (np.float64(500000.0), np.float64(1.3495)), (np.float64(250000.0), np.float64(1.3499))]

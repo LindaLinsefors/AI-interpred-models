@@ -1,0 +1,57 @@
+1. the suspicious target, K = 4,000,000 per line
+   M_{t-1} = S_t = 0.68, age of S_t = 3; exact P(t = 2..9) = [0.    0.227 0.191 0.16  0.135 0.113 0.095 0.08 ]
+   repeat 0, filling 0: [0.    0.227 0.191 0.16  0.135 0.113 0.095 0.08 ]  chi-square against exact: p = 0.858
+   repeat 0, filling 1: [0.    0.227 0.191 0.16  0.134 0.113 0.095 0.08 ]  chi-square against exact: p = 0.283
+   repeat 1, filling 0: [0.    0.227 0.191 0.16  0.135 0.113 0.095 0.08 ]  chi-square against exact: p = 0.794
+   repeat 1, filling 1: [0.    0.227 0.191 0.16  0.135 0.113 0.095 0.08 ]  chi-square against exact: p = 0.399
+   repeat 2, filling 0: [0.    0.227 0.191 0.16  0.134 0.113 0.095 0.08 ]  chi-square against exact: p = 0.309
+   repeat 2, filling 1: [0.    0.227 0.191 0.16  0.135 0.113 0.095 0.08 ]  chi-square against exact: p = 0.636
+
+2. every target: step distribution of resample (K = 2,000,000, filling 0) against the exact P(t) of my derivation
+   normal   M_t, S_t           M_t = 1.2, S_t = 0.6, age of M_t = 0                         largest abs difference of P(t) 0.00046, p = 0.287
+   normal   M_t, S_t           M_t = 1.2, S_t = 0.6, age of M_t = 3                         largest abs difference of P(t) 0.00060, p = 0.085
+   normal   M_t, S_t           M_t = 0.8, S_t = -0.1, age of M_t = 1                        largest abs difference of P(t) 0.00041, p = 0.753
+   normal   M_t, S_t           M_t = 1.2, S_t = 0.6, age of S_t = 0                         largest abs difference of P(t) 0.00035, p = 0.282
+   normal   M_t, S_t           M_t = 1.2, S_t = 0.6, age of S_t = 4                         largest abs difference of P(t) 0.00038, p = 0.311
+   normal   M_t, S_t           M_t = 1.5, S_t = 0.2, age of S_t = 1                         largest abs difference of P(t) 0.00043, p = 0.193
+   normal   M_{t-1}, S_{t-1}   M_{t-1} = 1.2, S_{t-1} = 0.6, age of M_{t-1} = 1             largest abs difference of P(t) 0.00065, p = 0.359
+   normal   M_{t-1}, S_{t-1}   M_{t-1} = 1.0, S_{t-1} = 0.3, age of M_{t-1} = 5             largest abs difference of P(t) 0.00058, p = 0.184
+   normal   M_{t-1}, S_{t-1}   M_{t-1} = 1.2, S_{t-1} = 0.6, age of S_{t-1} = 1             largest abs difference of P(t) 0.00052, p = 0.161
+   normal   M_{t-1}, S_{t-1}   M_{t-1} = 1.0, S_{t-1} = 0.3, age of S_{t-1} = 6             largest abs difference of P(t) 0.00048, p = 0.568
+   normal   M_{t-1}, S_t       M_{t-1} = S_t = 1.0, age of M_{t-1} = 2                      largest abs difference of P(t) 0.00037, p = 0.656
+   normal   M_{t-1}, S_t       M_{t-1} = 1.2, S_t = 0.6, age of M_{t-1} = 1                 largest abs difference of P(t) 0.00037, p = 0.587
+   normal   M_{t-1}, S_t       M_{t-1} = 1.2, S_t = 0.6, age of M_{t-1} = 4                 largest abs difference of P(t) 0.00033, p = 0.870
+   normal   M_{t-1}, S_t       M_{t-1} = S_t = 1.0, age of S_t = 3                          largest abs difference of P(t) 0.00026, p = 0.797
+   normal   M_{t-1}, S_t       M_{t-1} = 1.2, S_t = 0.6, age of S_t = 0                     largest abs difference of P(t) 0.00053, p = 0.198
+   normal   M_{t-1}, S_t       M_{t-1} = 1.2, S_t = 0.6, age of S_t = 2                     largest abs difference of P(t) 0.00026, p = 0.845
+   normal   M_{t-1}, S_t       M_{t-1} = 1.0, S_t = 0.3, age of S_t = 5                     largest abs difference of P(t) 0.00025, p = 0.943
+   normal   M_t, S_{t-1}       M_t = 1.5, S_{t-1} = 0.5, age of M_t = 0                     largest abs difference of P(t) 0.00051, p = 0.218
+   normal   M_t, S_{t-1}       M_t = 1.5, S_{t-1} = 0.5, age of M_t = 1                     largest abs difference of P(t) 0.00031, p = 0.406
+   normal   M_t, S_{t-1}       M_t = 1.2, S_{t-1} = 0.6, age of M_t = 4                     largest abs difference of P(t) 0.00025, p = 0.896
+   normal   M_t, S_{t-1}       M_t = 1.5, S_{t-1} = 0.5, age of S_{t-1} = 1                 largest abs difference of P(t) 0.00028, p = 0.729
+   normal   M_t, S_{t-1}       M_t = 1.2, S_{t-1} = 0.6, age of S_{t-1} = 3                 largest abs difference of P(t) 0.00032, p = 0.908
+   normal   M_t, S_{t-1}       M_t = 1.0, S_{t-1} = 0.8, age of S_{t-1} = 2                 largest abs difference of P(t) 0.00049, p = 0.160
+   uniform  M_t, S_t           M_t = 0.77, S_t = 0.45, age of M_t = 0                       largest abs difference of P(t) 0.00028, p = 0.852
+   uniform  M_t, S_t           M_t = 0.77, S_t = 0.45, age of M_t = 3                       largest abs difference of P(t) 0.00028, p = 0.611
+   uniform  M_t, S_t           M_t = 0.58, S_t = -0.08, age of M_t = 1                      largest abs difference of P(t) 0.00050, p = 0.518
+   uniform  M_t, S_t           M_t = 0.77, S_t = 0.45, age of S_t = 0                       largest abs difference of P(t) 0.00023, p = 0.966
+   uniform  M_t, S_t           M_t = 0.77, S_t = 0.45, age of S_t = 4                       largest abs difference of P(t) 0.00047, p = 0.205
+   uniform  M_t, S_t           M_t = 0.87, S_t = 0.16, age of S_t = 1                       largest abs difference of P(t) 0.00034, p = 0.529
+   uniform  M_{t-1}, S_{t-1}   M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1           largest abs difference of P(t) 0.00027, p = 0.798
+   uniform  M_{t-1}, S_{t-1}   M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5           largest abs difference of P(t) 0.00036, p = 0.667
+   uniform  M_{t-1}, S_{t-1}   M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1           largest abs difference of P(t) 0.00024, p = 0.938
+   uniform  M_{t-1}, S_{t-1}   M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6           largest abs difference of P(t) 0.00069, p = 0.188
+   uniform  M_{t-1}, S_t       M_{t-1} = S_t = 0.68, age of M_{t-1} = 2                     largest abs difference of P(t) 0.00021, p = 0.965
+   uniform  M_{t-1}, S_t       M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1               largest abs difference of P(t) 0.00034, p = 0.597
+   uniform  M_{t-1}, S_t       M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4               largest abs difference of P(t) 0.00023, p = 0.892
+   uniform  M_{t-1}, S_t       M_{t-1} = S_t = 0.68, age of S_t = 3                         largest abs difference of P(t) 0.00025, p = 0.761
+   uniform  M_{t-1}, S_t       M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0                   largest abs difference of P(t) 0.00021, p = 0.927
+   uniform  M_{t-1}, S_t       M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2                   largest abs difference of P(t) 0.00036, p = 0.334
+   uniform  M_{t-1}, S_t       M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5                   largest abs difference of P(t) 0.00046, p = 0.363
+   uniform  M_t, S_{t-1}       M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0                   largest abs difference of P(t) 0.00067, p = 0.210
+   uniform  M_t, S_{t-1}       M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1                   largest abs difference of P(t) 0.00031, p = 0.657
+   uniform  M_t, S_{t-1}       M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4                   largest abs difference of P(t) 0.00038, p = 0.640
+   uniform  M_t, S_{t-1}       M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1               largest abs difference of P(t) 0.00056, p = 0.060
+   uniform  M_t, S_{t-1}       M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3               largest abs difference of P(t) 0.00037, p = 0.697
+   uniform  M_t, S_{t-1}       M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2               largest abs difference of P(t) 0.00049, p = 0.334
+   46 p-values: smallest 0.0600, 0 below 0.01, 0 below 0.05 (by chance 2.3)

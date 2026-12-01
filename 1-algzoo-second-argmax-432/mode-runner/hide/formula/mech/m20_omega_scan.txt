@@ -1,0 +1,11 @@
+omega (deg) | mech6 form: validation, fitted psi | without the pulse terms and the decay: validation, psi
+   30.00    | 4.275%,   52.6  (peak at e = 2.75)   | 6.544%,   36.7
+   34.00    | 4.104%,   60.1  (peak at e = 2.77)   | 6.495%,   44.4
+   36.00    | 4.028%,   63.9  (peak at e = 2.77)   | 6.496%,   48.3
+   38.00    | 3.965%,   67.7  (peak at e = 2.78)   | 6.521%,   52.3
+   40.00    | 3.919%,   71.6  (peak at e = 2.79)   | 6.572%,   56.2
+   42.75    | 3.890%,   77.1  (peak at e = 2.80)   | 6.694%,   61.5
+   45.00    | 3.902%,   81.6  (peak at e = 2.81)   | 6.840%,   65.8
+   48.00    | 3.975%,   87.7  (peak at e = 2.83)   | 7.097%,   71.4
+   52.00    | 4.167%,   96.0  (peak at e = 2.85)   | 7.528%,   78.8
+omega fitted: 43.13 deg, validation 3.890%

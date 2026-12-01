@@ -1,0 +1,12 @@
+per cell, Mp+, S+: variance left on held-out states 3.69%
+per cell, Mp+, S+, T+: variance left on held-out states 1.24%
+
+coefficients of S+ and T+ (with T+ in the fit) by e, averaged over the cells of each group (rows: groups; columns e = 1..8)
+  after, m >= 2                      S+    5.36   5.92   6.15   5.34   3.45   1.63   1.29    nan
+  after, m >= 2                      T+    0.77   0.73   0.76   1.16   2.66   3.74   4.05    nan
+  before, m >= 2                     S+    5.39   5.57   5.68   4.64   2.36   0.49   0.38    nan
+  before, m >= 2                     T+    0.79   0.76   0.69   1.44   3.17   4.78   5.00    nan
+  after, m = 0 (x_t new runner-up)   S+    4.14   3.97   4.98   3.92   1.22  -1.31  -1.37  -0.49
+  after, m = 0 (x_t new runner-up)   T+    1.84   1.99   1.12   2.50   5.07   6.74   6.42   5.80
+  diagonal (x_t new maximum)         Mp+    nan    nan    nan    nan    nan    nan    nan    nan
+  diagonal (x_t new maximum)         T+    1.62   1.48   1.00   2.78   5.50   7.81   8.37   7.32

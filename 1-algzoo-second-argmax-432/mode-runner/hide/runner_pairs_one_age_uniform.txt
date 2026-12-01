@@ -1,0 +1,25 @@
+
+
+######## inputs iid uniform; 4,000,000 natural states, 200,000 groups of K = 32 ########
+y over natural states: mean 3.5562, variance 5.1154
+ratio = y / M_t on the states whose runner-up value of the pair is positive (variance of the ratio there in brackets)
+
+| pair | also fixed | V = E[Var(y given fixed)] | s.e. | V / Var(y) | where x_t is below S_{t-1} | new runner-up | new maximum | ratio: variance left | check: between + V | check: largest change of a fixed quantity | check: largest abs z | which |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M_t, S_t | age of M_t | 0.4663 | 0.0013 | 0.0912 | 0.446 | 0.334 | 0.670 | 0.2319 (3.840) | 5.1130 | 0.0e+00 | 1.58 | y |
+| M_t, S_t | age of M_t and t | 0.4477 | 0.0014 | 0.0875 | 0.436 | 0.292 | 0.643 | 0.2204 (3.840) | 5.1133 | 0.0e+00 | 1.15 | y |
+| M_t, S_t | age of S_t | 0.5820 | 0.0014 | 0.1138 | 0.617 | 0.551 | 0.487 | 0.2773 (3.840) | 5.1155 | 0.0e+00 | 1.37 | x |
+| M_t, S_t | age of S_t and t | 0.5595 | 0.0015 | 0.1094 | 0.595 | 0.536 | 0.455 | 0.2653 (3.840) | 5.1152 | 0.0e+00 | 1.16 | x |
+| M_t, S_{t-1} | age of M_t | 0.6629 | 0.0017 | 0.1296 | 0.469 | 0.569 | 1.456 | 0.2833 (3.257) | 5.1155 | 0.0e+00 | 1.05 | x |
+| M_t, S_{t-1} | age of M_t and t | 0.6329 | 0.0017 | 0.1237 | 0.448 | 0.559 | 1.371 | 0.2643 (3.257) | 5.1123 | 0.0e+00 | 1.06 | aMp |
+| M_t, S_{t-1} | age of S_{t-1} | 0.6958 | 0.0015 | 0.1360 | 0.574 | 0.916 | 0.914 | 0.2934 (3.257) | 5.1172 | 0.0e+00 | 1.17 | x |
+| M_t, S_{t-1} | age of S_{t-1} and t | 0.6709 | 0.0016 | 0.1311 | 0.551 | 0.890 | 0.884 | 0.2789 (3.257) | 5.1162 | 0.0e+00 | 1.00 | case1 |
+| M_{t-1}, S_t | age of M_{t-1} | 0.4202 | 0.0013 | 0.0822 | 0.446 | 0.338 | 0.411 | 0.2377 (3.840) | 5.1116 | 0.0e+00 | 0.99 | y |
+| M_{t-1}, S_t | age of M_{t-1} and t | 0.4017 | 0.0014 | 0.0785 | 0.435 | 0.292 | 0.390 | 0.2263 (3.840) | 5.1108 | 0.0e+00 | 1.28 | y |
+| M_{t-1}, S_t | age of S_t | 0.4013 | 0.0012 | 0.0785 | 0.357 | 0.551 | 0.410 | 0.2257 (3.840) | 5.1149 | 0.0e+00 | 1.83 | x |
+| M_{t-1}, S_t | age of S_t and t | 0.3835 | 0.0013 | 0.0750 | 0.340 | 0.533 | 0.391 | 0.2139 (3.840) | 5.1139 | 0.0e+00 | 1.68 | y |
+| M_{t-1}, S_{t-1} | age of M_{t-1} | 0.5827 | 0.0013 | 0.1139 | 0.573 | 0.839 | 0.363 | 0.3114 (3.257) | 5.1137 | 0.0e+00 | 0.55 | S |
+| M_{t-1}, S_{t-1} | age of M_{t-1} and t | 0.5675 | 0.0013 | 0.1109 | 0.554 | 0.831 | 0.353 | 0.3012 (3.257) | 5.1152 | 0.0e+00 | 0.96 | S |
+| M_{t-1}, S_{t-1} | age of S_{t-1} | 0.6397 | 0.0013 | 0.1250 | 0.620 | 0.949 | 0.404 | 0.3384 (3.257) | 5.1184 | 0.0e+00 | 1.18 | x |
+| M_{t-1}, S_{t-1} | age of S_{t-1} and t | 0.6138 | 0.0013 | 0.1200 | 0.594 | 0.915 | 0.386 | 0.3237 (3.257) | 5.1186 | 0.0e+00 | 1.08 | S |
+checks: 150 values of z, 0 above 2 and 0 above 3 (by chance about 7 and 0.4; values for one quantity share the natural states).  'between + V' must equal the variance of y over the 200,000 states of the groups, 5.1131.

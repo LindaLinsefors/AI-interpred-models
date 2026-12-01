@@ -1,0 +1,44 @@
+2000000 natural states against 2000000 fresh states (one per group); Kolmogorov-Smirnov statistic D and p-value
+
+-- fresh states drawn given G4
+   y                                  D = 0.00096   p = 0.320
+   y at t = 9                         D = 0.00199   p = 0.706
+   y, new maximum                     D = 0.00265   p = 0.161
+   y, age of maximum >= 5             D = 0.00150   p = 0.704
+   third largest of x_0..x_t          D = 0.00069   p = 0.735
+   mean of x_0..x_t                   D = 0.00064   p = 0.811
+   t + uniform noise                  D = 0.00156   p = 0.016
+   age of runner-up + uniform noise   D = 0.00111   p = 0.168
+
+-- fresh states drawn given G4, t
+   y                                  D = 0.00066   p = 0.783
+   y at t = 9                         D = 0.00333   p = 0.123
+   y, new maximum                     D = 0.00225   p = 0.324
+   y, age of maximum >= 5             D = 0.00207   p = 0.300
+   third largest of x_0..x_t          D = 0.00036   p = 0.999
+   mean of x_0..x_t                   D = 0.00083   p = 0.489
+   t + uniform noise                  D = 0.00071   p = 0.695
+   age of runner-up + uniform noise   D = 0.00102   p = 0.250
+
+-- fresh states drawn given (M_t, S_t)
+   y                                  D = 0.00070   p = 0.703
+   y at t = 9                         D = 0.00185   p = 0.787
+   y, new maximum                     D = 0.00457   p = 0.001
+   y, age of maximum >= 5             D = 0.00208   p = 0.295
+   third largest of x_0..x_t          D = 0.00068   p = 0.744
+   mean of x_0..x_t                   D = 0.00089   p = 0.400
+   t + uniform noise                  D = 0.00076   p = 0.617
+   age of runner-up + uniform noise   D = 0.00117   p = 0.126
+
+-- fresh states drawn given G4, t, positions
+   y                                  D = 0.00126   p = 0.083
+   y at t = 9                         D = 0.00352   p = 0.090
+   y, new maximum                     D = 0.00269   p = 0.149
+   y, age of maximum >= 5             D = 0.00235   p = 0.172
+   third largest of x_0..x_t          D = 0.00119   p = 0.117
+   mean of x_0..x_t                   D = 0.00154   p = 0.017
+   t + uniform noise                  D = 0.00100   p = 0.267
+   age of runner-up + uniform noise   D = 0.00084   p = 0.475
+
+32 tests: number with p < 0.05: 3 (expected 1.6 if exact); smallest p = 0.0011 for 'y, new maximum' given (M_t, S_t)
+that test again on new samples of 4000000 states: D = 0.00177   p = 0.211

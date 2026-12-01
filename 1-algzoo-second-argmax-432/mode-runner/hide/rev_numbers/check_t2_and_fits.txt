@@ -1,0 +1,11 @@
+t = 2, run 0: Var(y) = 7.4131;  V(four values, t = 2) = 0.2014 +- 0.0002;  ratio 0.0272;  by case below / new runner-up / new maximum: 0.2831 / 0.2674 / 0.0536
+t = 2, run 1: Var(y) = 7.4245;  V(four values, t = 2) = 0.2015 +- 0.0002;  ratio 0.0271;  by case below / new runner-up / new maximum: 0.2836 / 0.2674 / 0.0534
+t = 2, run 2: Var(y) = 7.4167;  V(four values, t = 2) = 0.2011 +- 0.0002;  ratio 0.0271;  by case below / new runner-up / new maximum: 0.2831 / 0.2670 / 0.0534
+
+population, 8,000,000 states: mean y 5.6009, Var(y) 16.4620, sd 4.0573;  shares of the cases [0.6426 0.1788 0.1786] (exact 0.64276, 0.17862);  share S_(t-1) > 0: 0.7529
+Var(y) by step t = 2..9: 7.395, 11.092, 13.578, 14.721, 15.164, 15.129, 14.585, 13.835
+  y ~ Mp+, Sp+, S+: coefficients [1.672 2.419 3.385], centred R2 0.9158
+  y ~ Mp+, Sp+, M+, S+: coefficients [ 1.762  2.386 -0.094  3.426], centred R2 0.9158
+  y ~ Mp+, Sp+: coefficients [2.312 5.02 ], centred R2 0.8752
+  y ~ M+, S+: coefficients [1.275 5.91 ], centred R2 0.8668
+  y ~ Mp+, S+: coefficients [1.765 5.316], centred R2 0.8942

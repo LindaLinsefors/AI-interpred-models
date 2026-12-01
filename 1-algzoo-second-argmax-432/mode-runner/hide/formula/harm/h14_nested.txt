@@ -1,0 +1,12 @@
+H5    5 terms  validation left 4.6003%  M*1*[nd]=+1.857  M*J*[nd]=-1.086  S*1*[all]=+5.622  S*1*[Y]=-1.340  S*s1*[all]=+1.282
+H7    7 terms  validation left 4.0332%  M*1*[nd]=+1.648  M*E1*[nd]=+0.591  M*J*[nd]=-1.137  S*1*[all]=+5.581  S*1*[Y]=-1.278  S*c1*[all]=-0.653  S*s1*[all]=+1.373
+H11  11 terms  validation left 3.7907%  M*1*[nd]=+1.821  M*E1*[nd]=+0.352  M*J*[nd]=-1.235  S*1*[all]=+5.600  S*1*[Y]=-1.605  S*1*[before]=-0.355  S*c1*[all]=-0.928  S*c1*[m2]=+0.627  S*s1*[all]=+1.586  S*s1*[after]=-0.496  S*E1*[young]=+0.968
+H12  12 terms  validation left 3.7709%  added: S*s2*[young]
+H13  13 terms  validation left 3.7506%  added: S*s2*[Y], M*c1*[before]
+H14  14 terms  validation left 3.7323%  added: S*s2*[Y], M*c1*[after], S*E1*[nd]
+H15  15 terms  validation left 3.7242%  added: S*s2*[Y], M*c1*[after], S*E1*[nd], M*1*[after]
+H16  16 terms  validation left 3.7197%  added: S*s2*[Y], M*c1*[after], S*E1*[nd], M*s1*[after], S*c2*[all]
+H17  17 terms  validation left 3.7169%  added: S*s2*[Y], M*c1*[after], S*E1*[nd], M*s1*[after], S*c2*[all], S*c1*[after]
+H18  18 terms  validation left 3.7134%  added: S*s2*[Y], M*c1*[after], S*E1*[nd], M*s1*[after], S*c2*[all], S*c1*[after], M*1*[after]
+H19  19 terms  validation left 3.7120%  added: S*s2*[Y], M*c1*[after], S*E1*[nd], M*s1*[after], S*c2*[all], S*c1*[after], M*1*[after], S*J*[Y]
+H20  20 terms  validation left 3.7102%  added: S*s2*[Y], M*c1*[after], S*E1*[nd], M*s1*[after], S*c2*[all], S*c1*[after], M*1*[after], S*J*[Y], M*s2*[young]

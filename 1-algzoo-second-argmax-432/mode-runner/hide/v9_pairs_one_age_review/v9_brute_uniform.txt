@@ -1,0 +1,726 @@
+own y against the lead's y_final on 20,000 natural states: largest difference 3.6e-15
+######## inputs iid uniform; 400,000,000 natural states; tolerances (0.025, 0.01, 0.005); resample K = 400,000 ########
+z = (mean of y, brute force - resample) / s.e.;  p = two-sample chi-square p-value for the counts of the step t, of the age that is NOT fixed, and of the three cases (below S_{t-1} / new runner-up / new maximum)
+
+=== M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 0 ===
+  resample, two fillings of the quantities that are not fixed: mean y 2.7495 / 2.7512 (z -1.01), sd 0.7848 / 0.7850, p(t) 0.680, p(free age) 0.184, p(case) nan
+  resample: P(t = 2..9)        0.150 0.163 0.158 0.142 0.125 0.105 0.087 0.071
+  resample: P(free age = 0..9) 0.000 0.253 0.250 0.176 0.123 0.083 0.054 0.034 0.019 0.008
+  resample: case shares        0.000 0.000 1.000
+  brute eps 0.025: n 302,097
+     P(t = 2..9)        0.150 0.162 0.157 0.144 0.125 0.105 0.087 0.070
+     P(free age = 0..9) 0.000 0.251 0.251 0.177 0.123 0.083 0.055 0.033 0.018 0.008
+     case shares        0.000 0.000 1.000
+  brute eps 0.01: n 48,291
+     P(t = 2..9)        0.152 0.163 0.158 0.141 0.124 0.106 0.086 0.071
+     P(free age = 0..9) 0.000 0.251 0.254 0.178 0.122 0.083 0.052 0.033 0.018 0.008
+     case shares        0.000 0.000 1.000
+  brute eps 0.005: n 12,028
+     P(t = 2..9)        0.156 0.162 0.160 0.137 0.124 0.102 0.086 0.072
+     P(free age = 0..9) 0.000 0.249 0.253 0.184 0.121 0.081 0.053 0.033 0.019 0.008
+     case shares        0.000 0.000 1.000
+  t fixed = 2: brute n 7,333, mean y 2.7620 against 2.7637 / 2.7637 (z -0.50; two fillings z +0.00), sd 0.2910 against 0.2867, p(free age) 0.313, p(case) nan
+  t fixed = 3: brute n 7,849, mean y 2.9643 against 2.9557 / 2.9587 (z +2.04; two fillings z -1.86), sd 0.3614 against 0.3587, p(free age) 0.376, p(case) nan
+  t fixed = 4: brute n 7,619, mean y 2.9866 against 2.9865 / 2.9879 (z +0.02; two fillings z -0.81), sd 0.4138 against 0.4097, p(free age) 0.934, p(case) nan
+  t fixed = 5: brute n 6,804, mean y 2.8718 against 2.8589 / 2.8585 (z +1.52; two fillings z +0.15), sd 0.6729 against 0.6742, p(free age) 0.032, p(case) nan
+  t fixed = 6: brute n 6,008, mean y 2.6746 against 2.6700 / 2.6687 (z +0.35; two fillings z +0.31), sd 0.9689 against 0.9767, p(free age) 0.735, p(case) nan
+  t fixed = 7: brute n 5,114, mean y 2.5216 against 2.4990 / 2.4976 (z +1.39; two fillings z +0.27), sd 1.1373 against 1.1408, p(free age) 0.659, p(case) nan
+  t fixed = 8: brute n 4,154, mean y 2.4156 against 2.4307 / 2.4250 (z -0.84; two fillings z +1.11), sd 1.1406 against 1.1348, p(free age) 0.461, p(case) nan
+  t fixed = 9: brute n 3,410, mean y 2.4762 against 2.4304 / 2.4334 (z +2.55; two fillings z -0.63), sd 1.0289 against 1.0536, p(free age) 0.065, p(case) nan
+
+=== M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 3 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.9665 / 3.9669 (z -0.34), sd 0.4853 / 0.4849, p(t) 0.818, p(free age) 0.018, p(case) 0.945
+  resample: P(t = 2..9)        0.000 0.192 0.185 0.169 0.146 0.123 0.103 0.084
+  resample: P(free age = 0..9) 0.208 0.207 0.206 0.000 0.144 0.099 0.065 0.040 0.022 0.009
+  resample: case shares        0.792 0.208 0.000
+  brute eps 0.025: n 258,059
+     P(t = 2..9)        0.000 0.191 0.185 0.169 0.146 0.123 0.102 0.084
+     P(free age = 0..9) 0.208 0.209 0.207 0.000 0.143 0.097 0.064 0.039 0.022 0.009
+     case shares        0.792 0.208 0.000
+  brute eps 0.01: n 41,295
+     P(t = 2..9)        0.000 0.188 0.186 0.168 0.146 0.123 0.106 0.083
+     P(free age = 0..9) 0.205 0.207 0.209 0.000 0.142 0.100 0.066 0.039 0.022 0.009
+     case shares        0.795 0.205 0.000
+  brute eps 0.005: n 10,305
+     P(t = 2..9)        0.000 0.191 0.181 0.165 0.150 0.122 0.103 0.088
+     P(free age = 0..9) 0.209 0.209 0.206 0.000 0.138 0.100 0.067 0.039 0.024 0.009
+     case shares        0.791 0.209 0.000
+  t fixed = 3: brute n 7,777, mean y 3.7803 against 3.7736 / 3.7732 (z +1.12; two fillings z +0.18), sd 0.5115 against 0.5074, p(free age) 0.326, p(case) 0.501
+  t fixed = 4: brute n 7,677, mean y 3.9411 against 3.9373 / 3.9380 (z +0.68; two fillings z -0.35), sd 0.4751 against 0.4733, p(free age) 0.847, p(case) 0.825
+  t fixed = 5: brute n 6,934, mean y 4.0536 against 4.0525 / 4.0513 (z +0.20; two fillings z +0.60), sd 0.4394 against 0.4388, p(free age) 0.337, p(case) 0.173
+  t fixed = 6: brute n 6,023, mean y 4.1212 against 4.1185 / 4.1183 (z +0.50; two fillings z +0.14), sd 0.3978 against 0.3971, p(free age) 0.418, p(case) 0.490
+  t fixed = 7: brute n 5,081, mean y 4.0929 against 4.0910 / 4.0909 (z +0.34; two fillings z +0.08), sd 0.3807 against 0.3802, p(free age) 0.234, p(case) 0.978
+  t fixed = 8: brute n 4,359, mean y 3.9757 against 3.9809 / 3.9784 (z -0.68; two fillings z +1.15), sd 0.4946 against 0.4802, p(free age) 0.750, p(case) 0.434
+  t fixed = 9: brute n 3,444, mean y 3.8628 against 3.8414 / 3.8460 (z +1.99; two fillings z -1.64), sd 0.6184 against 0.6268, p(free age) 0.456, p(case) 0.151
+
+=== M_t, S_t | M_t = 0.58, S_t = -0.08, age of M_t = 1 ===
+  resample, two fillings of the quantities that are not fixed: mean y 0.4549 / 0.4547 (z +1.60), sd 0.0791 / 0.0792, p(t) 0.624, p(free age) 0.697, p(case) 0.367
+  resample: P(t = 2..9)        0.382 0.264 0.161 0.093 0.051 0.027 0.014 0.007
+  resample: P(free age = 0..9) 0.352 0.000 0.353 0.162 0.074 0.034 0.015 0.007 0.003 0.001
+  resample: case shares        0.648 0.352 0.000
+  brute eps 0.025: n 75,478
+     P(t = 2..9)        0.378 0.266 0.161 0.094 0.051 0.028 0.014 0.008
+     P(free age = 0..9) 0.351 0.000 0.353 0.164 0.072 0.035 0.015 0.007 0.003 0.001
+     case shares        0.649 0.351 0.000
+  brute eps 0.01: n 12,118
+     P(t = 2..9)        0.375 0.270 0.162 0.096 0.050 0.026 0.015 0.006
+     P(free age = 0..9) 0.352 0.000 0.353 0.161 0.072 0.034 0.018 0.007 0.002 0.001
+     case shares        0.648 0.352 0.000
+  brute eps 0.005: n 3,044
+     P(t = 2..9)        0.371 0.273 0.171 0.091 0.053 0.027 0.011 0.003
+     P(free age = 0..9) 0.344 0.000 0.366 0.163 0.074 0.028 0.016 0.006 0.002 0.001
+     case shares        0.656 0.344 0.000
+  t fixed = 2: brute n 4,548, mean y 0.5153 against 0.5153 / 0.5153 (z -0.01; two fillings z -0.26), sd 0.0247 against 0.0243, p(free age) 0.737, p(case) 0.737
+  t fixed = 3: brute n 3,267, mean y 0.4751 against 0.4746 / 0.4746 (z +0.93; two fillings z +0.19), sd 0.0334 against 0.0329, p(free age) 0.422, p(case) 0.291
+  t fixed = 4: brute n 1,959, mean y 0.4298 against 0.4277 / 0.4273 (z +1.99; two fillings z +1.70), sd 0.0461 against 0.0441, p(free age) 0.704, p(case) 0.358
+  t fixed = 5: brute n 1,167, mean y 0.3705 against 0.3712 / 0.3711 (z -0.51; two fillings z +0.36), sd 0.0470 against 0.0480, p(free age) 0.875, p(case) 0.837
+  t fixed = 6: brute n 605, mean y 0.3206 against 0.3224 / 0.3226 (z -0.80; two fillings z -0.91), sd 0.0555 against 0.0514, p(free age) 0.060, p(case) 0.349
+  t fixed = 7: brute n 320, mean y 0.2859 against 0.2855 / 0.2853 (z +0.13; two fillings z +0.83), sd 0.0553 against 0.0551, p(free age) 0.515, p(case) 0.906
+
+=== M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 0 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.2561 / 3.2565 (z -0.27), sd 0.6377 / 0.6357, p(t) 0.358, p(free age) 0.073, p(case) nan
+  resample: P(t = 2..9)        0.149 0.163 0.158 0.143 0.125 0.105 0.087 0.070
+  resample: P(free age = 0..9) 0.000 0.252 0.250 0.177 0.122 0.084 0.055 0.033 0.019 0.008
+  resample: case shares        0.000 1.000 0.000
+  brute eps 0.025: n 302,601
+     P(t = 2..9)        0.151 0.163 0.157 0.142 0.125 0.106 0.087 0.071
+     P(free age = 0..9) 0.000 0.251 0.252 0.177 0.122 0.083 0.054 0.034 0.018 0.008
+     case shares        0.000 1.000 0.000
+  brute eps 0.01: n 48,196
+     P(t = 2..9)        0.153 0.163 0.159 0.142 0.124 0.106 0.084 0.069
+     P(free age = 0..9) 0.000 0.254 0.255 0.176 0.118 0.084 0.055 0.034 0.017 0.008
+     case shares        0.000 1.000 0.000
+  brute eps 0.005: n 12,059
+     P(t = 2..9)        0.153 0.163 0.156 0.143 0.122 0.107 0.083 0.072
+     P(free age = 0..9) 0.000 0.253 0.254 0.178 0.115 0.084 0.057 0.034 0.017 0.008
+     case shares        0.000 1.000 0.000
+  t fixed = 2: brute n 7,395, mean y 3.0328 against 3.0231 / 3.0250 (z +2.32; two fillings z -1.17), sd 0.3464 against 0.3458, p(free age) 0.193, p(case) nan
+  t fixed = 3: brute n 7,869, mean y 3.2975 against 3.2963 / 3.2969 (z +0.22; two fillings z -0.28), sd 0.4628 against 0.4633, p(free age) 0.633, p(case) nan
+  t fixed = 4: brute n 7,653, mean y 3.4274 against 3.4223 / 3.4228 (z +0.88; two fillings z -0.24), sd 0.4832 against 0.4788, p(free age) 0.257, p(case) nan
+  t fixed = 5: brute n 6,835, mean y 3.3498 against 3.3535 / 3.3542 (z -0.46; two fillings z -0.24), sd 0.6424 against 0.6376, p(free age) 0.213, p(case) nan
+  t fixed = 6: brute n 5,960, mean y 3.2905 against 3.2797 / 3.2734 (z +1.08; two fillings z +1.85), sd 0.7549 against 0.7622, p(free age) 0.887, p(case) nan
+  t fixed = 7: brute n 5,121, mean y 3.2071 against 3.2307 / 3.2285 (z -2.02; two fillings z +0.61), sd 0.8154 against 0.8048, p(free age) 0.635, p(case) nan
+  t fixed = 8: brute n 4,033, mean y 3.1913 against 3.1882 / 3.1917 (z +0.23; two fillings z -0.97), sd 0.8233 against 0.8120, p(free age) 0.247, p(case) nan
+  t fixed = 9: brute n 3,330, mean y 3.1656 against 3.1674 / 3.1674 (z -0.13; two fillings z -0.01), sd 0.7961 against 0.7839, p(free age) 0.728, p(case) nan
+
+=== M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 4 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.8896 / 3.8866 (z +2.41), sd 0.5585 / 0.5604, p(t) 0.227, p(free age) 0.034, p(case) 0.008
+  resample: P(t = 2..9)        0.000 0.000 0.229 0.208 0.180 0.153 0.127 0.102
+  resample: P(free age = 0..9) 0.177 0.177 0.178 0.179 0.000 0.121 0.079 0.050 0.027 0.011
+  resample: case shares        0.823 0.000 0.177
+  brute eps 0.025: n 208,555
+     P(t = 2..9)        0.000 0.000 0.228 0.208 0.181 0.153 0.127 0.103
+     P(free age = 0..9) 0.179 0.177 0.179 0.178 0.000 0.121 0.080 0.049 0.027 0.011
+     case shares        0.821 0.000 0.179
+  brute eps 0.01: n 33,162
+     P(t = 2..9)        0.000 0.000 0.229 0.207 0.182 0.151 0.128 0.104
+     P(free age = 0..9) 0.177 0.179 0.178 0.177 0.000 0.121 0.080 0.048 0.028 0.011
+     case shares        0.823 0.000 0.177
+  brute eps 0.005: n 8,222
+     P(t = 2..9)        0.000 0.000 0.233 0.198 0.181 0.144 0.134 0.110
+     P(free age = 0..9) 0.177 0.186 0.174 0.172 0.000 0.116 0.083 0.049 0.029 0.012
+     case shares        0.823 0.000 0.177
+  t fixed = 4: brute n 7,587, mean y 3.7631 against 3.7562 / 3.7647 (z +0.86; two fillings z -2.83), sd 0.6725 against 0.6732, p(free age) 0.843, p(case) 0.704
+  t fixed = 5: brute n 6,864, mean y 3.8889 against 3.8841 / 3.8824 (z +0.66; two fillings z +0.66), sd 0.5811 against 0.5937, p(free age) 0.271, p(case) 0.212
+  t fixed = 6: brute n 6,022, mean y 3.9384 against 3.9408 / 3.9420 (z -0.33; two fillings z -0.49), sd 0.5359 against 0.5279, p(free age) 0.510, p(case) 0.763
+  t fixed = 7: brute n 4,995, mean y 3.9648 against 3.9689 / 3.9692 (z -0.60; two fillings z -0.15), sd 0.4757 against 0.4748, p(free age) 0.660, p(case) 0.638
+  t fixed = 8: brute n 4,230, mean y 3.9669 against 3.9582 / 3.9615 (z +1.26; two fillings z -1.70), sd 0.4377 against 0.4381, p(free age) 0.929, p(case) 0.500
+  t fixed = 9: brute n 3,464, mean y 3.8824 against 3.8856 / 3.8859 (z -0.38; two fillings z -0.12), sd 0.4778 against 0.4655, p(free age) 0.715, p(case) 0.611
+
+=== M_t, S_t | M_t = 0.87, S_t = 0.16, age of S_t = 1 ===
+  resample, two fillings of the quantities that are not fixed: mean y 1.9112 / 1.9122 (z -0.58), sd 0.7748 / 0.7746, p(t) 0.329, p(free age) 0.494, p(case) 0.456
+  resample: P(t = 2..9)        0.259 0.226 0.175 0.127 0.089 0.060 0.040 0.025
+  resample: P(free age = 0..9) 0.305 0.000 0.305 0.176 0.100 0.056 0.031 0.016 0.008 0.003
+  resample: case shares        0.695 0.000 0.305
+  brute eps 0.025: n 139,458
+     P(t = 2..9)        0.260 0.226 0.176 0.126 0.088 0.060 0.040 0.025
+     P(free age = 0..9) 0.305 0.000 0.305 0.176 0.100 0.057 0.031 0.016 0.008 0.003
+     case shares        0.695 0.000 0.305
+  brute eps 0.01: n 22,227
+     P(t = 2..9)        0.259 0.226 0.177 0.127 0.087 0.061 0.041 0.023
+     P(free age = 0..9) 0.302 0.000 0.309 0.175 0.099 0.057 0.031 0.016 0.007 0.003
+     case shares        0.698 0.000 0.302
+  brute eps 0.005: n 5,583
+     P(t = 2..9)        0.250 0.231 0.181 0.130 0.084 0.064 0.040 0.020
+     P(free age = 0..9) 0.300 0.000 0.308 0.173 0.102 0.060 0.032 0.016 0.007 0.002
+     case shares        0.700 0.000 0.300
+  t fixed = 2: brute n 5,764, mean y 1.8124 against 1.8048 / 1.8037 (z +0.61; two fillings z +0.26), sd 0.9239 against 0.9236, p(free age) 0.556, p(case) 0.556
+  t fixed = 3: brute n 5,023, mean y 1.9038 against 1.8987 / 1.8983 (z +0.44; two fillings z +0.10), sd 0.7989 against 0.7942, p(free age) 0.898, p(case) 0.873
+  t fixed = 4: brute n 3,926, mean y 2.0083 against 1.9927 / 1.9920 (z +1.33; two fillings z +0.23), sd 0.7183 against 0.7197, p(free age) 0.745, p(case) 0.493
+  t fixed = 5: brute n 2,812, mean y 2.0108 against 2.0096 / 2.0120 (z +0.09; two fillings z -0.81), sd 0.6705 against 0.6619, p(free age) 0.212, p(case) 0.995
+  t fixed = 6: brute n 1,932, mean y 1.9772 against 1.9693 / 1.9689 (z +0.55; two fillings z +0.12), sd 0.6260 against 0.6403, p(free age) 0.704, p(case) 0.196
+  t fixed = 7: brute n 1,352, mean y 1.9072 against 1.9270 / 1.9279 (z -1.15; two fillings z -0.32), sd 0.6291 against 0.6292, p(free age) 0.417, p(case) 0.522
+  t fixed = 8: brute n 903, mean y 1.9165 against 1.8967 / 1.8975 (z +0.99; two fillings z -0.31), sd 0.6015 against 0.6162, p(free age) 0.044, p(case) 0.184
+  t fixed = 9: brute n 515, mean y 1.8861 against 1.8657 / 1.8671 (z +0.80; two fillings z -0.52), sd 0.5815 against 0.6030, p(free age) 0.579, p(case) 0.698
+
+=== M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.6217 / 3.6234 (z -0.89), sd 0.8442 / 0.8417, p(t) 0.136, p(free age) 0.075, p(case) 0.938
+  resample: P(t = 2..9)        0.100 0.145 0.158 0.153 0.138 0.120 0.102 0.083
+  resample: P(free age = 0..9) 0.000 0.000 0.336 0.235 0.163 0.112 0.072 0.046 0.025 0.011
+  resample: case shares        0.725 0.160 0.115
+  brute eps 0.025: n 311,925
+     P(t = 2..9)        0.099 0.145 0.157 0.152 0.138 0.121 0.102 0.085
+     P(free age = 0..9) 0.000 0.000 0.336 0.236 0.163 0.112 0.073 0.045 0.025 0.010
+     case shares        0.726 0.159 0.115
+  brute eps 0.01: n 49,553
+     P(t = 2..9)        0.100 0.144 0.157 0.153 0.139 0.120 0.101 0.086
+     P(free age = 0..9) 0.000 0.000 0.336 0.236 0.165 0.110 0.071 0.045 0.025 0.011
+     case shares        0.725 0.160 0.115
+  brute eps 0.005: n 12,386
+     P(t = 2..9)        0.097 0.149 0.157 0.147 0.142 0.120 0.103 0.084
+     P(free age = 0..9) 0.000 0.000 0.334 0.232 0.169 0.109 0.071 0.047 0.026 0.011
+     case shares        0.732 0.157 0.111
+  t fixed = 2: brute n 4,944, mean y 3.8249 against 3.8224 / 3.8262 (z +0.34; two fillings z -1.68), sd 0.4923 against 0.4913, p(free age) nan, p(case) 0.987
+  t fixed = 3: brute n 7,148, mean y 3.7175 against 3.7254 / 3.7244 (z -1.14; two fillings z +0.38), sd 0.5692 against 0.5686, p(free age) 0.358, p(case) 0.730
+  t fixed = 4: brute n 7,775, mean y 3.8174 against 3.8127 / 3.8146 (z +0.69; two fillings z -0.73), sd 0.5730 against 0.5708, p(free age) 0.161, p(case) 0.591
+  t fixed = 5: brute n 7,578, mean y 3.8067 against 3.7928 / 3.7913 (z +1.86; two fillings z +0.54), sd 0.6264 against 0.6207, p(free age) 0.041, p(case) 0.289
+  t fixed = 6: brute n 6,884, mean y 3.6536 against 3.6478 / 3.6441 (z +0.58; two fillings z +1.02), sd 0.7966 against 0.8073, p(free age) 0.451, p(case) 0.484
+  t fixed = 7: brute n 5,960, mean y 3.4568 against 3.4390 / 3.4399 (z +1.29; two fillings z -0.19), sd 1.0355 against 1.0440, p(free age) 0.828, p(case) 0.544
+  t fixed = 8: brute n 5,018, mean y 3.2624 against 3.2722 / 3.2687 (z -0.58; two fillings z +0.67), sd 1.1718 against 1.1720, p(free age) 0.915, p(case) 0.581
+  t fixed = 9: brute n 4,246, mean y 3.1719 against 3.1893 / 3.1843 (z -0.95; two fillings z +0.95), sd 1.1694 against 1.1756, p(free age) 0.432, p(case) 0.866
+
+=== M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5 ===
+  resample, two fillings of the quantities that are not fixed: mean y 2.6318 / 2.6335 (z -2.55), sd 0.2872 / 0.2871, p(t) 0.377, p(free age) 0.115, p(case) 0.061
+  resample: P(t = 2..9)        0.000 0.000 0.000 0.327 0.253 0.188 0.136 0.097
+  resample: P(free age = 0..9) 0.000 0.195 0.194 0.194 0.196 0.000 0.113 0.063 0.032 0.012
+  resample: case shares        0.621 0.219 0.159
+  brute eps 0.025: n 91,183
+     P(t = 2..9)        0.000 0.000 0.000 0.326 0.252 0.188 0.136 0.097
+     P(free age = 0..9) 0.000 0.195 0.196 0.194 0.196 0.000 0.113 0.061 0.032 0.013
+     case shares        0.623 0.219 0.158
+  brute eps 0.01: n 14,796
+     P(t = 2..9)        0.000 0.000 0.000 0.322 0.250 0.192 0.139 0.096
+     P(free age = 0..9) 0.000 0.197 0.193 0.197 0.192 0.000 0.113 0.064 0.030 0.014
+     case shares        0.624 0.215 0.161
+  brute eps 0.005: n 3,667
+     P(t = 2..9)        0.000 0.000 0.000 0.323 0.254 0.198 0.131 0.094
+     P(free age = 0..9) 0.000 0.194 0.190 0.200 0.194 0.000 0.114 0.065 0.030 0.014
+     case shares        0.623 0.218 0.160
+  t fixed = 5: brute n 4,769, mean y 2.6245 against 2.6250 / 2.6254 (z -0.12; two fillings z -0.27), sd 0.3035 against 0.2992, p(free age) 0.775, p(case) 0.793
+  t fixed = 6: brute n 3,704, mean y 2.6412 against 2.6430 / 2.6437 (z -0.39; two fillings z -0.49), sd 0.2889 against 0.2882, p(free age) 0.274, p(case) 0.884
+  t fixed = 7: brute n 2,844, mean y 2.6403 against 2.6442 / 2.6439 (z -0.74; two fillings z +0.27), sd 0.2816 against 0.2775, p(free age) 0.751, p(case) 0.873
+  t fixed = 8: brute n 2,052, mean y 2.6256 against 2.6370 / 2.6363 (z -1.90; two fillings z +0.54), sd 0.2677 against 0.2681, p(free age) 0.357, p(case) 0.096
+  t fixed = 9: brute n 1,427, mean y 2.6001 against 2.6058 / 2.6053 (z -0.72; two fillings z +0.39), sd 0.2934 against 0.2814, p(free age) 0.667, p(case) 0.059
+
+=== M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.7896 / 3.7882 (z +0.72), sd 0.8727 / 0.8723, p(t) 0.016, p(free age) 0.957, p(case) 0.074
+  resample: P(t = 2..9)        0.101 0.144 0.159 0.152 0.139 0.120 0.101 0.084
+  resample: P(free age = 0..9) 0.000 0.000 0.336 0.236 0.164 0.111 0.073 0.045 0.025 0.011
+  resample: case shares        0.724 0.161 0.115
+  brute eps 0.025: n 313,461
+     P(t = 2..9)        0.100 0.146 0.157 0.153 0.137 0.121 0.102 0.085
+     P(free age = 0..9) 0.000 0.000 0.336 0.238 0.163 0.111 0.072 0.045 0.025 0.011
+     case shares        0.724 0.161 0.115
+  brute eps 0.01: n 49,915
+     P(t = 2..9)        0.100 0.144 0.158 0.154 0.137 0.121 0.100 0.087
+     P(free age = 0..9) 0.000 0.000 0.335 0.236 0.165 0.113 0.071 0.045 0.024 0.011
+     case shares        0.725 0.159 0.115
+  brute eps 0.005: n 12,686
+     P(t = 2..9)        0.102 0.148 0.158 0.152 0.134 0.122 0.097 0.088
+     P(free age = 0..9) 0.000 0.000 0.340 0.236 0.165 0.109 0.071 0.046 0.024 0.010
+     case shares        0.723 0.160 0.117
+  t fixed = 2: brute n 4,969, mean y 4.1171 against 4.1110 / 4.1116 (z +0.73; two fillings z -0.26), sd 0.5763 against 0.5702, p(free age) nan, p(case) 0.964
+  t fixed = 3: brute n 7,184, mean y 3.9298 against 3.9345 / 3.9362 (z -0.53; two fillings z -0.52), sd 0.7170 against 0.7253, p(free age) 0.644, p(case) 0.532
+  t fixed = 4: brute n 7,887, mean y 4.0266 against 4.0223 / 4.0229 (z +0.54; two fillings z -0.20), sd 0.6811 against 0.6783, p(free age) 0.813, p(case) 0.801
+  t fixed = 5: brute n 7,669, mean y 3.9496 against 3.9524 / 3.9564 (z -0.35; two fillings z -1.34), sd 0.6602 against 0.6662, p(free age) 0.628, p(case) 0.474
+  t fixed = 6: brute n 6,840, mean y 3.7223 against 3.7123 / 3.7091 (z +0.87; two fillings z +0.75), sd 0.9237 against 0.9252, p(free age) 0.816, p(case) 0.796
+  t fixed = 7: brute n 6,036, mean y 3.5482 against 3.5271 / 3.5257 (z +1.51; two fillings z +0.30), sd 1.0572 against 1.0493, p(free age) 0.441, p(case) 0.146
+  t fixed = 8: brute n 5,006, mean y 3.3953 against 3.4157 / 3.4159 (z -1.35; two fillings z -0.06), sd 1.0391 against 1.0488, p(free age) 0.619, p(case) 0.176
+  t fixed = 9: brute n 4,324, mean y 3.3846 against 3.3643 / 3.3615 (z +1.32; two fillings z +0.64), sd 0.9857 against 0.9987, p(free age) 0.359, p(case) 0.622
+
+=== M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6 ===
+  resample, two fillings of the quantities that are not fixed: mean y 2.7576 / 2.7556 (z +1.05), sd 0.8877 / 0.8869, p(t) 0.851, p(free age) 0.362, p(case) 0.944
+  resample: P(t = 2..9)        0.000 0.000 0.000 0.000 0.375 0.280 0.201 0.143
+  resample: P(free age = 0..9) 0.000 0.169 0.169 0.167 0.168 0.169 0.000 0.093 0.047 0.018
+  resample: case shares        0.620 0.221 0.160
+  brute eps 0.025: n 61,397
+     P(t = 2..9)        0.000 0.000 0.000 0.000 0.374 0.281 0.200 0.145
+     P(free age = 0..9) 0.000 0.166 0.169 0.169 0.167 0.169 0.000 0.094 0.048 0.019
+     case shares        0.619 0.220 0.161
+  brute eps 0.01: n 9,838
+     P(t = 2..9)        0.000 0.000 0.000 0.000 0.375 0.283 0.198 0.145
+     P(free age = 0..9) 0.000 0.166 0.169 0.166 0.170 0.170 0.000 0.092 0.048 0.020
+     case shares        0.622 0.216 0.162
+  brute eps 0.005: n 2,494
+     P(t = 2..9)        0.000 0.000 0.000 0.000 0.367 0.289 0.204 0.140
+     P(free age = 0..9) 0.000 0.171 0.170 0.170 0.166 0.168 0.000 0.089 0.046 0.020
+     case shares        0.612 0.229 0.159
+  t fixed = 6: brute n 3,686, mean y 2.8407 against 2.8382 / 2.8374 (z +0.17; two fillings z +0.20), sd 0.9127 against 0.9325, p(free age) 0.901, p(case) 0.610
+  t fixed = 7: brute n 2,782, mean y 2.7436 against 2.7612 / 2.7643 (z -1.01; two fillings z -0.78), sd 0.9039 against 0.8881, p(free age) 0.553, p(case) 0.815
+  t fixed = 8: brute n 1,947, mean y 2.6942 against 2.6889 / 2.6880 (z +0.27; two fillings z +0.25), sd 0.8560 against 0.8523, p(free age) 0.960, p(case) 0.978
+  t fixed = 9: brute n 1,423, mean y 2.6065 against 2.6339 / 2.6373 (z -1.32; two fillings z -0.94), sd 0.7736 against 0.8058, p(free age) 0.635, p(case) 0.473
+
+=== M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of M_{t-1} = 2 ===
+  resample, two fillings of the quantities that are not fixed: mean y 4.8450 / 4.8457 (z -0.70), sd 0.4543 / 0.4547, p(t) 0.973, p(free age) nan, p(case) nan
+  resample: P(t = 2..9)        0.214 0.178 0.150 0.126 0.106 0.088 0.074 0.063
+  resample: P(free age = 0..9) 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+  resample: case shares        0.000 0.000 1.000
+  brute eps 0.025: n 789,082
+     P(t = 2..9)        0.213 0.179 0.150 0.126 0.106 0.089 0.075 0.063
+     P(free age = 0..9) 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+     case shares        0.000 0.000 1.000
+  brute eps 0.01: n 315,619
+     P(t = 2..9)        0.212 0.179 0.149 0.126 0.106 0.088 0.075 0.063
+     P(free age = 0..9) 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+     case shares        0.000 0.000 1.000
+  brute eps 0.005: n 157,831
+     P(t = 2..9)        0.213 0.179 0.149 0.126 0.107 0.088 0.075 0.063
+     P(free age = 0..9) 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+     case shares        0.000 0.000 1.000
+  t fixed = 2: brute n 67,037, mean y 4.5390 against 4.5387 / 4.5401 (z +0.35; two fillings z -1.65), sd 0.1930 against 0.1883, p(free age) nan, p(case) nan
+  t fixed = 3: brute n 56,647, mean y 4.7208 against 4.7199 / 4.7204 (z +0.50; two fillings z -0.33), sd 0.3383 against 0.3350, p(free age) nan, p(case) nan
+  t fixed = 4: brute n 47,130, mean y 4.8849 against 4.8845 / 4.8837 (z +0.16; two fillings z +0.45), sd 0.4122 against 0.4075, p(free age) nan, p(case) nan
+  t fixed = 5: brute n 39,897, mean y 5.0284 against 5.0294 / 5.0306 (z -0.38; two fillings z -0.60), sd 0.4371 against 0.4351, p(free age) nan, p(case) nan
+  t fixed = 6: brute n 33,573, mean y 5.0918 against 5.0907 / 5.0904 (z +0.42; two fillings z +0.16), sd 0.4251 against 0.4224, p(free age) nan, p(case) nan
+  t fixed = 7: brute n 27,826, mean y 5.0534 against 5.0552 / 5.0553 (z -0.56; two fillings z -0.04), sd 0.4714 against 0.4726, p(free age) nan, p(case) nan
+  t fixed = 8: brute n 23,588, mean y 4.9656 against 4.9662 / 4.9681 (z -0.12; two fillings z -0.73), sd 0.5907 against 0.5924, p(free age) nan, p(case) nan
+  t fixed = 9: brute n 19,921, mean y 4.9148 against 4.9143 / 4.9109 (z +0.09; two fillings z +1.20), sd 0.6522 against 0.6453, p(free age) nan, p(case) nan
+
+=== M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.2135 / 3.2136 (z -0.03), sd 0.6663 / 0.6644, p(t) 0.641, p(free age) 0.807, p(case) 0.853
+  resample: P(t = 2..9)        0.150 0.163 0.157 0.143 0.124 0.105 0.087 0.071
+  resample: P(free age = 0..9) 0.252 0.000 0.252 0.178 0.122 0.083 0.054 0.034 0.019 0.008
+  resample: case shares        0.748 0.252 0.000
+  brute eps 0.025: n 302,299
+     P(t = 2..9)        0.149 0.163 0.156 0.143 0.124 0.106 0.088 0.071
+     P(free age = 0..9) 0.251 0.000 0.251 0.176 0.122 0.084 0.054 0.034 0.019 0.008
+     case shares        0.749 0.251 0.000
+  brute eps 0.01: n 48,150
+     P(t = 2..9)        0.150 0.163 0.158 0.142 0.124 0.105 0.086 0.072
+     P(free age = 0..9) 0.254 0.000 0.252 0.177 0.123 0.081 0.053 0.033 0.019 0.008
+     case shares        0.746 0.254 0.000
+  brute eps 0.005: n 12,117
+     P(t = 2..9)        0.147 0.167 0.159 0.138 0.125 0.106 0.087 0.071
+     P(free age = 0..9) 0.252 0.000 0.250 0.175 0.127 0.078 0.055 0.035 0.020 0.009
+     case shares        0.748 0.252 0.000
+  t fixed = 2: brute n 7,239, mean y 3.1614 against 3.1584 / 3.1596 (z +0.55; two fillings z -0.59), sd 0.4473 against 0.4468, p(free age) 0.989, p(case) 0.989
+  t fixed = 3: brute n 7,869, mean y 3.2456 against 3.2476 / 3.2525 (z -0.39; two fillings z -2.56), sd 0.4272 against 0.4273, p(free age) 0.675, p(case) 0.491
+  t fixed = 4: brute n 7,602, mean y 3.3902 against 3.3892 / 3.3884 (z +0.21; two fillings z +0.40), sd 0.4194 against 0.4159, p(free age) 0.224, p(case) 0.289
+  t fixed = 5: brute n 6,833, mean y 3.4114 against 3.4047 / 3.4065 (z +1.24; two fillings z -0.96), sd 0.4345 against 0.4297, p(free age) 0.021, p(case) 0.673
+  t fixed = 6: brute n 5,964, mean y 3.2984 against 3.2892 / 3.2851 (z +1.11; two fillings z +1.47), sd 0.6172 against 0.6236, p(free age) 0.582, p(case) 0.848
+  t fixed = 7: brute n 5,059, mean y 3.1162 against 3.0978 / 3.1019 (z +1.45; two fillings z -1.05), sd 0.8824 against 0.8898, p(free age) 0.813, p(case) 0.257
+  t fixed = 8: brute n 4,140, mean y 2.9463 against 2.9405 / 2.9423 (z +0.35; two fillings z -0.40), sd 1.0388 against 1.0285, p(free age) 0.960, p(case) 0.607
+  t fixed = 9: brute n 3,444, mean y 2.8467 against 2.8487 / 2.8545 (z -0.11; two fillings z -1.24), sd 1.0387 against 1.0451, p(free age) 0.342, p(case) 0.135
+
+=== M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4 ===
+  resample, two fillings of the quantities that are not fixed: mean y 4.0327 / 4.0340 (z -1.48), sd 0.3794 / 0.3784, p(t) 0.776, p(free age) 0.810, p(case) 0.582
+  resample: P(t = 2..9)        0.000 0.000 0.229 0.208 0.181 0.152 0.127 0.103
+  resample: P(free age = 0..9) 0.178 0.178 0.177 0.178 0.000 0.121 0.079 0.049 0.027 0.012
+  resample: case shares        0.822 0.178 0.000
+  brute eps 0.025: n 208,076
+     P(t = 2..9)        0.000 0.000 0.229 0.207 0.181 0.152 0.127 0.105
+     P(free age = 0..9) 0.177 0.178 0.178 0.179 0.000 0.121 0.079 0.049 0.027 0.012
+     case shares        0.823 0.177 0.000
+  brute eps 0.01: n 33,259
+     P(t = 2..9)        0.000 0.000 0.230 0.203 0.179 0.153 0.129 0.106
+     P(free age = 0..9) 0.172 0.179 0.178 0.179 0.000 0.121 0.081 0.051 0.028 0.013
+     case shares        0.828 0.172 0.000
+  brute eps 0.005: n 8,196
+     P(t = 2..9)        0.000 0.000 0.223 0.204 0.174 0.161 0.133 0.104
+     P(free age = 0..9) 0.169 0.185 0.175 0.179 0.000 0.116 0.087 0.051 0.026 0.012
+     case shares        0.831 0.169 0.000
+  t fixed = 4: brute n 7,648, mean y 3.9784 against 3.9678 / 3.9681 (z +2.11; two fillings z -0.17), sd 0.4235 against 0.4270, p(free age) 0.290, p(case) 0.077
+  t fixed = 5: brute n 6,740, mean y 4.0345 against 4.0362 / 4.0337 (z -0.35; two fillings z +1.48), sd 0.3873 against 0.3809, p(free age) 0.525, p(case) 0.201
+  t fixed = 6: brute n 5,968, mean y 4.0805 against 4.0776 / 4.0772 (z +0.64; two fillings z +0.21), sd 0.3461 against 0.3453, p(free age) 0.873, p(case) 0.458
+  t fixed = 7: brute n 5,095, mean y 4.1052 against 4.1030 / 4.1018 (z +0.47; two fillings z +0.89), sd 0.3143 against 0.3142, p(free age) 0.688, p(case) 0.099
+  t fixed = 8: brute n 4,293, mean y 4.0639 against 4.0618 / 4.0634 (z +0.42; two fillings z -1.10), sd 0.3200 against 0.3218, p(free age) 0.660, p(case) 0.033
+  t fixed = 9: brute n 3,515, mean y 3.9459 against 3.9580 / 3.9619 (z -1.59; two fillings z -2.01), sd 0.4429 against 0.4343, p(free age) 0.733, p(case) 0.738
+
+=== M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of S_t = 3 ===
+  resample, two fillings of the quantities that are not fixed: mean y 5.1065 / 5.1068 (z -0.29), sd 0.4155 / 0.4160, p(t) 0.000, p(free age) nan, p(case) nan
+  resample: P(t = 2..9)        0.000 0.228 0.189 0.161 0.134 0.113 0.093 0.081
+  resample: P(free age = 0..9) 0.000 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000
+  resample: case shares        0.000 0.000 1.000
+  brute eps 0.025: n 621,113
+     P(t = 2..9)        0.000 0.228 0.191 0.159 0.135 0.113 0.095 0.079
+     P(free age = 0..9) 0.000 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000
+     case shares        0.000 0.000 1.000
+  brute eps 0.01: n 249,555
+     P(t = 2..9)        0.000 0.228 0.192 0.159 0.136 0.112 0.094 0.079
+     P(free age = 0..9) 0.000 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000
+     case shares        0.000 0.000 1.000
+  brute eps 0.005: n 124,576
+     P(t = 2..9)        0.000 0.228 0.192 0.160 0.136 0.112 0.094 0.079
+     P(free age = 0..9) 0.000 0.000 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000
+     case shares        0.000 0.000 1.000
+  t fixed = 3: brute n 56,839, mean y 4.8921 against 4.8924 / 4.8918 (z -0.19; two fillings z +0.40), sd 0.3441 against 0.3436, p(free age) nan, p(case) nan
+  t fixed = 4: brute n 47,888, mean y 5.0241 against 5.0240 / 5.0267 (z +0.04; two fillings z -1.61), sd 0.3749 against 0.3732, p(free age) nan, p(case) nan
+  t fixed = 5: brute n 39,696, mean y 5.1468 against 5.1454 / 5.1448 (z +0.57; two fillings z +0.36), sd 0.3955 against 0.3919, p(free age) nan, p(case) nan
+  t fixed = 6: brute n 33,828, mean y 5.2542 against 5.2505 / 5.2520 (z +1.46; two fillings z -0.84), sd 0.3977 against 0.3947, p(free age) nan, p(case) nan
+  t fixed = 7: brute n 28,070, mean y 5.2867 against 5.2887 / 5.2864 (z -0.76; two fillings z +1.35), sd 0.3817 against 0.3791, p(free age) nan, p(case) nan
+  t fixed = 8: brute n 23,544, mean y 5.2454 against 5.2452 / 5.2473 (z +0.09; two fillings z -1.14), sd 0.4189 against 0.4157, p(free age) nan, p(case) nan
+  t fixed = 9: brute n 19,690, mean y 5.1651 against 5.1728 / 5.1714 (z -1.93; two fillings z +0.60), sd 0.5070 against 0.5051, p(free age) nan, p(case) nan
+
+=== M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.2556 / 3.2556 (z +0.04), sd 0.6360 / 0.6367, p(t) 0.365, p(free age) 0.592, p(case) nan
+  resample: P(t = 2..9)        0.150 0.163 0.157 0.142 0.124 0.105 0.087 0.071
+  resample: P(free age = 0..9) 0.000 0.251 0.253 0.176 0.121 0.083 0.055 0.034 0.019 0.008
+  resample: case shares        0.000 1.000 0.000
+  brute eps 0.025: n 302,601
+     P(t = 2..9)        0.151 0.163 0.157 0.142 0.125 0.106 0.087 0.071
+     P(free age = 0..9) 0.000 0.251 0.252 0.177 0.122 0.083 0.054 0.034 0.018 0.008
+     case shares        0.000 1.000 0.000
+  brute eps 0.01: n 48,196
+     P(t = 2..9)        0.153 0.163 0.159 0.142 0.124 0.106 0.084 0.069
+     P(free age = 0..9) 0.000 0.254 0.255 0.176 0.118 0.084 0.055 0.034 0.017 0.008
+     case shares        0.000 1.000 0.000
+  brute eps 0.005: n 12,059
+     P(t = 2..9)        0.153 0.163 0.156 0.143 0.122 0.107 0.083 0.072
+     P(free age = 0..9) 0.000 0.253 0.254 0.178 0.115 0.084 0.057 0.034 0.017 0.008
+     case shares        0.000 1.000 0.000
+  t fixed = 2: brute n 7,395, mean y 3.0328 against 3.0260 / 3.0263 (z +1.63; two fillings z -0.19), sd 0.3464 against 0.3452, p(free age) 0.314, p(case) nan
+  t fixed = 3: brute n 7,869, mean y 3.2975 against 3.2994 / 3.2985 (z -0.35; two fillings z +0.42), sd 0.4628 against 0.4610, p(free age) 0.397, p(case) nan
+  t fixed = 4: brute n 7,653, mean y 3.4274 against 3.4228 / 3.4223 (z +0.79; two fillings z +0.24), sd 0.4832 against 0.4779, p(free age) 0.220, p(case) nan
+  t fixed = 5: brute n 6,835, mean y 3.3498 against 3.3523 / 3.3522 (z -0.30; two fillings z +0.01), sd 0.6424 against 0.6394, p(free age) 0.379, p(case) nan
+  t fixed = 6: brute n 5,960, mean y 3.2905 against 3.2818 / 3.2836 (z +0.86; two fillings z -0.51), sd 0.7549 against 0.7609, p(free age) 0.715, p(case) nan
+  t fixed = 7: brute n 5,121, mean y 3.2071 against 3.2305 / 3.2263 (z -2.00; two fillings z +1.14), sd 0.8154 against 0.8051, p(free age) 0.451, p(case) nan
+  t fixed = 8: brute n 4,033, mean y 3.1913 against 3.1866 / 3.1863 (z +0.35; two fillings z +0.08), sd 0.8233 against 0.8147, p(free age) 0.305, p(case) nan
+  t fixed = 9: brute n 3,330, mean y 3.1656 against 3.1686 / 3.1711 (z -0.22; two fillings z -0.70), sd 0.7961 against 0.7859, p(free age) 0.707, p(case) nan
+
+=== M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2 ===
+  resample, two fillings of the quantities that are not fixed: mean y 4.0389 / 4.0392 (z -0.27), sd 0.4115 / 0.4116, p(t) 0.565, p(free age) 0.622, p(case) nan
+  resample: P(t = 2..9)        0.101 0.144 0.158 0.152 0.139 0.121 0.101 0.085
+  resample: P(free age = 0..9) 0.000 0.337 0.000 0.235 0.163 0.111 0.073 0.045 0.025 0.011
+  resample: case shares        1.000 0.000 0.000
+  brute eps 0.025: n 226,407
+     P(t = 2..9)        0.099 0.145 0.158 0.153 0.138 0.120 0.102 0.084
+     P(free age = 0..9) 0.000 0.336 0.000 0.236 0.163 0.111 0.073 0.045 0.025 0.010
+     case shares        1.000 0.000 0.000
+  brute eps 0.01: n 36,287
+     P(t = 2..9)        0.099 0.144 0.162 0.151 0.139 0.120 0.104 0.081
+     P(free age = 0..9) 0.000 0.335 0.000 0.238 0.163 0.110 0.072 0.046 0.025 0.010
+     case shares        1.000 0.000 0.000
+  brute eps 0.005: n 8,970
+     P(t = 2..9)        0.096 0.150 0.159 0.149 0.142 0.117 0.102 0.084
+     P(free age = 0..9) 0.000 0.338 0.000 0.236 0.160 0.113 0.070 0.048 0.026 0.008
+     case shares        1.000 0.000 0.000
+  t fixed = 2: brute n 3,598, mean y 3.5645 against 3.5631 / 3.5631 (z +1.34; two fillings z +0.18), sd 0.0592 against 0.0446, p(free age) nan, p(case) nan
+  t fixed = 3: brute n 5,238, mean y 4.0033 against 3.9963 / 3.9955 (z +1.28; two fillings z +0.46), sd 0.3832 against 0.3823, p(free age) 0.378, p(case) nan
+  t fixed = 4: brute n 5,868, mean y 4.1500 against 4.1481 / 4.1509 (z +0.39; two fillings z -1.74), sd 0.3651 against 0.3624, p(free age) 0.985, p(case) nan
+  t fixed = 5: brute n 5,469, mean y 4.2052 against 4.2042 / 4.2024 (z +0.20; two fillings z +1.24), sd 0.3296 against 0.3261, p(free age) 0.914, p(case) nan
+  t fixed = 6: brute n 5,041, mean y 4.1825 against 4.1902 / 4.1879 (z -1.69; two fillings z +1.65), sd 0.3162 against 0.3104, p(free age) 0.599, p(case) nan
+  t fixed = 7: brute n 4,353, mean y 4.0801 against 4.0795 / 4.0811 (z +0.10; two fillings z -0.86), sd 0.4178 against 0.4144, p(free age) 0.367, p(case) nan
+  t fixed = 8: brute n 3,772, mean y 3.9967 against 3.9930 / 3.9928 (z +0.46; two fillings z +0.07), sd 0.4791 against 0.4699, p(free age) 0.739, p(case) nan
+  t fixed = 9: brute n 2,948, mean y 3.9232 against 3.9274 / 3.9283 (z -0.44; two fillings z -0.38), sd 0.5097 against 0.5019, p(free age) 0.840, p(case) nan
+
+=== M_{t-1}, S_t | M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5 ===
+  resample, two fillings of the quantities that are not fixed: mean y 2.5253 / 2.5237 (z +1.85), sd 0.3708 / 0.3718, p(t) 0.663, p(free age) 0.347, p(case) nan
+  resample: P(t = 2..9)        0.000 0.000 0.000 0.326 0.254 0.188 0.136 0.096
+  resample: P(free age = 0..9) 0.000 0.194 0.195 0.196 0.195 0.000 0.114 0.063 0.031 0.012
+  resample: case shares        1.000 0.000 0.000
+  brute eps 0.025: n 56,547
+     P(t = 2..9)        0.000 0.000 0.000 0.328 0.253 0.187 0.135 0.096
+     P(free age = 0..9) 0.000 0.198 0.192 0.196 0.194 0.000 0.115 0.062 0.031 0.012
+     case shares        1.000 0.000 0.000
+  brute eps 0.01: n 9,027
+     P(t = 2..9)        0.000 0.000 0.000 0.326 0.254 0.187 0.142 0.091
+     P(free age = 0..9) 0.000 0.193 0.191 0.195 0.195 0.000 0.116 0.064 0.033 0.012
+     case shares        1.000 0.000 0.000
+  brute eps 0.005: n 2,213
+     P(t = 2..9)        0.000 0.000 0.000 0.338 0.253 0.185 0.138 0.087
+     P(free age = 0..9) 0.000 0.206 0.196 0.201 0.186 0.000 0.103 0.069 0.031 0.008
+     case shares        1.000 0.000 0.000
+  t fixed = 5: brute n 2,941, mean y 2.5304 against 2.5262 / 2.5263 (z +0.55; two fillings z -0.05), sd 0.4145 against 0.4151, p(free age) 0.536, p(case) nan
+  t fixed = 6: brute n 2,290, mean y 2.5430 against 2.5526 / 2.5540 (z -1.21; two fillings z -0.81), sd 0.3765 against 0.3693, p(free age) 0.117, p(case) nan
+  t fixed = 7: brute n 1,691, mean y 2.5343 against 2.5297 / 2.5309 (z +0.56; two fillings z -0.82), sd 0.3359 against 0.3433, p(free age) 0.861, p(case) nan
+  t fixed = 8: brute n 1,281, mean y 2.4989 against 2.4994 / 2.4993 (z -0.04; two fillings z +0.07), sd 0.3358 against 0.3267, p(free age) 0.509, p(case) nan
+  t fixed = 9: brute n 824, mean y 2.4865 against 2.4728 / 2.4728 (z +1.28; two fillings z +0.01), sd 0.3067 against 0.3170, p(free age) 0.635, p(case) nan
+
+=== M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.9193 / 3.9198 (z -0.19), sd 1.2039 / 1.2038, p(t) 0.875, p(free age) 0.272, p(case) nan
+  resample: P(t = 2..9)        0.046 0.096 0.133 0.152 0.157 0.151 0.140 0.124
+  resample: P(free age = 0..9) 0.000 0.197 0.198 0.176 0.143 0.110 0.078 0.053 0.031 0.014
+  resample: case shares        0.000 0.000 1.000
+  brute eps 0.025: n 330,342
+     P(t = 2..9)        0.046 0.095 0.132 0.152 0.158 0.152 0.140 0.124
+     P(free age = 0..9) 0.000 0.198 0.197 0.176 0.143 0.109 0.079 0.053 0.031 0.013
+     case shares        0.000 0.000 1.000
+  brute eps 0.01: n 52,814
+     P(t = 2..9)        0.045 0.097 0.132 0.153 0.160 0.150 0.141 0.123
+     P(free age = 0..9) 0.000 0.199 0.196 0.176 0.144 0.110 0.079 0.052 0.031 0.013
+     case shares        0.000 0.000 1.000
+  brute eps 0.005: n 13,223
+     P(t = 2..9)        0.044 0.100 0.134 0.154 0.160 0.146 0.140 0.122
+     P(free age = 0..9) 0.000 0.203 0.191 0.177 0.146 0.107 0.080 0.051 0.032 0.013
+     case shares        0.000 0.000 1.000
+  t fixed = 2: brute n 2,381, mean y 4.2454 against 4.2393 / 4.2415 (z +0.34; two fillings z -0.56), sd 0.8594 against 0.8567, p(free age) 0.340, p(case) nan
+  t fixed = 3: brute n 5,127, mean y 4.3586 against 4.3618 / 4.3586 (z -0.23; two fillings z +0.73), sd 0.9700 against 0.9715, p(free age) 0.650, p(case) nan
+  t fixed = 4: brute n 6,961, mean y 4.4365 against 4.4240 / 4.4240 (z +1.07; two fillings z -0.02), sd 0.9419 against 0.9466, p(free age) 0.827, p(case) nan
+  t fixed = 5: brute n 8,067, mean y 4.2481 against 4.2507 / 4.2525 (z -0.23; two fillings z -0.41), sd 0.9768 against 0.9811, p(free age) 0.468, p(case) nan
+  t fixed = 6: brute n 8,472, mean y 3.9748 against 3.9460 / 3.9451 (z +2.17; two fillings z +0.18), sd 1.1691 against 1.1845, p(free age) 0.527, p(case) nan
+  t fixed = 7: brute n 7,903, mean y 3.6543 against 3.6490 / 3.6506 (z +0.34; two fillings z -0.28), sd 1.3234 against 1.3203, p(free age) 0.167, p(case) nan
+  t fixed = 8: brute n 7,431, mean y 3.4406 against 3.4472 / 3.4546 (z -0.43; two fillings z -1.27), sd 1.2845 against 1.2995, p(free age) 0.108, p(case) nan
+  t fixed = 9: brute n 6,472, mean y 3.3561 against 3.3580 / 3.3551 (z -0.12; two fillings z +0.53), sd 1.2400 against 1.2094, p(free age) 0.188, p(case) nan
+
+=== M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.2865 / 3.2828 (z +2.09), sd 0.7898 / 0.7896, p(t) 0.731, p(free age) 0.863, p(case) 0.178
+  resample: P(t = 2..9)        0.116 0.162 0.168 0.153 0.133 0.110 0.089 0.069
+  resample: P(free age = 0..9) 0.000 0.000 0.357 0.243 0.160 0.105 0.066 0.039 0.022 0.009
+  resample: case shares        0.737 0.263 0.000
+  brute eps 0.025: n 249,159
+     P(t = 2..9)        0.115 0.161 0.168 0.153 0.133 0.110 0.089 0.070
+     P(free age = 0..9) 0.000 0.000 0.357 0.241 0.161 0.105 0.066 0.040 0.022 0.009
+     case shares        0.740 0.260 0.000
+  brute eps 0.01: n 39,686
+     P(t = 2..9)        0.117 0.162 0.167 0.151 0.134 0.112 0.087 0.069
+     P(free age = 0..9) 0.000 0.000 0.358 0.240 0.160 0.104 0.065 0.042 0.021 0.009
+     case shares        0.739 0.261 0.000
+  brute eps 0.005: n 9,765
+     P(t = 2..9)        0.115 0.163 0.163 0.153 0.135 0.109 0.089 0.074
+     P(free age = 0..9) 0.000 0.000 0.351 0.245 0.164 0.104 0.063 0.041 0.022 0.011
+     case shares        0.741 0.259 0.000
+  t fixed = 2: brute n 4,663, mean y 3.4472 against 3.4688 / 3.4667 (z -2.75; two fillings z +0.85), sd 0.5215 against 0.5348, p(free age) nan, p(case) 0.002
+  t fixed = 3: brute n 6,415, mean y 3.3787 against 3.3795 / 3.3792 (z -0.11; two fillings z +0.10), sd 0.5843 against 0.5870, p(free age) 0.935, p(case) 0.911
+  t fixed = 4: brute n 6,615, mean y 3.4514 against 3.4432 / 3.4419 (z +1.08; two fillings z +0.49), sd 0.6043 against 0.5885, p(free age) 0.207, p(case) 0.124
+  t fixed = 5: brute n 6,002, mean y 3.4028 against 3.4131 / 3.4130 (z -1.23; two fillings z +0.01), sd 0.6297 against 0.6280, p(free age) 0.775, p(case) 0.242
+  t fixed = 6: brute n 5,332, mean y 3.2899 against 3.2794 / 3.2759 (z +0.94; two fillings z +0.98), sd 0.7961 against 0.7835, p(free age) 0.673, p(case) 0.718
+  t fixed = 7: brute n 4,451, mean y 3.0877 against 3.0955 / 3.0851 (z -0.51; two fillings z +2.38), sd 0.9985 against 0.9817, p(free age) 0.201, p(case) 0.188
+  t fixed = 8: brute n 3,457, mean y 2.9199 against 2.9399 / 2.9338 (z -1.06; two fillings z +1.24), sd 1.0855 against 1.0931, p(free age) 0.369, p(case) 0.098
+  t fixed = 9: brute n 2,751, mean y 2.8438 against 2.8419 / 2.8479 (z +0.09; two fillings z -1.23), sd 1.1157 against 1.1045, p(free age) 0.573, p(case) 0.871
+
+=== M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4 ===
+  resample, two fillings of the quantities that are not fixed: mean y 4.2537 / 4.2534 (z +0.34), sd 0.4424 / 0.4426, p(t) 0.352, p(free age) 0.371, p(case) 0.684
+  resample: P(t = 2..9)        0.000 0.000 0.209 0.202 0.184 0.158 0.135 0.112
+  resample: P(free age = 0..9) 0.000 0.216 0.216 0.217 0.000 0.147 0.096 0.059 0.033 0.014
+  resample: case shares        0.819 0.181 0.000
+  brute eps 0.025: n 209,413
+     P(t = 2..9)        0.000 0.000 0.209 0.202 0.183 0.159 0.135 0.113
+     P(free age = 0..9) 0.000 0.216 0.216 0.217 0.000 0.147 0.096 0.060 0.033 0.014
+     case shares        0.818 0.182 0.000
+  brute eps 0.01: n 33,566
+     P(t = 2..9)        0.000 0.000 0.211 0.196 0.182 0.160 0.137 0.114
+     P(free age = 0..9) 0.000 0.216 0.216 0.215 0.000 0.146 0.097 0.061 0.034 0.015
+     case shares        0.821 0.179 0.000
+  brute eps 0.005: n 8,311
+     P(t = 2..9)        0.000 0.000 0.203 0.197 0.175 0.169 0.142 0.113
+     P(free age = 0..9) 0.000 0.220 0.213 0.214 0.000 0.142 0.102 0.062 0.031 0.015
+     case shares        0.819 0.181 0.000
+  t fixed = 4: brute n 7,088, mean y 4.2488 against 4.2443 / 4.2470 (z +0.81; two fillings z -1.34), sd 0.4526 against 0.4516, p(free age) 0.271, p(case) 0.895
+  t fixed = 5: brute n 6,569, mean y 4.2726 against 4.2720 / 4.2724 (z +0.11; two fillings z -0.21), sd 0.4318 against 0.4272, p(free age) 0.923, p(case) 0.287
+  t fixed = 6: brute n 6,096, mean y 4.2891 against 4.2887 / 4.2877 (z +0.07; two fillings z +0.57), sd 0.4151 against 0.4168, p(free age) 0.971, p(case) 0.747
+  t fixed = 7: brute n 5,367, mean y 4.2927 against 4.2968 / 4.2932 (z -0.73; two fillings z +1.96), sd 0.4006 against 0.4074, p(free age) 0.937, p(case) 0.950
+  t fixed = 8: brute n 4,613, mean y 4.2393 against 4.2442 / 4.2446 (z -0.76; two fillings z -0.18), sd 0.4306 against 0.4289, p(free age) 0.943, p(case) 0.387
+  t fixed = 9: brute n 3,833, mean y 4.1265 against 4.1261 / 4.1273 (z +0.04; two fillings z -0.49), sd 0.5532 against 0.5356, p(free age) 0.756, p(case) 0.390
+
+=== M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1 ===
+  resample, two fillings of the quantities that are not fixed: mean y 3.6422 / 3.6411 (z +0.47), sd 0.9891 / 0.9894, p(t) 0.035, p(free age) 0.053, p(case) 0.248
+  resample: P(t = 2..9)        0.116 0.161 0.168 0.153 0.133 0.110 0.089 0.070
+  resample: P(free age = 0..9) 0.208 0.000 0.282 0.191 0.128 0.083 0.053 0.032 0.017 0.007
+  resample: case shares        0.585 0.208 0.208
+  brute eps 0.025: n 315,426
+     P(t = 2..9)        0.116 0.161 0.167 0.154 0.133 0.110 0.088 0.070
+     P(free age = 0..9) 0.208 0.000 0.283 0.192 0.127 0.083 0.053 0.031 0.017 0.007
+     case shares        0.584 0.208 0.208
+  brute eps 0.01: n 50,151
+     P(t = 2..9)        0.116 0.161 0.169 0.152 0.132 0.112 0.088 0.071
+     P(free age = 0..9) 0.210 0.000 0.280 0.192 0.128 0.080 0.052 0.032 0.018 0.007
+     case shares        0.581 0.209 0.210
+  brute eps 0.005: n 12,559
+     P(t = 2..9)        0.116 0.156 0.171 0.150 0.134 0.111 0.091 0.070
+     P(free age = 0..9) 0.214 0.000 0.277 0.188 0.128 0.080 0.055 0.033 0.017 0.007
+     case shares        0.576 0.210 0.214
+  t fixed = 2: brute n 5,815, mean y 4.0569 against 4.0489 / 4.0499 (z +0.88; two fillings z -0.35), sd 0.6766 against 0.6674, p(free age) 0.758, p(case) 0.223
+  t fixed = 3: brute n 8,056, mean y 3.8475 against 3.8361 / 3.8292 (z +1.14; two fillings z +1.79), sd 0.8642 against 0.8579, p(free age) 0.218, p(case) 0.115
+  t fixed = 4: brute n 8,481, mean y 3.9046 against 3.8894 / 3.8906 (z +1.66; two fillings z -0.33), sd 0.8108 against 0.8123, p(free age) 0.450, p(case) 0.206
+  t fixed = 5: brute n 7,635, mean y 3.7668 against 3.7737 / 3.7757 (z -0.73; two fillings z -0.57), sd 0.7986 against 0.7973, p(free age) 0.273, p(case) 0.833
+  t fixed = 6: brute n 6,600, mean y 3.4868 against 3.4777 / 3.4834 (z +0.67; two fillings z -1.18), sd 1.0568 against 1.0653, p(free age) 0.619, p(case) 0.613
+  t fixed = 7: brute n 5,601, mean y 3.2871 against 3.2808 / 3.2762 (z +0.39; two fillings z +0.90), sd 1.1804 against 1.1653, p(free age) 0.493, p(case) 0.211
+  t fixed = 8: brute n 4,419, mean y 3.1529 against 3.1648 / 3.1693 (z -0.67; two fillings z -0.86), sd 1.1666 against 1.1578, p(free age) 0.654, p(case) 0.434
+  t fixed = 9: brute n 3,544, mean y 3.0738 against 3.1091 / 3.1113 (z -1.85; two fillings z -0.45), sd 1.1152 against 1.0906, p(free age) 0.879, p(case) 0.948
+
+=== M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3 ===
+  resample, two fillings of the quantities that are not fixed: mean y 4.0885 / 4.0864 (z +1.62), sd 0.5570 / 0.5586, p(t) 0.669, p(free age) 0.092, p(case) 0.988
+  resample: P(t = 2..9)        0.000 0.161 0.175 0.169 0.153 0.134 0.113 0.094
+  resample: P(free age = 0..9) 0.152 0.222 0.222 0.000 0.154 0.104 0.069 0.043 0.023 0.010
+  resample: case shares        0.694 0.154 0.152
+  brute eps 0.025: n 293,181
+     P(t = 2..9)        0.000 0.162 0.176 0.168 0.154 0.133 0.113 0.094
+     P(free age = 0..9) 0.152 0.222 0.221 0.000 0.155 0.104 0.069 0.043 0.024 0.010
+     case shares        0.696 0.152 0.152
+  brute eps 0.01: n 46,680
+     P(t = 2..9)        0.000 0.165 0.173 0.171 0.153 0.135 0.111 0.093
+     P(free age = 0..9) 0.152 0.222 0.224 0.000 0.154 0.105 0.068 0.042 0.023 0.010
+     case shares        0.697 0.151 0.152
+  brute eps 0.005: n 11,616
+     P(t = 2..9)        0.000 0.167 0.172 0.170 0.154 0.135 0.111 0.091
+     P(free age = 0..9) 0.154 0.220 0.224 0.000 0.153 0.103 0.071 0.041 0.024 0.010
+     case shares        0.695 0.151 0.154
+  t fixed = 3: brute n 7,685, mean y 3.9648 against 3.9670 / 3.9700 (z -0.28; two fillings z -1.06), sd 0.6483 against 0.6444, p(free age) 0.396, p(case) 0.323
+  t fixed = 4: brute n 8,064, mean y 4.1255 against 4.1280 / 4.1270 (z -0.38; two fillings z +0.39), sd 0.5683 against 0.5707, p(free age) 0.171, p(case) 0.152
+  t fixed = 5: brute n 7,975, mean y 4.1905 against 4.1920 / 4.1882 (z -0.27; two fillings z +1.69), sd 0.4967 against 0.5024, p(free age) 0.583, p(case) 0.576
+  t fixed = 6: brute n 7,144, mean y 4.1875 against 4.1834 / 4.1795 (z +0.69; two fillings z +1.83), sd 0.4802 against 0.4754, p(free age) 0.484, p(case) 0.995
+  t fixed = 7: brute n 6,282, mean y 4.1237 against 4.1239 / 4.1199 (z -0.03; two fillings z +1.79), sd 0.4972 against 0.4921, p(free age) 0.930, p(case) 0.995
+  t fixed = 8: brute n 5,183, mean y 4.0137 against 4.0050 / 4.0032 (z +1.08; two fillings z +0.69), sd 0.5668 against 0.5616, p(free age) 0.217, p(case) 0.166
+  t fixed = 9: brute n 4,347, mean y 3.9161 against 3.9188 / 3.9225 (z -0.30; two fillings z -1.46), sd 0.5781 against 0.5796, p(free age) 0.716, p(case) 0.535
+
+=== M_t, S_{t-1} | M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2 ===
+  resample, two fillings of the quantities that are not fixed: mean y 4.7768 / 4.7780 (z -1.09), sd 0.4750 / 0.4747, p(t) 0.438, p(free age) 0.123, p(case) 0.698
+  resample: P(t = 2..9)        0.075 0.117 0.140 0.146 0.145 0.136 0.127 0.114
+  resample: P(free age = 0..9) 0.056 0.283 0.000 0.213 0.158 0.114 0.080 0.052 0.031 0.013
+  resample: case shares        0.888 0.056 0.056
+  brute eps 0.025: n 373,838
+     P(t = 2..9)        0.074 0.116 0.139 0.146 0.144 0.138 0.128 0.115
+     P(free age = 0..9) 0.056 0.282 0.000 0.214 0.158 0.114 0.080 0.052 0.031 0.014
+     case shares        0.889 0.055 0.056
+  brute eps 0.01: n 60,082
+     P(t = 2..9)        0.073 0.118 0.140 0.144 0.145 0.139 0.127 0.114
+     P(free age = 0..9) 0.056 0.281 0.000 0.214 0.158 0.114 0.080 0.053 0.030 0.014
+     case shares        0.887 0.056 0.056
+  brute eps 0.005: n 14,925
+     P(t = 2..9)        0.074 0.120 0.140 0.144 0.146 0.137 0.126 0.113
+     P(free age = 0..9) 0.055 0.282 0.000 0.214 0.159 0.113 0.079 0.050 0.034 0.015
+     case shares        0.890 0.055 0.055
+  t fixed = 2: brute n 4,392, mean y 4.3550 against 4.3558 / 4.3561 (z -0.65; two fillings z -0.88), sd 0.0840 against 0.0759, p(free age) 0.725, p(case) 0.757
+  t fixed = 3: brute n 7,069, mean y 4.7099 against 4.7100 / 4.7094 (z -0.04; two fillings z +0.44), sd 0.3061 against 0.3063, p(free age) 0.856, p(case) 0.920
+  t fixed = 4: brute n 8,402, mean y 4.9050 against 4.9031 / 4.9027 (z +0.49; two fillings z +0.33), sd 0.3300 against 0.3247, p(free age) 0.954, p(case) 0.407
+  t fixed = 5: brute n 8,679, mean y 4.9874 against 4.9876 / 4.9888 (z -0.04; two fillings z -0.91), sd 0.2998 against 0.2978, p(free age) 0.882, p(case) 0.520
+  t fixed = 6: brute n 8,700, mean y 4.9576 against 4.9527 / 4.9531 (z +1.40; two fillings z -0.32), sd 0.3106 against 0.3073, p(free age) 0.966, p(case) 0.678
+  t fixed = 7: brute n 8,336, mean y 4.8141 against 4.8152 / 4.8125 (z -0.20; two fillings z +1.25), sd 0.4812 against 0.4801, p(free age) 0.308, p(case) 0.182
+  t fixed = 8: brute n 7,644, mean y 4.6575 against 4.6561 / 4.6565 (z +0.18; two fillings z -0.12), sd 0.6484 against 0.6424, p(free age) 0.693, p(case) 0.357
+  t fixed = 9: brute n 6,860, mean y 4.5453 against 4.5570 / 4.5501 (z -1.34; two fillings z +2.20), sd 0.7043 against 0.6986, p(free age) 0.460, p(case) 0.045
+
+
+######## table ########
+| pair | target | eps | n brute | mean y, brute | mean y, resample | z | sd y, brute | sd y, resample | p(t) | p(free age) | p(case) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 0 | 0.025 | 302,097 | 2.7576 | 2.7495 | +4.27 | 0.7883 | 0.7848 | 0.853 | 0.090 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 0 | 0.01 | 48,291 | 2.7595 | 2.7495 | +2.66 | 0.7776 | 0.7848 | 0.938 | 0.194 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 0 | 0.005 | 12,028 | 2.7632 | 2.7495 | +1.92 | 0.7727 | 0.7848 | 0.344 | 0.526 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 0, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.55 | sd ratio 0.977..1.015 | | | smallest p 0.032 of 8 | |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 0, seeded | 0.025 | 100,000 | 2.7553 | 2.7521 | -1.04 (y), -1.23 (y^2) | 0.7911 | 0.7920 | 0.226 | 0.901 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 0, seeded, t fixed | 0.025 | 100,000 | 2.7553 | 2.7556 | +0.08 (y), +0.26 (y^2) | 0.7911 | 0.7923 | 1.000 | 0.729 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 3 | 0.025 | 258,059 | 3.9702 | 3.9665 | +2.91 | 0.4948 | 0.4853 | 0.982 | 0.247 | 0.488 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 3 | 0.01 | 41,295 | 3.9718 | 3.9665 | +2.08 | 0.4863 | 0.4853 | 0.438 | 0.620 | 0.127 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 3 | 0.005 | 10,305 | 3.9650 | 3.9665 | -0.32 | 0.4861 | 0.4853 | 0.413 | 0.606 | 0.981 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 3, t fixed: steps [3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.99 | sd ratio 0.987..1.030 | | | smallest p 0.151 of 14 | |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 3, seeded | 0.025 | 100,000 | 3.9713 | 3.9716 | +0.17 (y), +0.11 (y^2) | 0.4939 | 0.4929 | 0.963 | 0.475 | 0.759 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of M_t = 3, seeded, t fixed | 0.025 | 100,000 | 3.9713 | 3.9715 | +0.12 (y), +0.15 (y^2) | 0.4939 | 0.4942 | 1.000 | 0.854 | 0.877 |
+| M_t, S_t | M_t = 0.58, S_t = -0.08, age of M_t = 1 | 0.025 | 75,478 | 0.4547 | 0.4549 | -0.81 | 0.0802 | 0.0791 | 0.410 | 0.533 | 0.826 |
+| M_t, S_t | M_t = 0.58, S_t = -0.08, age of M_t = 1 | 0.01 | 12,118 | 0.4555 | 0.4549 | +0.80 | 0.0784 | 0.0791 | 0.388 | 0.187 | 0.917 |
+| M_t, S_t | M_t = 0.58, S_t = -0.08, age of M_t = 1 | 0.005 | 3,044 | 0.4555 | 0.4549 | +0.39 | 0.0769 | 0.0791 | 0.026 | 0.538 | 0.393 |
+| M_t, S_t | M_t = 0.58, S_t = -0.08, age of M_t = 1, t fixed: steps [2, 3, 4, 5, 6, 7] | 0.01 | | | | max abs z 1.99 | sd ratio 0.978..1.079 | | | smallest p 0.060 of 12 | |
+| M_t, S_t | M_t = 0.58, S_t = -0.08, age of M_t = 1, seeded | 0.025 | 75,478 | 0.4547 | 0.4551 | +1.16 (y), +1.32 (y^2) | 0.0802 | 0.0803 | 0.342 | 0.765 | 0.655 |
+| M_t, S_t | M_t = 0.58, S_t = -0.08, age of M_t = 1, seeded, t fixed | 0.025 | 75,478 | 0.4547 | 0.4547 | +0.03 (y), +0.13 (y^2) | 0.0802 | 0.0803 | 1.000 | 0.144 | 0.669 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 0 | 0.025 | 302,601 | 3.2588 | 3.2561 | +1.78 | 0.6429 | 0.6377 | 0.157 | 0.159 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 0 | 0.01 | 48,196 | 3.2565 | 3.2561 | +0.12 | 0.6370 | 0.6377 | 0.049 | 0.054 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 0 | 0.005 | 12,059 | 3.2590 | 3.2561 | +0.49 | 0.6334 | 0.6377 | 0.519 | 0.334 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 0, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.32 | sd ratio 0.990..1.016 | | | smallest p 0.193 of 8 | |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 0, seeded | 0.025 | 100,000 | 3.2569 | 3.2598 | +1.17 (y), +1.10 (y^2) | 0.6445 | 0.6430 | 0.356 | 0.661 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 0, seeded, t fixed | 0.025 | 100,000 | 3.2569 | 3.2568 | -0.05 (y), -0.14 (y^2) | 0.6445 | 0.6434 | 1.000 | 0.097 | nan |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 4 | 0.025 | 208,555 | 3.8933 | 3.8896 | +2.38 | 0.5694 | 0.5585 | 0.495 | 0.310 | 0.113 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 4 | 0.01 | 33,162 | 3.8898 | 3.8896 | +0.05 | 0.5600 | 0.5585 | 0.563 | 0.844 | 1.000 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 4 | 0.005 | 8,222 | 3.8787 | 3.8896 | -1.74 | 0.5648 | 0.5585 | 0.005 | 0.217 | 0.948 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 4, t fixed: steps [4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.83 | sd ratio 0.979..1.026 | | | smallest p 0.212 of 12 | |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 4, seeded | 0.025 | 100,000 | 3.8924 | 3.8909 | -0.70 (y), -0.79 (y^2) | 0.5692 | 0.5688 | 0.115 | 0.404 | 0.993 |
+| M_t, S_t | M_t = 0.77, S_t = 0.45, age of S_t = 4, seeded, t fixed | 0.025 | 100,000 | 3.8924 | 3.8918 | -0.29 (y), -0.27 (y^2) | 0.5692 | 0.5699 | 1.000 | 0.216 | 0.950 |
+| M_t, S_t | M_t = 0.87, S_t = 0.16, age of S_t = 1 | 0.025 | 139,458 | 1.9143 | 1.9112 | +1.28 | 0.7776 | 0.7748 | 0.892 | 0.612 | 0.661 |
+| M_t, S_t | M_t = 0.87, S_t = 0.16, age of S_t = 1 | 0.01 | 22,227 | 1.9188 | 1.9112 | +1.42 | 0.7745 | 0.7748 | 0.545 | 0.946 | 0.315 |
+| M_t, S_t | M_t = 0.87, S_t = 0.16, age of S_t = 1 | 0.005 | 5,583 | 1.9206 | 1.9112 | +0.90 | 0.7705 | 0.7748 | 0.072 | 0.751 | 0.417 |
+| M_t, S_t | M_t = 0.87, S_t = 0.16, age of S_t = 1, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.33 | sd ratio 0.964..1.013 | | | smallest p 0.044 of 16 | |
+| M_t, S_t | M_t = 0.87, S_t = 0.16, age of S_t = 1, seeded | 0.025 | 100,000 | 1.9137 | 1.9163 | +0.85 (y), +1.06 (y^2) | 0.7776 | 0.7786 | 0.615 | 0.292 | 0.802 |
+| M_t, S_t | M_t = 0.87, S_t = 0.16, age of S_t = 1, seeded, t fixed | 0.025 | 100,000 | 1.9137 | 1.9107 | -1.02 (y), -0.88 (y^2) | 0.7776 | 0.7791 | 1.000 | 0.461 | 0.202 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1 | 0.025 | 311,925 | 3.6248 | 3.6217 | +1.52 | 0.8469 | 0.8442 | 0.349 | 0.801 | 0.387 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1 | 0.01 | 49,553 | 3.6244 | 3.6217 | +0.69 | 0.8404 | 0.8442 | 0.668 | 0.796 | 0.995 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1 | 0.005 | 12,386 | 3.6161 | 3.6217 | -0.73 | 0.8441 | 0.8442 | 0.383 | 0.618 | 0.241 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.86 | sd ratio 0.987..1.009 | | | smallest p 0.041 of 15 | |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1, seeded | 0.025 | 100,000 | 3.6260 | 3.6242 | -0.54 (y), -0.61 (y^2) | 0.8426 | 0.8422 | 0.376 | 0.872 | 0.611 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of M_{t-1} = 1, seeded, t fixed | 0.025 | 100,000 | 3.6260 | 3.6233 | -0.85 (y), -0.51 (y^2) | 0.8426 | 0.8476 | 1.000 | 0.892 | 0.701 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5 | 0.025 | 91,183 | 2.6367 | 2.6318 | +4.43 | 0.3022 | 0.2872 | 0.996 | 0.866 | 0.441 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5 | 0.01 | 14,796 | 2.6295 | 2.6318 | -0.97 | 0.2902 | 0.2872 | 0.519 | 0.580 | 0.444 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5 | 0.005 | 3,667 | 2.6274 | 2.6318 | -0.94 | 0.2876 | 0.2872 | 0.538 | 0.899 | 0.968 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5, t fixed: steps [5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.90 | sd ratio 0.999..1.043 | | | smallest p 0.059 of 10 | |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5, seeded | 0.025 | 91,183 | 2.6367 | 2.6383 | +1.36 (y), +1.32 (y^2) | 0.3022 | 0.3016 | 0.684 | 0.287 | 0.168 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of M_{t-1} = 5, seeded, t fixed | 0.025 | 91,183 | 2.6367 | 2.6389 | +1.91 (y), +1.90 (y^2) | 0.3022 | 0.3020 | 1.000 | 0.269 | 0.324 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1 | 0.025 | 313,461 | 3.7926 | 3.7896 | +1.47 | 0.8736 | 0.8727 | 0.010 | 0.075 | 0.951 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1 | 0.01 | 49,915 | 3.7914 | 3.7896 | +0.45 | 0.8692 | 0.8727 | 0.315 | 0.288 | 0.601 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1 | 0.005 | 12,686 | 3.8026 | 3.7896 | +1.67 | 0.8662 | 0.8727 | 0.357 | 0.804 | 0.809 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.51 | sd ratio 0.987..1.011 | | | smallest p 0.146 of 15 | |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1, seeded | 0.025 | 100,000 | 3.7943 | 3.7900 | -1.29 (y), -1.23 (y^2) | 0.8742 | 0.8756 | 0.134 | 0.142 | 0.713 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 1, seeded, t fixed | 0.025 | 100,000 | 3.7943 | 3.7864 | -2.45 (y), -2.51 (y^2) | 0.8742 | 0.8742 | 1.000 | 0.242 | 0.070 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6 | 0.025 | 61,397 | 2.7626 | 2.7576 | +1.28 | 0.8919 | 0.8877 | 0.593 | 0.445 | 0.566 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6 | 0.01 | 9,838 | 2.7504 | 2.7576 | -0.80 | 0.8839 | 0.8877 | 0.816 | 0.909 | 0.537 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6 | 0.005 | 2,494 | 2.7662 | 2.7576 | +0.48 | 0.8923 | 0.8877 | 0.661 | 0.994 | 0.569 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6, t fixed: steps [6, 7, 8, 9] | 0.01 | | | | max abs z 1.32 | sd ratio 0.960..1.018 | | | smallest p 0.473 of 8 | |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6, seeded | 0.025 | 61,397 | 2.7626 | 2.7628 | +0.05 (y), +0.15 (y^2) | 0.8919 | 0.8936 | 0.419 | 0.262 | 0.794 |
+| M_{t-1}, S_{t-1} | M_{t-1} = 0.68, S_{t-1} = 0.24, age of S_{t-1} = 6, seeded, t fixed | 0.025 | 61,397 | 2.7626 | 2.7597 | -0.66 (y), -0.63 (y^2) | 0.8919 | 0.8912 | 1.000 | 0.139 | 0.661 |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of M_{t-1} = 2 | 0.025 | 789,082 | 4.8441 | 4.8450 | -1.01 | 0.4674 | 0.4543 | 1.000 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of M_{t-1} = 2 | 0.01 | 315,619 | 4.8449 | 4.8450 | -0.05 | 0.4567 | 0.4543 | 0.734 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of M_{t-1} = 2 | 0.005 | 157,831 | 4.8452 | 4.8450 | +0.21 | 0.4537 | 0.4543 | 0.635 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of M_{t-1} = 2, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.65 | sd ratio 0.997..1.025 | | | smallest p nan of 0 | |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of M_{t-1} = 2, seeded | 0.025 | 100,000 | 4.8444 | 4.8454 | +0.56 (y), +0.63 (y^2) | 0.4666 | 0.4679 | 0.760 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of M_{t-1} = 2, seeded, t fixed | 0.025 | 100,000 | 4.8444 | 4.8450 | +0.37 (y), +0.43 (y^2) | 0.4666 | 0.4677 | 1.000 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1 | 0.025 | 302,299 | 3.2181 | 3.2135 | +2.80 | 0.6735 | 0.6663 | 0.795 | 0.408 | 0.606 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1 | 0.01 | 48,150 | 3.2180 | 3.2135 | +1.39 | 0.6648 | 0.6663 | 0.996 | 0.423 | 0.302 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1 | 0.005 | 12,117 | 3.2139 | 3.2135 | +0.06 | 0.6696 | 0.6663 | 0.780 | 0.282 | 0.957 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.56 | sd ratio 0.990..1.011 | | | smallest p 0.021 of 16 | |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1, seeded | 0.025 | 100,000 | 3.2209 | 3.2162 | -1.81 (y), -1.54 (y^2) | 0.6697 | 0.6761 | 0.557 | 0.435 | 0.698 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 1, seeded, t fixed | 0.025 | 100,000 | 3.2209 | 3.2197 | -0.47 (y), -0.41 (y^2) | 0.6697 | 0.6712 | 1.000 | 0.906 | 0.760 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4 | 0.025 | 208,076 | 4.0377 | 4.0327 | +4.72 | 0.3907 | 0.3794 | 0.637 | 0.982 | 0.371 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4 | 0.01 | 33,259 | 4.0351 | 4.0327 | +1.09 | 0.3808 | 0.3794 | 0.221 | 0.138 | 0.004 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4 | 0.005 | 8,196 | 4.0351 | 4.0327 | +0.56 | 0.3817 | 0.3794 | 0.085 | 0.069 | 0.050 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4, t fixed: steps [4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.11 | sd ratio 0.992..1.020 | | | smallest p 0.033 of 12 | |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4, seeded | 0.025 | 100,000 | 4.0369 | 4.0377 | +0.52 (y), +0.59 (y^2) | 0.3906 | 0.3914 | 0.126 | 0.623 | 0.956 |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of M_{t-1} = 4, seeded, t fixed | 0.025 | 100,000 | 4.0369 | 4.0388 | +1.29 (y), +1.27 (y^2) | 0.3906 | 0.3894 | 1.000 | 0.476 | 0.923 |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of S_t = 3 | 0.025 | 621,113 | 5.1056 | 5.1065 | -1.11 | 0.4303 | 0.4155 | 0.001 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of S_t = 3 | 0.01 | 249,555 | 5.1063 | 5.1065 | -0.22 | 0.4174 | 0.4155 | 0.001 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of S_t = 3 | 0.005 | 124,576 | 5.1069 | 5.1065 | +0.29 | 0.4149 | 0.4155 | 0.017 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of S_t = 3, t fixed: steps [3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.93 | sd ratio 1.001..1.009 | | | smallest p nan of 0 | |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of S_t = 3, seeded | 0.025 | 100,000 | 5.1036 | 5.1067 | +1.94 (y), +1.99 (y^2) | 0.4301 | 0.4310 | 0.481 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = S_t = 0.68, age of S_t = 3, seeded, t fixed | 0.025 | 100,000 | 5.1036 | 5.1066 | +1.99 (y), +2.01 (y^2) | 0.4301 | 0.4302 | 1.000 | nan | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0 | 0.025 | 302,601 | 3.2588 | 3.2556 | +2.08 | 0.6429 | 0.6360 | 0.958 | 0.892 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0 | 0.01 | 48,196 | 3.2565 | 3.2556 | +0.27 | 0.6370 | 0.6360 | 0.107 | 0.204 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0 | 0.005 | 12,059 | 3.2590 | 3.2556 | +0.57 | 0.6334 | 0.6360 | 0.794 | 0.453 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.00 | sd ratio 0.992..1.013 | | | smallest p 0.220 of 8 | |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0, seeded | 0.025 | 100,000 | 3.2569 | 3.2605 | +1.45 (y), +1.31 (y^2) | 0.6445 | 0.6419 | 0.679 | 0.170 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 0, seeded, t fixed | 0.025 | 100,000 | 3.2569 | 3.2598 | +1.20 (y), +1.14 (y^2) | 0.6445 | 0.6430 | 1.000 | 0.217 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2 | 0.025 | 226,407 | 4.0441 | 4.0389 | +4.70 | 0.4231 | 0.4115 | 0.342 | 0.784 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2 | 0.01 | 36,287 | 4.0408 | 4.0389 | +0.85 | 0.4150 | 0.4115 | 0.068 | 0.490 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2 | 0.005 | 8,970 | 4.0375 | 4.0389 | -0.32 | 0.4144 | 0.4115 | 0.493 | 0.264 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.74 | sd ratio 1.002..1.328 | | | smallest p 0.367 of 7 | |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2, seeded | 0.025 | 100,000 | 4.0439 | 4.0424 | -0.95 (y), -0.83 (y^2) | 0.4225 | 0.4247 | 0.255 | 0.256 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.77, S_t = 0.45, age of S_t = 2, seeded, t fixed | 0.025 | 100,000 | 4.0439 | 4.0458 | +1.36 (y), +1.49 (y^2) | 0.4225 | 0.4237 | 1.000 | 0.727 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5 | 0.025 | 56,547 | 2.5289 | 2.5253 | +2.12 | 0.3844 | 0.3708 | 0.914 | 0.294 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5 | 0.01 | 9,027 | 2.5259 | 2.5253 | +0.15 | 0.3714 | 0.3708 | 0.338 | 0.919 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5 | 0.005 | 2,213 | 2.5237 | 2.5253 | -0.20 | 0.3741 | 0.3708 | 0.536 | 0.243 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5, t fixed: steps [5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.28 | sd ratio 0.967..1.028 | | | smallest p 0.117 of 5 | |
+| M_{t-1}, S_t | M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5, seeded | 0.025 | 56,547 | 2.5289 | 2.5290 | +0.05 (y), -0.02 (y^2) | 0.3844 | 0.3835 | 0.694 | 0.949 | nan |
+| M_{t-1}, S_t | M_{t-1} = 0.68, S_t = 0.24, age of S_t = 5, seeded, t fixed | 0.025 | 56,547 | 2.5289 | 2.5332 | +2.26 (y), +2.28 (y^2) | 0.3844 | 0.3823 | 1.000 | 0.173 | nan |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0 | 0.025 | 330,342 | 3.9249 | 3.9193 | +1.97 | 1.2077 | 1.2039 | 0.700 | 0.469 | nan |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0 | 0.01 | 52,814 | 3.9279 | 3.9193 | +1.54 | 1.2026 | 1.2039 | 0.274 | 0.712 | nan |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0 | 0.005 | 13,223 | 3.9288 | 3.9193 | +0.89 | 1.2110 | 1.2039 | 0.299 | 0.248 | nan |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.17 | sd ratio 0.987..1.025 | | | smallest p 0.108 of 8 | |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0, seeded | 0.025 | 100,000 | 3.9252 | 3.9211 | -0.88 (y), -0.90 (y^2) | 1.2082 | 1.2079 | 0.353 | 0.894 | nan |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 0, seeded, t fixed | 0.025 | 100,000 | 3.9252 | 3.9214 | -0.86 (y), -0.69 (y^2) | 1.2082 | 1.2106 | 1.000 | 0.938 | nan |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1 | 0.025 | 249,159 | 3.2841 | 3.2865 | -1.17 | 0.7946 | 0.7898 | 0.669 | 0.356 | 0.040 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1 | 0.01 | 39,686 | 3.2809 | 3.2865 | -1.33 | 0.7965 | 0.7898 | 0.699 | 0.358 | 0.600 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1 | 0.005 | 9,765 | 3.2751 | 3.2865 | -1.38 | 0.8040 | 0.7898 | 0.539 | 0.253 | 0.480 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.75 | sd ratio 0.975..1.027 | | | smallest p 0.002 of 15 | |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1, seeded | 0.025 | 100,000 | 3.2788 | 3.2897 | +3.54 (y), +3.28 (y^2) | 0.7969 | 0.7929 | 0.575 | 0.157 | 0.010 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of M_t = 1, seeded, t fixed | 0.025 | 100,000 | 3.2788 | 3.2835 | +1.58 (y), +1.39 (y^2) | 0.7969 | 0.7946 | 1.000 | 0.446 | 0.361 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4 | 0.025 | 209,413 | 4.2581 | 4.2537 | +3.58 | 0.4539 | 0.4424 | 0.652 | 0.953 | 0.152 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4 | 0.01 | 33,566 | 4.2525 | 4.2537 | -0.47 | 0.4467 | 0.4424 | 0.046 | 0.580 | 0.458 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4 | 0.005 | 8,311 | 4.2538 | 4.2537 | +0.01 | 0.4483 | 0.4424 | 0.012 | 0.338 | 0.965 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4, t fixed: steps [4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.96 | sd ratio 0.983..1.033 | | | smallest p 0.271 of 12 | |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4, seeded | 0.025 | 100,000 | 4.2585 | 4.2566 | -1.07 (y), -1.27 (y^2) | 0.4547 | 0.4508 | 0.414 | 0.327 | 0.011 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of M_t = 4, seeded, t fixed | 0.025 | 100,000 | 4.2585 | 4.2565 | -1.12 (y), -1.11 (y^2) | 0.4547 | 0.4542 | 1.000 | 0.996 | 0.004 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1 | 0.025 | 315,426 | 3.6436 | 3.6422 | +0.63 | 0.9922 | 0.9891 | 0.413 | 0.493 | 0.637 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1 | 0.01 | 50,151 | 3.6432 | 3.6422 | +0.22 | 0.9967 | 0.9891 | 0.845 | 0.244 | 0.241 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1 | 0.005 | 12,559 | 3.6327 | 3.6422 | -1.04 | 1.0026 | 0.9891 | 0.675 | 0.377 | 0.109 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.85 | sd ratio 0.992..1.022 | | | smallest p 0.115 of 16 | |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1, seeded | 0.025 | 100,000 | 3.6421 | 3.6458 | +0.97 (y), +1.27 (y^2) | 0.9897 | 0.9937 | 0.648 | 0.938 | 0.705 |
+| M_t, S_{t-1} | M_t = 0.87, S_{t-1} = 0.38, age of S_{t-1} = 1, seeded, t fixed | 0.025 | 100,000 | 3.6421 | 3.6423 | +0.04 (y), +0.10 (y^2) | 0.9897 | 0.9904 | 1.000 | 0.967 | 0.483 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3 | 0.025 | 293,181 | 4.0902 | 4.0885 | +1.30 | 0.5660 | 0.5570 | 0.925 | 0.843 | 0.240 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3 | 0.01 | 46,680 | 4.0875 | 4.0885 | -0.36 | 0.5586 | 0.5570 | 0.329 | 0.976 | 0.280 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3 | 0.005 | 11,616 | 4.0809 | 4.0885 | -1.45 | 0.5566 | 0.5570 | 0.583 | 0.957 | 0.727 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3, t fixed: steps [3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 1.83 | sd ratio 0.989..1.010 | | | smallest p 0.152 of 14 | |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3, seeded | 0.025 | 100,000 | 4.0882 | 4.0916 | +1.56 (y), +1.60 (y^2) | 0.5661 | 0.5667 | 0.489 | 0.240 | 0.492 |
+| M_t, S_{t-1} | M_t = 0.77, S_{t-1} = 0.45, age of S_{t-1} = 3, seeded, t fixed | 0.025 | 100,000 | 4.0882 | 4.0869 | -0.59 (y), -0.54 (y^2) | 0.5661 | 0.5669 | 1.000 | 0.326 | 0.105 |
+| M_t, S_{t-1} | M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2 | 0.025 | 373,838 | 4.7805 | 4.7768 | +3.34 | 0.4887 | 0.4750 | 0.379 | 0.912 | 0.455 |
+| M_t, S_{t-1} | M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2 | 0.01 | 60,082 | 4.7762 | 4.7768 | -0.30 | 0.4807 | 0.4750 | 0.562 | 0.973 | 0.861 |
+| M_t, S_{t-1} | M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2 | 0.005 | 14,925 | 4.7753 | 4.7768 | -0.39 | 0.4780 | 0.4750 | 0.842 | 0.573 | 0.678 |
+| M_t, S_{t-1} | M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2, t fixed: steps [2, 3, 4, 5, 6, 7, 8, 9] | 0.01 | | | | max abs z 2.20 | sd ratio 0.999..1.106 | | | smallest p 0.045 of 16 | |
+| M_t, S_{t-1} | M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2, seeded | 0.025 | 100,000 | 4.7814 | 4.7826 | +0.68 (y), +0.57 (y^2) | 0.4882 | 0.4855 | 0.240 | 0.800 | 0.453 |
+| M_t, S_{t-1} | M_t = 0.68, S_{t-1} = 0.58, age of S_{t-1} = 2, seeded, t fixed | 0.025 | 100,000 | 4.7814 | 4.7793 | -1.24 (y), -1.25 (y^2) | 0.4882 | 0.4897 | 1.000 | 0.522 | 0.177 |
+
+summary (middle tolerance, the t-fixed lines and the seeded lines): 441 z values, 21 above 2, 2 above 3 (by chance 20.1, 1.2), largest 3.54; 424 chi-square p-values, 5 below 0.01 (by chance 4.2), smallest 1.02e-03 (Bonferroni 5% level: 1.2e-04)
+largest deviation of a fixed quantity among all fresh states (values, fixed age, t when fixed, equality S_t = M_(t-1)): 0.0e+00

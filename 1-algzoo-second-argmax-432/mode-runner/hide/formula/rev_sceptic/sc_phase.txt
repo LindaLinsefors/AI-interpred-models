@@ -1,0 +1,37 @@
+1. phase profile of the formula (5 numbers refitted for each phase): phi, variance left on the bench, training MSE / Var
+  phi 2.00: bench 5.166%   train 5.1264%   G = 1.100
+  phi 2.10: bench 4.952%   train 4.9130%   G = 1.181
+  phi 2.20: bench 4.745%   train 4.7048%   G = 1.261
+  phi 2.30: bench 4.550%   train 4.5083%   G = 1.338
+  phi 2.40: bench 4.374%   train 4.3307%   G = 1.410
+  phi 2.50: bench 4.225%   train 4.1799%   G = 1.474
+  phi 2.60: bench 4.112%   train 4.0642%   G = 1.527
+  phi 2.70: bench 4.042%   train 3.9914%   G = 1.567
+  phi 2.80: bench 4.021%   train 3.9682%   G = 1.590
+  phi 2.90: bench 4.054%   train 3.9988%   G = 1.595
+  phi 3.00: bench 4.142%   train 4.0845%   G = 1.579
+  phi 3.10: bench 4.282%   train 4.2230%   G = 1.544
+  phi 3.20: bench 4.470%   train 4.4085%   G = 1.488
+  phi 3.30: bench 4.695%   train 4.6322%   G = 1.415
+  phi 3.40: bench 4.948%   train 4.8833%   G = 1.327
+  phi 3.50: bench 5.216%   train 5.1502%   G = 1.227
+  phi 3.60: bench 5.489%   train 5.4216%   G = 1.120
+  best on training: phi = 2.80
+
+2. own free phase per configuration (shared a, b, delta, a_d)
+  after / before / diagonal: bench 3.93%;  after: 1.39 cos(w (e - 2.82));  before: 1.68 cos(w (e - 2.74));  diag: 1.95 cos(w (e - 2.83))
+  after aS<=1 / after aS>=2 / before / diagonal: bench 3.91%;  yS: 1.31 cos(w (e - 2.90));  aft2: 1.53 cos(w (e - 2.72));  before: 1.69 cos(w (e - 2.72));  diag: 1.95 cos(w (e - 2.83))
+
+3. skeleton (d) of user_form.py with single terms added: peak of the off-diagonal cosine
+  + nothing                 : bench 6.63%;  off-diagonal 1.41 cos(w (e - 2.34))
+  + bump                    : bench 6.32%;  off-diagonal 1.63 cos(w (e - 2.81))
+  + young                   : bench 4.51%;  off-diagonal 1.23 cos(w (e - 2.28))
+  + decay                   : bench 7.20%;  off-diagonal 1.50 cos(w (e - 2.29))
+  + bump, young             : bench 4.22%;  off-diagonal 1.43 cos(w (e - 2.81))
+  + bump, young, decay      : bench 3.97%;  off-diagonal 1.47 cos(w (e - 2.76))
+
+4. cosine fits to the exact writes at the event (numbers from sc_events.txt, e = 2..8)
+  overtaking: write per unit gap                      0.57 + 4.44 cos(w (e - 2.80))   rms 0.03
+  overtaking: all-four clock formula per unit gap     0.14 + 4.78 cos(w (e - 2.84))   rms 0.05
+  new runner-up: coefficient of x+ in the write       1.55 + 3.23 cos(w (e - 2.75))   rms 0.31
+  overtaking: coefficient of M_old+ in the write      1.04 + 3.99 cos(w (e - 2.76))   rms 0.07

@@ -1,0 +1,35 @@
+train 4,000,000 states, test 8,000,000 states of other sequences (one step per sequence, t uniform on 2..9)
+trees: HistGradientBoostingRegressor(learning_rate=0.1, max_iter=2000, max_leaf_nodes=31, min_samples_leaf=2000, early_stopping=True, validation_fraction=0.1, n_iter_no_change=20, tol=0.0, random_state=0)
+se of a mean squared residual: sd of the squared residuals / sqrt(test states).
+NN: the nearest-neighbour estimate (a) on the same test states. excess = (lines + trees) - NN, state by state on the
+same states, so most of the sampling noise cancels; its se is from 64 groups of test states (approximate: neighbour
+pairs straddle groups). excess estimates E[(fit - E[y | regressors])^2] >= 0, plus the small bias of NN with the sign reversed.
+
+=== held-out mean squared residual of y given G4: an upper bound on E[Var(y | G4) | subset] ===
+boosting iterations: {'trees': 273, 'lines + trees': 88};  163 s
+subset          test states    Var y          lines      se          trees      se  lines + trees      se        NN    excess      se   (lines + trees) / Var y
+all states        8,000,000  16.4696         1.3672  0.0020         1.3546  0.0020         1.3511  0.0020    1.3481    0.0030  0.0015                   0.08204
+below             5,140,652  16.4538         1.3660  0.0026         1.3667  0.0026         1.3633  0.0026    1.3606    0.0026  0.0018                   0.08285
+new maximum       1,430,074  12.5587         1.6279  0.0052         1.5803  0.0049         1.5783  0.0049    1.5742    0.0041  0.0038                   0.12567
+new runner-up     1,429,274  12.3839         1.1107  0.0032         1.0852  0.0031         1.0802  0.0031    1.0769    0.0032  0.0028                   0.08722
+S_{t-1} > 0       6,022,119  13.1669         1.6701  0.0026         1.6622  0.0025         1.6580  0.0025    1.6548    0.0032  0.0019                   0.12592
+
+=== held-out mean squared residual of y given G4,t: an upper bound on E[Var(y | G4,t) | subset] ===
+boosting iterations: {'trees': 325, 'lines + trees': 112};  319 s
+subset          test states    Var y          lines      se          trees      se  lines + trees      se        NN    excess      se   (lines + trees) / Var y
+t = 2             1,001,205   7.4324         0.2077  0.0004         0.2041  0.0004         0.2017  0.0004    0.2028   -0.0010  0.0005                   0.02714
+t = 3             1,000,661  11.0902         0.4496  0.0008         0.4462  0.0008         0.4428  0.0008    0.4436   -0.0007  0.0008                   0.03993
+t = 4             1,001,208  13.5436         0.4723  0.0009         0.4718  0.0009         0.4678  0.0009    0.4677    0.0002  0.0009                   0.03454
+t = 5             1,000,062  14.7189         0.6947  0.0016         0.6947  0.0016         0.6905  0.0016    0.6906   -0.0001  0.0013                   0.04691
+t = 6               999,788  15.1914         1.3069  0.0044         1.3092  0.0044         1.3041  0.0043    1.3044   -0.0003  0.0035                   0.08584
+t = 7               999,474  15.1506         1.9878  0.0073         1.9908  0.0073         1.9847  0.0073    1.9771    0.0076  0.0061                   0.13100
+t = 8               998,871  14.6208         2.3649  0.0082         2.3658  0.0081         2.3604  0.0081    2.3570    0.0034  0.0060                   0.16144
+t = 9               998,731  13.8444         2.4531  0.0078         2.4522  0.0077         2.4464  0.0077    2.4508   -0.0044  0.0065                   0.17670
+all states        8,000,000  16.4696         1.2414  0.0018         1.2411  0.0018         1.2366  0.0018    1.2360    0.0006  0.0014                   0.07508
+
+=== held-out mean squared residual of y given Mt,St: an upper bound on E[Var(y | Mt,St) | subset] ===
+boosting iterations: {'trees': 158, 'lines + trees': 43};  418 s
+subset          test states    Var y          lines      se          trees      se  lines + trees      se        NN    excess      se   (lines + trees) / Var y
+all states        8,000,000  16.4696         2.1721  0.0026         2.1702  0.0025         2.1674  0.0025    2.1661    0.0013  0.0019                   0.13160
+
+total time 419 s

@@ -1,0 +1,7 @@
+inputs iid normal: 7,000,000 natural states; Var(y) = 16.4678
+| pair | V with the two ages (t free) | V with the two arrival steps (t free) | V with ages and t (= arrival steps and t) |
+|---|---|---|---|
+| M_t, S_t | 0.5706 ± 0.0013 | 1.2387 ± 0.0018 | 0.5483 ± 0.0013 |
+| M_t, S_{t-1} | 1.4071 ± 0.0024 | 1.6857 ± 0.0025 | 1.3585 ± 0.0023 |
+| M_{t-1}, S_t | 0.5715 ± 0.0013 | 1.0506 ± 0.0018 | 0.5486 ± 0.0013 |
+| M_{t-1}, S_{t-1} | 1.1847 ± 0.0018 | 1.4827 ± 0.0020 | 1.1754 ± 0.0018 |

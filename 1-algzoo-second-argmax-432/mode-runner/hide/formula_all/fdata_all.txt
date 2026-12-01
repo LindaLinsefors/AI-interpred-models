@@ -1,0 +1,4 @@
+seed 2: z of (group mean - own value) for quantities not fixed: {'y': np.float64(-0.4), 'x': np.float64(1.0), 't': np.float64(-0.2)}
+seed 2: best possible 1.77%, scale-free 7.15%; by configuration x_t below S_(t-1), S after M: 0.73%  x_t below S_(t-1), S before M: 0.81%  x_t a new runner-up: 0.12%  x_t a new maximum: 0.12%
+seed 5: z of (group mean - own value) for quantities not fixed: {'y': np.float64(-0.9), 'x': np.float64(-1.8), 't': np.float64(-1.0)}
+seed 5: best possible 1.74%, scale-free 7.03%; by configuration x_t below S_(t-1), S after M: 0.71%  x_t below S_(t-1), S before M: 0.80%  x_t a new runner-up: 0.12%  x_t a new maximum: 0.12%

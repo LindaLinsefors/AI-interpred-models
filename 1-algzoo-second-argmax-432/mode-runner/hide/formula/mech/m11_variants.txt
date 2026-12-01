@@ -1,0 +1,26 @@
+values only, no decay                                         3 par  validation 9.845%  (diag 2.05%, after 4.58%, before 3.22%)
+      a 1.631, b 5.673, ad 6.165
+values + sinusoid, no decay (4)                               4 par  validation 7.187%  (diag 1.16%, after 3.66%, before 2.36%)
+      a 1.619, b 5.064, ad 5.685, Gd 1.47
+values + pulse step, no sinusoid (4)                          4 par  validation 7.063%  (diag 2.05%, after 2.93%, before 2.08%)
+      a 1.935, b 5.695, ad 6.165, dA 1.131
+values + sinusoid + pulse step without e = 1 (5)              5 par  validation 5.074%  (diag 1.19%, after 2.46%, before 1.42%)
+      a 1.943, b 5.459, ad 5.723, Gd 1.354, dA 1.144
+5, no decay                                                   5 par  validation 4.238%  (diag 1.15%, after 2.03%, before 1.06%)
+      a 1.876, b 4.917, ad 5.665, Gd 1.531, dA 0.9942
+5, decay on A only                                            5 par  validation 4.109%  (diag 1.14%, after 1.97%, before 1.00%)
+      a 1.922, b 4.911, ad 5.66, Gd 1.548, dA 1.051
+5, decay on S only                                            5 par  validation 4.014%  (diag 1.14%, after 1.93%, before 0.95%)
+      a 1.892, b 5.035, ad 5.651, Gd 1.574, dA 1.112
+5                                                             5 par  validation 3.990%  (diag 1.14%, after 1.92%, before 0.94%)
+      a 1.93, b 5.039, ad 5.646, Gd 1.591, dA 1.167
+5, fit seed 6, validation seed 7                              5 par  validation 3.985%  (diag 1.13%, after 1.92%, before 0.94%)
+      a 1.931, b 5.036, ad 5.64, Gd 1.592, dA 1.167
+6                                                             6 par  validation 3.893%  (diag 1.11%, after 1.86%, before 0.93%)
+      a 2.009, b 4.939, ad 5.584, Gd 1.781, dA 1.172, k 0.1492
+6, fit seed 6, validation seed 7                              6 par  validation 3.887%  (diag 1.10%, after 1.86%, before 0.93%)
+      a 2.01, b 4.936, ad 5.578, Gd 1.782, dA 1.172, k 0.1491
+9                                                             9 par  validation 3.834%  (diag 1.10%, after 1.84%, before 0.89%)
+      a 2.015, b 5.121, ad 5.569, Gd 1.826, pb 72.98, dA 1.102, dB 1.327, k 0.1903, bb 4.77
+9, fit seed 6, validation seed 7                              9 par  validation 3.826%  (diag 1.10%, after 1.84%, before 0.89%)
+      a 2.015, b 5.12, ad 5.563, Gd 1.827, pb 72.94, dA 1.101, dB 1.328, k 0.1899, bb 4.769

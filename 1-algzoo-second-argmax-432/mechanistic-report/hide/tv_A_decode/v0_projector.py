@@ -8,6 +8,14 @@ x = sample(50_000, 777); H = run(x); h = H[:, 9]
 P = sum((2 if n in CPLX else 1) * np.real(np.outer(RV[n], LV[n])) for n in TAPE)
 out("eigenvalues used (|lam|, angle in deg):", {n: (round(abs(LAM[n]), 4), round(float(np.degrees(np.angle(LAM[n]))), 2)) for n in TARGET})
 out("my projector vs tape_common.P_TAPE, max abs difference:", np.abs(P - tc.P_TAPE).max(), " rank", np.linalg.matrix_rank(P))
+# a second construction that uses no eigenvectors: the spectral projector of eigenvalue lam is prod over the other
+# eigenvalues mu of (A - mu I) / (lam - mu); the tape projector is the sum over the 7 tape eigenvalues (with conjugates)
+ev = np.linalg.eigvals(A); I13 = np.eye(13)
+riesz = lambda lam: np.linalg.multi_dot([(A - mu * I13) / (lam - mu) for mu in ev if abs(mu - lam) > 1e-9])
+tape_ev = [l for l in ev if min(abs(l - LAM[n]) for n in TAPE) < 1e-9 or min(abs(l - np.conj(LAM[n])) for n in TAPE) < 1e-9]
+P2 = sum(riesz(l) for l in tape_ev)
+out(f"projector built from the eigenvalues alone ({len(tape_ev)} tape eigenvalues, product formula) vs tape_common.P_TAPE: max abs difference",
+    np.abs(P2 - tc.P_TAPE).max(), " imaginary part", np.abs(P2.imag).max())
 out("my tape coordinates vs tape_common.tape_coords:", np.abs(tape_coords(H) - tc.tape_coords(H)).max())
 out("my rest coordinates vs modes.coords (level, runner, clock, trans, echo):",
     max(np.abs(mode(H, n) - tc.coords(H)[n]).max() for n in ("level", "runner", "clock", "trans", "echo")))

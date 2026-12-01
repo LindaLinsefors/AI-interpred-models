@@ -1,0 +1,35 @@
+1. skeleton of user_form.py (diagonal c Mp+, off it a Mp+ + B S+); fit seed 1, score bench seed 2 | seed 5
+  (a) values only                                    3 par: left 9.93% | 9.85%; scale-free 46.2%;  coef [6.166 1.634 5.669]
+  (b) cos(w (aS - aM)) off the diagonal              4 par: left 9.90% | 9.81%; scale-free 46.1%;  coef [6.166 1.631 5.678 0.147]
+  (b') cos(w e) off the diagonal                     4 par: left 9.90% | 9.81%; scale-free 46.1%;  coef [6.166 1.631 5.678 0.147]
+  (c) cos, sin of w (aS - aM), off                   5 par: left 9.90% | 9.81%; scale-free 46.1%;  coef [6.166 1.631 5.679 0.148 0.023]   off-diagonal term 0.15 cos(w (x - 0.20))
+  (c2) (c) + cos, sin of w aM on the diagonal        7 par: left 8.96% | 8.88%; scale-free 38.2%;  coef [ 5.529  1.631  5.679  0.148  0.023 -1.009  1.666]   off-diagonal term 0.15 cos(w (x - 0.20))
+  (d0) cos, sin of w e, off only                     5 par: left 7.57% | 7.51%; scale-free 38.2%;  coef [ 6.166  1.608  5.027 -0.243  1.392]   off-diagonal term 1.41 cos(w (x - 2.34))
+  (d) (d0) + cos, sin of w aM on the diagonal        7 par: left 6.63% | 6.58%; scale-free 30.3%;  coef [ 5.529  1.608  5.027 -0.243  1.392 -1.009  1.666]   off-diagonal term 1.41 cos(w (x - 2.34))
+  (diag) cos, sin of w aM on the diagonal only       5 par: left 8.99% | 8.92%; scale-free 38.3%;  coef [ 5.529  1.634  5.669 -1.009  1.666]
+
+2. the formula of section 1 with its cosine replaced (all amplitudes refitted; decay 0.9735^(a_new-2)+, young step, e = 1 bump kept)
+  no cosine (decay, young step, e=1 bump only)                                   4 par: left 7.12% | 7.05%; scale-free 37.5% | 36.8%
+      a=1.937, b=5.691, delta=1.133, a_d=6.166
+  the formula: cos(w (e - 2.84)), diag cos(w (aM - 2.84))                        5 par: left 4.03% | 3.97%; scale-free 22.0% | 21.6%
+      a=1.933, b=5.032, delta=1.171, a_d=5.645, G0=1.594
+  literal: cos(w (aS - aM)) [= cos(w e)], diag cos(0) = const                    5 par: left 6.90% | 6.83%; scale-free 36.6% | 35.9%
+      a=1.974, b=5.653, delta=1.243, a_d=6.166, G0=-0.407
+  literal off, diag cos(w aM)                                                    5 par: left 6.79% | 6.72%; scale-free 35.7% | 35.1%
+      a=1.978, b=5.649, delta=1.255, a_d=6.124, G0=-0.451
+  cos(w e), no phase, diag cos(w (aM - 2.84))                                    5 par: left 7.12% | 7.04%; scale-free 37.7% | 37.0%
+      a=1.941, b=5.687, delta=1.145, a_d=6.181, G0=-0.045
+  signed with the derived phase: cos(w (aS - aM - 2.84)), diag as formula        5 par: left 6.87% | 6.80%; scale-free 35.2% | 34.7%
+      a=1.954, b=5.688, delta=1.172, a_d=6.056, G0=0.337
+  signed, mirrored phase: cos(w (aS - aM + 2.84)), diag as formula               5 par: left 6.83% | 6.75%; scale-free 34.8% | 34.2%
+      a=1.954, b=5.658, delta=1.195, a_d=6.043, G0=0.377
+  signed, free phase (cos, sin of w (aS - aM)), diag cos, sin of w aM (shared)   6 par: left 6.72% | 6.65%; scale-free 34.8% | 34.2%
+      a=1.979, b=5.657, delta=1.249, a_d=6.068, G0=-0.450, G1=0.173;  off-diagonal term 0.48 cos(w (x - 3.72))
+  unsigned, free phase (cos, sin of w e), diag cos, sin of w aM (shared)         6 par: left 4.02% | 3.96%; scale-free 22.0% | 21.6%
+      a=1.927, b=5.027, delta=1.154, a_d=5.642, G0=-0.781, G1=1.384;  off-diagonal term 1.59 cos(w (x - 2.79))
+  signed, free phase, diag const                                                 6 par: left 6.90% | 6.83%; scale-free 36.6% | 35.9%
+      a=1.974, b=5.652, delta=1.244, a_d=6.166, G0=-0.408, G1=-0.025;  off-diagonal term 0.41 cos(w (x - -4.13))
+  unsigned, free phase, diag const                                               6 par: left 4.92% | 4.86%; scale-free 29.5% | 28.9%
+      a=1.927, b=5.063, delta=1.150, a_d=6.166, G0=-0.728, G1=1.311;  off-diagonal term 1.50 cos(w (x - 2.78))
+  formula's cosine off the diagonal only, diag const                             5 par: left 4.92% | 4.86%; scale-free 29.5% | 28.9%
+      a=1.934, b=5.069, delta=1.169, a_d=6.166, G0=1.505

@@ -1,0 +1,4 @@
+per cell, Mp+, S+                      validation left 3.6859%
+per cell, + Mp-, S-                    validation left 3.6531%
+per cell, + S+^2/Mp+, S+^3/Mp+^2       validation left 3.5937%
+per cell, + constant                   validation left 3.5146%

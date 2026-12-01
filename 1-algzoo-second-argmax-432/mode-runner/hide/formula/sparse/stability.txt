@@ -1,0 +1,123 @@
+
+omega 42.75, 3 terms: 3 in common.  Selected on train, scored on val: 6.822%; selected on val, scored on train: 6.829%
+   TV  Mp+ * Mp2 * 1
+   TV  Mp+ * all * sin(1*42.75*e)
+   TV  S+ * all * 0.9735^aMp
+
+omega 42.75, 5 terms: 5 in common.  Selected on train, scored on val: 4.778%; selected on val, scored on train: 4.788%
+   TV  Mp+ * Mp1 * 0.9735^m
+   TV  Mp+ * all * 1
+   TV  S+ * all * 0.9735^m*sin(42.75*e)
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 0.9735^aMp
+
+omega 42.75, 8 terms: 6 in common.  Selected on train, scored on val: 4.129%; selected on val, scored on train: 4.147%
+    V  Mp+ * Mp1 * 0.9735^m
+   T   Mp+ * Mp1 * 1
+   T   Mp+ * Mp2 * 0.9735^m
+    V  Mp+ * all * 0.9735^m
+   TV  Mp+ * young * sin(3*42.75*e)
+   TV  S+ * all * cos(2*42.75*e)
+   TV  S+ * all * sin(1*42.75*e)
+   TV  S+ * before1 * 1
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 0.9735^aMp
+
+omega 42.75, 12 terms: 10 in common.  Selected on train, scored on val: 3.777%; selected on val, scored on train: 3.790%
+   TV  1 * all * 1
+   T   Mp+ * Mp1 * 0.9735^m
+    V  Mp+ * Mp1 * 1
+    V  Mp+ * Mp2 * 0.9735^aMp
+   T   Mp+ * all * 0.9735^aMp
+   TV  Mp+ * young * sin(3*42.75*e)
+   TV  S+ * after * 0.9735^m*sin(42.75*e)
+   TV  S+ * all * cos(2*42.75*e)
+   TV  S+ * all * sin(1*42.75*e)
+   TV  S+ * before1 * 1
+   TV  S+ * beforeD * 1
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 0.9735^aMp
+   TV  S+ * young * 0.9735^m*cos(42.75*e)
+
+omega 42.75, 16 terms: 10 in common.  Selected on train, scored on val: 3.697%; selected on val, scored on train: 3.693%
+   TV  1 * all * 1
+   T   Mp+ * Mp1 * 1
+    V  Mp+ * Mp1 * sin(1*42.75*e)
+    V  Mp+ * Mp2 * 0.9735^aMp
+   TV  Mp+ * after * 0.9735^m*cos(42.75*e)
+   TV  Mp+ * all * 0.9735^m
+   T   Mp+ * beforeD * 0.9735^m*sin(42.75*e)
+    V  Mp+ * m0 * 0.9735^aMp
+   TV  Mp+ * young * sin(3*42.75*e)
+   T   S+ * Mp1 * 0.9735^m*sin(42.75*e)
+   T   S+ * Mp2 * sin(1*42.75*e)
+    V  S+ * after * sin(1*42.75*e)
+   TV  S+ * all * cos(2*42.75*e)
+   T   S+ * before * 1
+   TV  S+ * before1 * 1
+   TV  S+ * before1 * sin(2*42.75*e)
+    V  S+ * beforeD * 0.9735^m*sin(42.75*e)
+    V  S+ * beforeD * 1
+   T   S+ * m0 * 1
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 0.9735^aMp
+   TV  S+ * young * 0.9735^m*cos(42.75*e)
+
+omega 38, 3 terms: 3 in common.  Selected on train, scored on val: 6.558%; selected on val, scored on train: 6.562%
+   TV  Mp+ * Mp2 * 1
+   TV  Mp+ * all * sin(1*38*e)
+   TV  S+ * all * 0.9735^aMp
+
+omega 38, 5 terms: 5 in common.  Selected on train, scored on val: 4.580%; selected on val, scored on train: 4.589%
+   TV  Mp+ * Mp1 * 0.9735^m
+   TV  Mp+ * all * 1
+   TV  S+ * all * sin(1*38*e)
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 0.9735^aMp
+
+omega 38, 8 terms: 8 in common.  Selected on train, scored on val: 3.939%; selected on val, scored on train: 3.950%
+   TV  1 * all * 1
+   TV  Mp+ * Mp2 * 0.9735^m
+   TV  Mp+ * all * 1
+   TV  Mp+ * all * sin(3*38*e)
+   TV  S+ * all * 0.9735^m*sin(38*e)
+   TV  S+ * before1 * 1
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 1
+
+omega 38, 12 terms: 12 in common.  Selected on train, scored on val: 3.776%; selected on val, scored on train: 3.786%
+   TV  1 * all * 1
+   TV  Mp+ * Mp1 * 1
+   TV  Mp+ * all * 0.9735^m
+   TV  Mp+ * all * sin(3*38*e)
+   TV  Mp+ * beforeD * 0.9735^m*sin(38*e)
+   TV  S+ * after * 1
+   TV  S+ * all * sin(1*38*e)
+   TV  S+ * before1 * 1
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 0.9735^aMp
+   TV  S+ * young * cos(2*38*e)
+   TV  S+ * young * cos(3*38*e)
+
+omega 38, 16 terms: 11 in common.  Selected on train, scored on val: 3.675%; selected on val, scored on train: 3.675%
+   TV  1 * all * 1
+   T   Mp+ * Mp1 * 0.9735^m
+    V  Mp+ * Mp2 * 0.9735^m
+   TV  Mp+ * all * 0.9735^m
+   TV  Mp+ * all * 0.9735^m*cos(38*e)
+   TV  Mp+ * all * sin(3*38*e)
+    V  Mp+ * before1 * sin(1*38*e)
+   T   Mp+ * beforeD * 0.9735^m*sin(38*e)
+   T   Mp+ * beforeD * sin(1*38*e)
+    V  Mp+ * m0 * 0.9735^aMp
+   T   S+ * after * 0.9735^m*sin(38*e)
+    V  S+ * after * sin(1*38*e)
+   T   S+ * all * sin(1*38*e)
+   TV  S+ * before1 * 1
+   TV  S+ * beforeD * 0.9735^aMp
+    V  S+ * beforeD * 0.9735^m*sin(38*e)
+   TV  S+ * m2 * 0.9735^m
+   TV  S+ * young * 0.9735^aMp
+   TV  S+ * young * cos(2*38*e)
+   TV  S+ * young * cos(3*38*e)
+   TV  S+ * young * sin(2*38*e)

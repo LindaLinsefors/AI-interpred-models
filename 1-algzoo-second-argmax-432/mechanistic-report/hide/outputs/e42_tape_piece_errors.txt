@@ -1,0 +1,48 @@
+614911 quiet final states, N(0,1).  tape piece wrong: 0.1599   full network wrong: 0.0366
+of the tape piece's errors: full network right in 0.864
+
+error rate of the tape piece by position of the runner-up (columns) and of the maximum (rows)
+pM/pS      0      1      2      3      4      5      6      7    all
+    0      -  0.095  0.085  0.045  0.056  0.121  0.192  0.790  0.197
+    1  0.121      -  0.059  0.074  0.035  0.126  0.123  0.752  0.183
+    2  0.038  0.087      -  0.059  0.038  0.115  0.128  0.427  0.127
+    3  0.012  0.157  0.163      -  0.055  0.094  0.183  0.284  0.135
+    4  0.014  0.093  0.140  0.183      -  0.201  0.205  0.374  0.172
+    5  0.055  0.013  0.106  0.103  0.160      -  0.198  0.500  0.163
+    6  0.215  0.041  0.004  0.090  0.070  0.261      -  0.358  0.149
+    7  0.280  0.293  0.038  0.006  0.009  0.231  0.217      -  0.153
+  all  0.105  0.111  0.085  0.080  0.060  0.164  0.178  0.496
+share of all errors, by position of the runner-up: 0.082 0.087 0.066 0.062 0.047 0.129 0.139 0.388
+share of all states, by position of the runner-up: 0.125 0.125 0.125 0.125 0.124 0.126 0.125 0.125
+
+which position the tape piece names when wrong (rows: position of the runner-up; columns: named position), share of that row's errors
+pS=0  0.000  0.493  0.164  0.066  0.124  0.035  0.055  0.063  0.000  0.000
+pS=1  0.666  0.000  0.157  0.066  0.059  0.012  0.019  0.020  0.000  0.000
+pS=2  0.432  0.422  0.000  0.064  0.037  0.023  0.015  0.008  0.000  0.000
+pS=3  0.242  0.370  0.287  0.000  0.047  0.013  0.030  0.010  0.000  0.000
+pS=4  0.279  0.250  0.308  0.115  0.000  0.007  0.015  0.026  0.000  0.000
+pS=5  0.298  0.114  0.111  0.134  0.322  0.000  0.012  0.008  0.000  0.000
+pS=6  0.483  0.185  0.080  0.083  0.139  0.026  0.000  0.004  0.000  0.000
+pS=7  0.784  0.056  0.063  0.024  0.019  0.037  0.017  0.000  0.000  0.000
+
+what the named input is, among errors: maximum 0.217, third 0.390, rank 4+ 0.394
+  runner-up at x7: True:  n = 38155,  maximum 0.273, third 0.273, rank 4+ 0.453, names x0 0.784
+  runner-up at x7: False:  n = 60165,  maximum 0.181, third 0.463, rank 4+ 0.356, names x0 0.360
+
+error rate by lead of the runner-up over the third, (S - T)/M, split by runner-up at x7 or older
+  0.00- 0.02: share 0.066   pS=7: 0.802   pS<7: 0.359   full net pS<7: 0.303
+  0.02- 0.05: share 0.094   pS=7: 0.690   pS<7: 0.250   full net pS<7: 0.074
+  0.05- 0.10: share 0.142   pS=7: 0.599   pS<7: 0.171   full net pS<7: 0.017
+  0.10- 0.20: share 0.231   pS=7: 0.503   pS<7: 0.090   full net pS<7: 0.007
+  0.20- 0.40: share 0.283   pS=7: 0.398   pS<7: 0.041   full net pS<7: 0.006
+  0.40- 0.70: share 0.150   pS=7: 0.352   pS<7: 0.037   full net pS<7: 0.009
+  0.70-10.00: share 0.034   pS=7: 0.350   pS<7: 0.067   full net pS<7: 0.018
+
+error rate by S/M, split the same way
+  0.00- 0.20: share 0.028   pS=7: 0.647   pS<7: 0.466
+  0.20- 0.40: share 0.103   pS=7: 0.578   pS<7: 0.229
+  0.40- 0.60: share 0.218   pS=7: 0.501   pS<7: 0.106
+  0.60- 0.80: share 0.309   pS=7: 0.450   pS<7: 0.059
+  0.80- 0.90: share 0.170   pS=7: 0.431   pS<7: 0.057
+  0.90- 0.95: share 0.086   pS=7: 0.464   pS<7: 0.078
+  0.95- 1.00: share 0.086   pS=7: 0.672   pS<7: 0.203

@@ -1,0 +1,32 @@
+quiet final states 369682 of 600000 (seed 1010); untouched answer = runner-up 0.963
+
+E. donor with the same (a_M, a_S, a_T): share of answers kept (n), by |difference of S/M| (rows) and |difference of (S-T+)/M| (columns)
+   all 0.846 (n 369682);  recipient's untouched answer right: 0.873, wrong: 0.145
+   S/M mismatch             third: < 0.05        third: 0.05-0.15         third: 0.15-0.3            third: > 0.3               all
+   < 0.05                 0.910 (  9150)         0.917 ( 14135)         0.917 ( 13807)         0.883 ( 12139)    0.907 ( 49231)
+   0.05-0.15              0.898 ( 16250)         0.908 ( 26175)         0.908 ( 25011)         0.878 ( 21050)    0.899 ( 88486)
+   0.15-0.3               0.864 ( 19578)         0.877 ( 31104)         0.879 ( 29544)         0.863 ( 24405)    0.872 (104631)
+   > 0.3                  0.741 ( 23722)         0.764 ( 36281)         0.781 ( 34166)         0.767 ( 33165)    0.765 (127334)
+   all                    0.835 ( 68700)         0.852 (107695)         0.859 (102528)         0.834 ( 90759)
+   both mismatches < 0.05: kept 0.910, answer = runner-up 0.915 (untouched on the same states 0.969); share with a unit < -0.01 M 0.304
+
+F. donor with the same (a_M, a_S) and a different third's age (>= 2): where does the answer go?
+   donor's third within ... of its runner-up |      n | answer = runner-up | = donor's third position | = recipient's third position | = control position | untouched: = runner-up | = recipient's third
+   all                                        358524 | 0.842 | 0.042 | 0.042 | 0.005 | 0.963 | 0.028
+   < 0.02 M                                    24167 | 0.557 | 0.245 | 0.081 | 0.011 | 0.961 | 0.029
+   0.02-0.05 M                                 33926 | 0.719 | 0.112 | 0.073 | 0.008 | 0.961 | 0.029
+   0.05-0.1 M                                  51171 | 0.807 | 0.049 | 0.066 | 0.007 | 0.963 | 0.028
+   0.1-0.2 M                                   82303 | 0.872 | 0.021 | 0.045 | 0.004 | 0.963 | 0.028
+   0.2-0.4 M                                  100982 | 0.906 | 0.008 | 0.027 | 0.003 | 0.963 | 0.028
+   > 0.4 M                                     65975 | 0.902 | 0.005 | 0.014 | 0.002 | 0.964 | 0.027
+   < 0.05 M, recipient's third > 0.2 M below   27065 | 0.689 | 0.169 | 0.035 | 0.011 | 0.991 | 0.000
+
+G. nested tables for c/M at t = 9: share of the variance explained on the test states with M above its 5% quantile
+   (a_M, a_S)                     0.696   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.67 0.66 0.65 0.68 0.72 0.73 0.75
+   (a_M, a_S) + S/M               0.760   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.72 0.76 0.76 0.73 0.77 0.78 0.80
+   (a_M, a_S, a_T)                0.783   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.78 0.74 0.75 0.78 0.80 0.81 0.82
+   (a_M, a_S, a_T) + S/M          0.853   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.83 0.85 0.86 0.84 0.85 0.87 0.87
+   (a_M, a_S, a_T) + S/M, T+/M    0.913   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.87 0.92 0.90 0.90 0.93 0.93 0.94
+   a_S alone                      0.405   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.35 0.47 0.54 0.33 0.35 0.38 0.42
+   a_M alone                      0.177   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.20 0.06 0.06 0.21 0.24 0.26 0.21
+   a_T alone                      0.046   per coordinate (alt, Re/Im short, Re/Im h2, Re/Im h3): 0.05 0.05 0.04 0.05 0.05 0.05 0.03

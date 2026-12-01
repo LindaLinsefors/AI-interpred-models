@@ -1,0 +1,133 @@
+16,000,000 states (one per sequence, t uniform on 2..9), sampled in 52 s
+
+=== shares, mean and variance of y (se of a variance: sqrt((m4 - var^2) / n)) ===
+subset              share    exact    mean y      se     Var y      se
+all states        1.00000  1.00000    5.6021  0.0010   16.4725  0.0055
+below             0.64273  0.64276    6.4706  0.0013   16.4520  0.0068
+new maximum       0.17872  0.17862    3.5285  0.0021   12.5509  0.0110
+new runner-up     0.17856  0.17862    4.5515  0.0021   12.3487  0.0106
+S_{t-1} > 0       0.75279             6.9433  0.0010   13.1620  0.0055
+t = 2             0.12501  0.12500    2.2492  0.0019    7.4210  0.0103
+t = 3             0.12497  0.12500    3.5767  0.0024   11.0964  0.0129
+t = 4             0.12486  0.12500    4.7906  0.0026   13.5954  0.0143
+t = 5             0.12499  0.12500    5.7245  0.0027   14.7024  0.0147
+t = 6             0.12509  0.12500    6.4184  0.0028   15.1683  0.0149
+t = 7             0.12482  0.12500    6.9368  0.0028   15.1326  0.0148
+t = 8             0.12514  0.12500    7.3699  0.0027   14.6426  0.0144
+t = 9             0.12512  0.12500    7.7469  0.0026   13.8254  0.0137
+
+R^2 of the surrogate f for y:  G4: 0.9168,  G4,t: 0.9245,  Mt,St: 0.8678
+
+median distance to the nearest neighbour ('G4' search, unscaled coordinates)
+states per block             below     new maximum   new runner-up
+250,000                    0.00208         0.02686         0.02684     (128 s)
+1,000,000                  0.00104         0.01687         0.01686     (228 s)
+4,000,000                  0.00052         0.01060         0.01060     (352 s)
+16,000,000                 0.00026         0.00667         0.00667     (508 s)
+other metrics done (915 s)
+|slope| of y on the free coordinates, per case: below: [1.89 4.81];  new maximum: [4.18 0.37 0.2 ];  new runner-up: [1.76 0.59 2.83];  (M_t, S_t): [1.55 4.6 ]
+
+=== nearest-neighbour estimates of E[Var(y | condition) | subset], by states per block ===
+Columns: states per block. se: from the 64 independent blocks of the first column (every column averages the same
+states, so it applies to each). drop = first - last column, se from the 64 blocks; an excess ~ n^(-2/3) would leave
+drop/15 in the last column (drop/63 if ~ 1/n). bias = slope term + variance shift of the surrogates (self-checks 1
+and 2) in the last column. final = last column - bias. ratio = final / Var y.
+condition        subset             0.25M       1M       4M      16M      se     drop      se     bias    final    Var y    ratio      se
+E[Var(y|G4)]     all states        1.3549   1.3543   1.3554   1.3535  0.0015   0.0015  0.0011  0.00007   1.3534  16.4725  0.08216 0.00009
+E[Var(y|G4)]     below             1.3638   1.3641   1.3661   1.3654  0.0019  -0.0016  0.0014  0.00000   1.3654  16.4520  0.08299 0.00012
+E[Var(y|G4)]     new maximum       1.5954   1.5904   1.5895   1.5847  0.0038   0.0106  0.0032  0.00028   1.5844  12.5509  0.12624 0.00030
+E[Var(y|G4)]     new runner-up     1.0823   1.0825   1.0824   1.0790  0.0026   0.0033  0.0026  0.00014   1.0789  12.3487  0.08737 0.00021
+E[Var(y|G4)]     S_{t-1} > 0       1.6615   1.6611   1.6637   1.6614  0.0019   0.0001  0.0014  0.00005   1.6614  13.1620  0.12622 0.00015
+E[Var(y|G4,t)]   t = 2             0.2124   0.2047   0.2023   0.2020  0.0005   0.0103  0.0005  0.00067   0.2014   7.4210  0.02713 0.00007
+E[Var(y|G4,t)]   t = 3             0.4517   0.4463   0.4446   0.4433  0.0008   0.0084  0.0008  0.00061   0.4427  11.0964  0.03990 0.00008
+E[Var(y|G4,t)]   t = 4             0.4762   0.4721   0.4694   0.4690  0.0009   0.0073  0.0009  0.00053   0.4684  13.5954  0.03446 0.00007
+E[Var(y|G4,t)]   t = 5             0.6945   0.6900   0.6896   0.6898  0.0015   0.0047  0.0013  0.00032   0.6895  14.7024  0.04690 0.00010
+E[Var(y|G4,t)]   t = 6             1.3068   1.3090   1.3057   1.3051  0.0039   0.0017  0.0031  0.00008   1.3050  15.1683  0.08604 0.00026
+E[Var(y|G4,t)]   t = 7             1.9823   1.9818   1.9822   1.9855  0.0048  -0.0031  0.0047 -0.00011   1.9856  15.1326  0.13121 0.00032
+E[Var(y|G4,t)]   t = 8             2.3701   2.3723   2.3731   2.3724  0.0062  -0.0022  0.0062 -0.00011   2.3725  14.6426  0.16203 0.00042
+E[Var(y|G4,t)]   t = 9             2.4438   2.4382   2.4498   2.4535  0.0072  -0.0098  0.0067 -0.00011   2.4536  13.8254  0.17747 0.00052
+E[Var(y|G4,t)]   all states        1.2425   1.2396   1.2399   1.2404  0.0016   0.0022  0.0014  0.00023   1.2401  16.4725  0.07529 0.00009
+E[Var(y|Mt,St)]  all states        2.1703   2.1709   2.1738   2.1714  0.0022  -0.0012  0.0019 -0.00000   2.1714  16.4725  0.13182 0.00013
+
+=== the last column again, with rescaled coordinates in the neighbour search ===
+condition        subset           unscaled   divided by sd   times |slope|
+E[Var(y|G4)]     all states         1.3535          1.3538          1.3540
+E[Var(y|G4)]     below              1.3654          1.3658          1.3647
+E[Var(y|G4)]     new maximum        1.5847          1.5851          1.5865
+E[Var(y|G4)]     new runner-up      1.0790          1.0789          1.0825
+E[Var(y|G4)]     S_{t-1} > 0        1.6614          1.6618          1.6615
+E[Var(y|G4,t)]   t = 2              0.2020          0.2019          0.2016
+E[Var(y|G4,t)]   t = 3              0.4433          0.4429          0.4423
+E[Var(y|G4,t)]   t = 4              0.4690          0.4691          0.4693
+E[Var(y|G4,t)]   t = 5              0.6898          0.6892          0.6904
+E[Var(y|G4,t)]   t = 6              1.3051          1.3056          1.3055
+E[Var(y|G4,t)]   t = 7              1.9855          1.9853          1.9814
+E[Var(y|G4,t)]   t = 8              2.3724          2.3716          2.3758
+E[Var(y|G4,t)]   t = 9              2.4535          2.4541          2.4512
+E[Var(y|G4,t)]   all states         1.2404          1.2403          1.2400
+E[Var(y|Mt,St)]  all states         2.1714          2.1717          2.1728
+
+=== self-check 1: slope term, the estimator applied to the surrogate f (a function of the condition: true value 0) ===
+condition        subset                0.25M          1M          4M         16M
+E[Var(y|G4)]     all states         0.002036    0.000806    0.000319    0.000127
+E[Var(y|G4)]     below              0.000206    0.000056    0.000016    0.000004
+E[Var(y|G4)]     new maximum        0.006453    0.002628    0.001053    0.000425
+E[Var(y|G4)]     new runner-up      0.004201    0.001682    0.000676    0.000269
+E[Var(y|G4)]     S_{t-1} > 0        0.001396    0.000535    0.000208    0.000081
+E[Var(y|G4,t)]   t = 2              0.011210    0.004522    0.001795    0.000723
+E[Var(y|G4,t)]   t = 3              0.010451    0.004160    0.001652    0.000659
+E[Var(y|G4,t)]   t = 4              0.009227    0.003613    0.001424    0.000566
+E[Var(y|G4,t)]   t = 5              0.007430    0.002861    0.001120    0.000443
+E[Var(y|G4,t)]   t = 6              0.006061    0.002345    0.000907    0.000354
+E[Var(y|G4,t)]   t = 7              0.005481    0.002083    0.000804    0.000318
+E[Var(y|G4,t)]   t = 8              0.005181    0.001958    0.000760    0.000292
+E[Var(y|G4,t)]   t = 9              0.004942    0.001876    0.000720    0.000276
+E[Var(y|G4,t)]   all states         0.007497    0.002927    0.001148    0.000454
+E[Var(y|Mt,St)]  all states         0.000130    0.000036    0.000010    0.000003
+
+=== self-check 2: variance shift, mean of (s2_j - s2_i) / 2 for the surrogate variance s2 (true value 0) ===
+E[Var(y|G4)]     all states        -0.000718   -0.000300   -0.000126   -0.000052
+E[Var(y|G4)]     below             -0.000097   -0.000030   -0.000010   -0.000004
+E[Var(y|G4)]     new maximum       -0.001982   -0.000865   -0.000376   -0.000149
+E[Var(y|G4)]     new runner-up     -0.001688   -0.000707   -0.000293   -0.000130
+E[Var(y|G4)]     S_{t-1} > 0       -0.000426   -0.000176   -0.000075   -0.000030
+E[Var(y|G4,t)]   t = 2             -0.000646   -0.000273   -0.000122   -0.000049
+E[Var(y|G4,t)]   t = 3             -0.000749   -0.000318   -0.000124   -0.000053
+E[Var(y|G4,t)]   t = 4             -0.000629   -0.000274   -0.000105   -0.000040
+E[Var(y|G4,t)]   t = 5             -0.001400   -0.000616   -0.000274   -0.000120
+E[Var(y|G4,t)]   t = 6             -0.003401   -0.001529   -0.000633   -0.000275
+E[Var(y|G4,t)]   t = 7             -0.004648   -0.002024   -0.000841   -0.000425
+E[Var(y|G4,t)]   t = 8             -0.004922   -0.002206   -0.000984   -0.000405
+E[Var(y|G4,t)]   t = 9             -0.004424   -0.002011   -0.000904   -0.000390
+E[Var(y|G4,t)]   all states        -0.002603   -0.001157   -0.000498   -0.000220
+E[Var(y|Mt,St)]  all states        -0.000118   -0.000038   -0.000011   -0.000004
+
+=== self-check 3: the estimator on y_syn = f + sqrt(s2) * noise; the true answer is mean(s2) ===
+se: of the estimate, from the 64 blocks of the first column (the estimate and mean(s2) use the same states).
+condition        subset                0.25M          1M          4M         16M    mean(s2)       se  (last - true) / se
+E[Var(y|G4)]     all states           1.4087      1.4083      1.4079      1.4081      1.4078   0.0011                0.25
+E[Var(y|G4)]     below                1.3885      1.3887      1.3886      1.3892      1.3891   0.0012                0.09
+E[Var(y|G4)]     new maximum          1.7446      1.7449      1.7439      1.7408      1.7421   0.0036               -0.38
+E[Var(y|G4)]     new runner-up        1.1449      1.1422      1.1410      1.1432      1.1406   0.0023                1.11
+E[Var(y|G4)]     S_{t-1} > 0          1.6618      1.6612      1.6609      1.6614      1.6609   0.0014                0.31
+E[Var(y|G4,t)]   t = 2                0.2277      0.2219      0.2187      0.2179      0.2175   0.0007                0.54
+E[Var(y|G4,t)]   t = 3                0.4587      0.4531      0.4513      0.4499      0.4487   0.0012                1.02
+E[Var(y|G4,t)]   t = 4                0.4763      0.4695      0.4678      0.4679      0.4680   0.0010               -0.04
+E[Var(y|G4,t)]   t = 5                0.6907      0.6881      0.6871      0.6877      0.6844   0.0015                2.14
+E[Var(y|G4,t)]   t = 6                1.2935      1.2899      1.2900      1.2888      1.2876   0.0036                0.30
+E[Var(y|G4,t)]   t = 7                1.9628      1.9589      1.9624      1.9560      1.9604   0.0037               -1.19
+E[Var(y|G4,t)]   t = 8                2.3498      2.3470      2.3461      2.3490      2.3569   0.0041               -1.93
+E[Var(y|G4,t)]   t = 9                2.4348      2.4400      2.4373      2.4320      2.4352   0.0046               -0.70
+E[Var(y|G4,t)]   all states           1.2371      1.2338      1.2329      1.2314      1.2326   0.0011               -1.08
+E[Var(y|Mt,St)]  all states           2.2087      2.2104      2.2099      2.2095      2.2099   0.0015               -0.32
+
+=== self-check 4: orderings that must hold (law of total variance) ===
+E[Var(y|G4,t)] = 1.2404  <=  V4 = E[Var(y|G4)] = 1.3535  <=  V2 = E[Var(y|Mt,St)] = 2.1714  <=  Var(y) = 16.4725
+V4 from the cases: sum of share * E[Var(y|G4) | case] = 1.3535
+mean over t of E[Var(y|G4,t) | t] = 1.2401
+
+=== self-check 5: share of states that are the nearest neighbour of their own nearest neighbour ===
+For points scattered at random it is 6 pi / (8 pi + 3 sqrt(3)) = 0.6215 in 2 dimensions and 16/27 = 0.5926 in 3.
+below (2 coordinates): 0.6214;  new maximum (3 coordinates): 0.5922;  new runner-up (3 coordinates): 0.5921;  (M_t, S_t), all states: 0.6214
+
+total time 918 s

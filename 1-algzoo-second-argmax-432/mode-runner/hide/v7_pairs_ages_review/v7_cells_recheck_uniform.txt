@@ -1,0 +1,6 @@
+inputs iid uniform, 56,000,000 natural states
+| pair | t | ages | states of the cell | lead's sampler, t fixed: V in the cell | t free, same states | nearest neighbour k = 1 | k = 4 | z (t fixed against k = 1) |
+|---|---|---|---|---|---|---|---|---|
+| M_t, S_t | 8 | (0, 7) | 97,128 | 2.4398 ± 0.0057 | 2.5325 ± 0.0059 | 2.4448 ± 0.0169 | 2.4390 | -0.28 |
+| M_t, S_{t-1} | 4 | (2, 3) | 467,805 | 0.2752 ± 0.0018 | 0.2832 ± 0.0018 | 0.2758 ± 0.0017 | 0.2761 | -0.25 |
+| M_{t-1}, S_t | 8 | (6, 5) | 97,785 | 0.0430 ± 0.0001 | 0.0422 ± 0.0001 | 0.0429 ± 0.0003 | 0.0431 | +0.26 |

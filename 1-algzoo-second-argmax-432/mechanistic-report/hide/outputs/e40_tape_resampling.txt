@@ -1,0 +1,25 @@
+37138 quiet final states; K = 4 redraws; variance of the tape coordinates / M over these states: 61.49
+contenders per state: 3.56 of 10;  a displaced runner-up exists in 0.965
+held fixed                                         inputs kept   explained   answers changed (clipped at zero)   hybrids with a negative unit
+nothing (an unrelated quiet state)                   0.00        0.001      0.873  (0.866)                  0.37
+all ten values, not their positions                   nan        0.012      0.872  (0.865)                  0.39
+positions of maximum and runner-up                    nan        0.684      0.166  (0.167)                  0.35
+maximum and runner-up (value and position)           2.00        0.752      0.114  (0.122)                  0.32
+the same and the displaced runner-up                 2.96        0.928      0.081  (0.082)                  0.30
+the three largest inputs                             3.00        0.916      0.072  (0.074)                  0.30
+the four largest inputs                              4.00        0.971      0.047  (0.048)                  0.28
+the contenders                                       3.56        0.987      0.047  (0.047)                  0.28
+all positive inputs                                  5.03        0.994      0.029  (0.028)                  0.26
+contender transplant, answers changed by (S - T+)/M of the state: 0-0.02: 0.197, 0.02-0.05: 0.100, 0.05-0.1: 0.046, 0.1-9: 0.025
+
+non-contenders redrawn once: change of the old entries minus the runner-up's entry, rms in units of M: tape piece 3.58, rest piece 3.03, full score 1.84; correlation of the two changes -0.86
+
+with the two newest inputs also kept:      explained   answers changed
+maximum and runner-up (value and position)      0.755      0.092
+the same and the displaced runner-up            0.931      0.053
+the three largest inputs                        0.918      0.049
+the four largest inputs                         0.973      0.026
+the contenders                                  0.990      0.018
+all positive inputs                             0.996      0.012
+contender transplant, all other inputs redrawn: changed 0.047;  rate by lead (S - T+)/M in bins <0.02, 0.02-0.05, 0.05-0.1, >0.1: 0.197, 0.101, 0.046, 0.025;  share of the changed answers in each bin: 0.28, 0.21, 0.14, 0.37;  share of states in each bin: 0.07, 0.10, 0.14, 0.69
+contender transplant, two newest inputs kept: changed 0.018;  rate by lead (S - T+)/M in bins <0.02, 0.02-0.05, 0.05-0.1, >0.1: 0.105, 0.045, 0.012, 0.007;  share of the changed answers in each bin: 0.39, 0.24, 0.09, 0.28;  share of states in each bin: 0.07, 0.10, 0.14, 0.69

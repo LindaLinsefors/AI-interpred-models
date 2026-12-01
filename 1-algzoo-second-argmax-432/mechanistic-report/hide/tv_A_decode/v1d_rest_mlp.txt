@@ -1,0 +1,7 @@
+quiet final states 246327 (seed 101); train 184745, test 61582; majority class 0.126
+MLP 256-256 (early stopping on 10% of the training states): accuracy for a_S on the test states
+   rest (9 numbers)             0.739   (S before M 0.706, S after M 0.772; by a_S = 2..9: 0.96 0.77 0.57 0.65 0.67 0.75 0.77 0.77; 93 epochs)
+   rest, modes only (6)         0.725   (S before M 0.698, S after M 0.753; by a_S = 2..9: 0.96 0.69 0.59 0.62 0.71 0.72 0.76 0.75; 45 epochs)
+   rest, pulse units only (3)   0.134   (S before M 0.133, S after M 0.135; by a_S = 2..9: 0.00 0.00 0.00 0.93 0.00 0.00 0.00 0.13; 13 epochs)
+   tape (7 numbers)             0.955   (S before M 0.949, S after M 0.960; by a_S = 2..9: 0.93 0.97 0.97 0.98 0.98 0.96 0.96 0.89; 39 epochs)
+(260 s)

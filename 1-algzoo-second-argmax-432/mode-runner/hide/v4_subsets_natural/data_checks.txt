@@ -1,0 +1,12 @@
+eigenvalue 0.973486+0.000000j  (imag 0.0e+00),  w[4] = 10.1570,  l @ W[o,4] = 1.000000000000
+moduli of the eigenvalues of A, descending: [1.0099e+00 9.7350e-01 9.5090e-01 9.5090e-01 9.3700e-01 9.3700e-01
+ 9.2830e-01 8.3730e-01 8.3730e-01 7.3500e-01 7.3500e-01 2.3100e-01
+ 1.0000e-03]
+max |l A - lam l| = 6.217248937900877e-15
+max |l - Re LEFT['runner']| = 0.0
+max error of the four values vs sorting: 0.0   max error of y vs plain loop: 1.9539925233402755e-14
+zero-prefix identity, max error at t = 5: 0.0
+Var(y) over the population (2M sequences x 8 steps) = 16.4602,  mean = 5.6021
+Var(y) per step t = 2..9: [ 7.418 11.099 13.565 14.709 15.148 15.136 14.63  13.822]
+cases: new maximum 0.1786  new runner-up 0.1785  below 0.6429   (exact: 0.1786, 0.1786, 0.6428)
+mean variance within the three cases = 15.0134

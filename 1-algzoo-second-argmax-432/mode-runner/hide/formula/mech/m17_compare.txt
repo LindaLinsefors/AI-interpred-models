@@ -1,0 +1,15 @@
+e = 1 bump tied to the pulse step, k                       6 par  validation 3.893%   a 2.01, b 4.94, ad 5.58, Gd 1.78, dA 1.17, k 0.149
+launch, pulse step on the diagonal, k (e >= 2)             6 par  validation 3.924%   a 1.98, b 4.95, ad 5.58, Gd 1.67, dA 1.17, k 0.115
+launch, pulse step on the diagonal, k (all e)              6 par  validation 3.952%   a 1.99, b 4.93, ad 5.58, Gd 1.67, dA 1.15, k 0.0786
+e = 1 bump on all three, pulse step on the diagonal, k     6 par  validation 3.893%   a 2.01, b 4.94, ad 5.58, Gd 1.78, dA 1.17, k 0.149
+
+excess (points) by group: bump-tied | launch (k for e >= 2)
+  diag   e = 1           0.0001 | 0.0017
+  diag   e >= 2, m <= 1  0.0109 | 0.0241
+  diag   e >= 2, m >= 2  0.0000 | 0.0000
+  after  e = 1           0.0261 | 0.0327
+  after  e >= 2, m <= 1  0.0628 | 0.0614
+  after  e >= 2, m >= 2  0.0438 | 0.0540
+  before e = 1           0.0204 | 0.0280
+  before e >= 2, m <= 1  0.0069 | 0.0142
+  before e >= 2, m >= 2  0.0491 | 0.0346

@@ -1,0 +1,22 @@
+5: launch, g(1) = 1                                               5 par  validation 3.990%  (diag 1.14%, after 1.92%, before 0.93%)
+      a 1.925, b 5.011, ad 5.624, Gd 1.584, dA 1.155
+5: g(1) = g(2) = 0.811                                            5 par  validation 4.032%  (diag 1.13%, after 1.97%, before 0.94%)
+      a 1.922, b 5.046, ad 5.647, Gd 1.66, dA 1.131
+5: launch, radius decay 0.951^(e-2)                               5 par  validation 4.002%  (diag 1.15%, after 1.91%, before 0.94%)
+      a 1.926, b 4.917, ad 5.53, Gd 1.73, dA 1.161
+6: launch, radius decay fitted                                    6 par  validation 3.990%  (diag 1.14%, after 1.92%, before 0.93%)
+      a 1.925, b 4.994, ad 5.607, Gd 1.61, dA 1.156, rc 0.9914
+6: launch, own amplitude for m >= 2                               6 par  validation 3.988%  (diag 1.13%, after 1.92%, before 0.93%)
+      a 1.932, b 5.032, ad 5.617, Gd 1.611, dA 1.184, Gold -0.04891
+6: launch, phase fitted                                           6 par  validation 3.988%  (diag 1.14%, after 1.92%, before 0.93%)
+      a 1.925, b 5.027, ad 5.639, Gd 1.566, pd 76.66, dA 1.154
+6: launch, k (e >= 2)                                             6 par  validation 3.924%  (diag 1.12%, after 1.87%, before 0.93%)
+      a 1.977, b 4.947, ad 5.584, Gd 1.672, dA 1.175, k 0.1154
+7: launch, k, Gold                                                7 par  validation 3.905%  (diag 1.11%, after 1.87%, before 0.92%)
+      a 2.008, b 5.001, ad 5.553, Gd 1.775, dA 1.269, k 0.1356, Gold -0.1418
+8: launch, k, Gold, bb                                            8 par  validation 3.897%  (diag 1.11%, after 1.87%, before 0.92%)
+      a 2.016, b 5.031, ad 5.547, Gd 1.79, dA 1.274, k 0.1503, bb 4.929, Gold -0.1377
+9: launch, k, Gold, bb, pb                                        9 par  validation 3.883%  (diag 1.11%, after 1.87%, before 0.90%)
+      a 2.012, b 5.046, ad 5.558, Gd 1.766, pb 71.62, dA 1.271, k 0.1469, bb 4.97, Gold -0.1407
+10: launch, k, Gold, bb, pb, dB                                  10 par  validation 3.863%  (diag 1.11%, after 1.86%, before 0.89%)
+      a 2.002, b 5.185, ad 5.548, Gd 1.769, pb 70.86, dA 1.23, dB 1.469, k 0.1458, bb 5.001, Gold -0.1819

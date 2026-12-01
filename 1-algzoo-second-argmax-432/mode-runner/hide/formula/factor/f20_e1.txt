@@ -1,0 +1,16 @@
+factor form, e = 1: none                                k= 6  fit 4.4380%  val 4.4367%  bench 4.4724%
+      a=1.892, b=5.331, c=5.649, kap=0.2768, e0=2.371, delta=1.044
+factor form, e = 1: eta                                 k= 7  fit 3.9341%  val 3.9329%  bench 3.9676%
+      a=1.882, b=4.999, c=5.567, kap=0.3317, e0=2.803, delta=1.049, one=1.051
+factor form, e = 1: plateau                             k= 6  fit 3.9616%  val 3.9605%  bench 3.9943%
+      a=1.871, b=4.918, c=5.587, kap=0.3256, e0=2.86, delta=1.004
+factor form, e = 1: e1                                  k= 7  fit 3.9379%  val 3.9361%  bench 3.9717%
+      a=1.873, b=4.993, c=5.566, kap=0.3321, e0=2.804, delta=1.013, e1=2.319
+factor form, e = 1: none, + gamma max(aMp, aS)          k= 7  fit 4.2487%  val 4.2499%  bench 4.2841%
+      a=2.093, b=5.52, c=5.935, kap=0.2466, e0=2.437, delta=1.162, gA=-0.0818
+factor form, e = 1: eta, + gamma max(aMp, aS)           k= 8  fit 3.8118%  val 3.8132%  bench 3.8479%
+      a=2.045, b=5.173, c=5.805, kap=0.3036, e0=2.846, delta=1.145, one=0.9983, gA=-0.06629
+factor form, e = 1: plateau, + gamma max(aMp, aS)       k= 7  fit 3.8408%  val 3.8424%  bench 3.8757%
+      a=2.033, b=5.08, c=5.828, kap=0.2959, e0=2.911, delta=1.099, gA=-0.06544
+factor form, e = 1: e1, + gamma max(aMp, aS)            k= 8  fit 3.8121%  val 3.8129%  bench 3.8485%
+      a=2.039, b=5.169, c=5.807, kap=0.3039, e0=2.849, delta=1.112, e1=2.237, gA=-0.06727

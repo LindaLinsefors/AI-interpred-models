@@ -1,0 +1,38 @@
+A. quiet states of t = 3..9 pooled: 429542 (train 322230, test 107312); per step: t=3: 17137, t=4: 36238, t=5: 53463, t=6: 67078, t=7: 77616, t=8: 85624, t=9: 92386
+   aS from T : all 0.922 | t = 3..9: 0.950 0.955 0.951 0.948 0.943 0.912 0.859
+   aS from Tn: all 0.929 | t = 3..9: 0.944 0.939 0.953 0.950 0.945 0.926 0.881
+   aS from R : all 0.402 | t = 3..9: 0.677 0.601 0.531 0.440 0.372 0.317 0.274
+   aS from F : all 0.981 | t = 3..9: 0.991 0.988 0.985 0.985 0.982 0.979 0.973
+   aM from T : all 0.538 | t = 3..9: 0.892 0.846 0.719 0.628 0.512 0.405 0.325
+   aM from Tn: all 0.594 | t = 3..9: 0.870 0.853 0.822 0.730 0.587 0.451 0.350
+   aM from R : all 0.927 | t = 3..9: 0.994 0.943 0.943 0.935 0.927 0.924 0.896
+   aM from F : all 0.995 | t = 3..9: 0.998 0.999 0.998 0.997 0.997 0.994 0.991
+   majority class per step t = 3..9, a_S: 0.503 0.336 0.255 0.204 0.170 0.146 0.127
+   (24 s)
+
+B. final states with S > 0: 395610 of 400000 (seed 607); train 296707, test 98903.  Shares: quiet 0.622, new maximum 0.178, new runner-up 0.178, both recent 0.022
+   reference (all states of each group):      quiet: network answers p_S 0.963, top entry of the tape piece = p_S 0.839 | new maximum: network answers p_S 0.959, top entry of the tape piece = p_S 0.610 | new runner-up: network answers p_S 0.958, top entry of the tape piece = p_S 0.000 | both recent: network answers p_S 0.936, top entry of the tape piece = p_S 0.000
+   B1. decoders of a_S trained on all groups together, accuracy on the test states by group (majority class in brackets)
+                                                      quiet           new maximum         new runner-up           both recent       all
+       majority class                                 0.127                 0.126                 0.506                 0.501     0.101
+       tape, linear                                   0.839                 0.801                 0.065                 0.043     0.677
+       tape, flexible (100k train)                    0.918                 0.867                 0.327                 0.397     0.792
+       full state, linear                             0.969                 0.960                 0.959                 0.939     0.965
+   B2. linear decoder trained on QUIET states only (classes 2..9), applied to test states with a_T >= 2
+       group, split                    n | names a_S (present runner-up) | names a_T (old runner-up, now third) | names a_M
+       quiet                        46301 | 0.892 | 0.053 | 0.034
+       new maximum, a_M = 0          7685 | 0.839 | 0.080 | 0.000
+       new maximum, a_M = 1          7776 | 0.569 | 0.181 | 0.000
+       new runner-up, a_S = 0        7580 | 0.000 | 0.498 | 0.328
+       new runner-up, a_S = 1        7736 | 0.000 | 0.520 | 0.364
+   B3. is a recent runner-up in the tape at all?  decoders trained for these questions only (test accuracy, majority in brackets)
+       runner-up at most one step old? (all states)                       tape, linear 0.802 | tape, flexible (100k train) 0.838 | full state, linear 0.887  (0.800)
+       a_S = 0 or 1? (new runner-up group)                                tape, linear 0.627 | tape, flexible (100k train) 0.789 | full state, linear 0.996  (0.506)
+       age of the THIRD = old runner-up (new runner-up group, a_T >= 2)   tape, linear 0.583 | tape, flexible (100k train) 0.814 | full state, linear 0.670  (0.129)
+   (68 s)
+
+C. uniform inputs: quiet final states 123125 of 200000 (seed 608)
+   linear decoder of a_S from c/|c| trained on 246441 N(0,1) quiet final states (seed 609): accuracy on all uniform quiet final states 0.888
+   trained and tested on uniform (train 92343, test 30782), source T: 0.899
+   trained and tested on uniform (train 92343, test 30782), source R: 0.334
+   trained and tested on uniform (train 92343, test 30782), source F: 0.966

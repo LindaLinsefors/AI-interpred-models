@@ -1,0 +1,46 @@
+
+==================== inputs: normal: 277511 sequences (quiet at 8, x_9 < S) ====================
+functional comparison (share of states whose top score entry is the runner-up's entry of that step)
+   real h_9, answer = p_S                                   : 0.965
+   real h_8, running answer = p_S + 1                       : 0.969
+   rest(h_8) + AGED tape(h_8): top entry = p_S (one older)  : 0.903   stays at p_S + 1: 0.003
+   rest(h_8) + REAL next tape(h_9): top entry = p_S         : 0.889   stays at p_S + 1: 0.006
+   rest(h_9) + AGED tape(h_8), answer = p_S                 : 0.939   (real h_9: 0.965);  answer differs from real h_9's in 0.049
+   rest(h_9) + UNAGED tape(h_8), answer = p_S               : 0.011   answer = p_S + 1: 0.902
+size of the difference between the real next tape c_9 and the aged tape lam*c_8 (7 coordinates, gauge of tape_common)
+   |c_9 - lam c_8| / |c_9|   quantiles 10 25 50 75 90 %: 0.01  0.03  0.07  0.19  0.41
+   |c_9 - c_8| / |c_9| (no ageing at all)              : 1.44  1.56  1.74  1.91  2.04
+   pooled: sum|c_9 - lam c_8|^2 / sum|c_9|^2 = 0.053;  in units of M: rms|c_9 - lam c_8|/M = 1.68, rms|c_9|/M = 6.68
+   per mode, sum|c_9 - lam c_8|^2 / sum|c_9|^2: alt 0.056  short 0.063  h2 0.038  h3 0.068
+by the size of the new input x_9 (r = x_9 / S):
+   bin                 share   median rel. diff   pooled ratio   aged-tape hybrid differs from real h_9   real h_9 right
+   x_9 < -0.5 M        0.292   0.13               0.064          0.079                                 0.968
+   -0.5 M <= x_9 < 0   0.327   0.04               0.052          0.027                                 0.972
+   0 <= r < 0.5        0.222   0.03               0.045          0.027                                 0.976
+   0.5 <= r < 0.75     0.089   0.06               0.049          0.038                                 0.975
+   0.75 <= r < 0.9     0.045   0.07               0.051          0.063                                 0.960
+   0.9 <= r < 1        0.025   0.10               0.055          0.184                                 0.739
+   exact resting step (all 13 ordinary units on at step 9, pulse units off at step 8): 0.557 of these sequences; median rel. diff there 0.03
+
+==================== inputs: uniform: 277039 sequences (quiet at 8, x_9 < S) ====================
+functional comparison (share of states whose top score entry is the runner-up's entry of that step)
+   real h_9, answer = p_S                                   : 0.955
+   real h_8, running answer = p_S + 1                       : 0.961
+   rest(h_8) + AGED tape(h_8): top entry = p_S (one older)  : 0.904   stays at p_S + 1: 0.005
+   rest(h_8) + REAL next tape(h_9): top entry = p_S         : 0.889   stays at p_S + 1: 0.007
+   rest(h_9) + AGED tape(h_8), answer = p_S                 : 0.925   (real h_9: 0.955);  answer differs from real h_9's in 0.062
+   rest(h_9) + UNAGED tape(h_8), answer = p_S               : 0.011   answer = p_S + 1: 0.903
+size of the difference between the real next tape c_9 and the aged tape lam*c_8 (7 coordinates, gauge of tape_common)
+   |c_9 - lam c_8| / |c_9|   quantiles 10 25 50 75 90 %: 0.01  0.03  0.07  0.17  0.38
+   |c_9 - c_8| / |c_9| (no ageing at all)              : 1.43  1.57  1.75  1.92  2.04
+   pooled: sum|c_9 - lam c_8|^2 / sum|c_9|^2 = 0.063;  in units of M: rms|c_9 - lam c_8|/M = 1.83, rms|c_9|/M = 7.23
+   per mode, sum|c_9 - lam c_8|^2 / sum|c_9|^2: alt 0.060  short 0.082  h2 0.047  h3 0.093
+by the size of the new input x_9 (r = x_9 / S):
+   bin                 share   median rel. diff   pooled ratio   aged-tape hybrid differs from real h_9   real h_9 right
+   x_9 < -0.5 M        0.370   0.11               0.067          0.072                                 0.961
+   -0.5 M <= x_9 < 0   0.249   0.04               0.064          0.036                                 0.963
+   0 <= r < 0.5        0.190   0.03               0.058          0.043                                 0.962
+   0.5 <= r < 0.75     0.095   0.06               0.057          0.059                                 0.961
+   0.75 <= r < 0.9     0.057   0.08               0.060          0.082                                 0.956
+   0.9 <= r < 1        0.038   0.11               0.070          0.215                                 0.794
+   exact resting step (all 13 ordinary units on at step 9, pulse units off at step 8): 0.549 of these sequences; median rel. diff there 0.04

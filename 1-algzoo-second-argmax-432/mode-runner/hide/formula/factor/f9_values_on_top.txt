@@ -1,0 +1,44 @@
+k10                                                     k=10  fit 3.8843%  val 3.8849%  bench 3.9173%
+      a=1.954, b=4.098, b_b=4.909, c=5.552, kap=1.845, kapR=1.128, e0=2.772, dA=0.5685, jump_a=1.404, one=0.9884
+
+[1 (constant)] free cells with this third feature: val 3.5713%, bench 3.6078%
+k10 + 1 (constant) (global)                             k=11  fit 3.7969%  val 3.7991%  bench 3.8305%
+      a=2.097, b=4.123, b_b=4.917, c=5.78, kap=1.854, kapR=1.124, e0=2.767, dA=0.5286, jump_a=1.408, one=0.9863, g=-0.2412
+k10 + 1 (constant) (per configuration)                  k=13  fit 3.7967%  val 3.7990%  bench 3.8303%
+      a=2.097, b=4.13, b_b=4.905, c=5.782, kap=1.854, kapR=1.125, e0=2.767, dA=0.5293, jump_a=1.407, one=0.9868, gd=-0.2427, ga=-0.2478, gb=-0.2275
+
+[S+^2/Mp+] free cells with this third feature: val 3.6269%, bench 3.6659%
+k10 + S+^2/Mp+ (global)                                 k=11  fit 3.8821%  val 3.8828%  bench 3.9155%
+      a=1.986, b=3.921, b_b=4.727, c=5.372, kap=1.844, kapR=1.126, e0=2.773, dA=0.5599, jump_a=1.4, one=0.9862, g=0.1797
+k10 + S+^2/Mp+ (per configuration)                      k=13  fit 3.8778%  val 3.8792%  bench 3.9116%
+      a=1.988, b=3.804, b_b=4.896, c=-29.93, kap=1.844, kapR=1.127, e0=2.773, dA=0.5639, jump_a=1.392, one=0.989, gd=35.48, ga=0.3345, gb=-0.04055
+
+[sqrt(S+ Mp+)] free cells with this third feature: val 3.6352%, bench 3.6735%
+k10 + sqrt(S+ Mp+) (global)                             k=11  fit 3.8816%  val 3.8821%  bench 3.9150%
+      a=2.008, b=4.291, b_b=5.105, c=5.773, kap=1.846, kapR=1.125, e0=2.771, dA=0.5569, jump_a=1.413, one=0.9892, g=-0.2223
+k10 + sqrt(S+ Mp+) (per configuration)                  k=13  fit 3.8772%  val 3.8784%  bench 3.9108%
+      a=2.01, b=4.452, b_b=4.869, c=74.33, kap=1.844, kapR=1.128, e0=2.773, dA=0.5591, jump_a=1.415, one=0.9917, gd=-68.78, ga=-0.3589, gb=-0.02899
+
+[min(S+, 1)] free cells with this third feature: val 3.6553%, bench 3.6927%
+k10 + min(S+, 1) (global)                               k=11  fit 3.8731%  val 3.8746%  bench 3.9071%
+      a=1.977, b=4.291, b_b=5.102, c=5.778, kap=1.85, kapR=1.131, e0=2.77, dA=0.5636, jump_a=1.407, one=0.9936, g=-0.2849
+k10 + min(S+, 1) (per configuration)                    k=13  fit 3.8712%  val 3.8730%  bench 3.9049%
+      a=1.976, b=4.357, b_b=4.981, c=5.844, kap=1.85, kapR=1.133, e0=2.771, dA=0.5643, jump_a=1.407, one=0.9945, gd=-0.3667, ga=-0.3668, gb=-0.1325
+
+[min(Mp+, 1)] free cells with this third feature: val 3.6363%, bench 3.6728%
+k10 + min(Mp+, 1) (global)                              k=11  fit 3.8527%  val 3.8545%  bench 3.8862%
+      a=2.11, b=4.133, b_b=4.93, c=5.775, kap=1.85, kapR=1.123, e0=2.769, dA=0.5264, jump_a=1.41, one=0.9865, g=-0.2802
+k10 + min(Mp+, 1) (per configuration)                   k=13  fit 3.8521%  val 3.8540%  bench 3.8854%
+      a=2.108, b=4.146, b_b=4.906, c=5.844, kap=1.85, kapR=1.124, e0=2.769, dA=0.5282, jump_a=1.409, one=0.9874, gd=-0.3672, ga=-0.2914, gb=-0.2481
+
+[sqrt(S+)] free cells with this third feature: val 3.6112%, bench 3.6487%
+k10 + sqrt(S+) (global)                                 k=11  fit 3.8292%  val 3.8317%  bench 3.8641%
+      a=2.038, b=4.528, b_b=5.335, c=6.103, kap=1.858, kapR=1.133, e0=2.766, dA=0.5486, jump_a=1.41, one=0.9986, g=-0.5835
+k10 + sqrt(S+) (per configuration)                      k=13  fit 3.8259%  val 3.8287%  bench 3.8605%
+      a=2.035, b=4.609, b_b=5.162, c=6.198, kap=1.857, kapR=1.136, e0=2.768, dA=0.5508, jump_a=1.409, one=1, gd=-0.6828, ga=-0.6645, gb=-0.3963
+
+[sqrt(Mp+)] free cells with this third feature: val 3.6065%, bench 3.6431%
+k10 + sqrt(Mp+) (global)                                k=11  fit 3.8326%  val 3.8348%  bench 3.8661%
+      a=2.282, b=4.141, b_b=4.928, c=5.959, kap=1.852, kapR=1.111, e0=2.766, dA=0.4886, jump_a=1.423, one=0.9777, g=-0.4299
+k10 + sqrt(Mp+) (per configuration)                     k=13  fit 3.8297%  val 3.8322%  bench 3.8632%
+      a=2.255, b=4.152, b_b=4.899, c=6.199, kap=1.854, kapR=1.113, e0=2.766, dA=0.4955, jump_a=1.421, one=0.9785, gd=-0.6825, ga=-0.4073, gb=-0.3719

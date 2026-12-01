@@ -1,0 +1,6 @@
+term:   B = (b - delta[aS<=1] + kap cos + eta[e=1]) rho^(m-2) k= 7  fit 4.0092%  val 4.0083%  bench 4.0440%
+      a=1.884, b=5.015, c=5.643, kap=1.58, e0=2.809, delta=1.089, one=1.14
+factor: B = (b - delta[aS<=1] + eta[e=1]) (1 + kap cos) rho^(m-2) k= 7  fit 3.9341%  val 3.9329%  bench 3.9676%
+      a=1.882, b=4.999, c=5.567, kap=0.3317, e0=2.803, delta=1.049, one=1.051
+factor on y: [(a - delta) Mp+ + (b - delta + eta) rho^(m-2) S+] (1 + kap cos) k= 7  fit 4.2039%  val 4.2050%  bench 4.2349%
+      a=1.682, b=5.222, c=5.786, kap=0.2234, e0=2.778, delta=0.9838, one=1.078

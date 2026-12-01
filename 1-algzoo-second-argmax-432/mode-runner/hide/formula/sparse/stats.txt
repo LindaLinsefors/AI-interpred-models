@@ -1,0 +1,26 @@
+train seed 300: done
+train seed 301: done
+train seed 302: done
+train seed 303: done
+train seed 304: done
+train seed 305: done
+train seed 306: done
+train seed 307: done
+train seed 308: done
+train seed 309: done
+train seed 310: done
+train seed 311: done
+train seed 312: done
+train seed 313: done
+train seed 314: done
+train seed 315: done
+train: 16,000,000 states, mean y 5.6027, Var(y) 16.4701
+val seed 400: done
+val seed 401: done
+val seed 402: done
+val seed 403: done
+val seed 404: done
+val seed 405: done
+val seed 406: done
+val seed 407: done
+val: 8,000,000 states, mean y 5.6007, Var(y) 16.4724

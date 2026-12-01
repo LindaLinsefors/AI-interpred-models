@@ -1,0 +1,25 @@
+1. quiet final states: 246204 of 400000 = 0.6155
+   alt    |lam| = 0.9283  angle = 180.00 deg
+   short  |lam| = 0.7350  angle = 42.99 deg
+   h2     |lam| = 0.9370  angle = 83.28 deg
+   h3     |lam| = 0.8373  angle = 124.78 deg
+   k = l_m . W[o,5] (alt, short, h2, h3): 1.094 at 0 deg, 0.599 at -146 deg, 0.872 at -85 deg, 0.935 at -53 deg
+   so a pulse u_5 changes the alt coordinate by 1.094 u_5;  18.0 * 1.094 = 19.70
+   d(unit 5's pulse at p+1)/d(x_p), inputs below the runner-up after which unit 5 fires (n = 97444): median 18.01, 10%..90% 17.94..18.13
+
+2. tape coordinates times their eigenvalues; 246204 quiet final states, p_S - 1 exists in 215311 (0.875), is the maximum's position in 31062 (0.144 of those)
+   modes changed       answer = p_S - 1:  all     p_S - 1 not the maximum    p_S - 1 is the maximum  | answer = maximum, all
+   alt+short+h2+h3        0.897   0.887                      0.958                   | 0.145
+   short                  0.054   0.047                      0.098                   | 0.096
+   h2                     0.193   0.134                      0.544                   | 0.193
+   h3                     0.312   0.234                      0.769                   | 0.198
+   alt                    0.088   0.085                      0.107                   | 0.068
+
+3. contender transplant at t = 9: 74238 quiet final states, 3.56 contenders per state, 4 redraws each; the network's own accuracy 0.963
+   share of states by (S - T+)/M: 0-0.02: 0.067, 0.02-0.05: 0.096, 0.05-0.1: 0.142, 0.1-9: 0.694;  (S - T)/M < 0.05 with T not clipped: 0.161
+   newest two inputs redrawn: explained 0.987, answers changed 0.047
+      rate by gap: 0-0.02: 0.198, 0.02-0.05: 0.103, 0.05-0.1: 0.047, 0.1-9: 0.024
+      share of all changed answers in that bin: 0-0.02: 0.285, 0.02-0.05: 0.212, 0.05-0.1: 0.142, 0.1-9: 0.361
+   newest two inputs kept: explained 0.990, answers changed 0.018
+      rate by gap: 0-0.02: 0.105, 0.02-0.05: 0.044, 0.05-0.1: 0.012, 0.1-9: 0.007
+      share of all changed answers in that bin: 0-0.02: 0.400, 0.02-0.05: 0.241, 0.05-0.1: 0.094, 0.1-9: 0.265

@@ -1,0 +1,78 @@
+8192 models fitted in 44 s; variance left on validation (seed 4)
+
+Pareto front: best model for each number of fitted parameters (om = 42.75, decays 0.9735 not counted)
+  k= 5: val 6.7402% *   parts: -   toggles: -
+         a=1.607, b=4.998, c=5.654, kap=1.498, e0=2.433
+         next: val 6.9980%  - | rhoA
+         next: val 7.0828%  - | rho
+         next: val 7.4616%  - | rho+rhoA
+  k= 6: val 5.5338% *   parts: dA   toggles: rhoA
+         a=1.908, b=4.994, c=5.691, kap=1.39, e0=2.394, dA=0.5104
+         next: val 5.5349%  dA | -
+         next: val 5.6613%  dA | rho
+         next: val 5.7699%  dA | rho+rhoA
+  k= 7: val 4.9904% *   parts: dA+one   toggles: -
+         a=1.836, b=4.533, c=5.62, kap=1.655, e0=2.832, dA=0.4963, one=1.186
+         next: val 5.0274%  dA+one | rhoA
+         next: val 5.0524%  dA+one | rho
+         next: val 5.1159%  jump_a+jump_b | rho
+  k= 8: val 4.4515% *   parts: dA+b_b+jump_a   toggles: rho+rhoA
+         a=1.953, b=4.243, b_b=5.394, c=5.715, kap=1.321, e0=2.387, dA=0.5525, jump_a=1.437
+         next: val 4.4643%  dA+b_b+jump_a | rho
+         next: val 4.5491%  dA+b_b+jump_a | rhoA
+         next: val 4.6042%  dA+jump_a+kapR | rhoA
+  k= 9: val 3.9989% *   parts: dA+b_b+jump_a+one   toggles: rho
+         a=1.873, b=3.893, b_b=5.021, c=5.645, kap=1.573, e0=2.808, dA=0.558, jump_a=1.197, one=1.122
+         next: val 4.0351%  dA+b_b+jump_a+one | rho+rhoA
+         next: val 4.1706%  dA+b_b+jump_a+one | rhoA
+         next: val 4.1934%  dA+jump_a+one+kapR | rho+rhoA
+  k=10: val 3.8849% *   parts: dA+b_b+jump_a+one+kapR   toggles: rho+rhoA
+         a=1.954, b=4.098, b_b=4.909, c=5.552, kap=1.845, kapR=1.128, e0=2.772, dA=0.5685, jump_a=1.404, one=0.9884
+         next: val 3.8958%  dA+b_b+jump_a+one+kapR | rho
+         next: val 3.9499%  dA+b_b+jump_a+one+kapD | rho
+         next: val 3.9506%  dA+b_b+jump_a+one+lam | rho
+  k=11: val 3.8563% *   parts: dA+b_b+jump_a+one+kapR+e0r   toggles: rho+rhoA
+         a=1.954, b=4.076, b_b=4.856, c=5.544, kap=1.857, kapR=1.18, e0=2.739, e0r=2.97, dA=0.5603, jump_a=1.422, one=1.081
+         next: val 3.8722%  dA+b_b+jump_a+jump_b+one+kapR | rho+rhoA
+         next: val 3.8734%  dA+b_b+jump_a+one+kapR+lam | rho+rhoA
+         next: val 3.8784%  dA+b_b+jump_a+one+kapR+y1_a | rho+rhoA
+  k=12: val 3.8445% *   parts: dA+b_b+jump_a+one+kapR+e0r+lam   toggles: rho+rhoA
+         a=2.005, b=4.008, b_b=4.83, c=5.508, kap=1.965, kapR=1.316, e0=2.742, e0r=2.974, dA=0.5485, jump_a=1.423, one=1.071, lam=0.06916
+         next: val 3.8450%  dA+b_b+jump_a+jump_b+one+kapR+e0r | rho+rhoA
+         next: val 3.8481%  dA+b_b+jump_a+one+kapR+e0d+e0r | rho+rhoA
+         next: val 3.8484%  dA+b_b+jump_a+one+kapR+e0r+y1_a | rho+rhoA
+  k=13: val 3.8337% *   parts: dA+b_b+jump_a+one+kapR+e0d+e0r+lam   toggles: rho+rhoA
+         a=2.012, b=4.019, b_b=4.83, c=5.517, kap=1.973, kapR=1.308, e0d=2.835, e0r=2.938, e0=2.661, dA=0.5434, jump_a=1.431, one=0.9914, lam=0.07764
+         next: val 3.8341%  dA+b_b+jump_a+jump_b+one+kapR+e0r+lam | rho+rhoA
+         next: val 3.8369%  dA+b_b+jump_a+one+kapR+e0r+lam+y1_a | rho+rhoA
+         next: val 3.8370%  dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r | rho+rhoA
+  k=14: val 3.8237% *   parts: dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r+lam   toggles: rho+rhoA
+         a=2.032, b=4, b_b=4.99, c=5.514, kap=1.981, kapR=1.303, e0d=2.835, e0r=2.936, e0=2.665, dA=0.5811, jump_a=1.413, jump_b=-0.2414, one=1.017, lam=0.07484
+         next: val 3.8252%  dA+b_b+jump_a+one+kapR+e0d+e0r+lam+y1_a | rho+rhoA
+         next: val 3.8291%  dA+b_b+jump_a+jump_b+one+kapR+e0r+lam+y1_a | rho+rhoA
+         next: val 3.8314%  dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r+y1_a | rho+rhoA
+  k=15: val 3.8180% *   parts: dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r+lam+y1_a   toggles: rho+rhoA
+         a=2.026, b=3.95, b_b=4.968, c=5.515, kap=1.979, kapR=1.286, e0d=2.835, e0r=2.938, e0=2.659, dA=0.5713, jump_a=1.484, jump_b=-0.2064, one=1.001, lam=0.07501, y1_a=0.03044
+         next: val 3.8235%  dA+b_b+jump_a+jump_b+one+kapR+kapD+e0d+e0r+lam | rho+rhoA
+         next: val 3.8252%  dA+b_b+jump_a+one+kapR+kapD+e0d+e0r+lam+y1_a | rho+rhoA
+         next: val 3.8261%  dA+b_b+jump_a+jump_b+one+kapR+kapD+e0d+e0r+y1_a | rho+rhoA
+  k=16: val 3.8179% *   parts: dA+b_b+jump_a+jump_b+one+kapR+kapD+e0d+e0r+lam+y1_a   toggles: rho+rhoA
+         a=2.034, b=3.939, b_b=4.954, c=5.52, kapD=-1.963, kapR=-1.307, kap=2.02, e0d=7.044, e0r=7.152, e0=2.662, dA=0.5697, jump_a=1.483, jump_b=-0.2096, one=1.006, lam=0.08364, y1_a=0.03027
+         next: val 3.8579%  dA+b_b+jump_a+jump_b+one+kapR+kapD+e0d+e0r+lam+y1_a | rho
+         next: val 3.9288%  dA+b_b+jump_a+jump_b+one+kapR+kapD+e0d+e0r+lam+y1_a | rhoA
+         next: val 4.0678%  dA+b_b+jump_a+jump_b+one+kapR+kapD+e0d+e0r+lam+y1_a | -
+
+effect of each part: mean change of the validation error when it is added (over all other combinations)
+  dA     : mean -1.224 points, median -1.254, best case -2.171
+  b_b    : mean -0.193 points, median -0.151, best case -0.907
+  jump_a : mean -0.881 points, median -0.845, best case -2.007
+  jump_b : mean -0.364 points, median -0.283, best case -1.408
+  one    : mean -0.373 points, median -0.373, best case -0.669
+  kapR   : mean -0.127 points, median -0.085, best case -0.742
+  kapD   : mean -0.023 points, median -0.013, best case -0.142
+  e0d    : mean -0.065 points, median -0.038, best case -0.192
+  e0r    : mean -0.034 points, median -0.020, best case -0.277
+  lam    : mean -0.014 points, median -0.007, best case -0.107
+  y1_a   : mean -0.093 points, median -0.082, best case -0.367
+  rho    : mean +0.044 points, median +0.041, best case -0.240
+  rhoA   : mean +0.088 points, median +0.064, best case -0.235

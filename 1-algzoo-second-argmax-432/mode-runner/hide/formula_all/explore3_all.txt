@@ -1,0 +1,7 @@
+harmonic                                  24 par: left 2.49%, scale-free 10.87%;  0.92%  0.95%  0.33%  0.29%
+harmonic + eR                             30 par: left 2.31%, scale-free 9.78%;  0.92%  0.95%  0.25%  0.20%
+harmonic + young R                        28 par: left 2.38%, scale-free 10.18%;  0.92%  0.95%  0.27%  0.24%
+harmonic + eR + young R                   34 par: left 2.23%, scale-free 9.26%;  0.92%  0.95%  0.21%  0.16%
+harmonic + product                        32 par: left 2.45%, scale-free 10.62%;  0.92%  0.95%  0.31%  0.27%
+harmonic + R before M                     30 par: left 2.48%, scale-free 10.77%;  0.92%  0.95%  0.32%  0.28%
+harmonic + eR + young R + product + R before M  48 par: left 2.23%, scale-free 9.22%;  0.92%  0.95%  0.20%  0.15%

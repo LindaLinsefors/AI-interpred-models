@@ -1,0 +1,26 @@
+omega  36.0: train 4.0787%  bench 4.134%  peak at e = 2.77, amplitude 1.71
+omega  36.5: train 4.0637%  bench 4.119%  peak at e = 2.77, amplitude 1.70
+omega  37.0: train 4.0495%  bench 4.104%  peak at e = 2.77, amplitude 1.69
+omega  37.5: train 4.0363%  bench 4.091%  peak at e = 2.77, amplitude 1.68
+omega  38.0: train 4.0240%  bench 4.079%  peak at e = 2.78, amplitude 1.67
+omega  38.5: train 4.0127%  bench 4.067%  peak at e = 2.78, amplitude 1.66
+omega  39.0: train 4.0026%  bench 4.057%  peak at e = 2.78, amplitude 1.65
+omega  39.5: train 3.9936%  bench 4.048%  peak at e = 2.78, amplitude 1.64
+omega  40.0: train 3.9859%  bench 4.040%  peak at e = 2.78, amplitude 1.64
+omega  40.5: train 3.9794%  bench 4.034%  peak at e = 2.78, amplitude 1.63
+omega  41.0: train 3.9744%  bench 4.028%  peak at e = 2.79, amplitude 1.62
+omega  41.5: train 3.9707%  bench 4.024%  peak at e = 2.79, amplitude 1.61
+omega  42.0: train 3.9685%  bench 4.022%  peak at e = 2.79, amplitude 1.60
+omega  42.5: train 3.9679%  bench 4.021%  peak at e = 2.79, amplitude 1.59
+omega  43.0: train 3.9688%  bench 4.021%  peak at e = 2.80, amplitude 1.58
+omega  43.5: train 3.9713%  bench 4.023%  peak at e = 2.80, amplitude 1.58
+omega  44.0: train 3.9754%  bench 4.027%  peak at e = 2.80, amplitude 1.57
+omega  44.5: train 3.9812%  bench 4.032%  peak at e = 2.80, amplitude 1.56
+omega  45.0: train 3.9887%  bench 4.039%  peak at e = 2.80, amplitude 1.55
+omega  45.5: train 3.9979%  bench 4.048%  peak at e = 2.81, amplitude 1.54
+omega  46.0: train 4.0089%  bench 4.058%  peak at e = 2.81, amplitude 1.53
+omega  46.5: train 4.0215%  bench 4.070%  peak at e = 2.81, amplitude 1.52
+omega  47.0: train 4.0359%  bench 4.084%  peak at e = 2.81, amplitude 1.51
+omega  47.5: train 4.0520%  bench 4.100%  peak at e = 2.82, amplitude 1.50
+omega  48.0: train 4.0698%  bench 4.117%  peak at e = 2.82, amplitude 1.49
+best omega on training: 42.5 deg

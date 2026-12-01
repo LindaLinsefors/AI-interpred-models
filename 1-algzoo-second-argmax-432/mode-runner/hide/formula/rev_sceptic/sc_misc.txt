@@ -1,0 +1,10 @@
+1. best function of the two values (bench, groups 'vals'): 9.78% left
+   single formula 1.77 Mp+ + 5.31 S+: 10.61% left (against the best of the four quantities); against the best of the two values: 10.58%
+   (least squares on the bench states themselves: [1.761 5.322])
+
+2. steps t whose top two inputs (by position) are the same as at t - 1, with the newer of them at least 3 steps old at t
+   545,420 steps; mean residual -0.015, sd 0.165; mean y 7.70; residual variance / Var(y) = 0.17%
+   x_t > 0.7 S_t (possible contender, 8% of these steps): mean residual 0.120, sd 0.176;  otherwise: mean -0.026, sd 0.159
+   least-squares rate y_t / y_(t-1) through 0: 0.9733
+
+3. shares on the bench: {'diagonal': '18.0%', 'after': '49.9%', 'before': '32.2%'} ; S_t > 0.2: 76.6%

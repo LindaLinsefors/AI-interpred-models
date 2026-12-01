@@ -1,0 +1,42 @@
+harm H5: largest |cand_harm - fitted| on 500,000 validation states = 3.04e-04
+harm H7: largest |cand_harm - fitted| on 500,000 validation states = 2.09e-04
+harm H11: largest |cand_harm - fitted| on 500,000 validation states = 3.13e-04
+harm H14: largest |cand_harm - fitted| on 500,000 validation states = 6.35e-04
+
+bench: best possible 3.4943%
+
+harm H5: 5 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.1870 ± 0.0013             0.7627      3.49%         4.63%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.3196 ± 0.0039             1.2944      1.06%         1.41%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1927 ± 0.0025             1.0228      0.89%         1.10%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.1497 ± 0.0012             0.5249      0.73%         1.03%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.1471 ± 0.0028             0.5610      0.81%         1.10%
+  => variance left 4.6291%  (lack of fit 0.1870)
+
+harm H7: 7 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0933 ± 0.0006             0.6690      3.49%         4.06%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0928 ± 0.0015             1.0676      1.06%         1.16%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1224 ± 0.0017             0.9525      0.89%         1.02%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0751 ± 0.0008             0.4503      0.73%         0.88%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0958 ± 0.0013             0.5097      0.81%         1.00%
+  => variance left 4.0605%  (lack of fit 0.0933)
+
+harm H11: 11 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0530 ± 0.0004             0.6287      3.49%         3.82%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0463 ± 0.0010             1.0211      1.06%         1.11%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.0829 ± 0.0015             0.9130      0.89%         0.98%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0525 ± 0.0007             0.4278      0.73%         0.84%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0408 ± 0.0007             0.4547      0.81%         0.89%
+  => variance left 3.8159%  (lack of fit 0.0530)
+
+harm H14: 14 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0431 ± 0.0004             0.6187      3.49%         3.76%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0429 ± 0.0009             1.0178      1.06%         1.11%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.0648 ± 0.0012             0.8949      0.89%         0.96%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0430 ± 0.0006             0.4182      0.73%         0.82%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0313 ± 0.0006             0.4451      0.81%         0.87%
+  => variance left 3.7556%  (lack of fit 0.0431)

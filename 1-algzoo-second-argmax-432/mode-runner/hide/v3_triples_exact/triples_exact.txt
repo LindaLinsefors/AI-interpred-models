@@ -1,0 +1,154 @@
+groups G = 400000, K = 16 fresh states per group, reference sample of 4000000 natural states
+runner eigenvalue 0.973486 (imag 0.0e+00), w[4] = 10.1570
+max |l - LEFT['runner'] of modes.py| = 8.88e-16
+zero-prefix identity, max |difference of y| over 200 states = 0.0e+00
+natural states: mean y = 5.6064 +- 0.0020, Var(y) = 16.4956 +- 0.0110
+
+=== RESULT: V(q) = mean over groups of the unbiased within-group variance of y ===
+fixed set              V(q)    s.e.  V/Var(y)    s.e.   rise over all four    s.e. rise/Var(y)
+all four             1.3509  0.0034   0.08189 0.00021               0.0000  0.0000     0.00000
+without M_(t-1)      1.5168  0.0035   0.09195 0.00022               0.1659  0.0013     0.01006
+without S_(t-1)      1.6085  0.0037   0.09751 0.00023               0.2576  0.0021     0.01562
+without M_t          1.3511  0.0034   0.08191 0.00021               0.0003  0.0002     0.00002
+without S_t          1.6925  0.0035   0.10260 0.00022               0.3416  0.0018     0.02071
+Var(y) = 16.4956 +- 0.0110 (reference sample)
+
+=== V(q) split by the case of the natural state that supplied q (mean within-group variance; share of groups) ===
+all four           below:  1.3609 +- 0.0039 (0.6436)   new runner-up:  1.0817 +- 0.0068 (0.1776)   new maximum:  1.5819 +- 0.0108 (0.1788)
+without M_(t-1)    below:  1.3609 +- 0.0039 (0.6436)   new runner-up:  1.7934 +- 0.0095 (0.1776)   new maximum:  1.8029 +- 0.0095 (0.1788)
+without S_(t-1)    below:  1.6276 +- 0.0043 (0.6436)   new runner-up:  1.2880 +- 0.0072 (0.1776)   new maximum:  1.8582 +- 0.0116 (0.1788)
+without M_t        below:  1.3609 +- 0.0039 (0.6436)   new runner-up:  1.0817 +- 0.0068 (0.1776)   new maximum:  1.5834 +- 0.0108 (0.1788)
+without S_t        below:  1.7144 +- 0.0041 (0.6436)   new runner-up:  1.7242 +- 0.0070 (0.1776)   new maximum:  1.5819 +- 0.0108 (0.1788)
+split by the step t of the natural state:
+all four           t=2:  0.533  t=3:  0.838  t=4:  1.110  t=5:  1.326  t=6:  1.505  t=7:  1.671  t=8:  1.847  t=9:  1.976
+without M_(t-1)    t=2:  0.844  t=3:  1.079  t=4:  1.303  t=5:  1.481  t=6:  1.638  t=7:  1.782  t=8:  1.948  t=9:  2.062
+without S_(t-1)    t=2:  0.661  t=3:  0.953  t=4:  1.265  t=5:  1.525  t=6:  1.782  t=7:  2.007  t=8:  2.248  t=9:  2.428
+without M_t        t=2:  0.534  t=3:  0.838  t=4:  1.111  t=5:  1.326  t=6:  1.505  t=7:  1.671  t=8:  1.848  t=9:  1.977
+without S_t        t=2:  1.116  t=3:  1.354  t=4:  1.540  t=5:  1.668  t=6:  1.784  t=7:  1.905  t=8:  2.035  t=9:  2.137
+
+=== CHECK (a): fixed values recomputed from the fresh states ===
+all four           mismatches: 0 of 25600000 comparisons;   fresh states with y identical to the 'all four' run: 1.0000
+without M_(t-1)    mismatches: 0 of 19200000 comparisons;   fresh states with y identical to the 'all four' run: 0.8218
+without S_(t-1)    mismatches: 0 of 19200000 comparisons;   fresh states with y identical to the 'all four' run: 0.4026
+without M_t        mismatches: 0 of 19200000 comparisons;   fresh states with y identical to the 'all four' run: 0.8212
+without S_t        mismatches: 0 of 19200000 comparisons;   fresh states with y identical to the 'all four' run: 0.1788
+
+=== CHECK (b): pooled fresh states against natural states (z = difference / combined s.e.; fresh s.e. from group means) ===
+
+-- all four: largest |z| over all 49 features = 3.11 (P(t=9,new runner-up)); over the 24 cells (t, case): 3.11
+   variance of y, pooled fresh = 16.5307, natural = 16.4956
+   feature                fresh    s.e.   natural    s.e.      z
+   y                     5.6021  0.0062    5.6064  0.0020  -0.66
+   (y-4)^2              19.0974  0.0434   19.0761  0.0148   0.46
+   P(t=2)                0.1251  0.0003    0.1246  0.0002   1.30
+   P(t=3)                0.1250  0.0002    0.1251  0.0002  -0.30
+   P(t=4)                0.1251  0.0002    0.1249  0.0002   0.61
+   P(t=5)                0.1250  0.0001    0.1251  0.0002  -0.62
+   P(t=6)                0.1250  0.0001    0.1251  0.0002  -0.42
+   P(t=7)                0.1249  0.0002    0.1250  0.0002  -0.21
+   P(t=8)                0.1251  0.0002    0.1252  0.0002  -0.38
+   P(t=9)                0.1248  0.0002    0.1250  0.0002  -0.62
+   P(below)              0.6436  0.0008    0.6427  0.0002   1.14
+   P(new runner-up)      0.1776  0.0006    0.1784  0.0002  -1.22
+   P(new maximum)        0.1788  0.0006    0.1789  0.0002  -0.21
+   M_(t-1)               1.1405  0.0012    1.1418  0.0004  -1.02
+   S_(t-1)               0.4267  0.0012    0.4272  0.0004  -0.47
+   M_t                   1.2628  0.0011    1.2638  0.0003  -0.93
+   S_t                   0.6219  0.0010    0.6228  0.0003  -0.87
+   x_t                  -0.0007  0.0013    0.0009  0.0005  -1.10
+
+-- without M_(t-1): largest |z| over all 49 features = 2.16 (P(t=9,new runner-up)); over the 24 cells (t, case): 2.16
+   variance of y, pooled fresh = 16.5260, natural = 16.4956
+   feature                fresh    s.e.   natural    s.e.      z
+   y                     5.6033  0.0061    5.6064  0.0020  -0.49
+   (y-4)^2              19.0964  0.0432   19.0761  0.0148   0.44
+   P(t=2)                0.1251  0.0003    0.1246  0.0002   1.30
+   P(t=3)                0.1250  0.0002    0.1251  0.0002  -0.30
+   P(t=4)                0.1251  0.0002    0.1249  0.0002   0.61
+   P(t=5)                0.1250  0.0001    0.1251  0.0002  -0.62
+   P(t=6)                0.1250  0.0001    0.1251  0.0002  -0.42
+   P(t=7)                0.1249  0.0002    0.1250  0.0002  -0.21
+   P(t=8)                0.1251  0.0002    0.1252  0.0002  -0.38
+   P(t=9)                0.1248  0.0002    0.1250  0.0002  -0.62
+   P(below)              0.6436  0.0008    0.6427  0.0002   1.14
+   P(new runner-up)      0.1783  0.0004    0.1784  0.0002  -0.13
+   P(new maximum)        0.1781  0.0004    0.1789  0.0002  -1.93
+   M_(t-1)               1.1412  0.0011    1.1418  0.0004  -0.50
+   S_(t-1)               0.4267  0.0012    0.4272  0.0004  -0.47
+   M_t                   1.2628  0.0011    1.2638  0.0003  -0.93
+   S_t                   0.6219  0.0010    0.6228  0.0003  -0.87
+   x_t                  -0.0013  0.0012    0.0009  0.0005  -1.66
+
+-- without S_(t-1): largest |z| over all 49 features = 2.42 (P(t=9,new runner-up)); over the 24 cells (t, case): 2.42
+   variance of y, pooled fresh = 16.5309, natural = 16.4956
+   feature                fresh    s.e.   natural    s.e.      z
+   y                     5.6008  0.0061    5.6064  0.0020  -0.87
+   (y-4)^2              19.0933  0.0426   19.0761  0.0148   0.38
+   P(t=2)                0.1251  0.0003    0.1246  0.0002   1.62
+   P(t=3)                0.1252  0.0002    0.1251  0.0002   0.65
+   P(t=4)                0.1249  0.0001    0.1249  0.0002  -0.10
+   P(t=5)                0.1250  0.0001    0.1251  0.0002  -0.32
+   P(t=6)                0.1252  0.0001    0.1251  0.0002   0.19
+   P(t=7)                0.1248  0.0002    0.1250  0.0002  -0.59
+   P(t=8)                0.1249  0.0002    0.1252  0.0002  -1.15
+   P(t=9)                0.1248  0.0002    0.1250  0.0002  -0.84
+   P(below)              0.6425  0.0005    0.6427  0.0002  -0.39
+   P(new runner-up)      0.1787  0.0002    0.1784  0.0002   1.21
+   P(new maximum)        0.1788  0.0006    0.1789  0.0002  -0.21
+   M_(t-1)               1.1405  0.0012    1.1418  0.0004  -1.02
+   S_(t-1)               0.4260  0.0011    0.4272  0.0004  -1.08
+   M_t                   1.2628  0.0011    1.2638  0.0003  -0.93
+   S_t                   0.6219  0.0010    0.6228  0.0003  -0.87
+   x_t                   0.0004  0.0011    0.0009  0.0005  -0.36
+
+-- without M_t: largest |z| over all 49 features = 3.11 (P(t=9,new runner-up)); over the 24 cells (t, case): 3.11
+   variance of y, pooled fresh = 16.5305, natural = 16.4956
+   feature                fresh    s.e.   natural    s.e.      z
+   y                     5.6021  0.0062    5.6064  0.0020  -0.66
+   (y-4)^2              19.0973  0.0434   19.0761  0.0148   0.46
+   P(t=2)                0.1251  0.0003    0.1246  0.0002   1.30
+   P(t=3)                0.1250  0.0002    0.1251  0.0002  -0.30
+   P(t=4)                0.1251  0.0002    0.1249  0.0002   0.61
+   P(t=5)                0.1250  0.0001    0.1251  0.0002  -0.62
+   P(t=6)                0.1250  0.0001    0.1251  0.0002  -0.42
+   P(t=7)                0.1249  0.0002    0.1250  0.0002  -0.21
+   P(t=8)                0.1251  0.0002    0.1252  0.0002  -0.38
+   P(t=9)                0.1248  0.0002    0.1250  0.0002  -0.62
+   P(below)              0.6436  0.0008    0.6427  0.0002   1.14
+   P(new runner-up)      0.1776  0.0006    0.1784  0.0002  -1.22
+   P(new maximum)        0.1788  0.0006    0.1789  0.0002  -0.21
+   M_(t-1)               1.1405  0.0012    1.1418  0.0004  -1.02
+   S_(t-1)               0.4267  0.0012    0.4272  0.0004  -0.47
+   M_t                   1.2624  0.0010    1.2638  0.0003  -1.31
+   S_t                   0.6219  0.0010    0.6228  0.0003  -0.87
+   x_t                  -0.0010  0.0012    0.0009  0.0005  -1.42
+
+-- without S_t: largest |z| over all 49 features = 2.48 (P(t=9,new runner-up)); over the 24 cells (t, case): 2.48
+   variance of y, pooled fresh = 16.5222, natural = 16.4956
+   feature                fresh    s.e.   natural    s.e.      z
+   y                     5.6027  0.0061    5.6064  0.0020  -0.58
+   (y-4)^2              19.0907  0.0430   19.0761  0.0148   0.32
+   P(t=2)                0.1251  0.0003    0.1246  0.0002   1.30
+   P(t=3)                0.1250  0.0002    0.1251  0.0002  -0.30
+   P(t=4)                0.1251  0.0002    0.1249  0.0002   0.61
+   P(t=5)                0.1250  0.0001    0.1251  0.0002  -0.62
+   P(t=6)                0.1250  0.0001    0.1251  0.0002  -0.42
+   P(t=7)                0.1249  0.0002    0.1250  0.0002  -0.21
+   P(t=8)                0.1251  0.0002    0.1252  0.0002  -0.38
+   P(t=9)                0.1248  0.0002    0.1250  0.0002  -0.62
+   P(below)              0.6427  0.0006    0.6427  0.0002   0.05
+   P(new runner-up)      0.1785  0.0004    0.1784  0.0002   0.25
+   P(new maximum)        0.1788  0.0006    0.1789  0.0002  -0.21
+   M_(t-1)               1.1405  0.0012    1.1418  0.0004  -1.02
+   S_(t-1)               0.4267  0.0012    0.4272  0.0004  -0.47
+   M_t                   1.2628  0.0011    1.2638  0.0003  -0.93
+   S_t                   0.6221  0.0009    0.6228  0.0003  -0.68
+   x_t                   0.0004  0.0011    0.0009  0.0005  -0.42
+
+=== CHECK (c): law of total variance, and V from the covariance with the natural state ===
+total = Var(group means) - V/K + V;   V_cov = Var(y_nat) - Cov(y_nat, group mean)  (both from the G groups)
+all four           Var(means) =  15.2643  total =  16.5307 +- 0.0319  Var(y) = 16.4956 +- 0.0110  z =  1.04   V_cov = 1.3613 +- 0.0082
+without M_(t-1)    Var(means) =  15.1040  total =  16.5260 +- 0.0317  Var(y) = 16.4956 +- 0.0110  z =  0.91   V_cov = 1.5287 +- 0.0086
+without S_(t-1)    Var(means) =  15.0230  total =  16.5309 +- 0.0313  Var(y) = 16.4956 +- 0.0110  z =  1.06   V_cov = 1.6212 +- 0.0091
+without M_t        Var(means) =  15.2639  total =  16.5305 +- 0.0319  Var(y) = 16.4956 +- 0.0110  z =  1.03   V_cov = 1.3615 +- 0.0082
+without S_t        Var(means) =  14.9355  total =  16.5222 +- 0.0316  Var(y) = 16.4956 +- 0.0110  z =  0.80   V_cov = 1.7074 +- 0.0092

@@ -1,0 +1,18 @@
+quiet final states 246327 (seed 101); train 184745, test 61582; majority class of a_S on test 0.126
+
+C. accuracy for a_S (8 classes) on the test states
+   rest               kNN k=25, 100k train         0.546   (S before M 0.467, S after M 0.626)
+   rest               MLP 128-128, all train       0.727   (S before M 0.690, S after M 0.765)
+   rest               boosting 300 it., all train  0.670   (S before M 0.635, S after M 0.706)
+   tape               kNN k=25, 100k train         0.936   (S before M 0.927, S after M 0.946)
+   tape               MLP 128-128, all train       0.953   (S before M 0.945, S after M 0.960)
+   tape               boosting 300 it., all train  0.913   (S before M 0.895, S after M 0.931)
+   true a_M alone     boosting                     0.142   (S before M 0.141, S after M 0.143)
+   true (a_M, S/M)    boosting                     0.143   (S before M 0.155, S after M 0.132)
+   rest + true a_M    boosting 300 it., all train  0.704   (S before M 0.692, S after M 0.716)
+   (65 s)
+
+D. values from raw coordinates, R2 on the test states
+   M: multiple of the norm: tape -1.163, rest -0.789 | homogeneous flexible: tape 0.456, rest 0.996 | per class (a_M, a_S) linear: tape 0.593, rest 1.000
+   S: multiple of the norm: tape -0.387, rest -0.375 | homogeneous flexible: tape 0.772, rest 0.952 | per class (a_M, a_S) linear: tape 0.705, rest 0.988
+   S/M per class, affine in the tape direction c/|c|: R2 0.731, median abs. error 0.071, sd of S/M 0.220

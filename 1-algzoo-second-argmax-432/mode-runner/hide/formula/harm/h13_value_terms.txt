@@ -1,0 +1,6 @@
+k = 7 formula                validation left 4.0314%
+k = 7 formula + Mp-          validation left 4.0161%   coefficient +0.399
+k = 7 formula + S-           validation left 4.0095%   coefficient +0.294
+k = 7 formula + S+^2/Mp+     validation left 4.0313%   coefficient +0.033
+k = 7 formula + constant     validation left 3.9693%   coefficient -0.188
+k = 7 formula + all four      validation left 3.9660%   coefficients [ 0.07   0.063  0.157 -0.174]

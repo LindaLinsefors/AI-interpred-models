@@ -1,0 +1,8 @@
+clock7 + none                       k= 7  val 3.8424%  bench 3.8757%
+clock7 + const                      k= 8  val 3.8383%  bench 3.8717%, x = -0.0750
+clock7 + eps cos                    k= 8  val 3.8414%  bench 3.8747%, x = -0.0298
+clock7 + own gamma on the diagonal  k= 8  val 3.8360%  bench 3.8705%, x = -0.0338
+clock10 + none                       k=10  val 3.7747%  bench 3.8089%
+clock10 + const                      k=11  val 3.7724%  bench 3.8068%, x = -0.0559
+clock10 + eps cos                    k=11  val 3.7730%  bench 3.8073%, x = -0.0507
+clock10 + own gamma on the diagonal  k=11  val 3.7746%  bench 3.8090%, x = -0.0019

@@ -1,0 +1,16 @@
+
+fit seed 3, validation seed 4
+  mech5: validation 3.990%;  constants in the file: 3.990%
+     dict(a=1.9301, b=5.0389, ad=5.6457, G=1.5908, d=1.167)
+  mech6: validation 3.893%;  constants in the file: 3.893%
+     dict(a=2.0095, b=4.9385, ad=5.5836, G=1.7808, d=1.1723, k=0.14919)
+  mech9: validation 3.834%;  constants in the file: 3.834%
+     dict(a=2.0147, b=5.121, ad=5.5689, G=1.826, d=1.102, k=0.1903, bb=4.7699, pb=72.98, dB=1.3268)
+
+fit seed 6, validation seed 7
+  mech5: validation 3.985%;  constants in the file: 3.985%
+     dict(a=1.9307, b=5.0365, ad=5.6404, G=1.5917, d=1.1665)
+  mech6: validation 3.887%;  constants in the file: 3.887%
+     dict(a=2.01, b=4.9362, ad=5.5779, G=1.782, d=1.1719, k=0.1491)
+  mech9: validation 3.826%;  constants in the file: 3.826%
+     dict(a=2.0148, b=5.12, ad=5.5631, G=1.8269, d=1.1006, k=0.18994, bb=4.7688, pb=72.943, dB=1.3283)

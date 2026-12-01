@@ -1,0 +1,74 @@
+24576 models fitted in 74 s; variance left on validation (seed 4)
+
+Pareto front (om = 42.75 and the decays 0.9735 are network constants, not counted)
+  k= 5: val 6.7402% *   - | -
+         a=1.607, b=4.998, c=5.654, kap=1.498, e0=2.433
+         next: val 6.9980%  - | rhoA
+         next: val 7.0828%  - | rho
+  k= 6: val 5.5338% *   dA | rhoA
+         a=1.908, b=4.994, c=5.691, kap=1.39, e0=2.394, dA=0.5104
+         next: val 5.5349%  dA | -
+         next: val 5.6613%  dA | rho
+  k= 7: val 4.9904% *   dA+one | -
+         a=1.836, b=4.533, c=5.62, kap=1.655, e0=2.832, dA=0.4963, one=1.186
+         next: val 5.0274%  dA+one | rhoA
+         next: val 5.0524%  dA+one | rho
+  k= 8: val 4.4515% *   dA+b_b+jump_a | rho+rhoA
+         a=1.953, b=4.243, c=5.715, kap=1.321, e0=2.387, dA=0.5525, b_b=5.394, jump_a=1.437
+         next: val 4.4643%  dA+b_b+jump_a | rho
+         next: val 4.5491%  dA+b_b+jump_a | rhoA
+  k= 9: val 3.9989% *   dA+b_b+jump_a+one | rho
+         a=1.873, b=3.893, c=5.645, kap=1.573, e0=2.808, dA=0.558, b_b=5.021, jump_a=1.197, one=1.122
+         next: val 4.0351%  dA+b_b+jump_a+one | rho+rhoA
+         next: val 4.1706%  dA+b_b+jump_a+one | rhoA
+  k=10: val 3.8849% *   dA+b_b+jump_a+one+kapR | rho+rhoA
+         a=1.954, b=4.098, c=5.552, kap=1.845, e0=2.772, dA=0.5685, b_b=4.909, jump_a=1.404, one=0.9884, kapR=1.128
+         next: val 3.8958%  dA+b_b+jump_a+one+kapR | rho
+         next: val 3.9185%  dA+b_b+jump_a+one+const | rho
+  k=11: val 3.7991% *   dA+b_b+jump_a+one+kapR+const | rho+rhoA
+         a=2.097, b=4.123, c=5.78, kap=1.854, e0=2.767, dA=0.5286, b_b=4.917, jump_a=1.408, one=0.9863, kapR=1.124, const=-0.2412
+         next: val 3.8143%  dA+b_b+jump_a+one+kapR+const | rho
+         next: val 3.8476%  dA+b_b+jump_a+one+one_b+kapR | rho+rhoA
+  k=12: val 3.7593% *   dA+b_b+jump_a+one+one_b+kapR+const | rho+rhoA
+         a=2.097, b=4.175, c=5.767, kap=1.916, e0=2.8, dA=0.5146, b_b=4.785, jump_a=1.442, one=0.813, one_b=0.4943, kapR=1.098, const=-0.2448
+         next: val 3.7684%  dA+b_b+jump_a+one+kapR+e0r+const | rho+rhoA
+         next: val 3.7868%  dA+b_b+jump_a+jump_b+one+kapR+const | rho+rhoA
+  k=13: val 3.7492% *   dA+b_b+jump_a+one+one_b+kapR+y1_a+const | rho+rhoA
+         a=2.094, b=4.106, c=5.766, kap=1.917, e0=2.799, dA=0.5086, b_b=4.781, jump_a=1.531, one=0.7915, one_b=0.5164, kapR=1.079, y1_a=0.03925, const=-0.245
+         next: val 3.7499%  dA+b_b+jump_a+jump_b+one+one_b+kapR+const | rho+rhoA
+         next: val 3.7517%  dA+b_b+jump_a+one+one_b+kapR+lam+const | rho+rhoA
+  k=14: val 3.7420% *   dA+b_b+jump_a+one+one_b+kapR+lam+y1_a+const | rho+rhoA
+         a=2.134, b=4.053, c=5.739, kap=2.001, e0=2.799, dA=0.5012, b_b=4.768, jump_a=1.53, one=0.7881, one_b=0.4922, kapR=1.174, lam=0.05428, y1_a=0.03885, const=-0.2455
+         next: val 3.7428%  dA+b_b+jump_a+jump_b+one+one_b+kapR+y1_a+const | rho+rhoA
+         next: val 3.7430%  dA+b_b+jump_a+jump_b+one+one_b+kapR+lam+const | rho+rhoA
+  k=15: val 3.7359% *   dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r+lam+const | rho+rhoA
+         a=2.177, b=4.023, c=5.744, kap=1.994, e0=2.661, dA=0.5399, b_b=4.991, jump_a=1.417, jump_b=-0.2354, one=1.02, kapR=1.305, e0d=2.828, e0r=2.941, lam=0.0761, const=-0.2441
+         next: val 3.7361%  dA+b_b+jump_a+jump_b+one+one_b+kapR+lam+y1_a+const | rho+rhoA
+         next: val 3.7369%  dA+b_b+jump_a+one+kapR+e0d+e0r+lam+y1_a+const | rho+rhoA
+  k=16: val 3.7301% *   dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r+lam+y1_a+const | rho+rhoA
+         a=2.172, b=3.972, c=5.745, kap=1.991, e0=2.655, dA=0.5305, b_b=4.969, jump_a=1.489, jump_b=-0.2, one=1.004, kapR=1.288, e0d=2.828, e0r=2.943, lam=0.0763, y1_a=0.03063, const=-0.2443
+         next: val 3.7316%  dA+b_b+jump_a+jump_b+one+one_b+kapR+e0r+lam+y1_a+const | rho+rhoA
+         next: val 3.7331%  dA+b_b+jump_a+one+one_b+kapR+e0d+e0r+lam+y1_a+const | rho+rhoA
+  k=17: val 3.7269% *   dA+b_b+jump_a+jump_b+one+one_b+kapR+e0d+e0r+lam+y1_a+const | rho+rhoA
+         a=2.163, b=4.004, c=5.742, kap=2.001, e0=2.704, dA=0.5275, b_b=4.924, jump_a=1.502, jump_b=-0.1892, one=0.913, one_b=0.2216, kapR=1.24, e0d=2.829, e0r=2.898, lam=0.06746, y1_a=0.03293, const=-0.245
+         next: val 3.7300%  dA+b_b+jump_a+jump_b+one+kapR+kapD+e0d+e0r+lam+y1_a+const | rho+rhoA
+         next: val 3.7305%  dA+b_b+jump_a+jump_b+one+one_b+kapR+kapD+e0r+lam+y1_a+const | rho+rhoA
+  k=18: val 3.7266% *   dA+b_b+jump_a+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a+const | rho+rhoA
+         a=2.174, b=3.989, c=5.75, kap=2.066, e0=2.711, dA=0.5253, b_b=4.899, jump_a=1.502, jump_b=-0.1931, one=0.9151, one_b=0.2351, kapR=1.268, kapD=1.978, e0d=2.827, e0r=2.901, lam=0.08049, y1_a=0.03283, const=-0.2449
+         next: val 3.7764%  dA+b_b+jump_a+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a+const | rho
+         next: val 3.8354%  dA+b_b+jump_a+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a+const | rhoA
+
+best homogeneous models (no constant) per k
+  k= 5: val 6.7402%   - | -
+  k= 6: val 5.5338%   dA | rhoA
+  k= 7: val 4.9904%   dA+one | -
+  k= 8: val 4.4515%   dA+b_b+jump_a | rho+rhoA
+  k= 9: val 3.9989%   dA+b_b+jump_a+one | rho
+  k=10: val 3.8849%   dA+b_b+jump_a+one+kapR | rho+rhoA
+  k=11: val 3.8476%   dA+b_b+jump_a+one+one_b+kapR | rho+rhoA
+  k=12: val 3.8377%   dA+b_b+jump_a+one+one_b+kapR+y1_a | rho+rhoA
+  k=13: val 3.8308%   dA+b_b+jump_a+one+one_b+kapR+lam+y1_a | rho+rhoA
+  k=14: val 3.8237%   dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r+lam | rho+rhoA
+  k=15: val 3.8180%   dA+b_b+jump_a+jump_b+one+kapR+e0d+e0r+lam+y1_a | rho+rhoA
+  k=16: val 3.8153%   dA+b_b+jump_a+jump_b+one+one_b+kapR+e0d+e0r+lam+y1_a | rho+rhoA
+  k=17: val 3.8149%   dA+b_b+jump_a+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a | rho+rhoA

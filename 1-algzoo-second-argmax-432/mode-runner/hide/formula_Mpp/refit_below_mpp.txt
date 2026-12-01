@@ -1,0 +1,3 @@
+refitted on 'below' (printed: 1.93, 5.04, 1.59, 1.17, 1.17): [1.91 5.18 1.4  1.14 1.24]
+   printed: variance left in 'below' 2.10% of the total
+   refitted: variance left in 'below' 2.07% of the total

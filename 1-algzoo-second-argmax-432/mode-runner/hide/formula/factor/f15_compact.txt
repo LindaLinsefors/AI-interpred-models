@@ -1,0 +1,32 @@
+k4: a Mp+ + (b + kap cos) S+ everywhere, no decay       k= 4  fit 7.2195%  val 7.2189%  bench 7.2401%
+      a=1.717, b=4.683, kap=1.54, e0=2.422
+k5: + own diagonal level c, no decay                    k= 5  fit 6.7427%  val 6.7402%  bench 6.7717%
+      a=1.607, b=4.998, c=5.654, kap=1.498, e0=2.433
+k5: shared diagonal, + delta                            k= 5  fit 5.7091%  val 5.7100%  bench 5.7220%
+      a=2.031, b=4.805, kap=1.477, e0=2.354, delta=0.9164
+k6: own c, + delta                                      k= 6  fit 4.4984%  val 4.4976%  bench 4.5321%
+      a=1.893, b=5.366, c=5.692, kap=1.39, e0=2.358, delta=1.086
+k6: own c, + delta, no decay                            k= 6  fit 4.6681%  val 4.6676%  bench 4.7022%
+      a=1.873, b=5.223, c=5.705, kap=1.35, e0=2.402, delta=0.9697
+k7: + one                                               k= 7  fit 4.0092%  val 4.0083%  bench 4.0440%
+      a=1.884, b=5.015, c=5.643, kap=1.58, e0=2.809, delta=1.089, one=1.14
+k7: + one, no decay                                     k= 7  fit 4.2344%  val 4.2329%  bench 4.2692%
+      a=1.868, b=4.888, c=5.656, kap=1.547, e0=2.832, delta=0.9694, one=1.055
+k8: k7 with om fitted                                   k= 8  fit 4.0092%  val 4.0082%  bench 4.0440%
+      a=1.883, b=5.014, c=5.641, kap=1.58, e0=2.807, delta=1.089, one=1.136, om=42.67
+k8: k7 with rho fitted                                  k= 8  fit 3.9898%  val 3.9890%  bench 4.0252%
+      a=1.897, b=5.053, c=5.638, kap=1.592, e0=2.801, delta=1.136, one=1.172, rho=0.9629
+k9: k7 with om and rho fitted                           k= 9  fit 3.9898%  val 3.9890%  bench 4.0252%
+      a=1.897, b=5.052, c=5.636, kap=1.592, e0=2.8, delta=1.136, one=1.168, om=42.67, rho=0.9629
+
+frequency scan for the k=7 model (om fixed at each value)
+  om = 36.00 deg: val 4.0865%   e0 = 2.651
+  om = 38.00 deg: val 4.0488%   e0 = 2.704
+  om = 40.00 deg: val 4.0220%   e0 = 2.752
+  om = 41.00 deg: val 4.0136%   e0 = 2.774
+  om = 42.00 deg: val 4.0090%   e0 = 2.794
+  om = 42.75 deg: val 4.0083%   e0 = 2.809
+  om = 43.50 deg: val 4.0100%   e0 = 2.823
+  om = 44.00 deg: val 4.0125%   e0 = 2.832
+  om = 46.00 deg: val 4.0349%   e0 = 2.865
+  om = 48.00 deg: val 4.0779%   e0 = 2.894

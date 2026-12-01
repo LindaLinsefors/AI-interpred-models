@@ -1,0 +1,92 @@
+natural: mean 5.6021, Var(y) 16.4762;  V(four values) = 1.3539 +- 0.0048  (8.22%)
+
+== (a) scale-free: variance of r = y / M_t at fixed four values (M_t is one of them, so Var(r | four) = Var(y | four) / M_t^2) ==
+| population | share | Var(r) | E[Var(r | four values)] | s.e. | left | Var(y) | V | left (y itself) |
+|---|---|---|---|---|---|---|---|---|
+| S_(t-1) > 0 | 0.753 | 3.1548 | 0.7958 | 0.0061 | 25.2% | 13.173 | 1.665 | 12.6% |
+| S_(t-1) > 0.2 | 0.668 | 2.5798 | 0.7838 | 0.0021 | 30.4% | 11.708 | 1.768 | 15.1% |
+| S_(t-1) > 0.5 | 0.505 | 2.1217 | 0.8035 | 0.0024 | 37.9% | 9.652 | 2.020 | 20.9% |
+| S_(t-1) > 0, below | 0.568 | 3.0311 | 0.7324 | 0.0078 | 24.2% | 13.758 | 1.515 | 11.0% |
+| S_(t-1) > 0, new runner-up | 0.093 | 2.2566 | 0.7843 | 0.0060 | 34.8% | 9.864 | 1.638 | 16.6% |
+| S_(t-1) > 0, new maximum | 0.093 | 3.5793 | 1.1951 | 0.0083 | 33.4% | 10.552 | 2.610 | 24.7% |
+(every population here is a function of the four values, so the shares are proper conditional shares)
+
+== (d) the three-value linear fit against the best function ==
+fit [1.674 2.428 3.373]: R2 0.9158;  with intercept [ 1.769  2.378  3.441 -0.172]: R2 0.9163;  bound 0.9178
+| population | mean squared residual of the fit | V(four values) | lack of fit = difference | its root | mean residual | lack of fit / V |
+|---|---|---|---|---|---|---|
+| all | 1.3873 | 1.3539 | 0.0335 | 0.183 | -0.044 | 0.025 |
+| below | 1.3768 | 1.3668 | 0.0100 | 0.100 | -0.022 | 0.007 |
+| new runner-up | 1.1332 | 1.0745 | 0.0587 | 0.242 | -0.073 | 0.055 |
+| new maximum | 1.6790 | 1.5881 | 0.0909 | 0.302 | -0.092 | 0.057 |
+| S_(t-1) <= 0 | 0.4850 | 0.4086 | 0.0764 | 0.276 | -0.070 | 0.187 |
+| S_(t-1) > 0 | 1.6833 | 1.6649 | 0.0184 | 0.136 | -0.035 | 0.011 |
+scale-free, S_(t-1) > 0: Var(y/M_t) = 3.1548; E[(residual of the fit / M_t)^2] = 0.8667; E[Var(y/M_t | four)] = 0.7958
+  fit within the case below: coefficients [1.68  5.821] (M'+, S'+), mean squared residual 1.3761
+  fit within the case new runner-up: coefficients [1.595 2.268 3.538] (M'+, S'+, S_t+), mean squared residual 1.1282
+  fit within the case new maximum: coefficients [2.597 1.932 2.597] (M'+, S'+, S_t+), mean squared residual 1.6575
+  per-case fits together: R2 = 0.9161
+
+== (f) the earlier R2 of 0.89 and 0.88 ==
+  all states t = 2..9 (share 1.000): y ~ 1.28 M_t+ + 5.91 S_t+, centred R2 0.8666; Var(y) there 16.476
+  maximum at least two steps old (share 0.643): y ~ 1.90 M_t+ + 5.51 S_t+, centred R2 0.9212; Var(y) there 15.997
+  maximum at least two steps old, S_t > 0.05 (share 0.558): y ~ 1.86 M_t+ + 5.56 S_t+, centred R2 0.8903; Var(y) there 13.144
+  maximum 0 or 1 steps old (share 0.357): y ~ 0.38 M_t+ + 6.02 S_t+, centred R2 0.8547; Var(y) there 12.974
+  maximum at least two steps old: V(M_t, S_t) = 1.2433 +- 0.0048, Var(y) there 15.9966, so no function of (M_t, S_t) exceeds R2 = 0.9223 there   [checks: fixed values moved by 0.0e+00; between + V = 16.108 against 16.109; group mean - own y: z = -0.21]
+  all states t = 1..9: y ~ 1.14 M_t+ + 6.08 S_t+, R2 as e02 computes it (1 - Var(res)/Var(y)) 0.8798, with the mean squared residual 0.8795
+
+== (b) new maxima: only x_t redrawn above M_(t-1) ==
+mean Var(y | everything but x_t) = 0.00509 +- 0.00012; Var(x_t) = 0.2925; quantiles of the per-state variance of y at 50, 90, 99, 100%: [2.0000e-04 3.6000e-03 1.1790e-01 1.7281e+00]
+per-state slope dy/dx_t: mean -0.0167, quartiles [-0.0256  0.0177  0.0249], 1% and 99%: [-0.652  0.091]
+variance of y given the prefix relative to V at a new maximum (1.588): 0.0032
+| old maximum's age aM | share | mean Var(y | rest) | mean slope | sd of slope |
+|---|---|---|---|---|
+| 1 | 0.281 | 0.00076 | +0.0146 | 0.0284 |
+| 2 | 0.283 | 0.00079 | +0.0015 | 0.0346 |
+| 3 | 0.161 | 0.00029 | +0.0103 | 0.0236 |
+| 4 | 0.105 | 0.00025 | +0.0208 | 0.0208 |
+| 5 | 0.070 | 0.00335 | -0.0398 | 0.1117 |
+| 6 | 0.046 | 0.01022 | -0.1081 | 0.1954 |
+| 7 | 0.030 | 0.07481 | -0.3349 | 0.5772 |
+| 8 | 0.018 | 0.09107 | -0.3949 | 0.6481 |
+| 9 | 0.007 | 0.00847 | -0.0622 | 0.1750 |
+| t | share | mean Var(y | rest) | mean slope |
+|---|---|---|---|
+| 2 | 0.234 | 0.00125 | +0.0057 |
+| 3 | 0.175 | 0.00062 | +0.0049 |
+| 4 | 0.139 | 0.00030 | +0.0075 |
+| 5 | 0.116 | 0.00094 | +0.0014 |
+| 6 | 0.099 | 0.00240 | -0.0104 |
+| 7 | 0.088 | 0.01346 | -0.0590 |
+| 8 | 0.078 | 0.02138 | -0.0925 |
+| 9 | 0.070 | 0.02054 | -0.0948 |
+comparators 1, 6, 7, 8 at the step of the new maximum: off in [0.927 0.935 0.945 0.939] of the redrawn states; all four off in 0.898
+states where all four are off for every redrawn x_t (0.493): mean slope +0.0044, sd 0.0247, mean Var(y | rest) 0.00018;  the others: mean slope -0.0372, sd 0.2292, mean Var 0.00986
+update-rule coefficients in units of w4 per unit of x_t: input term l.w[non-pulse]/w4 = +0.1010; comparator terms -l[n] w[n] / w4 for n = 1, 6, 7, 8: [ 1.409 -0.202 -5.385  4.098], sum -0.0795
+wave neurons [0, 2, 3, 10, 11, 12, 13, 14, 15] off at that step: [0.195 0.037 0.228 0.042 0.038 0.005 0.056 0.285 0.235];  their terms -l[n] w[n] / w4: [ 0.011 -0.007  0.005  0.001  0.008  0.022 -0.    -0.061 -0.001]
+
+== (f) case new runner-up, S_(t-1) > 0: y ~ a M + b S_(t-1) + c (x_t - S_(t-1)), by the age aM of the maximum ==
+| aM | states | a | b | c | R2 in the cell |
+|---|---|---|---|---|---|
+| 1 | 75342 | 1.03 | 5.83 | 4.03 | 0.914 |
+| 2 | 74978 | 1.76 | 6.13 | 4.19 | 0.968 |
+| 3 | 64113 | 1.69 | 6.24 | 5.11 | 0.969 |
+| 4 | 51620 | 1.75 | 6.41 | 3.96 | 0.984 |
+| 5 | 39695 | 1.63 | 6.32 | 1.25 | 0.963 |
+| 6 | 28401 | 2.16 | 5.30 | -1.46 | 0.887 |
+| 7 | 19089 | 2.17 | 4.95 | -1.51 | 0.862 |
+| 8 | 11611 | 1.89 | 5.16 | -0.58 | 0.883 |
+| 9 | 5268 | 1.49 | 5.62 | 0.93 | 0.907 |
+
+== same for the case below, S_(t-1) > 0: y ~ a M + b S, by aM (rows) pooled over aS, and by the sign of aM - aS ==
+  aM = 1: 0.91 M + 5.85 S, R2 in the cell 0.825  (418520 states)
+  aM = 2: 2.13 M + 5.54 S, R2 in the cell 0.938  (419236 states)
+  aM = 3: 1.96 M + 5.74 S, R2 in the cell 0.934  (376642 states)
+  aM = 4: 1.88 M + 6.07 S, R2 in the cell 0.972  (320336 states)
+  aM = 5: 1.73 M + 6.15 S, R2 in the cell 0.968  (258707 states)
+  aM = 6: 1.65 M + 5.94 S, R2 in the cell 0.912  (198632 states)
+  aM = 7: 1.71 M + 5.51 S, R2 in the cell 0.856  (143635 states)
+  aM = 8: 1.76 M + 5.16 S, R2 in the cell 0.837  (92190 states)
+  aM = 9: 1.73 M + 5.00 S, R2 in the cell 0.841  (43178 states)
+  M' older than S': 1.86 M + 5.65 S, R2 in the cell 0.912  (1135069 states)
+  S' older than M': 1.54 M + 5.92 S, R2 in the cell 0.871  (1136007 states)

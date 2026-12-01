@@ -1,0 +1,16 @@
+k10                                                     k=10  fit 3.8843%  val 3.8849%  bench 3.9173%
+      a=1.954, dA=0.5685, c=5.552, kap=1.845, kapR=1.128, e0=2.772, b=4.098, b_b=4.909, jump=1.404, one=0.9884
+k11: own one for before                                 k=11  fit 3.8470%  val 3.8476%  bench 3.8795%
+      a=1.951, dA=0.5547, c=5.535, kap=1.905, kapR=1.101, e0=2.804, b=4.148, b_b=4.781, jump=1.438, one=0.8203, oneB=1.298
+k12: + 2nd harmonic (same phase origin)                 k=11  fit 3.8837%  val 3.8844%  bench 3.9169%
+      a=1.954, dA=0.5679, c=5.546, kap=1.858, kapR=1.127, e0=2.766, b=4.104, b_b=4.908, jump=1.406, one=0.9559, k2=-0.01599
+k12: + 2nd harmonic with own phase                      k=12  fit 3.8797%  val 3.8805%  bench 3.9131%
+      a=1.955, dA=0.5677, c=5.561, kap=1.837, kapR=1.114, e0=2.73, b=4.12, b_b=4.934, jump=1.41, one=0.9249, k2=-0.04385, e2=2.002
+k10: damped cosine 0.951^e (no parameter)               k=10  fit 3.8970%  val 3.8976%  bench 3.9291%
+      a=1.954, dA=0.5706, c=5.455, kap=1.988, kapR=1.247, e0=2.834, b=4.002, b_b=4.795, jump=1.398, one=1.105
+k11: damped cosine lam_c^e (fitted)                     k=11  fit 3.8826%  val 3.8831%  bench 3.9159%
+      a=1.954, dA=0.5674, c=5.61, kap=1.76, kapR=1.063, e0=2.737, b=4.151, b_b=4.978, jump=1.408, one=0.9273, lc=1.028
+k11: clipped cosine max(cos, -q)                        k=11  fit 3.8840%  val 3.8842%  bench 3.9165%
+      a=1.954, dA=0.5687, c=5.544, kap=1.857, kapR=1.138, e0=2.776, b=4.09, b_b=4.9, jump=1.404, one=0.9976, q=0.9603
+k11: cosine to a power sign(c)|c|^v                     k=11  fit 3.8763%  val 3.8758%  bench 3.9079%
+      a=1.954, dA=0.5672, c=5.531, kap=1.794, kapR=1.084, e0=2.795, b=4.108, b_b=4.9, jump=1.408, one=0.9033, v=0.7906

@@ -1,0 +1,109 @@
+24576 models fitted in 90 s; variance left on validation (seed 4)
+
+Pareto front, all
+  k= 6: val 4.4976% *   - | rho | none
+         a=1.893, b=5.366, c=5.692, kap=1.39, e0=2.358, delta=1.086
+         next: val 4.5086%  - | rho+rhoA | none
+         next: val 4.5840%  - | rhoA | none
+  k= 7: val 4.0083% *   one | rho | none
+         a=1.884, b=5.015, c=5.643, kap=1.58, e0=2.809, delta=1.089, one=1.14
+         next: val 4.0695%  one | rho+rhoA | none
+         next: val 4.1960%  one | rhoA | none
+  k= 8: val 3.9019% *   one | rho | gA
+         a=2.037, b=5.179, c=5.872, kap=1.494, e0=2.85, delta=1.176, one=1.072, gA=-0.06262
+         next: val 3.9276%  one | rho | const
+         next: val 3.9425%  one+kapR | rho | none
+  k= 9: val 3.8283% *   one+kapR | rho | gA
+         a=2.044, b=5.204, c=5.817, kap=1.681, e0=2.841, delta=1.177, one=1.043, kapR=1.282, gA=-0.06491
+         next: val 3.8474%  one+lam | rho | gA
+         next: val 3.8577%  one+kapD | rho | gA
+  k=10: val 3.7766% *   jump_b+one+kapR | rho | gA
+         a=2.063, b=5.314, c=5.777, kap=1.785, e0=2.828, delta=1.265, jump_b=-0.3504, one=1.053, kapR=1.187, gA=-0.06349
+         next: val 3.8049%  b_b+one+kapR | rho | gA
+         next: val 3.8050%  jump_b+one+kapR | rho | const
+  k=11: val 3.7685% *   jump_b+one+kapR+lam | rho | gA
+         a=2.104, b=5.257, c=5.747, kap=1.88, e0=2.832, delta=1.259, jump_b=-0.314, one=1.043, kapR=1.307, lam=0.06115, gA=-0.06353
+         next: val 3.7695%  jump_b+one+one_b+kapR | rho | gA
+         next: val 3.7704%  jump_b+one+kapR+e0r | rho | gA
+  k=12: val 3.7593% *   dsplit+b_b+one+one_b+kapR | rho+rhoA | const
+         a=2.097, b=5.617, c=5.767, kap=1.916, e0=2.8, delta=1.079, dsplit=1.442, b_b=4.785, one=0.813, one_b=0.4943, kapR=1.098, const=-0.2448
+         next: val 3.7621%  jump_b+one+one_b+kapR+lam | rho | gA
+         next: val 3.7621%  jump_b+one+kapR+e0r+lam | rho | gA
+  k=13: val 3.7492% *   dsplit+b_b+one+one_b+kapR+y1_a | rho+rhoA | const
+         a=2.094, b=5.637, c=5.766, kap=1.917, e0=2.799, delta=1.065, dsplit=1.531, b_b=4.781, one=0.7915, one_b=0.5164, kapR=1.079, y1_a=0.03925, const=-0.245
+         next: val 3.7499%  dsplit+b_b+jump_b+one+one_b+kapR | rho+rhoA | const
+         next: val 3.7517%  dsplit+b_b+one+one_b+kapR+lam | rho+rhoA | const
+  k=14: val 3.7420% *   dsplit+b_b+one+one_b+kapR+lam+y1_a | rho+rhoA | const
+         a=2.134, b=5.583, c=5.739, kap=2.001, e0=2.799, delta=1.07, dsplit=1.53, b_b=4.768, one=0.7881, one_b=0.4922, kapR=1.174, lam=0.05428, y1_a=0.03885, const=-0.2455
+         next: val 3.7428%  dsplit+b_b+jump_b+one+one_b+kapR+y1_a | rho+rhoA | const
+         next: val 3.7430%  dsplit+b_b+jump_b+one+one_b+kapR+lam | rho+rhoA | const
+  k=15: val 3.7359% *   dsplit+b_b+jump_b+one+kapR+e0d+e0r+lam | rho+rhoA | const
+         a=2.177, b=5.44, c=5.744, kap=1.994, e0=2.661, delta=1.175, dsplit=1.417, b_b=4.991, jump_b=-0.2354, one=1.02, kapR=1.305, e0d=2.828, e0r=2.941, lam=0.0761, const=-0.2441
+         next: val 3.7361%  dsplit+b_b+jump_b+one+one_b+kapR+lam+y1_a | rho+rhoA | const
+         next: val 3.7369%  dsplit+b_b+one+one_b+kapR+lam+y1_a | rho+rhoA | const+gA
+  k=16: val 3.7301% *   dsplit+b_b+jump_b+one+kapR+e0d+e0r+lam+y1_a | rho+rhoA | const
+         a=2.172, b=5.461, c=5.745, kap=1.991, e0=2.655, delta=1.152, dsplit=1.489, b_b=4.969, jump_b=-0.2, one=1.004, kapR=1.288, e0d=2.828, e0r=2.943, lam=0.0763, y1_a=0.03063, const=-0.2443
+         next: val 3.7313%  dsplit+b_b+one+kapR+e0d+e0r+lam+y1_a | rho+rhoA | const+gA
+         next: val 3.7316%  dsplit+b_b+jump_b+one+one_b+kapR+e0r+lam+y1_a | rho+rhoA | const
+  k=17: val 3.7255% *   dsplit+b_b+jump_b+one+kapR+e0d+e0r+lam+y1_a | rho+rhoA | const+gA
+         a=2.178, b=5.529, c=5.76, kap=1.958, e0=2.659, delta=1.168, dsplit=1.539, b_b=5.019, jump_b=-0.1836, one=0.9684, kapR=1.253, e0d=2.847, e0r=2.957, lam=0.07672, y1_a=0.03269, const=-0.1812, gA=-0.01969
+         next: val 3.7269%  dsplit+b_b+jump_b+one+one_b+kapR+e0d+e0r+lam+y1_a | rho+rhoA | const
+         next: val 3.7274%  dsplit+b_b+one+one_b+kapR+e0d+e0r+lam+y1_a | rho+rhoA | const+gA
+  k=18: val 3.7222% *   dsplit+b_b+jump_b+one+one_b+kapR+e0d+e0r+lam+y1_a | rho+rhoA | const+gA
+         a=2.168, b=5.576, c=5.757, kap=1.968, e0=2.711, delta=1.157, dsplit=1.553, b_b=4.973, jump_b=-0.1724, one=0.8761, one_b=0.2249, kapR=1.202, e0d=2.848, e0r=2.911, lam=0.06747, y1_a=0.03504, const=-0.1811, gA=-0.01992
+         next: val 3.7254%  dsplit+b_b+jump_b+one+kapR+kapD+e0d+e0r+lam+y1_a | rho+rhoA | const+gA
+         next: val 3.7265%  dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0r+lam+y1_a | rho+rhoA | const+gA
+  k=19: val 3.7218% *   dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a | rho+rhoA | const+gA
+         a=2.18, b=5.56, c=5.765, kap=2.034, e0=2.718, delta=1.157, dsplit=1.553, b_b=4.948, jump_b=-0.1764, one=0.878, one_b=0.2389, kapR=1.231, kapD=1.944, e0d=2.847, e0r=2.914, lam=0.08114, y1_a=0.03494, const=-0.1808, gA=-0.01997
+         next: val 3.7350%  dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a | rho | const+gA
+         next: val 3.7795%  dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a | rhoA | const+gA
+
+Pareto front, homogeneous (no value-independent term)
+  k= 6: val 4.4976% *   - | rho | none
+         a=1.893, b=5.366, c=5.692, kap=1.39, e0=2.358, delta=1.086
+         next: val 4.5086%  - | rho+rhoA | none
+         next: val 4.5840%  - | rhoA | none
+  k= 7: val 4.0083% *   one | rho | none
+         a=1.884, b=5.015, c=5.643, kap=1.58, e0=2.809, delta=1.089, one=1.14
+         next: val 4.0695%  one | rho+rhoA | none
+         next: val 4.1960%  one | rhoA | none
+  k= 8: val 3.9425% *   one+kapR | rho | none
+         a=1.884, b=5.033, c=5.583, kap=1.759, e0=2.799, delta=1.086, one=1.116, kapR=1.384
+         next: val 3.9595%  one+lam | rho | none
+         next: val 3.9611%  one+kapD | rho | none
+  k= 9: val 3.8860% *   jump_b+one+kapR | rho | none
+         a=1.908, b=5.151, c=5.546, kap=1.866, e0=2.789, delta=1.181, jump_b=-0.3684, one=1.127, kapR=1.282
+         next: val 3.8907%  jump_b+one+kapR | rho+rhoA | none
+         next: val 3.9117%  b_b+one+kapR | rho | none
+  k=10: val 3.8701% *   jump_b+one+kapR+e0r | rho+rhoA | none
+         a=2.007, b=5.32, c=5.552, kap=1.836, e0=2.75, delta=1.322, jump_b=-0.5856, one=1.136, kapR=1.224, e0r=2.939
+         next: val 3.8761%  jump_b+one+kapR+lam | rho+rhoA | none
+         next: val 3.8781%  jump_b+one+kapR+lam | rho | none
+  k=11: val 3.8476% *   dsplit+b_b+one+one_b+kapR | rho+rhoA | none
+         a=1.951, b=5.585, c=5.535, kap=1.905, e0=2.804, delta=1.082, dsplit=1.438, b_b=4.781, one=0.8203, one_b=0.4777, kapR=1.101
+         next: val 3.8527%  b_b+jump_b+one+one_b+kapR | rho+rhoA | none
+         next: val 3.8544%  jump_b+one+kapR+e0r+lam | rho+rhoA | none
+  k=12: val 3.8377% *   dsplit+b_b+one+one_b+kapR+y1_a | rho+rhoA | none
+         a=1.949, b=5.606, c=5.535, kap=1.906, e0=2.803, delta=1.068, dsplit=1.526, b_b=4.777, one=0.7988, one_b=0.4998, kapR=1.083, y1_a=0.03915
+         next: val 3.8378%  dsplit+b_b+jump_b+one+one_b+kapR | rho+rhoA | none
+         next: val 3.8404%  dsplit+b_b+one+one_b+kapR+lam | rho+rhoA | none
+  k=13: val 3.8308% *   dsplit+b_b+one+one_b+kapR+lam+y1_a | rho+rhoA | none
+         a=1.988, b=5.552, c=5.508, kap=1.987, e0=2.802, delta=1.073, dsplit=1.525, b_b=4.765, one=0.7954, one_b=0.4756, kapR=1.176, lam=0.05308, y1_a=0.03872
+         next: val 3.8309%  dsplit+b_b+jump_b+one+one_b+kapR+y1_a | rho+rhoA | none
+         next: val 3.8312%  dsplit+b_b+jump_b+one+one_b+kapR+lam | rho+rhoA | none
+  k=14: val 3.8237% *   dsplit+b_b+jump_b+one+kapR+e0d+e0r+lam | rho+rhoA | none
+         a=2.032, b=5.413, c=5.514, kap=1.981, e0=2.665, delta=1.181, dsplit=1.413, b_b=4.99, jump_b=-0.2414, one=1.017, kapR=1.303, e0d=2.835, e0r=2.936, lam=0.07484
+         next: val 3.8245%  dsplit+b_b+jump_b+one+one_b+kapR+lam+y1_a | rho+rhoA | none
+         next: val 3.8252%  dsplit+b_b+one+kapR+e0d+e0r+lam+y1_a | rho+rhoA | none
+  k=15: val 3.8180% *   dsplit+b_b+jump_b+one+kapR+e0d+e0r+lam+y1_a | rho+rhoA | none
+         a=2.026, b=5.433, c=5.515, kap=1.979, e0=2.659, delta=1.157, dsplit=1.484, b_b=4.968, jump_b=-0.2064, one=1.001, kapR=1.286, e0d=2.835, e0r=2.938, lam=0.07501, y1_a=0.03044
+         next: val 3.8204%  dsplit+b_b+jump_b+one+one_b+kapR+e0r+lam+y1_a | rho+rhoA | none
+         next: val 3.8217%  dsplit+b_b+jump_b+one+one_b+kapR+e0d+e0r+lam | rho+rhoA | none
+  k=16: val 3.8153% *   dsplit+b_b+jump_b+one+one_b+kapR+e0d+e0r+lam+y1_a | rho+rhoA | none
+         a=2.017, b=5.476, c=5.512, kap=1.988, e0=2.705, delta=1.147, dsplit=1.496, b_b=4.926, jump_b=-0.1963, one=0.9164, one_b=0.2064, kapR=1.241, e0d=2.836, e0r=2.896, lam=0.06658, y1_a=0.0326
+         next: val 3.8179%  dsplit+b_b+jump_b+one+kapR+kapD+e0d+e0r+lam+y1_a | rho+rhoA | none
+         next: val 3.8191%  dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0r+lam+y1_a | rho+rhoA | none
+  k=17: val 3.8149% *   dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a | rho+rhoA | none
+         a=2.029, b=5.459, c=5.52, kap=2.057, e0=2.713, delta=1.148, dsplit=1.496, b_b=4.899, jump_b=-0.2007, one=0.9186, one_b=0.2208, kapR=1.271, kapD=1.963, e0d=2.834, e0r=2.899, lam=0.08065, y1_a=0.03248
+         next: val 3.8575%  dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a | rho | none
+         next: val 3.9259%  dsplit+b_b+jump_b+one+one_b+kapR+kapD+e0d+e0r+lam+y1_a | rhoA | none

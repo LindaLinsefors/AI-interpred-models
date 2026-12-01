@@ -1,0 +1,4 @@
+seed 2: best possible 3.48%, scale-free 12.35%; best of the two values 13.21%
+   by configuration: x_t a new maximum (aM = 0): 1.06%  x_t a new runner-up (aS = 0): 0.89%  runner-up after (0 < aS < aM): 0.73%  runner-up before (aS > aM > 0): 0.81%
+seed 5: best possible 3.45%, scale-free 12.15%; best of the two values 13.17%
+   by configuration: x_t a new maximum (aM = 0): 1.04%  x_t a new runner-up (aS = 0): 0.90%  runner-up after (0 < aS < aM): 0.70%  runner-up before (aS > aM > 0): 0.81%

@@ -1,0 +1,35 @@
+246204 quiet final states of 400000; the network names the runner-up in 0.963
+
+1. tape coordinates times their eigenvalues (215311 states where the position p_S - 1 exists)
+   modes changed            answer = p_S - 1   answer = p_S   (same with the state clipped at zero)   share with a negative unit
+   alt+short+h2+h3          0.897              0.006          (0.880 / 0.011)               0.29
+   short                    0.054              0.755          (0.052 / 0.761)               0.33
+   h2                       0.193              0.552          (0.194 / 0.565)               0.35
+   h3                       0.312              0.335          (0.271 / 0.400)               0.47
+   alt                      0.088              0.742          (0.086 / 0.738)               0.37
+   short+h2+h3              0.689              0.090          (0.670 / 0.107)               0.33
+   when p_S - 1 is the maximum's own position (31062 states): answer = p_S - 1 in 0.958
+
+2. decoding on held-out states (train 184653, test 61551; flexible decoder trained on 80000)
+   age of the runner-up: majority class 0.128
+      from the tape      : linear 0.902   flexible 0.946
+      from the rest      : linear 0.299   flexible 0.605
+      from the full state: linear 0.939   flexible 0.938
+   age of the maximum: majority class 0.127
+      from the tape      : linear 0.345   flexible 0.881
+      from the rest      : linear 0.890   flexible 0.915
+      from the full state: linear 0.986   flexible 0.989
+   S/M from the tape      : flexible R2 0.520
+   S/M from the rest      : flexible R2 0.941
+   S/M from the full state: flexible R2 0.966
+
+3. short coordinate: |mean of (z/|z|) exp(-i w a_S)| = 0.822  (1 = exact; w = 42.99 deg)
+   a_S :   circular mean of arg z - w a_S (deg)   resultant length
+   2   :     144.9                            0.86
+   3   :     151.0                            0.83
+   4   :     153.0                            0.82
+   5   :     158.3                            0.83
+   6   :     158.9                            0.83
+   7   :     157.4                            0.83
+   8   :     161.4                            0.81
+   9   :     168.1                            0.81

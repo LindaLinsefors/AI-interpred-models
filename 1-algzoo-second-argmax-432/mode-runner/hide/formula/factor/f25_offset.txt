@@ -1,0 +1,14 @@
+states with S_t > 0: 84.5%;  mean number of hidden negative inputs 2.75
+
+by a_old = max(aMp, aS):  mean of y - y_cut | mean residual of clock6 with y | with y_cut | gamma a_old (clock7: -0.06544)
+  a_old = 1: -0.097 | -0.089 | +0.008 | -0.065
+  a_old = 2: -0.057 | +0.009 | +0.066 | -0.131
+  a_old = 3: -0.096 | -0.063 | +0.033 | -0.196
+  a_old = 4: -0.101 | +0.075 | +0.176 | -0.262
+  a_old = 5: -0.132 | -0.028 | +0.104 | -0.327
+  a_old = 6: -0.165 | -0.130 | +0.035 | -0.393
+  a_old = 7: -0.193 | -0.148 | +0.045 | -0.458
+  a_old = 8: -0.213 | -0.121 | +0.093 | -0.524
+  a_old = 9: -0.229 | -0.131 | +0.098 | -0.589
+residual of clock6 against a_old, target y: slope -0.0171, intercept +0.0261
+residual of clock6 against a_old, target y_cut: slope +0.0046, intercept +0.0560

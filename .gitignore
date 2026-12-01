@@ -1,0 +1,9 @@
+# Regenerable cache, 205 MB (over GitHub's 100 MB limit). Rebuild with w3_named_writes.py.
+1-algzoo-second-argmax-432/mechanistic-report/hide/t1_writes/w3_cache.npz
+
+# Regenerable test-set caches of the mode-runner formula scripts (12-17 MB each); rebuilt by the fdata*.py scripts.
+1-algzoo-second-argmax-432/mode-runner/hide/**/bench_*.npz
+
+# Python bytecode
+__pycache__/
+*.pyc

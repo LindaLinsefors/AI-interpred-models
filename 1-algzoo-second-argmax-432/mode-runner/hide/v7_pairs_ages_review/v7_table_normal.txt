@@ -1,0 +1,15 @@
+inputs iid normal: reviewer's states; 100,000 groups of K = 16; Var(y) = 16.4676
+| pair | also fixed | V | s.e. | by case: below, new runner-up, new maximum | ratio: variance left (lead's definition) | same with groups and states of M_t > 0.3 only | largest change of a fixed quantity | z of (group mean of y - own y) |
+|---|---|---|---|---|---|---|---|---|
+| M_t, S_t | ages | 0.5732 | 0.0048 | 0.389 0.807 1.001 | 0.0968 (3.586) | 0.0973 | 0.0e+00 | -1.54 |
+| M_t, S_t | ages and t | 0.5484 | 0.0047 | 0.374 0.765 0.958 | 0.0924 (3.586) | 0.0933 | 0.0e+00 | -1.10 |
+| M_t, S_{t-1} | ages | 1.4139 | 0.0078 | 0.754 1.189 4.009 | 0.1836 (3.145) | 0.1855 | 0.0e+00 | -0.57 |
+| M_t, S_{t-1} | ages and t | 1.3565 | 0.0075 | 0.742 1.183 3.739 | 0.1734 (3.145) | 0.1757 | 0.0e+00 | -1.19 |
+| M_{t-1}, S_t | ages | 0.5724 | 0.0048 | 0.389 0.802 1.002 | 0.1551 (3.586) | (M_t not fixed) | 0.0e+00 | -1.69 |
+| M_{t-1}, S_t | ages and t | 0.5503 | 0.0047 | 0.376 0.764 0.962 | 0.1522 (3.586) | (M_t not fixed) | 0.0e+00 | -1.52 |
+| M_{t-1}, S_{t-1} | ages | 1.1868 | 0.0054 | 1.111 1.979 0.664 | 0.2736 (3.145) | (M_t not fixed) | 0.0e+00 | +0.02 |
+| M_{t-1}, S_{t-1} | ages and t | 1.1794 | 0.0054 | 1.101 1.978 0.660 | 0.2696 (3.145) | (M_t not fixed) | 0.0e+00 | +0.16 |
+
+Tails of the ratio y / M_t (natural states with S_t > 0, then with S_{t-1} > 0):
+  S > 0: 3,381,481 states, variance 3.5862; share of the variance from the 0.01% / 0.1% / 1% most extreme states: 0.014 / 0.025 / 0.085; largest abs ratio 78.9; variance in four quarters of the states: 3.607 3.606 3.578 3.554; variance where M_t < 0.1 / 0.1..0.3 / > 0.3: 28.30 (0.0017 of states) / 4.32 (0.0165 of states) / 3.48 (0.9818 of states)
+  Sp > 0: 3,012,005 states, variance 3.1454; share of the variance from the 0.01% / 0.1% / 1% most extreme states: 0.013 / 0.024 / 0.086; largest abs ratio 78.9; variance in four quarters of the states: 3.160 3.161 3.138 3.122; variance where M_t < 0.1 / 0.1..0.3 / > 0.3: 32.54 (0.0012 of states) / 3.99 (0.0124 of states) / 3.07 (0.9865 of states)

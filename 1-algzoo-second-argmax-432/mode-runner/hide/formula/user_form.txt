@@ -1,0 +1,7 @@
+best possible: 3.49% left;  y / M_(t-1) on S_t > 0.2: 18.43%
+(a) values only                                      3 parameters: left 9.93%, ratio 46.18%;  coefficients [6.166 1.634 5.669]
+(b) literal cos(42.75 deg (aS - aMp))                4 parameters: left 9.90%, ratio 46.07%;  coefficients [6.166 1.631 5.678 0.147]
+(c) signed difference with a phase                   5 parameters: left 9.90%, ratio 46.07%;  coefficients [6.166 1.631 5.679 0.148 0.023]
+(d) unsigned e (aMp on the diagonal) with a phase    7 parameters: left 6.63%, ratio 30.26%;  coefficients [ 5.529  1.608  5.027 -0.243  1.392 -1.009  1.666]
+     off the diagonal the age term is 1.413 cos(42.75 deg (e - 2.34))
+(e) mech5                                              5 parameters: left 4.03%, ratio 21.99%

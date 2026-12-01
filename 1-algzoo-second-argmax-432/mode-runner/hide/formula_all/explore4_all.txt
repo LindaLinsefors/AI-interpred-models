@@ -1,0 +1,28 @@
+
+basic                           13 par: left 2.60%, scale-free 11.07%;  0.92%  0.95%  0.42%  0.31%
+   case 1: N 1.94, N g 3.27, N [e=1] 0.53, R 4.30, R g -2.95, R [e=1] -1.74, Mp 1.56
+   case 2: N 2.61, N g 4.51, N [e=1] 1.79, R 4.89, R g -3.91, R [e=1] -2.52
+
+basic + free phase              17 par: left 2.59%, scale-free 11.00%;  0.92%  0.95%  0.42%  0.30%
+   case 1: N 1.94, N g 3.27, N [e=1] 0.51, R 4.24, R g -2.91, R [e=1] -1.41, Mp 1.56, N sin -0.02, R sin 0.28
+   case 2: N 2.67, N g 4.42, N [e=1] 1.51, R 4.76, R g -3.76, R [e=1] -1.86, N sin -0.25, R sin 0.57
+
+gR                              17 par: left 2.42%, scale-free 9.96%;  0.92%  0.95%  0.34%  0.21%
+   case 1: N 1.94, N g 3.27, N [e=1] 0.52, R 3.35, R g -3.15, R [e=1] -1.56, Mp 1.56, R gR 1.37, R [eR=1] 1.01
+   case 2: N 2.61, N g 4.51, N [e=1] 1.77, R 3.87, R g -4.11, R [e=1] -2.31, R gR 1.50, R [eR=1] 1.03
+
+gR + young                      21 par: left 2.34%, scale-free 9.45%;  0.92%  0.95%  0.30%  0.17%
+   case 1: N 1.94, N g 3.27, N [e=1] 0.51, R 3.59, R g -3.06, R [e=1] -1.83, Mp 1.56, R gR 1.25, R [eR=1] 0.84, R [aSp=1] -1.00, R [aSp=2] 0.40
+   case 2: N 2.61, N g 4.52, N [e=1] 1.77, R 4.13, R g -4.03, R [e=1] -2.57, R gR 1.38, R [eR=1] 0.88, R [aSp=1] -1.04, R [aSp=2] 0.26
+
+gR + young + free phase         25 par: left 2.33%, scale-free 9.40%;  0.92%  0.95%  0.30%  0.17%
+   case 1: N 1.95, N g 3.26, N [e=1] 0.48, R 3.58, R g -3.07, R [e=1] -1.89, Mp 1.56, R gR 1.28, R [eR=1] 0.84, R [aSp=1] -1.00, R [aSp=2] 0.42, N sin -0.02, R sin -0.05
+   case 2: N 2.67, N g 4.42, N [e=1] 1.48, R 4.05, R g -3.92, R [e=1] -2.33, R gR 1.42, R [eR=1] 0.88, R [aSp=1] -1.04, R [aSp=2] 0.29, N sin -0.24, R sin 0.21
+
+gR + young + Mp bump            22 par: left 2.25%, scale-free 9.40%;  0.92%  0.95%  0.21%  0.17%
+   case 1: N 1.51, N g 3.25, N [e=1] 1.98, R 3.63, R g -3.04, R [e=1] -2.02, Mp 1.84, R gR 1.26, R [eR=1] 0.84, R [aSp=1] -1.01, R [aSp=2] 0.41, Mp [e=1] -0.91
+   case 2: N 2.61, N g 4.52, N [e=1] 1.77, R 4.13, R g -4.03, R [e=1] -2.57, R gR 1.38, R [eR=1] 0.88, R [aSp=1] -1.04, R [aSp=2] 0.26
+
+gR + young + Mp bump + product  24 par: left 2.25%, scale-free 9.40%;  0.92%  0.95%  0.21%  0.17%
+   case 1: N 1.51, N g 3.25, N [e=1] 1.98, R 3.62, R g -3.11, R [e=1] -2.02, Mp 1.84, R gR 1.25, R [eR=1] 0.87, R [aSp=1] -1.05, R [aSp=2] 0.39, Mp [e=1] -0.91, R g gR 0.16
+   case 2: N 2.61, N g 4.52, N [e=1] 1.77, R 4.14, R g -4.01, R [e=1] -2.57, R gR 1.38, R [eR=1] 0.87, R [aSp=1] -1.03, R [aSp=2] 0.27, R g gR -0.05

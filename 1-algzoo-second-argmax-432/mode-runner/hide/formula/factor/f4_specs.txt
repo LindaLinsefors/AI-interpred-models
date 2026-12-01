@@ -1,0 +1,31 @@
+variance left as a share of Var(y): fit (seed 3), validation (seed 4), bench (seed 2)
+S5: shared clock on S+ (a, b, c, kap, e0)               k= 5  fit 6.7427%  val 6.7402%  bench 6.7717%
+      a=1.607, c=5.654, b=4.998, kap=1.498, e0=2.433
+S6: + dA [aMp=1]                                        k= 6  fit 5.5229%  val 5.5349%  bench 5.5533%
+      a=1.832, c=5.674, b=4.914, kap=1.442, e0=2.381, dA=0.4752
+S7: + jump_a (after, m>=2)                              k= 7  fit 5.3080%  val 5.3182%  bench 5.3407%
+      a=1.814, c=5.683, b=4.778, kap=-1.415, e0=6.607, dA=0.4293, jump=0.5483
+S7b: + jump shared after/before (m>=2)                  k= 7  fit 4.8969%  val 4.9048%  bench 4.9285%
+      a=1.773, c=5.703, b=4.456, kap=-1.354, e0=6.648, dA=0.3172, jump=0.9226
+S8: S7 + rho                                            k= 8  fit 5.2875%  val 5.2972%  bench 5.3190%
+      a=1.816, c=5.677, b=4.804, kap=1.433, e0=2.382, dA=0.4398, jump=0.6019, rho=0.9895
+S9: S8 + own b_b                                        k= 9  fit 4.4580%  val 4.4539%  bench 4.4919%
+      a=1.88, c=5.692, b=4.188, b_b=5.415, kap=1.39, e0=2.358, dA=0.5455, jump=1.349, rho=0.9658
+S10: S9 + own kap_d                                     k=10  fit 4.4226%  val 4.4160%  bench 4.4608%
+      a=1.881, c=5.579, b=4.212, b_b=5.443, kap_d=1.723, kap=1.313, e0=2.386, dA=0.543, jump=1.356, rho=0.9673
+S11: S10 + own e0_d                                     k=11  fit 4.2595%  val 4.2547%  bench 4.2958%
+      a=1.883, c=5.52, b=4.231, b_b=5.475, kap_d=1.963, kap=1.279, e0_d=2.834, e0=2.215, dA=0.5545, jump=1.36, rho=0.9648
+S12: S11 + own kap_b, e0_b                              k=13  fit 4.1916%  val 4.1900%  bench 4.2264%
+      a=1.878, c=5.52, b=4.298, b_b=5.321, kap_d=1.963, kap=1.098, kap_b=1.586, e0_d=2.834, e0=2.236, e0_b=2.21, dA=0.5436, jump=1.412, rho=0.9638
+S12w: S12 + om free                                     k=14  fit 4.0682%  val 4.0683%  bench 4.0981%
+      a=1.876, c=5.31, b=4.195, b_b=5.095, kap_d=1.967, kap=-1.178, kap_b=1.752, e0_d=2.758, e0=7.071, e0_b=2.115, dA=0.5502, jump=1.375, rho=0.9622, om=36.02
+S13: S12 + one_a, one_b (e = 1)                         k=15  fit 3.8501%  val 3.8493%  bench 3.8835%
+      a=1.882, c=5.52, b=4.008, b_b=4.94, kap_d=1.963, kap=1.267, kap_b=1.824, e0_d=2.834, e0=2.819, e0_b=2.709, dA=0.565, jump=1.354, rho=0.9609, one_a=1.047, one_b=1.139
+S14: S13 + lam                                          k=16  fit 3.8461%  val 3.8447%  bench 3.8794%
+      a=1.93, c=5.52, b=3.932, b_b=4.878, kap_d=1.963, kap=1.408, kap_b=1.995, e0_d=2.834, e0=2.837, e0_b=2.711, dA=0.5518, jump=1.352, rho=0.9605, one_a=1.067, one_b=1.136, lam=0.06228
+S15: S14 + rhoA                                         k=17  fit 3.8311%  val 3.8301%  bench 3.8644%
+      a=2.005, c=5.52, b=4.021, b_b=4.79, kap_d=1.963, kap=1.307, kap_b=2.037, e0_d=2.834, e0=2.89, e0_b=2.71, dA=0.5428, jump=1.437, rho=0.9705, one_a=0.9357, one_b=1.126, lam=0.07927, rhoA=0.9769
+S15w: S15 + om free                                     k=18  fit 3.8307%  val 3.8298%  bench 3.8643%
+      a=2.006, c=5.531, b=4.026, b_b=4.798, kap_d=1.961, kap=-1.309, kap_b=2.037, e0_d=2.838, e0=7.074, e0_b=2.718, dA=0.543, jump=1.439, rho=0.9706, one_a=0.9507, one_b=1.148, lam=0.08075, rhoA=0.9765, om=43.12
+S16: S15 + jump_b + y1_a                                k=19  fit 3.8168%  val 3.8148%  bench 3.8513%
+      a=2.033, c=5.52, b=3.968, b_b=4.897, kap_d=1.963, kap=-1.264, kap_b=2.058, e0_d=2.834, e0=7.114, e0_b=2.713, dA=0.5657, jump=1.5, rho=0.9742, one_a=0.9109, one_b=1.139, lam=0.0811, rhoA=0.9721, jump_b=-0.2041, y1_a=0.03283

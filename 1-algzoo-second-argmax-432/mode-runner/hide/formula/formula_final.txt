@@ -1,0 +1,32 @@
+
+######## test set (seed 2): best possible 3.49% left; y / M_(t-1) on S_t > 0.2: 18.43%
+values only: left 9.93%;  y / M_(t-1) on S_t > 0.2: 46.18%
+
+values only   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    1.0606 ± 0.0065             1.6363      3.49%         9.93%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.9025 ± 0.0131             1.8774      1.06%         2.05%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    1.2903 ± 0.0162             2.1204      0.89%         2.27%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.8180 ± 0.0080             1.1932      0.73%         2.33%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    1.2657 ± 0.0145             1.6795      0.81%         3.28%
+with the ages: left 4.03%;  y / M_(t-1) on S_t > 0.2: 21.99%
+
+with the ages   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0879 ± 0.0006             0.6636      3.49%         4.03%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0721 ± 0.0014             1.0470      1.06%         1.14%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1214 ± 0.0016             0.9515      0.89%         1.02%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0972 ± 0.0009             0.4724      0.73%         0.92%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0689 ± 0.0009             0.4828      0.81%         0.94%
+
+######## fresh test set (seed 5): best possible 3.45% left; y / M_(t-1) on S_t > 0.2: 18.11%
+values only: left 9.85%;  y / M_(t-1) on S_t > 0.2: 45.46%
+with the ages: left 3.97%;  y / M_(t-1) on S_t > 0.2: 21.61%
+
+coefficient of S+ (on the diagonal: of M_(t-1)+) by e = 1..9: free fit for each e (seed 11) | the formula
+  runner-up after, a_new >= 2     6.58  6.50  6.40  5.98  5.06  4.52  4.33   nan   nan   |    6.52  6.33  6.62  6.07  4.98  3.91  3.45   nan   nan
+  runner-up before, a_new >= 2    6.45  6.55  6.52  5.81  4.56  3.58  3.45   nan   nan   |    6.52  6.33  6.62  6.07  4.98  3.91  3.45   nan   nan
+  x_t new runner-up (a_S = 0)     5.20  4.75  5.31  4.99  3.72  2.98  2.89  3.04  3.42   |    5.35  5.16  5.45  4.90  3.81  2.74  2.28  2.66  3.69
+  runner-up after, a_S = 1        5.50  4.73  5.41  4.97  3.68  2.92  2.85  3.02   nan   |    5.35  5.16  5.45  4.90  3.81  2.74  2.28  2.66   nan
+  runner-up before, a_M = 1       6.88  6.42  6.91  6.30  4.90  3.47  3.03  3.53   nan   |    6.52  6.33  6.62  6.07  4.98  3.91  3.45  3.83   nan
+  x_t new maximum (diagonal)      5.98  7.07  7.46  6.83  5.42  4.05  3.58  4.05  5.06   |    5.96  6.94  7.23  6.68  5.59  4.52  4.06  4.44  5.47

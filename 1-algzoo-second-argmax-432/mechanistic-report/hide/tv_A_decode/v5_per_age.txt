@@ -1,0 +1,33 @@
+quiet final states 246228 (seed 505); train 184671 (flexible: first 60000 of the selected), test 61557
+(107 fits, 76 s)
+
+A. depth (S - max(x,0))/M of the input of age a, states where it is neither maximum nor runner-up; R2 on test
+   age | all such states:  T linear  T flex  R flex  F flex  V3 flex  V3+T flex  true S/M alone | input positive only:  share   T flex  V3 flex  V3+T flex
+     2 |                     0.167   0.536   0.540   0.694    0.756      0.787           0.443 |                      0.382    0.499    0.698      0.727
+     3 |                     0.166   0.536   0.421   0.691    0.746      0.778           0.437 |                      0.380    0.507    0.689      0.723
+     4 |                     0.144   0.567   0.422   0.721    0.754      0.799           0.440 |                      0.380    0.554    0.692      0.748
+     5 |                     0.166   0.597   0.428   0.768    0.753      0.817           0.441 |                      0.381    0.617    0.696      0.782
+     6 |                     0.233   0.655   0.433   0.827    0.753      0.856           0.437 |                      0.380    0.658    0.690      0.815
+     7 |                     0.185   0.675   0.446   0.871    0.752      0.886           0.447 |                      0.379    0.685    0.689      0.842
+     8 |                     0.190   0.677   0.450   0.882    0.756      0.885           0.447 |                      0.378    0.699    0.696      0.846
+     9 |                     0.144   0.683   0.484   0.901    0.756      0.899           0.446 |                      0.380    0.698    0.695      0.870
+
+B. near-tie flag (ROC AUC, flexible):  age 2: tape 0.979, rest 0.952;  age 5: tape 0.980, rest 0.740;  age 9: tape 0.955, rest 0.780
+   rank of the input among the ten (R2, flexible):  age 3: tape 0.643, rest 0.350, full 0.681;  age 7: tape 0.640, rest 0.380, full 0.740
+
+C. age of the third (flexible, 10 classes): accuracy by a_T   [tape | rest | full]   majority 0.124
+   all: 0.525 | 0.334 | 0.700
+   a_T = 0 (n  7645): 0.372 | 0.873 | 0.885
+   a_T = 1 (n  7654): 0.339 | 0.608 | 0.707
+   a_T = 2 (n  5880): 0.430 | 0.360 | 0.520
+   a_T = 3 (n  5753): 0.485 | 0.113 | 0.546
+   a_T = 4 (n  5786): 0.512 | 0.127 | 0.594
+   a_T = 5 (n  5788): 0.608 | 0.114 | 0.696
+   a_T = 6 (n  5784): 0.672 | 0.210 | 0.752
+   a_T = 7 (n  5687): 0.682 | 0.209 | 0.753
+   a_T = 8 (n  5706): 0.661 | 0.218 | 0.757
+   a_T = 9 (n  5874): 0.604 | 0.238 | 0.735
+   number of other inputs within 0.25 M of S (0/1/2/3+): tape 0.518, rest 0.524, full 0.657 (majority 0.419)
+   age of the last overtaken maximum, S after M (test n 23102): tape 0.783, rest 0.623, full 0.832 (majority 0.531)
+   smallest input, its age: tape 0.244, full 0.329, true summary V3 0.144 (majority 0.125)
+   smallest input, its value min/M (clipped at -5), R2: tape 0.095, full 0.533, true summary V3 0.075

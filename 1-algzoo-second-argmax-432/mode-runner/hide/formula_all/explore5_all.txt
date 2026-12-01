@@ -1,0 +1,15 @@
+
+refit                         5 par: left 4.01%;  case 0: 1.86%
+   dec M 1.94, dec S 4.98, dec S g 1.61, dec S [e=1] 1.26, young 1.11
+
+split                         7 par: left 3.96%;  case 0: 1.81%
+   dec M 1.94, dec S 4.85, dec S g 1.86, dec S [e=1] 1.26, young 1.10, dec S after 0.26, dec S g after -0.51
+
+split + young split           8 par: left 3.95%;  case 0: 1.80%
+   dec M 1.93, dec S 4.84, dec S g 1.87, dec S [e=1] 1.25, young 1.05, dec S after 0.35, dec S g after -0.53, young S 0.21
+
+split + young split + M g    10 par: left 3.93%;  case 0: 1.77%
+   dec M 2.02, dec S 4.72, dec S g 1.93, dec S [e=1] 1.24, young 1.08, dec S after 0.33, dec S g after -0.10, young S 0.18, dec M g -0.05, dec M g after -0.29
+
+split + young split + M g + sin 11 par: left 3.92%;  case 0: 1.76%
+   dec M 2.02, dec S 4.77, dec S g 1.87, dec S [e=1] 1.07, young 1.08, dec S after 0.33, dec S g after -0.10, young S 0.18, dec M g -0.05, dec M g after -0.29, dec S sin -0.14

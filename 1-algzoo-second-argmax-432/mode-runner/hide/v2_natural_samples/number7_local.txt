@@ -1,0 +1,17 @@
+below: 30,267 queries done (213 s)
+new maximum: 4,946 queries done (241 s)
+new runner-up: 4,787 queries done (263 s)
+
+40,000 random states with S_{t-1} > 0 out of 16,000,000; shares of the cases among them: below 0.7567, new maximum 0.1236, new runner-up 0.1197
+
+median of sd(y | G4) / |E[y | G4]| over states with S_{t-1} > 0, by the number K of neighbours
+    K    median       se           quartiles           below     new maximum   new runner-up   median sd  median |mean|   median radius: below, other
+   32    0.1596   0.0003     0.1257   0.2056          0.1525          0.2485          0.1617      1.0064         6.6878            0.0015      0.0190
+  128    0.1612   0.0002     0.1410   0.1912          0.1567          0.2529          0.1606      1.0685         6.6972            0.0031      0.0307
+  512    0.1589   0.0002     0.1460   0.1840          0.1558          0.2530          0.1585      1.0861         6.7033            0.0062      0.0491
+ 2048    0.1571   0.0001     0.1479   0.1826          0.1544          0.2543          0.1582      1.0900         6.7030            0.0125      0.0791
+ 8192    0.1559   0.0001     0.1484   0.1825          0.1535          0.2568          0.1584      1.0924         6.7026            0.0250      0.1279
+
+for comparison, from pooled moments of the same queries: sqrt(mean of sd^2) / mean |E[y | G4]| = 0.1840  (K = 8192)
+mean of sd^2 over the queries, K = [32, 128, 512, 2048, 8192]: 1.6628, 1.6568, 1.6532, 1.6476, 1.6376   (compare E[Var(y | G4) | S_{t-1} > 0] in nn_estimator.txt)
+total time 263 s

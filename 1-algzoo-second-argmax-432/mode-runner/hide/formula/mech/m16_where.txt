@@ -1,0 +1,10 @@
+total excess over the free cells: 0.220 points
+
+diag: excess by m (points): m=0: 0.011
+diag: excess by e (points): e=1: 0.000  e=2: 0.000  e=3: 0.002  e=4: 0.001  e=5: 0.001  e=6: 0.004  e=7: 0.002  e=8: 0.001  e=9: 0.001
+
+after: excess by m (points): m=0: 0.038  m=1: 0.040  m=2: 0.028  m=3: 0.012  m=4: 0.007  m=5: 0.004  m=6: 0.002  m=7: 0.001  m=8: 0.000
+after: excess by e (points): e=1: 0.026  e=2: 0.045  e=3: 0.005  e=4: 0.011  e=5: 0.016  e=6: 0.009  e=7: 0.016  e=8: 0.003  e=9: 0.002
+
+before: excess by m (points): m=1: 0.020  m=2: 0.026  m=3: 0.016  m=4: 0.008  m=5: 0.005  m=6: 0.001  m=7: 0.000  m=8: 0.000
+before: excess by e (points): e=1: 0.020  e=2: 0.002  e=3: 0.017  e=4: 0.019  e=5: 0.012  e=6: 0.004  e=7: 0.002  e=8: 0.001

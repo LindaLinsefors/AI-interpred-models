@@ -1,0 +1,28 @@
+
+######## start: 5 parameters, decay rho^(m-2) on B: 0.9735 ########
+start: k=5  val 7.0828%
++ dA (max one step old)                k= 6  val 5.6613%   [a=1.856, b=4.984, c=5.659, kap=-1.49, e0=6.555, dA=0.5083]
++ one (e=1, after and before)          k= 7  val 5.0524%   [a=1.857, b=4.588, c=5.604, kap=-1.699, e0=7.023, dA=0.5326, one=1.277]
++ y1_a (after m = 1 vs m = 0)          k= 8  val 4.7296%   [a=1.874, b=4.692, c=5.6, kap=1.711, e0=2.817, dA=0.5664, one=1.291, y1_a=-0.1482]
++ kapR (own amplitude, after)          k= 9  val 4.5674%   [a=1.887, b=4.707, c=5.507, kap=1.988, kapR=1.374, e0=2.801, dA=0.5879, one=1.257, y1_a=-0.13]
++ jump_a (after, m>=2)                 k=10  val 4.2266%   [a=1.856, b=4.521, c=5.458, kap=-2.123, kapR=-1.085, e0=6.97, dA=0.5248, one=1.101, y1_a=-0.06441, jump_a=0.8312]
++ b_b (own level, before)              k=11  val 3.8899%   [a=1.871, b=3.953, b_b=4.898, c=5.549, kap=-1.856, kapR=-1.251, e0=6.994, dA=0.5496, one=1.07, y1_a=0.03, jump_a=1.311]
++ rhoA = 0.9735 on A (no parameter)    k=11  val 3.8784%   [a=1.952, b=4.042, b_b=4.911, c=5.552, kap=1.843, kapR=1.113, e0=2.769, dA=0.5639, one=0.9745, y1_a=0.03113, jump_a=1.474]
++ lam (clock acts on S - lam Mp)       k=12  val 3.8671%   [a=2.005, b=3.972, b_b=4.882, c=5.516, kap=1.954, kapR=1.242, e0=2.776, dA=0.5514, one=0.9667, y1_a=0.03085, jump_a=1.475, lam=0.06964]
++ jump_b (before, m>=2)                k=13  val 3.8579%   [a=2.024, b=3.965, b_b=5.035, c=5.513, kap=1.962, kapR=1.242, e0=2.777, dA=0.5885, one=0.993, y1_a=0.02442, jump_a=1.444, lam=0.06696, jump_b=-0.2327]
++ e0d (own phase, diagonal)            k=14  val 3.8543%   [a=2.026, b=3.979, b_b=5.037, c=5.519, kap=-1.965, kapR=-1.22, e0d=-1.377, e0=6.941, dA=0.5862, one=0.9351, y1_a=0.02553, jump_a=1.45, lam=0.06921, jump_b=-0.2315]
++ kapD (own amplitude, diagonal)       k=15  val 3.8543%   [a=2.027, b=3.977, b_b=5.036, c=5.52, kapD=-1.963, kapR=1.222, kap=1.969, e0d=7.044, e0=2.731, dA=0.586, one=0.9355, y1_a=0.02551, jump_a=1.45, lam=0.07026, jump_b=-0.2318]
+
+######## start: 5 parameters, decay rho^(m-2) on B: none ########
+start: k=5  val 6.7402%
++ dA (max one step old)                k= 6  val 5.5349%   [a=1.832, b=4.914, c=5.674, kap=-1.442, e0=6.591, dA=0.4752]
++ one (e=1, after and before)          k= 7  val 4.9904%   [a=1.836, b=4.533, c=5.62, kap=-1.655, e0=7.043, dA=0.4963, one=1.186]
++ b_b (own level, before)              k= 8  val 4.7709%   [a=1.869, b=4.321, b_b=4.825, c=5.628, kap=-1.631, e0=7.042, dA=0.5495, one=1.173]
++ jump_a (after, m>=2)                 k= 9  val 4.2321%   [a=1.865, b=3.918, b_b=4.875, c=5.656, kap=-1.546, e0=7.042, dA=0.5148, one=1.053, jump_a=0.995]
++ kapR (own amplitude, after)          k=10  val 4.1346%   [a=1.866, b=4.028, b_b=4.755, c=5.564, kap=1.82, kapR=1.247, e0=2.808, dA=0.5113, one=1.01, jump_a=1.04]
++ rhoA = 0.9735 on A (no parameter)    k=10  val 4.0288%   [a=1.955, b=4.107, b_b=4.763, c=5.567, kap=-1.805, kapR=-1.11, e0=7.004, dA=0.5278, one=0.9172, jump_a=1.198]
++ jump_b (before, m>=2)                k=11  val 3.9905%   [a=1.997, b=4.068, b_b=5.083, c=5.558, kap=-1.831, kapR=-1.109, e0=7.004, dA=0.604, one=0.9632, jump_a=1.165, jump_b=-0.4791]
++ lam (clock acts on S - lam Mp)       k=12  val 3.9727%   [a=2.063, b=3.977, b_b=5.037, c=5.514, kap=-1.969, kapR=-1.282, e0=7.011, dA=0.5855, one=0.9504, jump_a=1.171, jump_b=-0.4626, lam=0.08795]
++ y1_a (after m = 1 vs m = 0)          k=13  val 3.9681%   [a=2.058, b=3.933, b_b=5.019, c=5.514, kap=1.966, kapR=1.265, e0=2.798, dA=0.5772, one=0.936, jump_a=1.233, jump_b=-0.4316, lam=0.08786, y1_a=0.02739]
++ e0d (own phase, diagonal)            k=14  val 3.9668%   [a=2.059, b=3.941, b_b=5.02, c=5.518, kap=-1.968, kapR=-1.25, e0d=-1.376, e0=6.978, dA=0.5757, one=0.899, jump_a=1.238, jump_b=-0.4312, lam=0.08927, y1_a=0.02811]
++ kapD (own amplitude, diagonal)       k=15  val 3.9667%   [a=2.062, b=3.937, b_b=5.016, c=5.52, kapD=-1.963, kapR=1.257, kap=1.982, e0d=7.044, e0=2.768, dA=0.5751, one=0.9004, jump_a=1.237, jump_b=-0.4322, lam=0.09216, y1_a=0.02804]

@@ -1,0 +1,8 @@
+fit 8,000,000 states, validation 8,000,000; Var(y) used: 16.475
+shares of the groups: {'diag': np.float64(0.1784), 'after m=0': np.float64(0.1786), 'after m=1': np.float64(0.1289), 'after m>=2': np.float64(0.1929), 'before m=1': np.float64(0.1287), 'before m>=2': np.float64(0.1925)}
+values only: [1.63  6.162 5.674]
+values only             3 par  validation left 9.8831%   bench left 9.9320%   (lack 1.0606)
+      by configuration (validation): {'new max (aS = aMp)': '2.0465%', 'new runner-up (aS = 0)': '2.3153%', 'after (0 < aS < aMp)': '2.2785%', 'before (aS > aMp)': '3.2429%'}
+free cells            171 par  validation left 3.6865%   bench left 3.7107%   (lack 0.0356)
+      by configuration (validation): {'new max (aS = aMp)': '1.1008%', 'new runner-up (aS = 0)': '0.9577%', 'after (0 < aS < aMp)': '0.7786%', 'before (aS > aMp)': '0.8494%'}
+best possible (bench): 3.4943%;  by configuration: {'new max (aS = aMp)': '1.0629%', 'new runner-up (aS = 0)': '0.8895%', 'after (0 < aS < aMp)': '0.7335%', 'before (aS > aMp)': '0.8084%'}

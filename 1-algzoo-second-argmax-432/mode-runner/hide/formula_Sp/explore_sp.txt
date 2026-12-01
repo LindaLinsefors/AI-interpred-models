@@ -1,0 +1,19 @@
+best possible: 7.16% left, scale-free 21.78%;  values only: 12.14%
+   by configuration (share of the total variance): {'S_(t-1) arrived after M_(t-1), at t-1 (aSp = 1)': '2.11%', 'S_(t-1) arrived after M_(t-1), earlier (1 < aSp < aMp)': '1.07%', 'S_(t-1) arrived before M_(t-1), M_(t-1) at t-1 (aMp = 1)': '2.28%', 'S_(t-1) arrived before M_(t-1), earlier (1 < aMp < aSp)': '1.70%'}
+values: a Mp+ + b Sp+                                             2 par: left 12.50%, scale-free 43.13%;  3.43%  2.12%  4.08%  2.86%
+   coefficients [2.311 5.022]
+values with negative parts and a constant                         5 par: left 12.42%, scale-free 43.41%;  3.39%  2.12%  4.07%  2.84%
+free coefficients of Mp+, Sp+ per cell of the two ages          144 par: left 7.60%, scale-free 23.22%;  2.26%  1.16%  2.38%  1.79%
+mech structure (5 numbers), peak e0 = 2.0                         5 par: left 8.58%, scale-free 26.43%;  2.54%  1.52%  2.60%  1.93%
+mech structure (5 numbers), peak e0 = 2.4                         5 par: left 8.37%, scale-free 25.48%;  2.48%  1.51%  2.49%  1.88%
+mech structure (5 numbers), peak e0 = 2.6                         5 par: left 8.32%, scale-free 25.26%;  2.47%  1.52%  2.45%  1.88%
+mech structure (5 numbers), peak e0 = 2.8                         5 par: left 8.33%, scale-free 25.34%;  2.46%  1.55%  2.43%  1.90%
+mech structure (5 numbers), peak e0 = 2.84                        5 par: left 8.35%, scale-free 25.40%;  2.46%  1.55%  2.43%  1.90%
+mech structure (5 numbers), peak e0 = 3.0                         5 par: left 8.43%, scale-free 25.85%;  2.47%  1.59%  2.43%  1.94%
+mech structure (5 numbers), peak e0 = 3.2                         5 par: left 8.65%, scale-free 26.93%;  2.50%  1.65%  2.46%  2.03%
+mech structure (5 numbers), peak e0 = 3.6                         5 par: left 9.44%, scale-free 30.78%;  2.63%  1.83%  2.66%  2.32%
+   coefficients at the last e0 [2.603 4.243 1.397 1.966 1.021]
+mech structure, peak 2.84, without young                          4 par: left 10.02%, scale-free 31.44%;  2.80%  1.71%  3.26%  2.25%
+mech structure, peak 2.84, without bump                           4 par: left 9.53%, scale-free 31.32%;  2.74%  1.87%  2.74%  2.17%
+mech structure, peak 2.84, without decay                          5 par: left 8.78%, scale-free 27.45%;  2.47%  1.77%  2.43%  2.11%
+mech structure, no cosine                                         4 par: left 10.31%, scale-free 34.61%;  2.93%  1.81%  3.12%  2.45%

@@ -1,0 +1,148 @@
+self-check passed (runner eigenvalue 0.97349; y matches the lead's y_final and a run without zero padding)
+inputs iid uniform: 700,000,000 natural states (t uniform on 2..9), delta = 0.04 and 0.02; 51 s
+columns: source | n | mean y ± s.e. | sd y ± s.e. | P(t = 2..9) | shares of the cases (below, new runner-up, new maximum) | mean x_t | mean third largest of x_0..x_t
+
+### uA new runner-up: pair (M_t, S_t) = (0.6, 0.2), ages (2, 0)
+| source | n | mean y | sd y | P(t = 2..9) | cases | mean x_t | mean third |
+|---|---|---|---|---|---|---|---|
+| natural, delta 0.04 | 206,622 | 1.7911 ± 0.0006 | 0.2616 ± 0.0005 | 0.406 0.243 0.147 0.088 0.053 0.031 0.019 0.012 | 0.000 1.000 0.000 | 0.2010 ± 0.0001 | -0.2253 ± 0.0007 |
+| natural, delta 0.02 | 51,875 | 1.7767 ± 0.0011 | 0.2435 ± 0.0010 | 0.408 0.244 0.147 0.087 0.052 0.031 0.019 0.012 | 0.000 1.000 0.000 | 0.2003 ± 0.0001 | -0.2281 ± 0.0014 |
+| natural, delta 0.01 | 12,963 | 1.7711 ± 0.0021 | 0.2355 ± 0.0020 | 0.409 0.243 0.146 0.089 0.051 0.031 0.019 0.012 | 0.000 1.000 0.000 | 0.2001 ± 0.0001 | -0.2332 ± 0.0029 |
+| natural, delta 0.04, local linear at the target | 206,622 | 1.7858 ± 0.0006 | 0.2312 ± 0.0005 | | | | |
+| natural, delta 0.02, local linear at the target | 51,875 | 1.7748 ± 0.0011 | 0.2340 ± 0.0010 | | | | |
+| lead's resample, one row | 300,000 | 1.7750 ± 0.0004 | 0.2344 ± 0.0004 | 0.407 0.243 0.148 0.088 0.053 0.031 0.019 0.011 | 0.000 1.000 0.000 | 0.2000 ± 0.0000 | -0.2263 ± 0.0006 |
+| reviewer's formula for P(t) | | | | 0.407 0.244 0.146 0.088 0.053 0.032 0.019 0.011 | | | |
+| natural, delta 0.02, t = 2 | 21,180 | 1.7247 ± 0.0011 | 0.1630 ± 0.0014 | 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.000 1.000 0.000 | 0.2002 ± 0.0001 | -0.4002 ± 0.0024 |
+| natural, delta 0.02, local linear, t = 2 | 21,180 | 1.7237 ± 0.0010 | 0.1501 | | | | |
+| lead's resample, one row, t fixed at 2 | 300,000 | 1.7235 ± 0.0003 | 0.1516 ± 0.0004 | 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.000 1.000 0.000 | 0.2000 ± 0.0000 | -0.4002 ± 0.0006 |
+steps free: z(mean y) = +0.18, z(sd y) = +0.41, largest z(case share) = 0.00, z(mean x_t) = -6.47, z(mean third) = +1.16; chi2 p for P(t): natural (delta / 2) against formula 0.992, one row against formula 0.455
+step fixed: z(mean y) = -0.20, z(sd y) = +1.01, z(mean third) = -0.01
+one row: largest change of a fixed quantity 0.0e+00; output identical with other garbage in the unfixed entries: True; all finite: True
+matched: KS p of y, natural against fresh: t free 0.996, t fixed 0.736; chi2 p of the steps, natural against fresh: 0.897
+matched (paired z): t free y -0.73, t free y^2 -0.75, t free t -0.01, t free third -0.37, t fixed y -1.15, t fixed y^2 -1.20, t fixed third -0.59
+
+### uB1 M_t age 0: pair (M_t, S_{t-1}) = (0.7, 0.3), ages (0, 1)
+| source | n | mean y | sd y | P(t = 2..9) | cases | mean x_t | mean third |
+|---|---|---|---|---|---|---|---|
+| natural, delta 0.04 | 200,723 | 3.0272 ± 0.0026 | 1.1615 ± 0.0021 | 0.139 0.182 0.175 0.154 0.124 0.097 0.074 0.055 | 0.000 0.000 1.000 | 0.7013 ± 0.0001 | 0.2997 ± 0.0001 |
+| natural, delta 0.02 | 50,501 | 3.0205 ± 0.0051 | 1.1554 ± 0.0042 | 0.140 0.182 0.171 0.154 0.126 0.098 0.074 0.055 | 0.000 0.000 1.000 | 0.7002 ± 0.0001 | 0.3000 ± 0.0001 |
+| natural, delta 0.01 | 12,619 | 3.0077 ± 0.0103 | 1.1572 ± 0.0084 | 0.138 0.181 0.172 0.153 0.128 0.100 0.074 0.055 | 0.000 0.000 1.000 | 0.7000 ± 0.0001 | 0.3000 ± 0.0001 |
+| natural, delta 0.04, local linear at the target | 200,723 | 3.0249 ± 0.0026 | 1.1566 ± 0.0021 | | | | |
+| natural, delta 0.02, local linear at the target | 50,501 | 3.0199 ± 0.0051 | 1.1544 ± 0.0042 | | | | |
+| lead's resample, one row | 300,000 | 3.0243 ± 0.0021 | 1.1537 ± 0.0017 | 0.139 0.181 0.176 0.153 0.125 0.098 0.074 0.054 | 0.000 0.000 1.000 | 0.7000 ± 0.0000 | 0.3000 ± 0.0000 |
+| reviewer's formula for P(t) | | | | 0.139 0.181 0.177 0.153 0.124 0.097 0.074 0.055 | | | |
+| natural, delta 0.02, t = 3 | 9,203 | 3.4562 ± 0.0081 | 0.7746 ± 0.0041 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.000 0.000 1.000 | 0.7004 ± 0.0001 | 0.2997 ± 0.0001 |
+| natural, delta 0.02, local linear, t = 3 | 9,203 | 3.4556 ± 0.0081 | 0.7733 | | | | |
+| lead's resample, one row, t fixed at 3 | 300,000 | 3.4510 ± 0.0014 | 0.7797 ± 0.0007 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.000 0.000 1.000 | 0.7000 ± 0.0000 | 0.3000 ± 0.0000 |
+steps free: z(mean y) = +0.80, z(sd y) = -0.16, largest z(case share) = 0.00, z(mean x_t) = -4.38, z(mean third) = -0.25; chi2 p for P(t): natural (delta / 2) against formula 0.086, one row against formula 0.233
+step fixed: z(mean y) = -0.56, z(sd y) = +1.56, z(mean third) = +2.58
+one row: largest change of a fixed quantity 0.0e+00; output identical with other garbage in the unfixed entries: True; all finite: True
+matched: KS p of y, natural against fresh: t free 0.838, t fixed 0.403; chi2 p of the steps, natural against fresh: 0.636
+matched (paired z): t free y -0.41, t free y^2 -0.26, t free t -1.50, t fixed y -1.15, t fixed y^2 -0.64
+
+### uB2 M_t old: pair (M_t, S_{t-1}) = (0.6, 0.1), ages (3, 1)
+| source | n | mean y | sd y | P(t = 2..9) | cases | mean x_t | mean third |
+|---|---|---|---|---|---|---|---|
+| natural, delta 0.04 | 135,419 | 1.8091 ± 0.0021 | 0.7585 ± 0.0019 | 0.000 0.457 0.250 0.140 0.076 0.042 0.023 0.013 | 0.689 0.311 0.000 | -0.2012 ± 0.0013 | -0.1014 ± 0.0007 |
+| natural, delta 0.02 | 33,846 | 1.8073 ± 0.0041 | 0.7559 ± 0.0038 | 0.000 0.455 0.250 0.140 0.077 0.044 0.023 0.012 | 0.689 0.311 0.000 | -0.2019 ± 0.0025 | -0.1030 ± 0.0013 |
+| natural, delta 0.01 | 8,418 | 1.8113 ± 0.0083 | 0.7584 ± 0.0075 | 0.000 0.459 0.246 0.148 0.071 0.040 0.024 0.013 | 0.688 0.312 0.000 | -0.2018 ± 0.0050 | -0.1057 ± 0.0026 |
+| natural, delta 0.04, local linear at the target | 135,419 | 1.8066 ± 0.0021 | 0.7536 ± 0.0019 | | | | |
+| natural, delta 0.02, local linear at the target | 33,846 | 1.8064 ± 0.0041 | 0.7548 ± 0.0038 | | | | |
+| lead's resample, one row | 300,000 | 1.8069 ± 0.0014 | 0.7526 ± 0.0013 | 0.000 0.456 0.252 0.138 0.075 0.042 0.023 0.013 | 0.687 0.313 0.000 | -0.1998 ± 0.0008 | -0.1009 ± 0.0004 |
+| reviewer's formula for P(t) | | | | 0.000 0.457 0.251 0.138 0.076 0.042 0.023 0.013 | | | |
+| natural, delta 0.02, t = 3 | 15,386 | 1.8085 ± 0.0061 | 0.7578 ± 0.0056 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.686 0.314 0.000 | -0.1987 ± 0.0037 | -0.1530 ± 0.0022 |
+| natural, delta 0.02, local linear, t = 3 | 15,386 | 1.8079 ± 0.0061 | 0.7567 | | | | |
+| lead's resample, one row, t fixed at 3 | 300,000 | 1.8030 ± 0.0014 | 0.7507 ± 0.0013 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.688 0.312 0.000 | -0.1999 ± 0.0008 | -0.1514 ± 0.0005 |
+steps free: z(mean y) = +0.12, z(sd y) = -0.56, largest z(case share) = 0.67, z(mean x_t) = +0.80, z(mean third) = +1.52; chi2 p for P(t): natural (delta / 2) against formula 0.536, one row against formula 0.376
+step fixed: z(mean y) = -0.79, z(sd y) = -1.05, z(mean third) = +0.70
+one row: largest change of a fixed quantity 0.0e+00; output identical with other garbage in the unfixed entries: True; all finite: True
+matched: KS p of y, natural against fresh: t free 0.338, t fixed 0.200; chi2 p of the steps, natural against fresh: 0.777
+matched (paired z): t free y +0.28, t free y^2 +0.03, t free t +1.41, t free x_t +1.05, t free third +1.82, t fixed y +1.02, t fixed y^2 +0.74, t fixed x_t +1.57, t fixed third +2.38
+
+### uC1 S_t = M' (new maximum): pair (M_{t-1}, S_t) = (0.4, 0.4), ages (2, 2)
+| source | n | mean y | sd y | P(t = 2..9) | cases | mean x_t | mean third |
+|---|---|---|---|---|---|---|---|
+| natural, delta 0.04 | 2,308,797 | 2.7394 ± 0.0002 | 0.2921 ± 0.0001 | 0.319 0.223 0.156 0.109 0.076 0.054 0.038 0.026 | 0.000 0.000 1.000 | 0.7001 ± 0.0001 | -0.0514 ± 0.0002 |
+| natural, delta 0.02 | 1,154,070 | 2.7377 ± 0.0002 | 0.2520 ± 0.0002 | 0.319 0.223 0.156 0.109 0.077 0.054 0.038 0.026 | 0.000 0.000 1.000 | 0.7001 ± 0.0002 | -0.0519 ± 0.0003 |
+| natural, delta 0.01 | 577,034 | 2.7375 ± 0.0003 | 0.2412 ± 0.0003 | 0.319 0.223 0.155 0.108 0.077 0.054 0.038 0.026 | 0.000 0.000 1.000 | 0.7002 ± 0.0002 | -0.0520 ± 0.0005 |
+| natural, delta 0.04, local linear at the target | 2,308,797 | 2.7379 ± 0.0002 | 0.2381 ± 0.0001 | | | | |
+| natural, delta 0.02, local linear at the target | 1,154,070 | 2.7373 ± 0.0002 | 0.2374 ± 0.0002 | | | | |
+| lead's resample, one row | 300,000 | 2.7380 ± 0.0004 | 0.2375 ± 0.0004 | 0.318 0.222 0.156 0.110 0.077 0.054 0.037 0.026 | 0.000 0.000 1.000 | 0.7004 ± 0.0003 | -0.0504 ± 0.0007 |
+| reviewer's formula for P(t) | | | | 0.318 0.223 0.156 0.109 0.076 0.054 0.037 0.026 | | | |
+| natural, delta 0.02, t = 2 | 367,896 | 2.6388 ± 0.0002 | 0.1329 ± 0.0002 | 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.000 0.000 1.000 | 0.7003 ± 0.0003 | -0.3007 ± 0.0007 |
+| natural, delta 0.02, local linear, t = 2 | 367,896 | 2.6396 ± 0.0002 | 0.1079 | | | | |
+| lead's resample, one row, t fixed at 2 | 300,000 | 2.6396 ± 0.0002 | 0.1080 ± 0.0002 | 1.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.000 0.000 1.000 | 0.6999 ± 0.0003 | -0.3009 ± 0.0007 |
+steps free: z(mean y) = +1.31, z(sd y) = +0.13, largest z(case share) = 0.00, z(mean x_t) = +0.84, z(mean third) = +1.93; chi2 p for P(t): natural (delta / 2) against formula 0.280, one row against formula 0.440
+step fixed: z(mean y) = +0.10, z(sd y) = +0.40, z(mean third) = -0.14
+one row: largest change of a fixed quantity 0.0e+00; output identical with other garbage in the unfixed entries: True; all finite: True
+matched: KS p of y, natural against fresh: t free 0.553, t fixed 0.858; chi2 p of the steps, natural against fresh: 0.233
+matched (paired z): t free y +0.44, t free y^2 +0.36, t free t -1.21, t free x_t +1.82, t free third +0.52, t fixed y +0.08, t fixed y^2 +0.05, t fixed x_t +1.55, t fixed third +0.74
+
+### uC2 S_t old, at the kink S_t = 0: pair (M_{t-1}, S_t) = (0.6, 0.0), ages (1, 3)
+| source | n | mean y | sd y | P(t = 2..9) | cases | mean x_t | mean third |
+|---|---|---|---|---|---|---|---|
+| natural, delta 0.04 | 69,669 | 0.5426 ± 0.0004 | 0.1007 ± 0.0002 | 0.000 0.505 0.249 0.126 0.063 0.032 0.016 0.008 | 1.000 0.000 0.000 | -0.4985 ± 0.0011 | -0.2716 ± 0.0008 |
+| natural, delta 0.02 | 17,433 | 0.5148 ± 0.0005 | 0.0641 ± 0.0003 | 0.000 0.501 0.255 0.124 0.061 0.033 0.017 0.008 | 1.000 0.000 0.000 | -0.5012 ± 0.0022 | -0.2746 ± 0.0016 |
+| natural, delta 0.01 | 4,331 | 0.5044 ± 0.0007 | 0.0479 ± 0.0005 | 0.000 0.498 0.259 0.120 0.065 0.036 0.016 0.006 | 1.000 0.000 0.000 | -0.4994 ± 0.0044 | -0.2751 ± 0.0033 |
+| natural, delta 0.04, local linear at the target | 69,669 | 0.5373 ± 0.0004 | 0.0548 ± 0.0002 | | | | |
+| natural, delta 0.02, local linear at the target | 17,433 | 0.5138 ± 0.0005 | 0.0455 ± 0.0003 | | | | |
+| lead's resample, one row | 300,000 | 0.4997 ± 0.0001 | 0.0375 ± 0.0001 | 0.000 0.504 0.251 0.126 0.064 0.032 0.015 0.008 | 1.000 0.000 0.000 | -0.4999 ± 0.0005 | -0.2741 ± 0.0004 |
+| reviewer's formula for P(t) | | | | 0.000 0.504 0.252 0.126 0.063 0.031 0.016 0.008 | | | |
+| natural, delta 0.02, t = 3 | 8,739 | 0.5284 ± 0.0007 | 0.0611 ± 0.0004 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 1.000 0.000 0.000 | -0.5017 ± 0.0031 | -0.3338 ± 0.0025 |
+| natural, delta 0.02, local linear, t = 3 | 8,739 | 0.5276 ± 0.0004 | 0.0377 | | | | |
+| lead's resample, one row, t fixed at 3 | 300,000 | 0.5080 ± 0.0001 | 0.0325 ± 0.0000 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 1.000 0.000 0.000 | -0.4997 ± 0.0005 | -0.3329 ± 0.0004 |
+steps free: z(mean y) = -28.90, z(sd y) = -24.21, largest z(case share) = 0.00, z(mean x_t) = +0.61, z(mean third) = +0.29; chi2 p for P(t): natural (delta / 2) against formula 0.604, one row against formula 0.165
+step fixed: z(mean y) = -48.14, z(sd y) = -19.44, z(mean third) = +0.36
+one row: largest change of a fixed quantity 0.0e+00; output identical with other garbage in the unfixed entries: True; all finite: True
+matched: KS p of y, natural against fresh: t free 0.670, t fixed 0.543; chi2 p of the steps, natural against fresh: 0.641
+matched (paired z): t free y -0.83, t free y^2 -1.19, t free t -0.05, t free x_t -0.73, t free third -1.25, t fixed y -1.26, t fixed y^2 -1.45, t fixed x_t -0.58, t fixed third -1.61
+
+### uC3 S_t old: pair (M_{t-1}, S_t) = (0.6, 0.2), ages (1, 3)
+| source | n | mean y | sd y | P(t = 2..9) | cases | mean x_t | mean third |
+|---|---|---|---|---|---|---|---|
+| natural, delta 0.04 | 122,716 | 1.6684 ± 0.0006 | 0.1982 ± 0.0004 | 0.000 0.410 0.249 0.149 0.088 0.053 0.031 0.020 | 1.000 0.000 0.000 | -0.3969 ± 0.0010 | -0.1073 ± 0.0007 |
+| natural, delta 0.02 | 30,586 | 1.6611 ± 0.0009 | 0.1545 ± 0.0007 | 0.000 0.412 0.250 0.149 0.087 0.052 0.031 0.019 | 1.000 0.000 0.000 | -0.3964 ± 0.0020 | -0.1092 ± 0.0015 |
+| natural, delta 0.01 | 7,583 | 1.6602 ± 0.0016 | 0.1405 ± 0.0014 | 0.000 0.420 0.247 0.145 0.088 0.051 0.030 0.019 | 1.000 0.000 0.000 | -0.3947 ± 0.0040 | -0.1078 ± 0.0029 |
+| natural, delta 0.04, local linear at the target | 122,716 | 1.6591 ± 0.0006 | 0.1384 ± 0.0004 | | | | |
+| natural, delta 0.02, local linear at the target | 30,586 | 1.6591 ± 0.0009 | 0.1362 ± 0.0007 | | | | |
+| lead's resample, one row | 300,000 | 1.6583 ± 0.0002 | 0.1363 ± 0.0002 | 0.000 0.411 0.248 0.147 0.088 0.054 0.032 0.019 | 1.000 0.000 0.000 | -0.3998 ± 0.0006 | -0.1086 ± 0.0005 |
+| reviewer's formula for P(t) | | | | 0.000 0.412 0.247 0.148 0.089 0.053 0.032 0.019 | | | |
+| natural, delta 0.02, t = 3 | 12,611 | 1.6460 ± 0.0012 | 0.1307 ± 0.0013 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 1.000 0.000 0.000 | -0.3961 ± 0.0031 | -0.2006 ± 0.0025 |
+| natural, delta 0.02, local linear, t = 3 | 12,611 | 1.6455 ± 0.0010 | 0.1115 | | | | |
+| lead's resample, one row, t fixed at 3 | 300,000 | 1.6459 ± 0.0002 | 0.1122 ± 0.0003 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 1.000 0.000 0.000 | -0.3996 ± 0.0006 | -0.1995 ± 0.0005 |
+steps free: z(mean y) = -0.93, z(sd y) = +0.06, largest z(case share) = 0.00, z(mean x_t) = -1.65, z(mean third) = +0.38; chi2 p for P(t): natural (delta / 2) against formula 0.514, one row against formula 0.077
+step fixed: z(mean y) = +0.37, z(sd y) = +0.58, z(mean third) = +0.43
+one row: largest change of a fixed quantity 0.0e+00; output identical with other garbage in the unfixed entries: True; all finite: True
+matched: KS p of y, natural against fresh: t free 0.697, t fixed 0.439; chi2 p of the steps, natural against fresh: 0.165
+matched (paired z): t free y +0.25, t free y^2 +0.32, t free t +0.68, t free x_t -2.41, t free third +0.22, t fixed y -0.17, t fixed y^2 -0.04, t fixed x_t -1.82, t fixed third +0.09
+
+### uD: pair (M_{t-1}, S_{t-1}) = (0.5, 0.1), ages (2, 3)
+| source | n | mean y | sd y | P(t = 2..9) | cases | mean x_t | mean third |
+|---|---|---|---|---|---|---|---|
+| natural, delta 0.04 | 168,162 | 2.2142 ± 0.0019 | 0.7983 ± 0.0008 | 0.000 0.456 0.251 0.139 0.076 0.042 0.023 0.013 | 0.551 0.201 0.248 | -0.0020 ± 0.0014 | -0.0602 ± 0.0006 |
+| natural, delta 0.02 | 42,166 | 2.2106 ± 0.0039 | 0.7925 ± 0.0016 | 0.000 0.458 0.252 0.137 0.075 0.042 0.023 0.012 | 0.550 0.202 0.248 | -0.0021 ± 0.0028 | -0.0610 ± 0.0011 |
+| natural, delta 0.01 | 10,647 | 2.2054 ± 0.0077 | 0.7903 ± 0.0032 | 0.000 0.457 0.255 0.136 0.076 0.039 0.025 0.012 | 0.554 0.199 0.247 | -0.0086 ± 0.0056 | -0.0621 ± 0.0022 |
+| natural, delta 0.04, local linear at the target | 168,162 | 2.2098 ± 0.0019 | 0.7891 ± 0.0008 | | | | |
+| natural, delta 0.02, local linear at the target | 42,166 | 2.2098 ± 0.0039 | 0.7902 ± 0.0016 | | | | |
+| lead's resample, one row | 300,000 | 2.2119 ± 0.0014 | 0.7915 ± 0.0006 | 0.000 0.456 0.251 0.140 0.076 0.042 0.023 0.012 | 0.551 0.200 0.249 | -0.0013 ± 0.0011 | -0.0606 ± 0.0004 |
+| reviewer's formula for P(t) | | | | 0.000 0.457 0.251 0.138 0.076 0.042 0.023 0.013 | | | |
+| natural, delta 0.02, t = 3 | 19,296 | 2.2176 ± 0.0057 | 0.7914 ± 0.0024 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.551 0.201 0.248 | -0.0048 ± 0.0042 | -0.1023 ± 0.0019 |
+| natural, delta 0.02, local linear, t = 3 | 19,296 | 2.2177 ± 0.0057 | 0.7892 | | | | |
+| lead's resample, one row, t fixed at 3 | 300,000 | 2.2227 ± 0.0014 | 0.7908 ± 0.0006 | 0.000 1.000 0.000 0.000 0.000 0.000 0.000 0.000 | 0.550 0.201 0.249 | 0.0005 ± 0.0011 | -0.1011 ± 0.0005 |
+steps free: z(mean y) = +0.53, z(sd y) = +0.77, largest z(case share) = 0.86, z(mean x_t) = +0.25, z(mean third) = +0.40; chi2 p for P(t): natural (delta / 2) against formula 0.932, one row against formula 0.194
+step fixed: z(mean y) = +0.85, z(sd y) = +0.69, z(mean third) = +0.57
+one row: largest change of a fixed quantity 0.0e+00; output identical with other garbage in the unfixed entries: True; all finite: True
+matched: KS p of y, natural against fresh: t free 0.231, t fixed 0.108; chi2 p of the steps, natural against fresh: 0.515
+matched (paired z): t free y +1.25, t free y^2 +1.44, t free t -0.92, t free x_t +0.68, t free third -0.58, t free new max +1.59, t fixed y +2.15, t fixed y^2 +2.26, t fixed x_t +1.34, t fixed third +0.41, t fixed new max +1.88
+
+### summary
+| target | one row against natural at delta / 2, steps free: largest abs z (mean y, sd y, case shares, x_t, third) | smallest p (matched KS of y, t free and fixed; chi2 of P(t): natural and one row against formula, natural against matched) | step fixed: largest abs z | matched: largest abs z | fixed kept and no use of unfixed entries |
+|---|---|---|---|---|---|
+| uA new runner-up | 6.47 | 0.455 | 1.01 | 1.20 | True |
+| uB1 M_t age 0 | 4.38 | 0.086 | 2.58 | 1.50 | True |
+| uB2 M_t old | 1.52 | 0.200 | 1.05 | 2.38 | True |
+| uC1 S_t = M' (new maximum) | 1.93 | 0.233 | 0.40 | 1.82 | True |
+| uC2 S_t old, at the kink S_t = 0 | 28.90 | 0.165 | 48.14 | 1.61 | True |
+| uC3 S_t old | 1.65 | 0.077 | 0.58 | 2.41 | True |
+| uD | 0.86 | 0.108 | 0.85 | 2.26 | True |
+total time 87 s

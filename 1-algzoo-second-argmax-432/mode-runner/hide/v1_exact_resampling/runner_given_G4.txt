@@ -1,0 +1,163 @@
+groups G = 1000000, fresh states per group K = 16, natural states N = 4000000, seed 20261125
+
+=== the runner coordinate
+eigenvalue 0.973486;  |l A - lambda l|_max = 6.22e-15;  l @ W[o,4] = 1.000000000000;  w[4] = 10.156976
+|l - eigenvector of A^T|_max = 6.96e-13
+|l - real(modes.LEFT['runner'])|_max = 0.00e+00
+l on neurons [0, 1, 2, 3, 6, 7, 8, 10, 11, 12, 13, 14, 15]:
+  [-1.65813  1.35479  5.08055  0.4532  -0.18694 -4.15328  3.38101 -0.10633 -0.54632 -0.76161 -0.05331 -0.466   -0.0939 ]
+
+=== check (a): zeros in front do not change the state
+max |h_t(x_0..x_t) - h_9(0,..,0,x_0..x_t)| over 200000 states = 0.000e+00
+
+[24 s] natural samples done
+
+=== 1. y over the population (natural states)
+mean of y = 5.6028 +- 0.002      Var(y) = 16.469 +- 0.011      sd(y) = 4.0582
+quantiles of y (1, 25, 50, 75, 99%): -0.4287, 2.321, 5.264, 8.358, 16.01
+
+P(t | G4) for t = 2..9, which depends on G4 only through S_(t-1):
+  S_(t-1) = -1.0: 0.5956 0.2835 0.0899 0.0238 0.0057 0.0013 0.0003 0.0001
+  S_(t-1) =  0.0: 0.1322 0.1983 0.1983 0.1653 0.1240 0.0868 0.0579 0.0372
+  S_(t-1) =  1.0: 0.0197 0.0497 0.0837 0.1173 0.1480 0.1744 0.1956 0.2116
+  S_(t-1) =  2.0: 0.0094 0.0275 0.0538 0.0877 0.1285 0.1759 0.2292 0.2879
+
+[565 s] resampling done
+
+=== 2. V4 = E[Var(y | G4)]
+all states        share 1.00000   E[Var(y|.)] = 1.3503 +- 0.0021      Var(y) = 16.469 +- 0.011       ratio = 0.081994 +- 0.00014
+largest R^2 of any function of G4: 1 - V4/Var(y) = 0.91801;   sqrt(V4) = 1.16204
+convergence: V4 from ten tenths of the groups: 1.3587 1.3501 1.3517 1.3430 1.3511 1.3480 1.3553 1.3515 1.3370 1.3570
+group variances: quantiles (5, 25, 50, 75, 95, 99%) 0.01634, 0.2166, 0.6443, 1.564, 5.137, 10.47
+
+=== 3. by case (the case is fixed by G4)
+below             share 0.64314   E[Var(y|.)] = 1.3587 +- 0.0024      Var(y) = 16.442 +- 0.014       ratio = 0.082636 +- 0.00016
+new runner-up     share 0.17851   E[Var(y|.)] = 1.0828 +- 0.0043      Var(y) = 12.337 +- 0.021       ratio = 0.087766 +- 0.00038
+new maximum       share 0.17835   E[Var(y|.)] = 1.5873 +- 0.0068      Var(y) = 12.564 +- 0.022       ratio = 0.12634 +- 0.00059
+exact shares: below 0.64276, new runner-up 0.17862, new maximum 0.17862
+
+=== 4. by step, t fixed as part of the condition: E[Var(y | G4, t) | t]
+t = 2             share 0.12532   E[Var(y|.)] = 0.2006 +- 0.0011      Var(y) = 7.4057 +- 0.021       ratio = 0.027088 +- 0.00017
+t = 3             share 0.12494   E[Var(y|.)] = 0.43776 +- 0.0016     Var(y) = 11.075 +- 0.026       ratio = 0.039526 +- 0.00017
+t = 4             share 0.12469   E[Var(y|.)] = 0.46707 +- 0.0015     Var(y) = 13.605 +- 0.029       ratio = 0.034331 +- 0.00013
+t = 5             share 0.12498   E[Var(y|.)] = 0.68836 +- 0.0023     Var(y) = 14.746 +- 0.03        ratio = 0.046682 +- 0.00018
+t = 6             share 0.12490   E[Var(y|.)] = 1.3118 +- 0.0056      Var(y) = 15.153 +- 0.03        ratio = 0.086566 +- 0.0004
+t = 7             share 0.12483   E[Var(y|.)] = 1.9791 +- 0.0081      Var(y) = 15.138 +- 0.03        ratio = 0.13074 +- 0.00059
+t = 8             share 0.12522   E[Var(y|.)] = 2.3688 +- 0.0086      Var(y) = 14.628 +- 0.029       ratio = 0.16193 +- 0.00067
+t = 9             share 0.12512   E[Var(y|.)] = 2.4369 +- 0.008       Var(y) = 13.79 +- 0.027        ratio = 0.17671 +- 0.00068
+all t             share 1.00000   E[Var(y|.)] = 1.2354 +- 0.0021      Var(y) = 16.469 +- 0.011       ratio = 0.075017 +- 0.00014
+
+=== 5. V2 = E[Var(y | M_t, S_t)]  (t not fixed)
+all states        share 1.00000   E[Var(y|.)] = 2.1671 +- 0.0027      Var(y) = 16.469 +- 0.011       ratio = 0.13159 +- 0.00019
+
+=== 6. states with S_{t-1} > 0
+S_{t-1} > 0       share 0.75295   E[Var(y|.)] = 1.6573 +- 0.0027      Var(y) = 13.159 +- 0.011       ratio = 0.12594 +- 0.00023
+S_{t-1} <= 0      share 0.24705   E[Var(y|.)] = 0.41481 +- 0.0021     Var(y) = 4.3794 +- 0.01        ratio = 0.094719 +- 0.00054
+
+=== 7. median over G4 of sd(y | G4) / |E[y | G4]|, states with S_{t-1} > 0, from K fresh states per group
+(the estimate still falls slowly with K, because y | G4 is heavy-tailed; ratio_given_G4.py gives the converged value)
+K =    8, 752970 groups: median = 0.13885 +- 0.00012
+K =   16, 752970 groups: median = 0.15288 +- 0.00011
+K =   16, 10000 groups: median = 0.15292 +- 0.00099
+K =   64, 10000 groups: median = 0.16155 +- 0.00051
+K =  256, 10000 groups: median = 0.15991 +- 0.00039
+K =  512, 10000 groups: median = 0.15854 +- 0.00024
+K = 1024, 10000 groups: median = 0.15721 +- 0.00024
+K = 2048, 10000 groups: median = 0.15627 +- 0.00024
+   at K = 2048: quartiles of the ratio 0.1478, 0.1813;  5% and 95%: 0.1383, 0.3174
+   sd(y | G4) itself: median 1.093, quartiles 0.793, 1.453;   kurtosis of y | G4: median 9.52, quartiles 5.68, 11.5
+   same groups, mean of the group variances at K = 2048: 1.6793 +- 0.018   at K = 16: 1.6954 +- 0.023
+
+=== extra (not one of the seven numbers): what the variance at fixed G4 is made of
+E[Var(y | G4)]               = 1.3503 +- 0.0021
+E[Var(y | G4, t)]            = 1.2354 +- 0.0021   (difference 0.1149: the step t)
+E[Var(y | G4, t, positions)] = 0.28054 +- 0.00095   (difference 0.9549: where M_(t-1) and S_(t-1) sit; the rest: the values of the other inputs)
+positions, t = 2  share 0.12532   E[Var(y|.)] = 0.0015769 +- 7.9e-06  Var(y) = 7.4057 +- 0.021       ratio = 0.00021293 +- 1.2e-06
+positions, t = 3  share 0.12494   E[Var(y|.)] = 0.04721 +- 0.00043    Var(y) = 11.075 +- 0.026       ratio = 0.0042626 +- 4e-05
+positions, t = 4  share 0.12469   E[Var(y|.)] = 0.077787 +- 0.00051   Var(y) = 13.605 +- 0.029       ratio = 0.0057175 +- 3.9e-05
+positions, t = 5  share 0.12498   E[Var(y|.)] = 0.12084 +- 0.00069    Var(y) = 14.746 +- 0.03        ratio = 0.0081952 +- 4.9e-05
+positions, t = 6  share 0.12490   E[Var(y|.)] = 0.23289 +- 0.0018     Var(y) = 15.153 +- 0.03        ratio = 0.015369 +- 0.00012
+positions, t = 7  share 0.12483   E[Var(y|.)] = 0.42211 +- 0.0034     Var(y) = 15.138 +- 0.03        ratio = 0.027884 +- 0.00023
+positions, t = 8  share 0.12522   E[Var(y|.)] = 0.59602 +- 0.0042     Var(y) = 14.628 +- 0.029       ratio = 0.040745 +- 0.0003
+positions, t = 9  share 0.12512   E[Var(y|.)] = 0.74818 +- 0.0045     Var(y) = 13.79 +- 0.027        ratio = 0.054254 +- 0.00034
+
+=== check (b): fresh states against natural states
+'pooled': fresh states of all groups against the independent natural sample;
+'paired': the natural state that defined a group against its own fresh states (exchangeable given the condition)
+
+-- fresh states drawn given G4
+quantity                             natural       fresh  z pooled  z paired
+y                                    5.60280     5.60124      0.35     -0.92
+y^2                                 47.86008    47.83753      0.37     -1.57
+t                                    5.50016     5.50125     -0.58     -1.71
+age of maximum                       2.75301     2.75014      1.53     -0.86
+age of runner-up                     2.75030     2.75171     -0.75     -0.62
+third largest of x_0..x_t            0.13887     0.13915     -0.38      0.13
+mean of x_0..x_t                     0.00001    -0.00003      0.12      0.49
+share of t = 2                       0.12532     0.12479      2.06     -0.25
+share of t = 3                       0.12494     0.12499     -0.24      1.48
+share of t = 4                       0.12469     0.12506     -1.97      0.12
+share of t = 5                       0.12498     0.12492      0.35      0.47
+share of t = 6                       0.12490     0.12508     -0.95      0.40
+share of t = 7                       0.12483     0.12500     -0.87     -0.11
+share of t = 8                       0.12522     0.12507      0.74     -1.22
+share of t = 9                       0.12512     0.12509      0.14     -0.95
+mean of y * [t = 2]                  0.28192     0.28144      0.59     -0.51
+mean of y * [t = 3]                  0.44750     0.44682      0.69      0.26
+mean of y * [t = 4]                  0.59610     0.59871     -2.19      0.46
+mean of y * [t = 5]                  0.71668     0.71515      1.12      0.46
+mean of y * [t = 6]                  0.80184     0.80251     -0.44      0.81
+mean of y * [t = 7]                  0.86746     0.86689      0.34     -0.21
+mean of y * [t = 8]                  0.92295     0.92131      0.92     -1.19
+mean of y * [t = 9]                  0.96834     0.96841     -0.03     -0.45
+share of age of maximum = 0          0.17835     0.17865     -0.69      0.00
+share of age of maximum = 1          0.17889     0.17857      1.35      0.70
+share of age of maximum = 2          0.17830     0.17851     -0.89      0.56
+share of age of maximum = 3          0.13671     0.13706     -1.73     -0.78
+share of age of maximum = 4          0.10568     0.10576     -0.45     -0.10
+share of age of maximum = 5          0.08077     0.08067      0.62     -0.36
+share of age of maximum = 6          0.05993     0.05990      0.18      0.12
+share of age of maximum = 7          0.04226     0.04197      2.50     -0.08
+share of age of maximum = 8          0.02655     0.02639      1.80      0.71
+share of age of maximum = 9          0.01256     0.01252      0.58     -1.80
+largest |z| over 33 quantities: pooled 2.50, paired 1.80;  number with |z| > 3: 0
+share of each step t = 2..9 within each case, natural (source states) and fresh; z of the paired difference:
+  below          natural 0.0649 0.0977 0.1165 0.1300 0.1393 0.1458 0.1506 0.1552
+                 fresh   0.0649 0.0973 0.1167 0.1295 0.1389 0.1458 0.1513 0.1556
+                 z        -0.08   1.15  -0.35   1.16   0.82  -0.01  -1.57  -0.91
+  new runner-up  natural 0.2321 0.1766 0.1401 0.1149 0.1004 0.0871 0.0783 0.0705
+                 fresh   0.2328 0.1750 0.1402 0.1166 0.0999 0.0876 0.0777 0.0701
+                 z        -0.87   1.67  -0.13  -2.17   0.67  -0.69   0.89   0.69
+  new maximum    natural 0.2330 0.1746 0.1410 0.1173 0.0994 0.0877 0.0775 0.0695
+                 fresh   0.2326 0.1749 0.1401 0.1166 0.1005 0.0874 0.0777 0.0702
+                 z         0.51  -0.34   1.01   0.98  -1.45   0.39  -0.44  -1.14
+mean of y at each step t = 2..9:
+  natural   2.2496   3.5816   4.7808   5.7343   6.4199   6.9491   7.3707   7.7393
+  fresh     2.2554   3.5747   4.7873   5.7250   6.4160   6.9353   7.3662   7.7416
+z of the paired difference (source - fresh) within deciles of a part of G4:
+  t by S_(t-1)               1.21  -0.73  -0.94  -1.99  -2.03  -0.16   0.30  -1.22  -0.07   1.34
+  y by S_(t-1)               0.50  -1.72   0.91   1.05   1.03  -1.67  -1.01   0.39   0.19  -1.57
+  y by M_(t-1) - S_(t-1)    -2.08  -0.57   0.71   0.25  -0.37  -2.22  -0.71   0.50   0.57   0.88
+  third largest by S_(t-1)  -0.44   0.55   0.56  -0.31  -1.36   0.08  -0.45  -0.27   0.33   1.08
+
+-- fresh states drawn given G4, t
+largest |z| over 33 quantities: pooled 2.45, paired 1.71;  number with |z| > 3: 0
+
+-- fresh states drawn given (M_t, S_t)
+largest |z| over 33 quantities: pooled 2.40, paired 1.71;  number with |z| > 3: 0
+
+-- fresh states drawn given G4, t, positions
+largest |z| over 33 quantities: pooled 1.95, paired 1.06;  number with |z| > 3: 0
+
+=== check (c): law of total variance,  Var(group means) - E[within]/K + E[within] = Var(y)
+=== check (d): E[(y_source - group mean)^2] * K/(K+1) = E[within]   (the source state is one more draw)
+given G4               : (c) between 15.11334 + within 1.35034 = 16.464 +- 0.02  against Var(y) = 16.469 +- 0.011  (z = -0.22)
+                         (d) from source states 1.3494 +- 0.0054  against within 1.3503 +- 0.0021  (z of the paired difference = -0.19)
+given G4, t            : (c) between 15.22370 + within 1.23543 = 16.459 +- 0.02  against Var(y) = 16.469 +- 0.011  (z = -0.42)
+                         (d) from source states 1.2353 +- 0.0049  against within 1.2354 +- 0.0021  (z of the paired difference = -0.03)
+given (M_t, S_t)       : (c) between 14.29750 + within 2.16711 = 16.465 +- 0.019  against Var(y) = 16.469 +- 0.011  (z = -0.19)
+                         (d) from source states 2.1694 +- 0.0069  against within 2.1671 +- 0.0027  (z of the paired difference = 0.34)
+given G4, t, positions : (c) between 16.16717 + within 0.28054 = 16.448 +- 0.022  against Var(y) = 16.469 +- 0.011  (z = -0.87)
+                         (d) from source states 0.27965 +- 0.0014  against within 0.28054 +- 0.00095  (z of the paired difference = -0.77)
+
+[750 s] done

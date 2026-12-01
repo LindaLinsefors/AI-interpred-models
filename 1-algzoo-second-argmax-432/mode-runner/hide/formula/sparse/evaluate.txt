@@ -1,0 +1,44 @@
+transcription check (largest |cand_sparse - library| on 200,000 states, and the rms of y for scale):
+  sparse_3: 0.00021   (rms of y 6.89)
+  sparse_5: 0.00026   (rms of y 6.89)
+  sparse_9: 0.00044   (rms of y 6.89)
+  sparse_16: 0.00046   (rms of y 6.89)
+
+sparse_3: 3 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.5518 ± 0.0029             1.1275      3.49%         6.84%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.7369 ± 0.0105             1.7117      1.06%         1.87%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.6130 ± 0.0066             1.4431      0.89%         1.55%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.6002 ± 0.0045             0.9755      0.73%         1.91%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.3664 ± 0.0035             0.7802      0.81%         1.52%
+
+sparse_5: 5 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.2165 ± 0.0012             0.7921      3.49%         4.81%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.2494 ± 0.0036             1.2243      1.06%         1.33%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.2730 ± 0.0023             1.1031      0.89%         1.18%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.1450 ± 0.0012             0.5202      0.73%         1.02%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.2386 ± 0.0027             0.6525      0.81%         1.27%
+
+sparse_9: 9 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0790 ± 0.0007             0.6547      3.49%         3.97%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0607 ± 0.0021             1.0356      1.06%         1.13%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.1118 ± 0.0015             0.9419      0.89%         1.01%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0817 ± 0.0008             0.4570      0.73%         0.89%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0685 ± 0.0015             0.4824      0.81%         0.94%
+
+sparse_16: 16 parameters   (compared with the best function of M_(t-1), S_t and their ages)
+  subset                                      share  best: V      lack of fit  formula: V + lack  left, best  left, formula
+  all states                                  1.000   0.5757    0.0394 ± 0.0005             0.6151      3.49%         3.73%
+  x_t new maximum (aS = aMp)                  0.180   0.9749    0.0351 ± 0.0014             1.0099      1.06%         1.10%
+  x_t new runner-up (aS = 0)                  0.177   0.8301    0.0701 ± 0.0013             0.9002      0.89%         0.96%
+  S_t arrived after M_{t-1} (0 < aS < aMp)    0.322   0.3752    0.0383 ± 0.0006             0.4136      0.73%         0.81%
+  S_t arrived before M_{t-1} (aS > aMp)       0.322   0.4139    0.0260 ± 0.0008             0.4399      0.81%         0.86%
+
+summary on the bench: variance left (share of Var(y) = 16.475); best possible 3.49%
+  formula    parameters      all   x_t new maximum (aS =    x_t new runner-up (aS    S_t arrived after M_{t   S_t arrived before M_{
+  sparse_3            3    6.84%                    1.87%                    1.55%                    1.91%                    1.52%
+  sparse_5            5    4.81%                    1.33%                    1.18%                    1.02%                    1.27%
+  sparse_9            9    3.97%                    1.13%                    1.01%                    0.89%                    0.94%
+  sparse_16          16    3.73%                    1.10%                    0.96%                    0.81%                    0.86%

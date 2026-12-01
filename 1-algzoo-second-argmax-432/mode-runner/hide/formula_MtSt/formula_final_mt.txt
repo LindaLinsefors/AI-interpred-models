@@ -1,0 +1,54 @@
+test set (seed 2): best possible 3.48%, scale-free 12.35%;  best function of the two values 13.21%
+   best by configuration: 1.06%  0.89%  0.73%  0.81%
+   shares: x_t a new maximum (aM = 0) 0.180  x_t a new runner-up (aS = 0) 0.177  runner-up after (0 < aS < aM) 0.322  runner-up before (aS > aM > 0) 0.322
+second test set (seed 5): best possible 3.45%, scale-free 12.15%;  best function of the two values 13.17%
+   best by configuration: 1.04%  0.90%  0.70%  0.81%
+   shares: x_t a new maximum (aM = 0) 0.179  x_t a new runner-up (aS = 0) 0.178  runner-up after (0 < aS < aM) 0.322  runner-up before (aS > aM > 0) 0.321
+configurations: ['x_t a new maximum (aM = 0)', 'x_t a new runner-up (aS = 0)', 'runner-up after (0 < aS < aM)', 'runner-up before (aS > aM > 0)']
+
+translated, printed numbers of formula_M_(t-1)_S_t.md
+   test set (seed 2): left 4.02%, scale-free 14.59%;  by configuration 1.14%  1.01%  0.92%  0.94%
+   second test set (seed 5): left 3.98%, scale-free 14.31%;  by configuration 1.13%  1.03%  0.89%  0.93%
+
+free coefficients of M+ and S+ in every cell of the two ages (fit seed 1)
+   test set (seed 2): left 3.69%, scale-free 13.59%;  by configuration 1.09%  0.95%  0.79%  0.86%
+   second test set (seed 5): left 3.66%, scale-free 13.35%;  by configuration 1.08%  0.96%  0.77%  0.85%
+
+values: 2 fitted numbers [1.28 5.9 ]
+   test set (seed 2): left 13.37%, scale-free 41.04%;  by configuration 4.91%  1.95%  2.99%  3.52%
+   second test set (seed 5): left 13.27%, scale-free 40.27%;  by configuration 4.86%  1.98%  2.95%  3.47%
+
+literal: 3 fitted numbers [1.28 5.91 0.07]
+   test set (seed 2): left 13.36%, scale-free 41.03%;  by configuration 4.94%  1.98%  2.94%  3.49%
+   second test set (seed 5): left 13.26%, scale-free 40.26%;  by configuration 4.89%  2.02%  2.90%  3.44%
+
+literal, phase: 4 fitted numbers [1.28 5.91 0.07 0.01]
+   test set (seed 2): left 13.36%, scale-free 41.03%;  by configuration 4.94%  1.99%  2.97%  3.46%
+   second test set (seed 5): left 13.26%, scale-free 40.26%;  by configuration 4.89%  2.02%  2.93%  3.41%
+
+translated: 5 fitted numbers [1.93 5.03 1.59 1.17 5.65]
+   test set (seed 2): left 4.02%, scale-free 14.57%;  by configuration 1.14%  1.01%  0.92%  0.95%
+   second test set (seed 5): left 3.98%, scale-free 14.29%;  by configuration 1.13%  1.03%  0.89%  0.93%
+
+translated, free: 7 fitted numbers [1.93 5.05 1.52 1.2  1.16 5.53 1.95]
+   test set (seed 2): left 3.98%, scale-free 14.45%;  by configuration 1.11%  1.01%  0.91%  0.96%
+   second test set (seed 5): left 3.94%, scale-free 14.19%;  by configuration 1.10%  1.02%  0.88%  0.94%
+
+translated, + M_t at a new maximum: 6 fitted numbers [ 1.93  5.03  1.6   1.17  5.86 -0.15]
+   test set (seed 2): left 4.01%, scale-free 14.55%;  by configuration 1.13%  1.02%  0.92%  0.94%
+   second test set (seed 5): left 3.97%, scale-free 14.27%;  by configuration 1.11%  1.03%  0.90%  0.93%
+
+one level: 4 fitted numbers [1.78 5.32 1.58 1.16]
+   test set (seed 2): left 4.15%, scale-free 14.88%;  by configuration 1.22%  1.02%  0.93%  0.99%
+   second test set (seed 5): left 4.11%, scale-free 14.62%;  by configuration 1.20%  1.04%  0.90%  0.97%
+
+at a new maximum: residual of the translated formula regressed on M_t+ - S_t+ per age of S_t:
+   aS = 1: slope -0.012  (n = 100281)
+   aS = 2: slope -0.033  (n = 100059)
+   aS = 3: slope -0.062  (n = 58206)
+   aS = 4: slope -0.062  (n = 37073)
+   aS = 5: slope -0.068  (n = 25206)
+   aS = 6: slope -0.070  (n = 16812)
+   aS = 7: slope -0.220  (n = 10558)
+   aS = 8: slope -0.280  (n = 6198)
+   aS = 9: slope -0.067  (n = 2788)

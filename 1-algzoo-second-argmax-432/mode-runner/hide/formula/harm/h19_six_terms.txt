@@ -1,0 +1,9 @@
+H5 + c   S+ cos               validation left 4.4967%
+H5 + a_E Mp+ N E1             validation left 4.4826%
+H5 + b_B S+ [aS>aMp]          validation left 4.5830%
+H5 + c_2 S+ cos [m>=2]        validation left 4.5992%
+H5 + s_A S+ sin [aS<aMp]      validation left 4.5611%
+H5 + b_E S+ E1 [m<=1]         validation left 4.5459%
+H5 + s2Y S+ sin2 Y            validation left 4.5999%
+H5 + c_A Mp+ cos [aS<aMp]     validation left 4.6000%
+H5 + b_E' S+ E1 N             validation left 4.5413%

@@ -1,0 +1,30 @@
+5: e = 1 bump tied to the pulse step (as before)                  5 par  validation 3.990%  (diag 1.14%, after 1.92%, before 0.94%)
+      a 1.93, b 5.039, ad 5.646, Gd 1.591, dA 1.167
+5: launch at the peak, pulse step also on the diagonal            5 par  validation 3.990%  (diag 1.14%, after 1.92%, before 0.93%)
+      a 1.925, b 5.011, ad 5.624, Gd 1.584, dA 1.155
+5: launch at the peak, diagonal without the pulse step            5 par  validation 4.154%  (diag 1.31%, after 1.90%, before 0.94%)
+      a 1.926, b 5.049, ad 5.41, Gd 1.524, dA 1.154
+6: launch value fitted                                            6 par  validation 3.987%  (diag 1.13%, after 1.93%, before 0.93%)
+      a 1.924, b 5.015, ad 5.626, Gd 1.605, dA 1.149, launch 0.9586
+6: e = 1 bump tied to the pulse step, + k                         6 par  validation 3.893%  (diag 1.11%, after 1.86%, before 0.93%)
+      a 2.009, b 4.939, ad 5.584, Gd 1.781, dA 1.172, k 0.1492
+6: launch at the peak, + k                                        6 par  validation 3.952%  (diag 1.12%, after 1.90%, before 0.92%)
+      a 1.99, b 4.929, ad 5.579, Gd 1.674, dA 1.155, k 0.07863
+7: launch value fitted, + k                                       7 par  validation 3.946%  (diag 1.12%, after 1.91%, before 0.92%)
+      a 1.992, b 4.932, ad 5.58, Gd 1.711, dA 1.148, k 0.08257, launch 0.9419
+7: launch at the peak, k, own b for 'before'                      7 par  validation 3.933%  (diag 1.12%, after 1.90%, before 0.92%)
+      a 2.031, b 4.958, ad 5.55, Gd 1.737, dA 1.164, k 0.1221, bb 4.762
+9: launch at the peak, k, bb, dB, pb                              9 par  validation 3.905%  (diag 1.12%, after 1.89%, before 0.90%)
+      a 2.013, b 5.081, ad 5.558, Gd 1.694, pb 72.29, dA 1.104, dB 1.315, k 0.1203, bb 4.806
+10: ... launch value fitted                                      10 par  validation 3.894%  (diag 1.11%, after 1.89%, before 0.89%)
+      a 2.015, b 5.099, ad 5.559, Gd 1.743, pb 72.37, dA 1.089, dB 1.325, k 0.1273, bb 4.805, launch 0.9228
+9: e = 1 bump tied to dA, k, bb, dB, pb                           9 par  validation 3.834%  (diag 1.10%, after 1.84%, before 0.89%)
+      a 2.015, b 5.121, ad 5.569, Gd 1.826, pb 72.98, dA 1.102, dB 1.327, k 0.1903, bb 4.77
+6: launch at the peak, + k for e >= 2 only                        6 par  validation 3.924%  (diag 1.12%, after 1.87%, before 0.93%)
+      a 1.977, b 4.947, ad 5.584, Gd 1.672, dA 1.175, k 0.1154
+7: ... + own b for 'before'                                       7 par  validation 3.915%  (diag 1.12%, after 1.87%, before 0.92%)
+      a 1.986, b 4.981, ad 5.577, Gd 1.69, dA 1.183, k 0.1323, bb 4.872
+9: ... + dB, pb                                                   9 par  validation 3.893%  (diag 1.13%, after 1.86%, before 0.90%)
+      a 1.971, b 5.073, ad 5.588, Gd 1.649, pb 71.62, dA 1.138, dB 1.287, k 0.1258, bb 4.919
+10: ... launch value fitted                                      10 par  validation 3.840%  (diag 1.11%, after 1.84%, before 0.90%)
+      a 1.993, b 5.099, ad 5.574, Gd 1.801, pb 72.45, dA 1.115, dB 1.308, k 0.1756, bb 4.867, launch 0.8255

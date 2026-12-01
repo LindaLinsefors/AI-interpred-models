@@ -1,0 +1,6 @@
+max |P - tape_common.P_TAPE|          : 1.582067810090848e-15
+P is a projector, rank                : 8.881784197001252e-16 7
+tape part, mine vs tape_common        : 1.4210854715202004e-13
+aged state, mine vs set_tape(lam * c) : 2.5579538487363607e-13
+tape scores, mine vs tape_common      : 4.476419235288631e-13
+quiet share: 0.61705  tape_common: 0.61705

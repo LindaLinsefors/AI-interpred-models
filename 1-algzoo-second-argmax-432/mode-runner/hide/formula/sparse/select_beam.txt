@@ -1,0 +1,397 @@
+omega 38.00 rho 0.9600 (880 terms, 6 s): val left at k = 3..24: 6.504 5.455 5.104 4.620 4.377 4.193 4.022 3.944 3.896 3.828 3.797 3.767 3.732 3.708 3.680 3.669 3.660 3.654 3.645 3.640 3.634 3.628
+omega 38.00 rho 0.9735 (880 terms, 8 s): val left at k = 3..24: 6.504 5.394 4.928 4.631 4.432 4.171 4.015 3.928 3.878 3.815 3.776 3.746 3.719 3.698 3.678 3.667 3.656 3.648 3.643 3.638 3.632 3.629
+omega 38.00 rho 0.9800 (880 terms, 8 s): val left at k = 3..24: 6.505 5.370 4.904 4.613 4.439 4.157 4.030 3.945 3.895 3.832 3.798 3.763 3.732 3.706 3.685 3.670 3.657 3.650 3.645 3.640 3.634 3.629
+omega 40.00 rho 0.9600 (880 terms, 9 s): val left at k = 3..24: 6.583 5.325 4.723 4.530 4.300 4.194 4.071 3.959 3.844 3.800 3.767 3.740 3.718 3.702 3.693 3.684 3.674 3.666 3.660 3.649 3.640 3.634
+omega 40.00 rho 0.9735 (880 terms, 9 s): val left at k = 3..24: 6.583 5.428 4.891 4.628 4.388 4.250 4.124 4.030 3.959 3.884 3.801 3.763 3.735 3.705 3.693 3.684 3.667 3.658 3.651 3.642 3.635 3.627
+omega 40.00 rho 0.9800 (880 terms, 9 s): val left at k = 3..24: 6.570 5.410 4.934 4.663 4.478 4.230 4.105 3.988 3.917 3.866 3.807 3.757 3.731 3.710 3.690 3.680 3.673 3.665 3.658 3.650 3.641 3.633
+omega 41.00 rho 0.9600 (880 terms, 8 s): val left at k = 3..24: 6.656 5.390 4.785 4.575 4.343 4.229 4.117 3.970 3.873 3.798 3.766 3.734 3.719 3.707 3.697 3.683 3.674 3.665 3.658 3.652 3.646 3.635
+omega 41.00 rho 0.9735 (880 terms, 9 s): val left at k = 3..24: 6.656 5.470 4.958 4.687 4.434 4.288 4.159 4.063 3.989 3.905 3.852 3.810 3.758 3.729 3.711 3.702 3.691 3.680 3.668 3.658 3.645 3.638
+omega 41.00 rho 0.9800 (880 terms, 8 s): val left at k = 3..24: 6.634 5.457 4.974 4.695 4.531 4.277 4.146 4.043 3.964 3.919 3.836 3.785 3.749 3.723 3.708 3.697 3.687 3.678 3.670 3.663 3.657 3.649
+omega 42.75 rho 0.9600 (880 terms, 8 s): val left at k = 3..24: 6.829 5.559 4.942 4.692 4.466 4.372 4.167 4.046 3.953 3.867 3.807 3.776 3.740 3.724 3.706 3.691 3.681 3.672 3.660 3.650 3.641 3.632
+omega 42.75 rho 0.9735 (880 terms, 8 s): val left at k = 3..24: 6.819 5.579 5.073 4.767 4.601 4.367 4.229 4.149 4.054 3.973 3.927 3.879 3.829 3.801 3.772 3.752 3.736 3.723 3.710 3.697 3.686 3.673
+omega 42.75 rho 0.9800 (880 terms, 8 s): val left at k = 3..24: 6.792 5.578 5.081 4.771 4.639 4.344 4.248 4.123 4.008 3.924 3.877 3.826 3.792 3.769 3.745 3.727 3.711 3.695 3.684 3.671 3.661 3.650
+
+Pareto front (total parameters: best validation variance left, its omega, rho, amplitudes)
+    1: 17.6350%   omega 38, rho 0.96, 1 amplitudes
+    2: 9.5028%   omega 38, rho 0.9735, 2 amplitudes
+    3: 6.8191%   omega 42.75, rho 0.9735, 3 amplitudes
+    4: 5.5790%   omega 42.75, rho 0.9735, 4 amplitudes
+    5: 5.0727%   omega 42.75, rho 0.9735, 5 amplitudes
+    6: 4.7670%   omega 42.75, rho 0.9735, 6 amplitudes
+    7: 4.6012%   omega 42.75, rho 0.9735, 7 amplitudes
+    8: 4.3669%   omega 42.75, rho 0.9735, 8 amplitudes
+    9: 4.1706%   omega 38, rho 0.9735, 8 amplitudes
+   10: 4.0150%   omega 38, rho 0.9735, 9 amplitudes
+   11: 3.9281%   omega 38, rho 0.9735, 10 amplitudes
+   12: 3.8784%   omega 38, rho 0.9735, 11 amplitudes
+   13: 3.8145%   omega 38, rho 0.9735, 12 amplitudes
+   14: 3.7756%   omega 38, rho 0.9735, 13 amplitudes
+   15: 3.7458%   omega 38, rho 0.9735, 14 amplitudes
+   16: 3.7189%   omega 38, rho 0.9735, 15 amplitudes
+   17: 3.6978%   omega 38, rho 0.9735, 16 amplitudes
+   18: 3.6783%   omega 38, rho 0.9735, 17 amplitudes
+   19: 3.6667%   omega 38, rho 0.9735, 18 amplitudes
+   20: 3.6561%   omega 38, rho 0.9735, 19 amplitudes
+   21: 3.6485%   omega 38, rho 0.9735, 20 amplitudes
+   22: 3.6433%   omega 38, rho 0.9735, 21 amplitudes
+   23: 3.6380%   omega 38, rho 0.9735, 22 amplitudes
+   24: 3.6323%   omega 38, rho 0.9735, 23 amplitudes
+   25: 3.6267%   omega 40, rho 0.9735, 24 amplitudes
+
+front model with 1 parameters (omega 38, rho 0.96): train 17.6644%, val 17.6350%
+    +7.7999  S+ * all * 1
+
+front model with 2 parameters (omega 38, rho 0.9735): train 9.5109%, val 9.5028%
+    +1.8473  Mp+ * Mp2 * 0.9735^aMp
+    +6.5231  S+ * all * 0.9735^aMp
+
+front model with 3 parameters (omega 42.75, rho 0.9735): train 6.8258%, val 6.8191%
+    +1.3787  Mp+ * Mp2 * 1
+    +0.8170  Mp * all * sin(1*42.75*e)
+    +6.2518  S+ * all * 0.9735^aMp
+
+front model with 4 parameters (omega 42.75, rho 0.9735): train 5.5892%, val 5.5790%
+    +1.3298  Mp+ * Mp2 * 1
+    +0.7377  Mp * all * sin(1*42.75*e)
+    +6.7568  S+ * all * 0.9735^aMp
+    -1.1767  S+ * m0 * 1
+
+front model with 5 parameters (omega 42.75, rho 0.9735): train 5.0838%, val 5.0727%
+    +1.4089  Mp+ * Mp2 * 1
+    -1.2276  S+ * after1 * 0.9735^aMp
+    +0.7323  Mp * all * 0.9735^m*sin(42.75*e)
+    +6.9024  S+ * all * 0.9735^aMp
+    -1.3855  S+ * m0 * 1
+
+front model with 6 parameters (omega 42.75, rho 0.9735): train 4.7791%, val 4.7670%
+    +1.4230  Mp+ * Mp2 * 1
+    -1.2273  S+ * after1 * 0.9735^aMp
+    +0.2846  Mp * all * cos(2*42.75*e)
+    +0.8384  Mp * all * 0.9735^m*sin(42.75*e)
+    +6.8727  S+ * all * 0.9735^aMp
+    -1.3712  S+ * m0 * 1
+
+front model with 7 parameters (omega 42.75, rho 0.9735): train 4.6126%, val 4.6012%
+    +1.6632  Mp+ * Mp2 * 1
+    +0.3380  Mp * all * 0.9735^m*sin(42.75*e)
+    +0.2784  Mp+ * all * cos(2*42.75*e)
+    +6.4076  S+ * all * 0.9735^aMp
+    +0.8097  S+ * all * 0.9735^m*sin(42.75*e)
+    +1.0037  Mp+ * before1 * 1
+    -1.1528  S+ * m01 * 0.9735^m
+
+front model with 8 parameters (omega 42.75, rho 0.9735): train 4.3786%, val 4.3669%
+    +1.6039  Mp+ * Mp2 * 1
+    -1.4549  S+ * after1 * 0.9735^aMp
+    +0.2905  Mp * all * cos(2*42.75*e)
+    +0.6458  Mp * all * 0.9735^m*sin(42.75*e)
+    +6.9337  S+ * all * 0.9735^aMp
+    -0.8291  S+ * before2 * 1
+    +0.6888  S+ * beforeD * sin(1*42.75*e)
+    -1.6350  S+ * m0 * 1
+
+front model with 9 parameters (omega 38, rho 0.9735): train 4.1824%, val 4.1706%
+    +1.2472  Mp+ * Mp2 * 1
+    -0.1002  Mp * all * sin(1*38*e)
+    +0.7576  Mp * all * 0.9735^m
+    +0.1880  Mp+ * all * sin(3*38*e)
+    +4.2801  S+ * all * 0.9735^aMp
+    +1.5597  S+ * all * 0.9735^m*sin(38*e)
+    +1.2756  S+ * before1 * 1
+    +1.3694  S+ * m2 * 0.9735^m
+
+front model with 10 parameters (omega 38, rho 0.9735): train 4.0256%, val 4.0150%
+    +1.1317  Mp+ * Mp2 * 1
+    -0.0626  Mp * all * sin(1*38*e)
+    +0.7951  Mp * all * 0.9735^m
+    +0.2211  Mp+ * all * sin(3*38*e)
+    -1.7330  S+ * all * 0.9735^aMp
+    +1.7747  S+ * all * 0.9735^m*sin(38*e)
+    +1.4908  S+ * before1 * 1
+    +5.4552  S+ * m01 * 1
+    +7.1433  S+ * m2 * 0.9735^m
+
+front model with 11 parameters (omega 38, rho 0.9735): train 3.9380%, val 3.9281%
+    +1.0848  Mp+ * Mp2 * 1
+    -0.2418  1 * all * 1
+    -0.0286  Mp+ * all * sin(1*38*e)
+    +0.2203  Mp+ * all * sin(3*38*e)
+    +0.9645  Mp+ * all * 0.9735^m
+    -1.7478  S+ * all * 0.9735^aMp
+    +1.7372  S+ * all * 0.9735^m*sin(38*e)
+    +1.4081  S+ * before1 * 1
+    +5.5270  S+ * m01 * 1
+    +7.2107  S+ * m2 * 0.9735^m
+
+front model with 12 parameters (omega 38, rho 0.9735): train 3.8866%, val 3.8784%
+    +1.0812  Mp+ * Mp2 * 1
+    -0.3151  S+ * after * 0.9735^m*sin(38*e)
+    -0.2523  1 * all * 1
+    +0.0071  Mp * all * sin(1*38*e)
+    +0.2249  Mp+ * all * sin(3*38*e)
+    +0.9628  Mp+ * all * 0.9735^m
+    -2.3698  S+ * all * 0.9735^aMp
+    +1.8759  S+ * all * 0.9735^m*sin(38*e)
+    +1.3485  S+ * before1 * 1
+    +6.1165  S+ * m01 * 1
+    +7.8065  S+ * m2 * 0.9735^m
+
+front model with 13 parameters (omega 38, rho 0.9735): train 3.8233%, val 3.8145%
+    +1.0547  Mp+ * Mp2 * 1
+    +0.1717  Mp * after12 * sin(2*38*e)
+    -0.2534  1 * all * 1
+    -0.0809  Mp+ * all * sin(1*38*e)
+    +0.2152  Mp+ * all * sin(3*38*e)
+    +0.9567  Mp+ * all * 0.9735^m
+    -3.1091  S+ * all * 0.9735^aMp
+    +1.7371  S+ * all * 0.9735^m*sin(38*e)
+    +1.3560  S+ * before1 * 1
+    +0.2380  Mp+ * beforeD * 0.9735^m*sin(38*e)
+    +6.8008  S+ * m01 * 1
+    +8.5032  S+ * m2 * 0.9735^m
+
+front model with 14 parameters (omega 38, rho 0.9735): train 3.7841%, val 3.7756%
+    +1.0782  Mp+ * Mp2 * 1
+    +0.1722  Mp * after12 * sin(2*38*e)
+    -0.2589  1 * all * 1
+    -0.0970  Mp+ * all * sin(1*38*e)
+    +0.1970  Mp+ * all * sin(3*38*e)
+    +0.9529  Mp+ * all * 0.9735^m
+    -3.0860  S+ * all * 0.9735^aMp
+    +1.7983  S+ * all * 0.9735^m*sin(38*e)
+    +1.3797  S+ * before1 * 1
+    +0.2408  Mp+ * beforeD * 0.9735^m*sin(38*e)
+    +0.2037  S * m01 * cos(2*38*e)
+    +6.7766  S+ * m01 * 1
+    +8.4352  S+ * m2 * 0.9735^m
+
+front model with 15 parameters (omega 38, rho 0.9735): train 3.7530%, val 3.7458%
+    +1.0764  Mp+ * Mp2 * 1
+    -0.6508  S+ * after * 0.9735^m*sin(38*e)
+    +0.1762  Mp * after12 * 0.9735^m*cos(38*e)
+    -0.2473  1 * all * 1
+    +0.0308  Mp * all * sin(1*38*e)
+    +0.1786  Mp+ * all * sin(3*38*e)
+    +0.9204  Mp+ * all * 0.9735^m
+    -1.5010  S+ * all * 0.9735^aMp
+    +1.9749  S+ * all * 0.9735^m*sin(38*e)
+    +1.4232  S+ * before1 * 1
+    -0.3538  S+ * beforeD * 1
+    +0.2134  S * m01 * cos(2*38*e)
+    +5.5812  S+ * m01 * 1
+    +7.2419  S+ * m2 * 0.9735^m
+
+front model with 16 parameters (omega 38, rho 0.9735): train 3.7266%, val 3.7189%
+    +1.0752  Mp+ * Mp2 * 1
+    +0.1828  Mp * after12 * 0.9735^m*cos(38*e)
+    -0.2480  1 * all * 1
+    +0.0333  Mp * all * sin(1*38*e)
+    +0.1680  Mp+ * all * sin(3*38*e)
+    +0.9190  Mp+ * all * 0.9735^m
+    -0.9684  S+ * all * 0.9735^aMp
+    +1.3039  S+ * all * 0.9735^m*sin(38*e)
+    +1.4043  S+ * before1 * 1
+    -0.3815  S+ * beforeD * 1
+    +0.6673  S+ * beforeD * 0.9735^m*sin(38*e)
+    +0.1710  S * m01 * cos(3*38*e)
+    +5.1460  S+ * m01 * 1
+    +0.2741  S+ * m01 * cos(2*38*e)
+    +6.7527  S+ * m2 * 0.9735^m
+
+front model with 17 parameters (omega 38, rho 0.9735): train 3.7062%, val 3.6978%
+    +1.1317  Mp+ * Mp2 * 1
+    +0.0959  Mp * after12 * 0.9735^m*cos(38*e)
+    -0.2416  1 * all * 1
+    -0.0350  Mp+ * all * sin(1*38*e)
+    +0.1441  Mp+ * all * sin(3*38*e)
+    +0.9095  Mp+ * all * 0.9735^m
+    +0.1098  Mp+ * all * 0.9735^m*cos(38*e)
+    -1.0186  S+ * all * 0.9735^aMp
+    +1.3929  S+ * all * 0.9735^m*sin(38*e)
+    +1.4789  S+ * before1 * 1
+    -0.3626  S+ * beforeD * 1
+    +0.6276  S+ * beforeD * 0.9735^m*sin(38*e)
+    +5.1609  S+ * m01 * 1
+    +0.3362  S+ * m01 * cos(2*38*e)
+    +0.2230  S+ * m01 * cos(3*38*e)
+    +6.7315  S+ * m2 * 0.9735^m
+
+front model with 18 parameters (omega 38, rho 0.9735): train 3.6862%, val 3.6783%
+    +1.1968  Mp+ * Mp2 * 1
+    +0.0828  Mp * after12 * 0.9735^m*cos(38*e)
+    -2.0611  1 * all * 1
+    +1.9609  1 * all * 0.9735^aMp
+    +0.1183  Mp * all * 0.9735^m*cos(38*e)
+    -0.0483  Mp+ * all * sin(1*38*e)
+    +0.1451  Mp+ * all * sin(3*38*e)
+    +0.8649  Mp+ * all * 0.9735^m
+    -2.4644  S+ * all * 0.9735^aMp
+    +1.4162  S+ * all * 0.9735^m*sin(38*e)
+    +1.5416  S+ * before1 * 1
+    -0.3618  S+ * beforeD * 1
+    +0.6176  S+ * beforeD * 0.9735^m*sin(38*e)
+    +6.4918  S+ * m01 * 1
+    +0.3502  S+ * m01 * cos(2*38*e)
+    +0.2289  S+ * m01 * cos(3*38*e)
+    +8.1711  S+ * m2 * 0.9735^m
+
+front model with 19 parameters (omega 38, rho 0.9735): train 3.6741%, val 3.6667%
+    +1.1907  Mp+ * Mp2 * 1
+    +0.0998  Mp * after12 * 0.9735^m*cos(38*e)
+    -1.9034  1 * all * 1
+    +1.7893  1 * all * 0.9735^aMp
+    +0.1294  Mp * all * 0.9735^m*cos(38*e)
+    -0.0382  Mp+ * all * sin(1*38*e)
+    +0.1363  Mp+ * all * sin(3*38*e)
+    +0.8638  Mp+ * all * 0.9735^m
+    -2.9149  S+ * all * 0.9735^aMp
+    +1.2429  S+ * all * 0.9735^m*sin(38*e)
+    +1.5521  S+ * before1 * 1
+    -0.3364  S+ * beforeD * 1
+    +0.6122  S+ * beforeD * 0.9735^m*sin(38*e)
+    +6.8720  S+ * m01 * 1
+    +0.2474  S+ * m01 * sin(1*38*e)
+    +0.3833  S+ * m01 * cos(2*38*e)
+    +0.2405  S+ * m01 * cos(3*38*e)
+    +8.6999  S+ * m2 * 0.9735^m
+
+front model with 20 parameters (omega 38, rho 0.9735): train 3.6637%, val 3.6561%
+    +1.2020  Mp+ * Mp2 * 1
+    +0.1092  Mp * after12 * 0.9735^m*cos(38*e)
+    -1.9412  1 * all * 1
+    +1.8296  1 * all * 0.9735^aMp
+    -0.0581  Mp+ * all * sin(1*38*e)
+    +0.1110  Mp+ * all * sin(3*38*e)
+    +0.8752  Mp+ * all * 0.9735^m
+    +0.1295  Mp+ * all * 0.9735^m*cos(38*e)
+    -3.2393  S+ * all * 0.9735^aMp
+    +1.2667  S+ * all * 0.9735^m*sin(38*e)
+    +1.5704  S+ * before1 * 1
+    -0.3178  S+ * beforeD * 1
+    +0.6040  S+ * beforeD * 0.9735^m*sin(38*e)
+    +0.1124  S * m01 * sin(3*38*e)
+    +7.1175  S+ * m01 * 1
+    +0.2640  S+ * m01 * sin(1*38*e)
+    +0.3435  S+ * m01 * cos(2*38*e)
+    +0.2294  S+ * m01 * cos(3*38*e)
+    +8.9847  S+ * m2 * 0.9735^m
+
+front model with 21 parameters (omega 38, rho 0.9735): train 3.6563%, val 3.6485%
+    +1.2206  Mp+ * Mp2 * 1
+    +0.1162  Mp * after12 * 0.9735^m*cos(38*e)
+    -1.9289  1 * all * 1
+    +1.8287  1 * all * 0.9735^aMp
+    -0.1191  Mp+ * all * sin(1*38*e)
+    +0.1093  Mp+ * all * sin(3*38*e)
+    +0.8560  Mp+ * all * 0.9735^m
+    +0.1279  Mp+ * all * 0.9735^m*cos(38*e)
+    -3.1577  S+ * all * 0.9735^aMp
+    +1.3478  S+ * all * 0.9735^m*sin(38*e)
+    +1.5763  S+ * before1 * 1
+    +0.1568  Mp * beforeD * 0.9735^m*sin(38*e)
+    -0.3241  S+ * beforeD * 1
+    +0.3958  S+ * beforeD * 0.9735^m*sin(38*e)
+    +0.1177  S * m01 * sin(3*38*e)
+    +7.0429  S+ * m01 * 1
+    +0.2731  S+ * m01 * sin(1*38*e)
+    +0.3442  S+ * m01 * cos(2*38*e)
+    +0.2290  S+ * m01 * cos(3*38*e)
+    +8.9001  S+ * m2 * 0.9735^m
+
+front model with 22 parameters (omega 38, rho 0.9735): train 3.6513%, val 3.6433%
+    +1.2103  Mp+ * Mp2 * 1
+    +0.0969  1 * after12 * 1
+    +0.1087  Mp * after12 * 0.9735^m*cos(38*e)
+    -2.1700  1 * all * 1
+    +2.0505  1 * all * 0.9735^aMp
+    -0.1338  Mp+ * all * sin(1*38*e)
+    +0.1078  Mp+ * all * sin(3*38*e)
+    +0.8665  Mp+ * all * 0.9735^m
+    +0.1238  Mp+ * all * 0.9735^m*cos(38*e)
+    -2.9188  S+ * all * 0.9735^aMp
+    +1.6152  S+ * all * 0.9735^m*sin(38*e)
+    +1.5285  S+ * before1 * 1
+    +0.2018  Mp+ * beforeD * 0.9735^m*sin(38*e)
+    -0.2841  S+ * beforeD * 1
+    +0.3539  S+ * beforeD * 0.9735^m*sin(38*e)
+    +0.1147  S * m01 * sin(3*38*e)
+    +6.8310  S+ * m01 * 1
+    +0.3404  S+ * m01 * cos(2*38*e)
+    +0.2315  S+ * m01 * cos(3*38*e)
+    +8.6475  S+ * m2 * 0.9735^m
+    -0.2595  S+ * m2 * 0.9735^m*sin(38*e)
+
+front model with 23 parameters (omega 38, rho 0.9735): train 3.6458%, val 3.6380%
+    +1.1819  Mp+ * Mp2 * 1
+    +0.1106  1 * after12 * 1
+    +0.1253  Mp * after12 * 0.9735^m*cos(38*e)
+    -2.1002  1 * all * 1
+    +1.9726  1 * all * 0.9735^aMp
+    -0.1530  Mp+ * all * sin(1*38*e)
+    +0.1102  Mp+ * all * sin(3*38*e)
+    +0.8890  Mp+ * all * 0.9735^m
+    +0.1159  Mp+ * all * 0.9735^m*cos(38*e)
+    -3.0585  S+ * all * 0.9735^aMp
+    +1.3867  S+ * all * 0.9735^m*sin(38*e)
+    +1.5090  S+ * before1 * 1
+    +0.2259  Mp+ * beforeD * 0.9735^m*sin(38*e)
+    -0.2733  S+ * beforeD * 1
+    +0.3287  S+ * beforeD * 0.9735^m*sin(38*e)
+    -0.0966  Mp * m0 * cos(2*38*e)
+    +0.1102  S * m01 * sin(3*38*e)
+    +6.9482  S+ * m01 * 1
+    +0.2584  S+ * m01 * sin(1*38*e)
+    +0.4052  S+ * m01 * cos(2*38*e)
+    +0.2304  S+ * m01 * cos(3*38*e)
+    +8.7781  S+ * m2 * 0.9735^m
+
+front model with 24 parameters (omega 38, rho 0.9735): train 3.6399%, val 3.6323%
+    +1.1877  Mp+ * Mp2 * 1
+    -0.3252  S+ * after * 0.9735^m*sin(38*e)
+    +0.1127  Mp+ * after1 * cos(3*38*e)
+    +0.1248  1 * after12 * 1
+    +0.1435  Mp * after12 * 0.9735^m*cos(38*e)
+    -2.1851  1 * all * 1
+    +2.0599  1 * all * 0.9735^aMp
+    -0.1593  Mp+ * all * sin(1*38*e)
+    +0.1092  Mp+ * all * sin(3*38*e)
+    +0.8911  Mp+ * all * 0.9735^m
+    +0.1133  Mp+ * all * 0.9735^m*cos(38*e)
+    -3.1725  S+ * all * 0.9735^aMp
+    +1.7153  S+ * all * 0.9735^m*sin(38*e)
+    +1.5087  S+ * before1 * 1
+    +0.2318  Mp+ * beforeD * 0.9735^m*sin(38*e)
+    -0.2669  S+ * beforeD * 1
+    -0.1060  Mp * m0 * cos(2*38*e)
+    +0.1118  S * m01 * sin(3*38*e)
+    +7.0438  S+ * m01 * 1
+    +0.2643  S+ * m01 * sin(1*38*e)
+    +0.4144  S+ * m01 * cos(2*38*e)
+    +0.1955  S+ * m01 * cos(3*38*e)
+    +8.8752  S+ * m2 * 0.9735^m
+
+front model with 25 parameters (omega 40, rho 0.9735): train 3.6349%, val 3.6267%
+    +1.1986  Mp+ * Mp2 * 0.9735^m
+    +0.6965  S+ * Mp2 * sin(1*40*e)
+    -0.1609  S+ * Mp2 * 0.9735^m*cos(40*e)
+    +0.1531  Mp+ * after * 0.9735^m*cos(40*e)
+    -0.2500  S+ * after * sin(2*40*e)
+    -0.1457  S+ * after2 * sin(3*40*e)
+    +1.3162  S+ * after2 * 0.9735^m
+    -0.2472  1 * all * 1
+    -1.2302  Mp+ * all * 1
+    +0.0866  Mp+ * all * sin(3*40*e)
+    +1.2998  S+ * all * 1
+    +0.1129  S+ * all * sin(3*40*e)
+    -2.6248  S+ * all * 0.9735^m
+    +6.7083  S+ * all * 0.9735^aMp
+    +1.1516  S+ * before1 * sin(1*40*e)
+    +0.2095  Mp * before2 * 0.9735^m*sin(40*e)
+    +0.8036  S+ * beforeD * 0.9735^m*sin(40*e)
+    -0.2070  S+ * m0 * 1
+    +1.8181  Mp+ * m01 * 0.9735^aMp
+    +0.1437  S * m01 * cos(3*40*e)
+    +0.3975  S+ * m01 * cos(2*40*e)
+    +0.1141  Mp+ * m2 * sin(2*40*e)
+    +1.8044  Mp+ * m2 * 0.9735^m
+    +0.4022  Mp * off * 0.9735^aMp

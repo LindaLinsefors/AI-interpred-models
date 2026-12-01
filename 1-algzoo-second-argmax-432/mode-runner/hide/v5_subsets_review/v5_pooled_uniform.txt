@@ -1,0 +1,41 @@
+######## inputs iid uniform ########
+
+## A. resample() uses only q: output with everything else poisoned (NaN, relabelled case, t = 2) against the output on the true states, same seed
+| fixed | strata (cases that q cannot tell apart) | rows that differ, case label = lowest of stratum | same, label = highest | NaN in output |
+|---|---|---|---|---|
+| M_{t-1}, S_{t-1}, M_t, S_t | [(0,), (1,), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, S_{t-1}, M_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, S_{t-1}, S_t | [(0,), (1,), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, M_t, S_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| S_{t-1}, M_t, S_t | [(0,), (1, 2)] | 0 | 0 | 0 |
+| M_{t-1}, S_{t-1} | [(0, 1, 2)] | 0 | 0 | 0 |
+| M_{t-1}, M_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| M_{t-1}, S_t | [(0, 1), (2,)] | 0 | 0 | 0 |
+| S_{t-1}, M_t | [(0, 1, 2)] | 0 | 0 | 0 |
+| S_{t-1}, S_t | [(0,), (1, 2)] | 0 | 0 | 0 |
+| M_t, S_t | [(0, 1, 2)] | 0 | 0 | 0 |
+| M_{t-1} | [(0, 1, 2)] | 0 | 0 | 0 |
+| S_{t-1} | [(0, 1, 2)] | 0 | 0 | 0 |
+| M_t | [(0, 1, 2)] | 0 | 0 | 0 |
+| S_t | [(0, 1, 2)] | 0 | 0 | 0 |
+
+## B. fresh states (one per natural state, 2,000,000 natural states) against 4,000,000 independent natural states (reviewer's generator)
+p = chi-square two-sample test on the joint cells named in the header; z = difference of mean / variance of y in s.e.
+| fixed | largest change of a fixed value | p: t, case, ages of M_(t-1), S_(t-1) | p: t, case, y (20 bins) | p: t, M_(t-1), S_(t-1), x_t (5 bins each) | p: case, M_t, S_t (6 bins each), y (8 bins) | z mean y | z var y |
+|---|---|---|---|---|---|---|---|
+| M_{t-1}, S_{t-1}, M_t, S_t | 0.0e+00 | 0.355 | 0.056 | 0.570 | 0.109 | +1.54 | +0.44 |
+| M_{t-1}, S_{t-1}, M_t | 0.0e+00 | 0.137 | 0.268 | 0.487 | 0.004 | +1.26 | +0.41 |
+| M_{t-1}, S_{t-1}, S_t | 0.0e+00 | 0.458 | 0.013 | 0.492 | 0.109 | +1.21 | +0.15 |
+| M_{t-1}, M_t, S_t | 0.0e+00 | 0.015 | 0.795 | 0.802 | 0.790 | +1.42 | +0.13 |
+| S_{t-1}, M_t, S_t | 0.0e+00 | 0.416 | 0.031 | 0.783 | 0.148 | +1.59 | +0.27 |
+| M_{t-1}, S_{t-1} | 0.0e+00 | 0.134 | 0.262 | 0.942 | 0.472 | +0.97 | +0.34 |
+| M_{t-1}, M_t | 0.0e+00 | 0.499 | 0.680 | 0.986 | 0.404 | -0.16 | -0.24 |
+| M_{t-1}, S_t | 0.0e+00 | 0.723 | 0.313 | 0.898 | 0.305 | +1.55 | +0.45 |
+| S_{t-1}, M_t | 0.0e+00 | 0.302 | 0.402 | 0.888 | 0.047 | +1.39 | +0.40 |
+| S_{t-1}, S_t | 0.0e+00 | 0.019 | 0.990 | 0.159 | 0.103 | +1.87 | +1.01 |
+| M_t, S_t | 0.0e+00 | 0.451 | 0.235 | 0.675 | 0.027 | +1.40 | -0.47 |
+| M_{t-1} | 0.0e+00 | 0.746 | 0.022 | 0.850 | 0.191 | -0.04 | +0.34 |
+| S_{t-1} | 0.0e+00 | 0.201 | 0.063 | 0.606 | 0.432 | +1.52 | -0.47 |
+| M_t | 0.0e+00 | 0.683 | 0.436 | 0.982 | 0.041 | -0.60 | -0.60 |
+| S_t | 0.0e+00 | 0.844 | 0.306 | 0.409 | 0.083 | +1.79 | -0.02 |
+60 p-values: smallest 0.0042 (Bonferroni: 0.249), 9 below 0.05 (expected 3.0)

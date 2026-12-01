@@ -1,0 +1,19 @@
+age term g                                  par  validation left   shape (delta, omega in deg)
+no age term (c = 0)                           5         7.2860%   []   amplitudes [1.88  1.056 6.261 1.567 0.   ]
+cos(42.75 d1), d1 = aS - aMp (literal)        5         7.1657%   []   amplitudes [1.945 1.09  6.145 1.52  0.255]
+cos(42.75 e) = cos(42.75 (aS - aM))           5         7.2285%   []   amplitudes [1.879 1.081 6.274 1.559 0.18 ]
+sin(42.75 e)                                  5         4.5874%   []   amplitudes [1.793 1.045 5.72  1.358 1.308]
+cos(42.75 d1 - delta)                         6         7.1466%   [-21.25]   amplitudes [1.943 1.079 6.152 1.56  0.267]
+cos(42.75 d - delta), d signed                6         7.1851%   [37.6]   amplitudes [1.892 1.102 6.247 1.497 0.233]
+cos(42.75 e - delta), e = |d|                 6         4.5263%   [97.98]   amplitudes [1.79  1.018 5.68  1.357 1.381]
+cos(phi(e) - delta)                           6         4.4399%   [52.97]   amplitudes [1.788 1.021 5.64  1.35  1.414]
+cos(omega e - delta), omega fitted            7         4.2885%   [68.91 33.3 ]   amplitudes [1.773 1.049 5.461 1.311 1.508]
+
+the age term on both values: + c' Mp+ g off the diagonal
+cos(42.75 e - delta), e = |d|                 7         4.5113%   [98.66]   amplitudes [ 1.857  1.019 -0.128  5.609  1.368  1.533]
+cos(phi(e) - delta)                           7         4.4264%   [53.55]   amplitudes [ 1.854  1.022 -0.122  5.57   1.361  1.558]
+
+as a factor: y = D [Mp+ (a N - a1 J) + S+ (b - b1 Y)] (1 + c g)
+cos(42.75 e) = cos(42.75 (aS - aM))           5         7.1991%   params [1.877 1.077 6.276 1.555 0.027]
+cos(42.75 e - delta), e = |d|                 6         4.6645%   params [96.65   1.611  0.907  5.84   1.24   0.187]
+cos(phi(e) - delta)                           6         4.5766%   params [51.769  1.598  0.902  5.806  1.226  0.193]

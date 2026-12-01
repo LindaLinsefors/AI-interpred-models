@@ -1,0 +1,9 @@
+free per-cell fits: variance left (share of Var(y)); fit seed 3 | validation seed 4 | bench
+  Mp+, S+                            k/cell 2:  fit 3.6777%  val 3.6737%  bench 3.7109%
+  Mp+, S+, 1                         k/cell 3:  fit 3.5725%  val 3.5713%  bench 3.6078%
+  Mp+, S+, Mp-, S-                   k/cell 4:  fit 3.6777%  val 3.6737%  bench 3.7109%
+  Mp+, S+, Mp-, S-, 1                k/cell 5:  fit 3.5725%  val 3.5713%  bench 3.6078%
+  Mp+, S+, S+^2/Mp+                  k/cell 3:  fit 3.6328%  val 3.6269%  bench 3.6659%
+  Mp+, S+, (Mp+ - S+)^2/Mp+          k/cell 3:  fit 3.6328%  val 3.6269%  bench 3.6659%
+  Mp+, S+, Mp+^2, S+^2, Mp+S+        k/cell 5:  fit 3.5916%  val 3.5880%  bench 3.6260%
+  quadratic + negative parts + 1     k/cell 8:  fit 3.5076%  val 3.5062%  bench 3.5427%
