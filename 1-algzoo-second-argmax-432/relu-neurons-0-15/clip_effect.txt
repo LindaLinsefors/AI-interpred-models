@@ -1,0 +1,60 @@
+N(0,1), 400000 sequences, seed 1233.  c = the clipped amount, minus the pre-activation.  Untouched accuracy 0.9527
+
+neuron 0: length of each mode's part of one unit added to the neuron (does not depend on how the modes are scaled): level 0.15, runner 0.56, clock 0.31, h2 1.03, alt 0.54, h3 1.00, short 1.31, trans 0.65, echo 0.19
+neuron 15: length of each mode's part of one unit added to the neuron (does not depend on how the modes are scaled): level 0.04, runner 0.03, clock 0.33, h2 0.60, alt 0.22, h3 0.44, short 0.46, trans 0.12, echo 0.01
+
+===== neuron 0: un-clipped at one step t0 (states where it is clipped at t0, c > 0.3)
+change of each input's score per unit c, j steps after t0 (no later input above the runner-up; mean over states)
+   j   states   maximum  runner-up   third   other earlier inputs   inputs after t0 | max minus runner-up, in score units (not per c)
+   0   182460    +2.90     -0.51    -0.51         -0.51               +0.00       |  +14.30
+   1   143395    +2.68     -0.98    -0.83         -0.75               -1.52       |  +15.41
+   2   108660    +2.16     -0.94    -0.69         -0.59               -0.51       |  +12.43
+   3    78151    +0.28     -0.58    -0.29         -0.20               +0.36       |   +3.55
+   4    52248    +0.56     -0.64    -0.36         -0.29               +0.52       |   +5.06
+   5    30559    +0.53     -0.59    -0.50         -0.39               +0.36       |   +4.83
+change of the score of the input that was d steps old at t0, per unit c, j steps after t0 (all clipped states; later inputs free)
+   measured                                                    | from the weights, every non-pulse neuron on: -U[9-d-j] A^j e_n
+   j \ d      0      1      2      3      4      5      6      7   |      0      1      2      3      4      5      6      7
+   0      -0.69  +0.30  +2.90  -1.24  -1.96  -0.68  -0.77  +1.65   |  -0.69  +0.30  +2.90  -1.24  -1.96  -0.68  -0.77  +1.65
+   1      -0.75  -0.41  +2.65  -1.77  -1.45  -1.57  -0.75  +2.07   |  -0.38  -0.21  +2.77  -1.77  -1.49  -1.57  -1.01  +1.96
+   2      -0.30  -0.47  +2.14  -1.35  -0.97  -1.15  -0.00  +2.69   |  -0.01  +0.14  +3.35  -1.69  -1.30  -1.47  -0.88  +2.26
+   3      +0.40  -0.13  +0.83  -0.83  -0.71  -0.61  +0.69  +0.00   |  +0.49  +0.54  +3.25  -1.59  -1.33  -1.51  -0.74   +nan
+   4      +0.41  -0.52  +1.08  -0.50  -0.60  -0.47  +0.00  +0.00   |  +0.18  +0.39  +3.52  -1.75  -1.61  -1.68   +nan   +nan
+answers at step 9, by j = 9 - t0 (all later inputs allowed):
+   j   states  mean c  accuracy untouched -> un-clipped   answers changed   changed answer names: final maximum / runner-up / third   | answers changed when neuron 11 has no ReLU either (against neuron 11 alone)
+   0    39065   4.17        0.964 -> 0.318                0.674          0.87 / 0.00 / 0.03                                  | 0.673   with neurons 11 and 10: 0.655
+   1    43207   4.18        0.963 -> 0.365                0.634          0.93 / 0.01 / 0.03                                  | 0.632   with neurons 11 and 10: 0.629
+   2    48082   4.11        0.971 -> 0.434                0.567          0.91 / 0.01 / 0.03                                  | 0.566   with neurons 11 and 10: 0.566
+   3    52864   4.00        0.973 -> 0.917                0.075          0.10 / 0.10 / 0.34                                  | 0.509   with neurons 11 and 10: 0.509
+   4    58578   3.92        0.969 -> 0.910                0.080          0.15 / 0.11 / 0.36                                  | 0.175   with neurons 11 and 10: 0.470
+   5    64313   3.97        0.966 -> 0.907                0.086          0.31 / 0.14 / 0.36                                  | 0.157   with neurons 11 and 10: 0.365
+   6    68142   4.09        0.962 -> 0.905                0.086          0.47 / 0.15 / 0.29                                  | 0.112   with neurons 11 and 10: 0.312
+   7    65958   4.11        0.948 -> 0.912                0.066          0.28 / 0.20 / 0.46                                  | 0.070   with neurons 11 and 10: 0.271
+
+===== neuron 15: un-clipped at one step t0 (states where it is clipped at t0, c > 0.3)
+change of each input's score per unit c, j steps after t0 (no later input above the runner-up; mean over states)
+   j   states   maximum  runner-up   third   other earlier inputs   inputs after t0 | max minus runner-up, in score units (not per c)
+   0   329793    +0.87     +0.88    +0.80         +0.53               +0.00       |   -0.04
+   1   292824    +0.22     +0.20    +0.50         +0.38               +0.43       |   +0.32
+   2   251751    +0.05     -0.00    +0.31         +0.22               +0.11       |   +0.37
+   3   203074    -0.28     -0.12    +0.18         +0.11               -0.30       |   -0.71
+   4   140074    -0.38     -0.16    +0.30         +0.22               -0.16       |   -0.89
+   5    67796    -0.39     -0.26    +0.31         +0.17               +0.01       |   -0.36
+change of the score of the input that was d steps old at t0, per unit c, j steps after t0 (all clipped states; later inputs free)
+   measured                                                    | from the weights, every non-pulse neuron on: -U[9-d-j] A^j e_n
+   j \ d      0      1      2      3      4      5      6      7   |      0      1      2      3      4      5      6      7
+   0      +0.85  +0.92  +0.83  +0.95  +0.72  +0.94  +1.14  -2.62   |  +0.85  +0.92  +0.83  +0.95  +0.72  +0.94  +1.14  -2.62
+   1      +0.52  +0.40  +0.85  +0.12  +0.07  +0.56  +0.99  -1.97   |  +0.99  +0.66  +0.64  +0.77  +0.24  +0.84  +0.83  -2.85
+   2      +0.34  -0.01  +0.67  +0.11  -0.21  +0.26  +0.57  -2.23   |  +0.71  +0.38  +0.37  +0.40  -0.17  +0.49  +0.46  -3.14
+   3      -0.12  -0.36  +0.95  -0.38  -0.29  +0.41  +0.47  +0.00   |  +0.10  -0.19  +0.79  -0.40  -0.37  +0.66  +0.31   +nan
+   4      -0.09  -0.29  +1.21  -0.23  -0.23  +0.40  +0.00  +0.00   |  +0.13  -0.02  +1.04  -0.27  -0.31  +0.70   +nan   +nan
+answers at step 9, by j = 9 - t0 (all later inputs allowed):
+   j   states  mean c  accuracy untouched -> un-clipped   answers changed   changed answer names: final maximum / runner-up / third   | answers changed when neuron 11 has no ReLU either (against neuron 11 alone)
+   0    36969   3.71        0.969 -> 0.970                0.009          0.14 / 0.50 / 0.25                                  | 0.009   with neurons 11 and 10: 0.009
+   1    50721   3.70        0.969 -> 0.926                0.054          0.52 / 0.09 / 0.30                                  | 0.054   with neurons 11 and 10: 0.062
+   2    73738   3.68        0.968 -> 0.938                0.040          0.40 / 0.11 / 0.41                                  | 0.040   with neurons 11 and 10: 0.051
+   3   117103   3.74        0.968 -> 0.920                0.062          0.22 / 0.11 / 0.55                                  | 0.091   with neurons 11 and 10: 0.113
+   4   177988   3.98        0.963 -> 0.910                0.069          0.20 / 0.10 / 0.54                                  | 0.079   with neurons 11 and 10: 0.135
+   5   161189   3.99        0.957 -> 0.901                0.077          0.19 / 0.12 / 0.50                                  | 0.090   with neurons 11 and 10: 0.148
+   6    73748   3.81        0.953 -> 0.887                0.091          0.32 / 0.13 / 0.45                                  | 0.105   with neurons 11 and 10: 0.150
+   7       15   0.36        0.933 -> 0.933                0.000          nan / nan / nan                                  | 0.000   with neurons 11 and 10: 0.000

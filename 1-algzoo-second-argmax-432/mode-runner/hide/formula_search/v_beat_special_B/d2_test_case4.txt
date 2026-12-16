@@ -1,0 +1,7 @@
+case 4 k 1: lead 22.3398% (its test2 22.3768%), relaxed 21.3521% [2 fitted numbers vs 1]  9.219*1.0624^u[u=daSaMp]*S+
+case 4 k 2: lead 10.3078% (its test2 10.3425%), relaxed 9.4967% [4 fitted numbers vs 2]  1.948*0.9495^u[u=adaMaSp]*M+ + 6.290*0.9261^u[u=aaM]*S+
+case 4 k 3: lead 3.2805% (its test2 3.2780%), relaxed 1.9452% [7 fitted numbers vs 4]  2.103*0.9653^u[u=mxaMaSp]*M+ + 11.634*0.7404^u*cos(30.45deg*u - 109.1deg)[u=aaM]*S+ + 0.8578*u[u=aaM]*Spp+
+case 4 k 4: lead 1.6794% (its test2 1.6787%), relaxed 1.5223% [12 fitted numbers vs 6]  1.826*0.9780^u[u=daSpaMpp]*M+ + 11.069*0.7703^u*cos(38.24deg*u - 126.4deg)[u=aaM]*S+ + 13.153*0.7198^u*cos(38.09deg*u - -49.8deg)[u=aaM]*Spp+ + 6.613*0.9710^u[u=adaMaSpp]*Spp+
+case 4 k 5: lead 1.4575% (its test2 1.4575%), relaxed 1.4466% [14 fitted numbers vs 7]  1.903*1.0134^u[u=daSaSp]*M+ + 4.140*0.9416^u*cos(43.18deg*u - 127.3deg)[u=aaM]*S+ + 1.495*0.9795^u[u=aaSp]*S+ + 4.950*0.9626^u[u=adaMaSpp]*Spp+ + 2.982*1.0063^u*cos(43.67deg*u - 56.5deg)[u=daSaMp]*Spp+
+case 4 k 4 direction 1 subset [48, 197, 949, 1076]: test 1.6794% (fit-Gram 1.67631% vs lead 1.67631%)
+case 4 k 5 direction 1 subset [110, 194, 355, 943, 1076]: test 1.4514% (fit-Gram 1.45008% vs lead 1.45648%)

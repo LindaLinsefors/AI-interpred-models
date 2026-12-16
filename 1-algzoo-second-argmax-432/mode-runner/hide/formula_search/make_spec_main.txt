@@ -1,0 +1,9 @@
+main: 0.3581 of states; 948 groups, 1312 columns
+nru: 0.1791 of states; 334 groups, 460 columns
+ovt: 0.1790 of states; 408 groups, 558 columns
+main_sv: 0.3581 of states; 1896 groups, 2624 columns
+nru_sv: 0.1791 of states; 668 groups, 920 columns
+ovt_sv: 0.1790 of states; 816 groups, 1116 columns
+main_ind: 0.3581 of states; 952 groups, 1316 columns
+main_sv_ind: 0.3581 of states; 1904 groups, 2632 columns
+main_sva: 0.3581 of states; 2124 groups, 2936 columns

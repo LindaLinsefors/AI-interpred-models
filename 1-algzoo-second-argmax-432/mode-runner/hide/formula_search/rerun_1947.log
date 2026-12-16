@@ -1,0 +1,43 @@
+=== formula_sprev.py  -> own start 19:47:42
+=== formula_sprev.py  rc=0 39 s
+=== formula_sprev_tables.py  -> formula_sprev_tables.txt start 19:48:21
+=== formula_sprev_tables.py  rc=0 38 s
+=== formula_sprev_share.py  -> formula_sprev_share.txt start 19:48:59
+=== formula_sprev_share.py  rc=0 37 s
+=== formula_sprev_e1.py  -> formula_sprev_e1.txt start 19:49:36
+=== formula_sprev_e1.py  rc=0 37 s
+=== free_cells_main.py  -> free_cells_main.txt start 19:50:13
+=== free_cells_main.py  rc=0 39 s
+=== best_possible_split.py  -> best_possible_split.txt start 19:50:52
+=== best_possible_split.py  rc=0 15 s
+=== comparator_thresholds.py  -> own start 19:51:07
+=== comparator_thresholds.py  rc=0 6 s
+=== answers_by_gap.py  -> own start 19:51:13
+=== answers_by_gap.py  rc=0 6 s
+=== answers_between.py  -> own start 19:51:19
+=== answers_between.py  rc=0 18 s
+=== threshold_law.py  -> own start 19:51:37
+=== threshold_law.py  rc=0 7 s
+=== clock_footprint.py  -> own start 19:51:44
+=== clock_footprint.py  rc=0 7 s
+=== kink_cells.py  -> own start 19:51:51
+=== kink_cells.py  rc=0 37 s
+=== free_cells_age.py  -> own start 19:52:28
+=== free_cells_age.py  rc=0 50 s
+=== free_cells_contender.py  -> own start 19:53:18
+=== free_cells_contender.py  rc=0 42 s
+=== free_cells_contender_k.py  -> own start 19:54:00
+=== free_cells_contender_k.py  rc=0 60 s
+=== free_cells_generic2.py  -> own start 19:55:00
+=== free_cells_generic2.py  rc=0 41 s
+=== mech_formula.py  -> own start 19:55:41
+=== mech_formula.py  rc=0 17 s
+=== mech_formula_true.py  -> own start 19:55:58
+=== mech_formula_true.py  rc=0 19 s
+=== neuron5_route_state.py  -> own start 19:56:17
+=== neuron5_route_state.py  rc=0 7 s
+=== best_possible_sv.py  -> best_possible_sv_bye.txt start 19:56:24
+=== best_possible_sv.py  rc=0 19 s
+=== best_possible_sv.py age -> best_possible_sv_age_bye.txt start 19:56:43
+=== best_possible_sv.py age rc=0 18 s
+ALLDONE

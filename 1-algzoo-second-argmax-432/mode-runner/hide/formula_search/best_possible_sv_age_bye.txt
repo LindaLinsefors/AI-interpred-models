@@ -1,0 +1,19 @@
+main case, S_t > 0: 2,147,379 of 6,000,000 natural states; 100,000 groups of K = 32; given M_t, S_t, ages, S_prev+ and a(S_prev)
+checks: largest change of a fixed quantity 0.0e+00, of S_prev+ 0.0e+00; all drawn states in the main case: True; z of t +0.69, z of y -0.69
+all main-case states: V = 0.0528 (s.e. 0.0003); variance left within it 0.385%
+after a new runner-up: V = 0.0451 (s.e. 0.0003); variance left within it 0.327%
+after an overtaking: V = 0.0604 (s.e. 0.0005); variance left within it 0.443%
+new runner-up, e=1: 19,636 groups; V = 0.0452 (s.e. 0.0004); variance left within it 0.325%
+new runner-up, e=2: 12,797 groups; V = 0.0397 (s.e. 0.0004); variance left within it 0.276%
+new runner-up, e=3: 8,320 groups; V = 0.0327 (s.e. 0.0004); variance left within it 0.227%
+new runner-up, e=4: 4,838 groups; V = 0.0381 (s.e. 0.0006); variance left within it 0.293%
+new runner-up, e=5: 2,609 groups; V = 0.0808 (s.e. 0.0024); variance left within it 0.736%
+new runner-up, e=6: 1,268 groups; V = 0.1128 (s.e. 0.0058); variance left within it 1.096%
+new runner-up, e=7: 367 groups; V = 0.1141 (s.e. 0.0090); variance left within it 1.134%
+overtaking, e=1: 19,632 groups; V = 0.0567 (s.e. 0.0004); variance left within it 0.412%
+overtaking, e=2: 12,970 groups; V = 0.0431 (s.e. 0.0004); variance left within it 0.303%
+overtaking, e=3: 8,159 groups; V = 0.0361 (s.e. 0.0003); variance left within it 0.255%
+overtaking, e=4: 5,008 groups; V = 0.0587 (s.e. 0.0009); variance left within it 0.474%
+overtaking, e=5: 2,731 groups; V = 0.1405 (s.e. 0.0040); variance left within it 1.418%
+overtaking, e=6: 1,246 groups; V = 0.2416 (s.e. 0.0112); variance left within it 2.667%
+overtaking, e=7: 419 groups; V = 0.2006 (s.e. 0.0144); variance left within it 2.094%

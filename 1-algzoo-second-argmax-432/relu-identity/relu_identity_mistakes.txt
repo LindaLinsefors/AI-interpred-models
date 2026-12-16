@@ -1,0 +1,95 @@
+N(0,1), 2^20 sequences (seed 1229); untouched accuracy 0.9529
+
+== neuron 0: accuracy 0.7630; new errors 20.22% of states, fixed 1.23%
+   wrong answer names: the maximum 71%; the third largest 20%; another input older than the runner-up 5%; another input younger than the runner-up 5%; of these, the newest input x_9 1%
+   new-error rate by a_S = 0..9: 0.327 0.331 0.216 0.225 0.199 0.215 0.157 0.108 0.090 0.155
+   new-error rate by a_M = 0..9: 0.047 0.043 0.479 0.505 0.493 0.116 0.104 0.097 0.093 0.043
+   new errors with S_9 <= 0: 1% (of all states 1%); near tie: 24% (16%); quiet: 64% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.53 0.41 0.36 0.27 0.22 0.19 0.14 0.29 0.26 0.24 | all states 0.50 0.34 0.38 0.29 0.24 0.19 0.16 0.14 0.13 0.12
+   deepest negative input, median: new errors 4.47, all states with a negative input 4.28
+   its input negative at the last step, by a_M = 0..9: 0.12 0.01 0.99 0.01 0.00 0.00 0.00 0.00 0.01 0.07
+   new-error rate: input negative at the last step 0.405; negative only earlier 0.174; never negative 0.000
+
+== neuron 5: accuracy 0.5460; new errors 41.98% of states, fixed 1.29%
+   wrong answer names: the maximum 39%; the third largest 26%; another input older than the runner-up 30%; another input younger than the runner-up 6%; of these, the newest input x_9 2%
+   new-error rate by a_S = 0..9: 0.389 0.362 0.475 0.417 0.395 0.466 0.278 0.556 0.554 0.306
+   new-error rate by a_M = 0..9: 0.381 0.349 0.359 0.437 0.405 0.416 0.501 0.444 0.425 0.481
+   new errors with S_9 <= 0: 0% (of all states 1%); near tie: 19% (16%); quiet: 66% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.51 0.49 0.40 0.41 0.47 0.51 0.53 0.49 0.50 0.51 | all states 0.50 0.50 0.42 0.44 0.46 0.49 0.50 0.50 0.51 0.51
+   deepest negative input, median: new errors 30.76, all states with a negative input 28.59
+   its input negative at the last step, by a_M = 0..9: 0.51 0.00 0.69 0.59 0.59 0.57 0.58 0.54 0.49 0.51
+   new-error rate: input negative at the last step 0.426; negative only earlier 0.414; never negative nan
+
+== neuron 15: accuracy 0.8804; new errors 8.15% of states, fixed 0.91%
+   wrong answer names: the maximum 35%; the third largest 50%; another input older than the runner-up 5%; another input younger than the runner-up 9%; of these, the newest input x_9 5%
+   new-error rate by a_S = 0..9: 0.030 0.032 0.040 0.045 0.098 0.084 0.112 0.144 0.113 0.117
+   new-error rate by a_M = 0..9: 0.057 0.046 0.050 0.082 0.072 0.088 0.079 0.094 0.132 0.115
+   new errors with S_9 <= 0: 0% (of all states 1%); near tie: 34% (16%); quiet: 80% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.52 0.24 0.02 0.24 0.63 0.62 0.34 0.19 0.13 0.06 | all states 0.50 0.21 0.01 0.20 0.56 0.55 0.33 0.21 0.15 0.11
+   deepest negative input, median: new errors 7.50, all states with a negative input 4.38
+   its input negative at the last step, by a_M = 0..9: 0.12 0.11 0.24 0.30 0.15 0.14 0.00 0.00 0.00 0.00
+   new-error rate: input negative at the last step 0.047; negative only earlier 0.088; never negative 0.000
+
+== neuron 3: accuracy 0.9428; new errors 1.52% of states, fixed 0.51%
+   wrong answer names: the maximum 30%; the third largest 61%; another input older than the runner-up 3%; another input younger than the runner-up 5%; of these, the newest input x_9 7%
+   new-error rate by a_S = 0..9: 0.009 0.010 0.012 0.014 0.006 0.010 0.017 0.022 0.019 0.031
+   new-error rate by a_M = 0..9: 0.025 0.016 0.020 0.012 0.012 0.012 0.011 0.011 0.012 0.020
+   new errors with S_9 <= 0: 0% (of all states 1%); near tie: 51% (16%); quiet: 62% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.62 0.10 0.11 0.07 0.42 0.39 0.25 0.24 0.15 0.28 | all states 0.50 0.09 0.13 0.11 0.25 0.37 0.30 0.22 0.15 0.16
+   deepest negative input, median: new errors 7.68, all states with a negative input 3.61
+   its input negative at the last step, by a_M = 0..9: 0.19 0.21 0.27 0.02 0.26 0.20 0.09 0.14 0.01 0.19
+   new-error rate: input negative at the last step 0.027; negative only earlier 0.014; never negative 0.000
+
+== neuron 10: accuracy 0.9442; new errors 1.33% of states, fixed 0.46%
+   wrong answer names: the maximum 53%; the third largest 42%; another input older than the runner-up 4%; another input younger than the runner-up 0%; of these, the newest input x_9 1%
+   new-error rate by a_S = 0..9: 0.024 0.024 0.022 0.015 0.011 0.009 0.009 0.009 0.007 0.003
+   new-error rate by a_M = 0..9: 0.005 0.003 0.002 0.001 0.000 0.000 0.016 0.027 0.040 0.039
+   new errors with S_9 <= 0: 2% (of all states 1%); near tie: 48% (16%); quiet: 59% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.33 0.02 0.00 0.00 0.00 0.00 0.34 0.45 0.30 0.17 | all states 0.50 0.05 0.00 0.00 0.00 0.00 0.15 0.17 0.15 0.13
+   deepest negative input, median: new errors 0.78, all states with a negative input 0.33
+   its input negative at the last step, by a_M = 0..9: 0.12 0.00 0.00 0.00 0.00 0.00 0.95 0.18 0.06 0.00
+   new-error rate: input negative at the last step 0.018; negative only earlier 0.016; never negative 0.000
+
+== neuron 14: accuracy 0.9501; new errors 0.65% of states, fixed 0.37%
+   wrong answer names: the maximum 14%; the third largest 68%; another input older than the runner-up 12%; another input younger than the runner-up 6%; of these, the newest input x_9 9%
+   new-error rate by a_S = 0..9: 0.011 0.003 0.014 0.004 0.004 0.007 0.005 0.010 0.004 0.005
+   new-error rate by a_M = 0..9: 0.015 0.003 0.011 0.002 0.002 0.003 0.004 0.006 0.008 0.012
+   new errors with S_9 <= 0: 6% (of all states 1%); near tie: 47% (16%); quiet: 49% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.65 0.18 0.40 0.14 0.07 0.03 0.02 0.02 0.01 0.31 | all states 0.50 0.25 0.29 0.16 0.08 0.04 0.02 0.01 0.01 0.01
+   deepest negative input, median: new errors 1.68, all states with a negative input 1.08
+   its input negative at the last step, by a_M = 0..9: 0.06 0.00 0.08 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+   new-error rate: input negative at the last step 0.144; negative only earlier 0.005; never negative 0.000
+
+== neuron 11: accuracy 0.9497; new errors 0.73% of states, fixed 0.41%
+   wrong answer names: the maximum 24%; the third largest 67%; another input older than the runner-up 2%; another input younger than the runner-up 7%; of these, the newest input x_9 10%
+   new-error rate by a_S = 0..9: 0.006 0.008 0.006 0.005 0.005 0.001 0.002 0.009 0.013 0.018
+   new-error rate by a_M = 0..9: 0.003 0.002 0.002 0.001 0.001 0.012 0.018 0.016 0.012 0.007
+   new errors with S_9 <= 0: 2% (of all states 1%); near tie: 67% (16%); quiet: 75% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.40 0.04 0.01 0.00 0.01 0.15 0.18 0.23 0.26 0.16 | all states 0.50 0.07 0.02 0.01 0.02 0.15 0.14 0.13 0.12 0.11
+   deepest negative input, median: new errors 0.85, all states with a negative input 0.39
+   its input negative at the last step, by a_M = 0..9: 0.09 0.00 0.00 0.00 0.00 0.97 0.01 0.00 0.00 0.00
+   new-error rate: input negative at the last step 0.011; negative only earlier 0.008; never negative 0.000
+
+== neuron 12: accuracy 0.9525; new errors 0.18% of states, fixed 0.14%
+   wrong answer names: the maximum 12%; the third largest 59%; another input older than the runner-up 20%; another input younger than the runner-up 10%; of these, the newest input x_9 8%
+   new-error rate by a_S = 0..9: 0.001 0.002 0.001 0.002 0.001 0.002 0.002 0.003 0.002 0.002
+   new-error rate by a_M = 0..9: 0.002 0.002 0.001 0.001 0.002 0.002 0.002 0.002 0.002 0.001
+   new errors with S_9 <= 0: 20% (of all states 1%); near tie: 57% (16%); quiet: 53% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.70 0.30 0.17 0.14 0.17 0.19 0.14 0.10 0.06 0.06 | all states 0.50 0.18 0.08 0.04 0.05 0.07 0.06 0.04 0.03 0.01
+   deepest negative input, median: new errors 0.44, all states with a negative input 0.30
+   its input negative at the last step, by a_M = 0..9: 0.00 0.00 0.00 0.01 0.14 0.00 0.00 0.00 0.00 0.00
+   new-error rate: input negative at the last step 0.007; negative only earlier 0.003; never negative 0.000
+
+== neuron 13: accuracy 0.9528; new errors 0.05% of states, fixed 0.05%
+   wrong answer names: the maximum 19%; the third largest 62%; another input older than the runner-up 14%; another input younger than the runner-up 5%; of these, the newest input x_9 5%
+   new-error rate by a_S = 0..9: 0.001 0.001 0.001 0.001 0.000 0.000 0.000 0.000 0.000 0.001
+   new-error rate by a_M = 0..9: 0.001 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.001 0.002
+   new errors with S_9 <= 0: 14% (of all states 1%); near tie: 52% (16%); quiet: 53% (62%)
+   its input negative, by age 9..0 (step 0..9): in new errors 0.53 0.32 0.03 0.00 0.02 0.11 0.12 0.06 0.17 0.31 | all states 0.50 0.35 0.05 0.00 0.01 0.01 0.01 0.00 0.01 0.01
+   deepest negative input, median: new errors 0.26, all states with a negative input 0.04
+   its input negative at the last step, by a_M = 0..9: 0.02 0.00 0.00 0.00 0.00 0.00 0.00 0.01 0.02 0.03
+   new-error rate: input negative at the last step 0.019; negative only earlier 0.000; never negative 0.000
+
+== neuron 2: accuracy 0.9530; new errors 0.02% of states, fixed 0.02%
+   too few new errors to catalogue. Its input is negative at some step in 50.0% of sequences; of those, all inputs so far negative at that step in 44.2%
+

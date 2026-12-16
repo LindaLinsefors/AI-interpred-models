@@ -1,0 +1,43 @@
+new runner-up, a_new = 2, e >= 4: 105,703 states (seed 1219); no state change under the step in 100.0%; neuron 5 on at t_e+1 in 99.999%
+
+mean slope d(part)/d x_(t_e), by pattern of comparators (1, 6, 8) at t_e and comparator 7 off / on; last column off - on
+
+-- comparators 1 on, 6 on, 8 on: 4,502 states with 7 off, 33,905 with 7 on; e = 4..7 shares off [0.016 0.114 0.87  0.001] on [0.11  0.435 0.329 0.126]
+   neuron 4 fires at t_e (x above its threshold): 7 off 69.9%, 7 on 0.2%
+   carried (0.948 zeta(t_e))    off  -5.004   on  +0.100   off - on  -5.104
+   n5 <- comparator 1           off  +0.001   on  +0.001   off - on  +0.000
+   n5 <- comparator 6           off  -0.028   on  -0.028   off - on  -0.000
+   n5 <- comparator 7           off  +0.000   on  +1.326   off - on  -1.326
+   n5 <- comparator 8           off  +1.775   on  +1.775   off - on  +0.000
+   n5 <- other neurons of N     off  -0.021   on  -0.022   off - on  +0.001
+   n5 <- neuron 4               off  +1.429   on  +0.003   off - on  +1.426
+   n5 <- neurons 5, 9           off  +0.005   on  +0.004   off - on  +0.001
+   rest of the two steps        off  +0.384   on  -0.087   off - on  +0.471
+   zeta(t_e+2)                  off  -1.459   on  +3.071   off - on  -4.531
+
+-- comparators 1 on, 6 on, 8 off: 8,856 states with 7 off, 44,002 with 7 on; e = 4..7 shares off [0.09  0.902 0.008 0.   ] on [0.819 0.181 0.    0.   ]
+   neuron 4 fires at t_e (x above its threshold): 7 off 85.8%, 7 on 0.2%
+   carried (0.948 zeta(t_e))    off  -1.117   on  +3.984   off - on  -5.101
+   n5 <- comparator 1           off  +0.001   on  +0.001   off - on  +0.000
+   n5 <- comparator 6           off  -0.028   on  -0.028   off - on  -0.000
+   n5 <- comparator 7           off  +0.000   on  +1.326   off - on  -1.326
+   n5 <- comparator 8           off  +0.000   on  +0.000   off - on  +0.000
+   n5 <- other neurons of N     off  -0.024   on  -0.021   off - on  -0.003
+   n5 <- neuron 4               off  +1.755   on  +0.005   off - on  +1.750
+   n5 <- neurons 5, 9           off  +0.004   on  +0.004   off - on  -0.000
+   rest of the two steps        off  +0.897   on  +0.399   off - on  +0.498
+   zeta(t_e+2)                  off  +1.488   on  +5.670   off - on  -4.182
+
+-- comparators 1 off, 6 on, 8 off: 4,211 states with 7 off, 2,943 with 7 on; e = 4..7 shares off [0.997 0.003 0.    0.   ] on [0.999 0.001 0.    0.   ]
+   neuron 4 fires at t_e (x above its threshold): 7 off 99.4%, 7 on 19.5%
+   carried (0.948 zeta(t_e))    off  +0.215   on  +5.321   off - on  -5.106
+   n5 <- comparator 1           off  +0.000   on  +0.000   off - on  +0.000
+   n5 <- comparator 6           off  -0.028   on  -0.028   off - on  -0.000
+   n5 <- comparator 7           off  +0.000   on  +1.326   off - on  -1.326
+   n5 <- comparator 8           off  +0.000   on  +0.000   off - on  +0.000
+   n5 <- other neurons of N     off  -0.020   on  -0.022   off - on  +0.002
+   n5 <- neuron 4               off  +2.033   on  +0.399   off - on  +1.634
+   n5 <- neurons 5, 9           off  +0.005   on  +0.007   off - on  -0.002
+   rest of the two steps        off  +1.539   on  -0.406   off - on  +1.945
+   zeta(t_e+2)                  off  +3.744   on  +6.597   off - on  -2.852
+

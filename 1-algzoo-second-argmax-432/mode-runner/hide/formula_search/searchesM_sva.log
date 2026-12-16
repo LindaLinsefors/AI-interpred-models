@@ -1,0 +1,104 @@
+✓ Initialized. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-6mJgjWblCINd19EK88RUpt
+✓ Created objects.
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_modal_
+│   main.py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\spec_main
+│   .json
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_search
+│   .py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_main.p
+│   y
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_common
+│   .py
+├── 🔨 Created function gram.
+└── 🔨 Created function search_variant.
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+/root/fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+main_sva:
+   k = 1: best rss 1.17576e+07; 2093 groups
+   k = 2: best rss 2.49191e+06 (exact)
+   k = 3: best rss 1.7243e+06 (exact)
+   k = 4: best rss 1.02192e+06; gain 7.15e-03 of the case's variance
+   k = 5: best rss 802491; gain 2.23e-03 of the case's variance
+   k = 6: best rss 732896; gain 7.09e-04 of the case's variance
+   k = 7: best rss 686104; gain 4.76e-04 of the case's variance
+   k = 8: best rss 656892; gain 2.97e-04 of the case's variance
+   k = 9: best rss 633648; gain 2.37e-04 of the case's variance
+   k = 10: best rss 614235; gain 1.98e-04 of the case's variance
+   k = 11: best rss 595416; gain 1.92e-04 of the case's variance
+   k = 12: best rss 587439; gain 8.12e-05 of the case's variance
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-6mJgjWblCINd19EK88RUpt

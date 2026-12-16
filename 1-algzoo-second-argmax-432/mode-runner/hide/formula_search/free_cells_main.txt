@@ -1,0 +1,10 @@
+main case, S_t > 0: free per cell, variance left within the subset (fit / test)
+all main-case states, M_t, S_t: 1.594% / 1.600%
+all main-case states, M_t, S_t, S_prev+: 0.635% / 0.637%
+all main-case states, M_t, S_t, S_prev+ and S_prev- (raw S_prev): 0.628% / 0.630%
+after a new runner-up, M_t, S_t: 1.407% / 1.415%
+after a new runner-up, M_t, S_t, S_prev+: 0.586% / 0.590%
+after a new runner-up, M_t, S_t, S_prev+ and S_prev- (raw S_prev): 0.580% / 0.584%
+after an overtaking, M_t, S_t: 1.783% / 1.787%
+after an overtaking, M_t, S_t, S_prev+: 0.685% / 0.685%
+after an overtaking, M_t, S_t, S_prev+ and S_prev- (raw S_prev): 0.676% / 0.676%

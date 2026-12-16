@@ -1,0 +1,111 @@
+main-case states at t <= 8, S_t > 0, with a crossing: 2,108,780 (seed 1221).  Groups: kind, e, a_new, on/off pattern at x*, best other entry; groups with >= 400 states.
+Weighted mean coefficients on (M_t, S_t, S_prev+) of each part's contribution to x*; sd = weighted spread over groups of the coefficient on S_prev+.
+
+-- new runner-up, e = 1: 36 groups covering 99% of 445,398 states
+    runner: +0.26 +0.74 +0.08   sd on S_prev+ 0.05
+     level: -0.20 +0.01 +0.01   sd on S_prev+ 0.02
+     clock: -0.12 +0.11 -0.01   sd on S_prev+ 0.02
+      tape: +0.03 +0.18 -0.09   sd on S_prev+ 0.11
+      fast: +0.00 -0.01 +0.00   sd on S_prev+ 0.03
+    pulses: +0.00 -0.00 +0.00   sd on S_prev+ 0.01
+        x*: -0.03 +1.04 -0.01   sd on S_prev+ 0.08
+
+-- new runner-up, e = 2: 28 groups covering 98% of 279,895 states
+    runner: +0.22 +0.87 +0.07   sd on S_prev+ 0.04
+     level: -0.28 +0.02 -0.00   sd on S_prev+ 0.01
+     clock: -0.07 +0.06 -0.00   sd on S_prev+ 0.03
+      tape: +0.11 +0.10 -0.09   sd on S_prev+ 0.07
+      fast: +0.00 -0.01 +0.00   sd on S_prev+ 0.01
+    pulses: -0.00 +0.00 +0.00   sd on S_prev+ 0.00
+        x*: -0.02 +1.04 -0.03   sd on S_prev+ 0.03
+
+-- new runner-up, e = 3: 16 groups covering 97% of 164,145 states
+    runner: +0.21 +0.93 +0.09   sd on S_prev+ 0.03
+     level: -0.37 +0.04 +0.00   sd on S_prev+ 0.00
+     clock: +0.03 -0.03 -0.00   sd on S_prev+ 0.01
+      tape: +0.10 +0.10 -0.09   sd on S_prev+ 0.04
+      fast: +0.00 -0.01 -0.00   sd on S_prev+ 0.00
+    pulses: -0.00 +0.00 +0.00   sd on S_prev+ 0.00
+        x*: -0.03 +1.03 -0.00   sd on S_prev+ 0.04
+
+-- new runner-up, e = 4: 16 groups covering 94% of 87,015 states
+    runner: +0.25 +0.78 +0.15   sd on S_prev+ 0.05
+     level: -0.33 +0.03 -0.00   sd on S_prev+ 0.01
+     clock: -0.00 +0.01 -0.00   sd on S_prev+ 0.02
+      tape: +0.09 +0.22 -0.20   sd on S_prev+ 0.07
+      fast: -0.00 -0.01 +0.00   sd on S_prev+ 0.00
+    pulses: -0.00 -0.00 +0.00   sd on S_prev+ 0.00
+        x*: +0.00 +1.03 -0.05   sd on S_prev+ 0.03
+
+-- new runner-up, e = 5: 14 groups covering 90% of 40,662 states
+    runner: +0.23 +0.50 +0.37   sd on S_prev+ 0.08
+     level: -0.20 -0.01 +0.01   sd on S_prev+ 0.02
+     clock: -0.07 +0.06 +0.00   sd on S_prev+ 0.03
+      tape: +0.10 +0.42 -0.40   sd on S_prev+ 0.16
+      fast: +0.00 -0.02 +0.01   sd on S_prev+ 0.01
+    pulses: +0.00 -0.00 +0.00   sd on S_prev+ 0.01
+        x*: +0.06 +0.95 -0.01   sd on S_prev+ 0.11
+
+-- new runner-up, e = 6: 7 groups covering 89% of 11,846 states
+    runner: +0.41 +0.23 +0.65   sd on S_prev+ 0.17
+     level: -0.43 -0.11 +0.08   sd on S_prev+ 0.08
+     clock: +0.16 -0.10 -0.05   sd on S_prev+ 0.05
+      tape: -0.02 +0.85 -0.69   sd on S_prev+ 0.18
+      fast: +0.00 -0.01 -0.00   sd on S_prev+ 0.01
+    pulses: +0.00 -0.01 +0.01   sd on S_prev+ 0.01
+        x*: +0.12 +0.85 +0.00   sd on S_prev+ 0.03
+
+-- overtaking, e = 1: 52 groups covering 97% of 465,046 states
+    runner: +0.26 +0.77 +0.08   sd on S_prev+ 0.08
+     level: -0.27 +0.01 +0.01   sd on S_prev+ 0.02
+     clock: -0.08 +0.05 +0.00   sd on S_prev+ 0.02
+      tape: +0.05 +0.19 -0.05   sd on S_prev+ 0.09
+      fast: +0.01 -0.00 -0.00   sd on S_prev+ 0.03
+    pulses: +0.00 -0.00 -0.00   sd on S_prev+ 0.01
+        x*: -0.03 +1.01 +0.04   sd on S_prev+ 0.10
+
+-- overtaking, e = 2: 33 groups covering 97% of 293,469 states
+    runner: +0.23 +0.70 +0.06   sd on S_prev+ 0.02
+     level: -0.15 +0.01 +0.00   sd on S_prev+ 0.01
+     clock: -0.19 +0.14 +0.02   sd on S_prev+ 0.01
+      tape: +0.12 +0.16 -0.08   sd on S_prev+ 0.03
+      fast: +0.00 +0.00 -0.00   sd on S_prev+ 0.01
+    pulses: +0.00 -0.00 +0.00   sd on S_prev+ 0.00
+        x*: +0.01 +1.00 -0.00   sd on S_prev+ 0.02
+
+-- overtaking, e = 3: 32 groups covering 96% of 172,902 states
+    runner: +0.21 +0.68 +0.05   sd on S_prev+ 0.03
+     level: -0.12 +0.01 +0.00   sd on S_prev+ 0.01
+     clock: -0.26 +0.24 +0.01   sd on S_prev+ 0.02
+      tape: +0.18 +0.08 -0.08   sd on S_prev+ 0.04
+      fast: +0.01 -0.01 +0.00   sd on S_prev+ 0.01
+    pulses: +0.00 +0.00 +0.00   sd on S_prev+ 0.02
+        x*: +0.02 +1.00 -0.01   sd on S_prev+ 0.03
+
+-- overtaking, e = 4: 15 groups covering 96% of 93,450 states
+    runner: +0.16 +0.45 +0.11   sd on S_prev+ 0.03
+     level: +0.11 +0.00 -0.01   sd on S_prev+ 0.01
+     clock: -0.46 +0.43 +0.02   sd on S_prev+ 0.03
+      tape: +0.23 +0.08 -0.14   sd on S_prev+ 0.08
+      fast: -0.00 +0.00 +0.00   sd on S_prev+ 0.01
+    pulses: -0.00 +0.00 -0.00   sd on S_prev+ 0.00
+        x*: +0.03 +0.97 -0.01   sd on S_prev+ 0.05
+
+-- overtaking, e = 5: 8 groups covering 95% of 43,183 states
+    runner: +0.13 +0.28 +0.25   sd on S_prev+ 0.03
+     level: +0.13 +0.02 -0.02   sd on S_prev+ 0.02
+     clock: -0.51 +0.51 +0.01   sd on S_prev+ 0.01
+      tape: +0.24 +0.12 -0.20   sd on S_prev+ 0.09
+      fast: -0.00 +0.00 +0.00   sd on S_prev+ 0.02
+    pulses: -0.00 +0.01 -0.01   sd on S_prev+ 0.01
+        x*: -0.01 +0.94 +0.05   sd on S_prev+ 0.04
+
+-- overtaking, e = 6: 5 groups covering 95% of 11,769 states
+    runner: +0.10 +0.24 +0.55   sd on S_prev+ 0.12
+     level: -0.29 -0.06 +0.07   sd on S_prev+ 0.09
+     clock: -0.36 +0.65 -0.18   sd on S_prev+ 0.18
+      tape: +0.42 +0.27 -0.40   sd on S_prev+ 0.10
+      fast: +0.10 -0.19 +0.07   sd on S_prev+ 0.03
+    pulses: -0.00 +0.01 -0.01   sd on S_prev+ 0.02
+        x*: -0.02 +0.93 +0.10   sd on S_prev+ 0.03
+

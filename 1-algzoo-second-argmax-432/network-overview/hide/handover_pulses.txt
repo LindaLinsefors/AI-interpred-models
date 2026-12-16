@@ -1,0 +1,7 @@
+Overtaking events of handover.py (block A): 116,562 events.  Margin 'old max - old runner-up', event minus baseline,
+the piece of each pulse neuron, in score units per unit of the old maximum (mean).
+              te     te + 1     te + 2
+   neuron 4       0.06       0.00       0.00  
+   neuron 5      -0.00       0.23       0.01  
+   neuron 9      -0.00      -0.01       0.00  
+   sum            0.06       0.21       0.01    (handover.txt, row 'pulses': 0.06, 0.21, 0.01)

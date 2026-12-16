@@ -1,0 +1,208 @@
+===== A. Overtaking (x_te above the old maximum): 116,677 events =====
+
+1. Margin 'old max - old runner-up' by part, in units of the old maximum (mean).  base = x_te = 0, event = the real x_te
+                             base tebase te + 1base te + 2    even teeven te + 1even te + 2
+   level                        0.00       0.00      -0.00       0.00      -0.01      -0.05
+   runner                      -0.00      -0.00       0.00       0.26       0.20       0.18
+   clock                        0.68       1.62       2.51       0.06       0.24       0.32
+   h2                          -0.85      -0.99      -1.37       4.65       4.69       3.04
+   alt                         -0.16      -0.30      -0.47       0.07       0.08       0.26
+   h3                          -1.46      -1.40      -1.13       1.09       1.33       0.64
+   short                       -4.02      -5.37      -6.27      13.21      15.76      20.14
+   trans                       -0.39      -0.01       0.09       0.41       0.23      -0.73
+   echo                        -0.00      -0.00      -0.00      -0.02      -0.00       0.01
+   pulses                       0.00       0.00      -0.00       0.10       0.29       0.04
+   tape (4 modes)              -6.49      -8.05      -9.23      19.02      21.85      24.09
+   all parts                   -6.20      -6.45      -6.63      19.83      22.80      23.86
+
+1b. The same margin, event minus baseline (what the input x_te changed)
+                                  te     te + 1     te + 2
+   level                       -0.00      -0.02      -0.04
+   runner                       0.27       0.20       0.17
+   clock                       -0.62      -1.38      -2.19
+   h2                           5.50       5.69       4.41
+   alt                          0.23       0.37       0.73
+   h3                           2.55       2.73       1.77
+   short                       17.23      21.12      26.42
+   trans                        0.80       0.24      -0.82
+   echo                        -0.01      -0.00       0.01
+   pulses                       0.10       0.29       0.04
+   tape (4 modes)              25.51      29.91      33.32
+   all parts                   26.03      29.25      30.49
+
+1. Margin 'old max - new max' by part, in units of the old maximum (mean).  base = x_te = 0, event = the real x_te
+                             even teeven te + 1even te + 2
+   level                      -21.65      -5.76      -0.48
+   runner                      59.72       3.17      -3.64
+   clock                       -0.05      -1.75      -1.86
+   h2                           5.30       6.22       3.09
+   alt                          0.65       1.82      -0.16
+   h3                           3.47      11.61      -8.39
+   short                       13.02      18.40      25.79
+   trans                       -1.19      78.80       0.83
+   echo                       -59.46       0.51       0.33
+   pulses                      65.38     -73.93       0.03
+   tape (4 modes)              22.44      38.06      20.34
+   all parts                   65.18      39.09      15.55
+
+2. Change of the margin 'old max - old runner-up' at te against the baseline, by part (rows) and by term of the update rule (columns)
+                               inputcomparators offwave neurons clipped
+   level                       -0.00      -0.00       0.00
+   runner                      -0.00       0.27      -0.00
+   clock                        0.00      -0.63       0.01
+   h2                           0.01       5.41       0.08
+   alt                          0.00       0.18       0.05
+   h3                           0.00       2.30       0.25
+   short                       -0.01      17.23       0.01
+   trans                       -0.01       0.80       0.01
+   echo                         0.01      -0.02       0.00
+   tape (4 modes)               0.00      25.12       0.39
+   all modes                    0.00      25.53       0.40
+
+   neuron 4 read directly: 0.10
+
+3. Answer read at te + 0: share naming the old maximum / the old runner-up / the event input
+                             old max   old r-up    event x
+   event                        0.97       0.02       0.01
+   base                         0.00       0.88       0.10
+   event state, baseline's tape (4 modes)       0.04       0.65       0.19
+   baseline state, event's tape (4 modes)       0.96       0.03       0.00
+   event state, baseline's tape + trans + echo       0.02       0.94       0.00
+   baseline state, event's tape + trans + echo       0.20       0.01       0.80
+   event state, baseline's clock       0.96       0.02       0.02
+   baseline state, event's clock       0.00       0.89       0.07
+   event state, baseline's runner       0.77       0.02       0.21
+   baseline state, event's runner       0.01       0.91       0.07
+   event state, baseline's level       0.97       0.02       0.01
+   baseline state, event's level       0.00       0.89       0.09
+   event state, baseline's pulse neurons       0.39       0.01       0.61
+   baseline state, event's pulse neurons       0.02       0.94       0.00
+
+3. Answer read at te + 2: share naming the old maximum / the old runner-up / the event input
+                             old max   old r-up    event x
+   event                        0.98       0.01       0.01
+   base                         0.00       0.86       0.02
+   event state, baseline's tape (4 modes)       0.12       0.60       0.05
+   baseline state, event's tape (4 modes)       0.87       0.08       0.00
+   event state, baseline's tape + trans + echo       0.09       0.62       0.06
+   baseline state, event's tape + trans + echo       0.89       0.07       0.00
+   event state, baseline's clock       0.93       0.05       0.00
+   baseline state, event's clock       0.05       0.61       0.02
+   event state, baseline's runner       0.69       0.00       0.00
+   baseline state, event's runner       0.02       0.84       0.11
+   event state, baseline's level       0.98       0.01       0.01
+   baseline state, event's level       0.00       0.49       0.01
+   event state, baseline's pulse neurons       0.98       0.01       0.01
+   baseline state, event's pulse neurons       0.00       0.85       0.02
+
+===== B. New runner-up (x_te between old runner-up and old maximum): 104,801 events =====
+
+1. Margin 'new - old runner-up' by part, in units of the old maximum (mean).  base = x_te = 0, event = the real x_te
+                             base tebase te + 1base te + 2    even teeven te + 1even te + 2
+   level                       22.18       2.59       0.24      22.09       2.58       0.23
+   runner                     -37.26      -1.54       1.56     -43.96      -1.82       2.16
+   clock                        1.30       0.92       0.93       0.83       0.61       0.51
+   h2                          -1.28      -2.05      -2.54      -0.51      -2.22      -0.37
+   alt                         -0.41      -0.52      -0.59      -0.36      -0.49       0.07
+   h3                          -2.19      -1.93      -0.96      -1.49      -1.31       6.75
+   short                       -2.96      -4.23      -5.15      -1.22      -2.22       1.68
+   trans                       -0.16       0.69       0.73       0.73       1.51       3.29
+   echo                        11.51      -0.42      -0.17      37.63      -0.42      -0.19
+   pulses                       0.01       1.21      -0.00       0.01      18.46      -0.00
+   tape (4 modes)              -6.84      -8.74      -9.25      -3.58      -6.24       8.12
+   all parts                   -9.25      -5.29      -5.96      13.75      14.67      14.11
+
+1b. The same margin, event minus baseline (what the input x_te changed)
+                                  te     te + 1     te + 2
+   level                       -0.09      -0.01      -0.01
+   runner                      -6.70      -0.28       0.59
+   clock                       -0.47      -0.31      -0.42
+   h2                           0.77      -0.16       2.17
+   alt                          0.04       0.03       0.66
+   h3                           0.70       0.62       7.71
+   short                        1.74       2.01       6.83
+   trans                        0.89       0.82       2.55
+   echo                        26.12      -0.00      -0.02
+   pulses                      -0.00      17.25       0.00
+   tape (4 modes)               3.26       2.50      17.37
+   all parts                   23.00      19.97      20.08
+
+1. Margin 'new - max' by part, in units of the old maximum (mean).  base = x_te = 0, event = the real x_te
+                             even teeven te + 1even te + 2
+   level                       22.09       2.55       0.17
+   runner                     -44.19      -2.03       1.95
+   clock                        0.10      -1.21      -2.30
+   h2                          -2.27      -3.37      -0.48
+   alt                         -0.42      -0.27       0.63
+   h3                          -2.37      -1.70       6.37
+   short                       -0.95      -1.89       2.54
+   trans                        1.32       1.45       3.11
+   echo                        37.65      -0.41      -0.17
+   pulses                       0.00      18.52      -0.00
+   tape (4 modes)              -6.01      -7.23       9.07
+   all parts                   10.95      11.64      11.83
+
+2. Change of the margin 'new - old runner-up' at te against the baseline, by part (rows) and by term of the update rule (columns)
+                               inputcomparators offwave neurons clipped
+   level                       -0.06      -0.05       0.02
+   runner                      -0.54      -6.33       0.16
+   clock                       -0.02      -0.46       0.01
+   h2                          -0.04       0.80       0.02
+   alt                         -0.00       0.04       0.00
+   h3                          -0.03       0.70       0.03
+   short                       -0.04       1.79      -0.01
+   trans                        0.48       0.55      -0.14
+   echo                        37.05       0.00     -10.93
+   tape (4 modes)              -0.11       3.32       0.05
+   all modes                   36.80      -2.96     -10.84
+
+   neuron 4 read directly: 0.00
+
+3. Answer read at te + 0: share naming the old maximum / the old runner-up / the event input
+                             old max   old r-up    event x
+   event                        0.00       0.00       1.00
+   base                         0.00       0.79       0.18
+   event state, baseline's tape (4 modes)       0.00       0.03       0.97
+   baseline state, event's tape (4 modes)       0.45       0.41       0.10
+   event state, baseline's tape + trans + echo       0.00       0.89       0.06
+   baseline state, event's tape + trans + echo       0.00       0.00       1.00
+   event state, baseline's clock       0.00       0.00       1.00
+   baseline state, event's clock       0.00       0.81       0.15
+   event state, baseline's runner       0.00       0.00       1.00
+   baseline state, event's runner       0.00       0.89       0.06
+   event state, baseline's level       0.00       0.00       1.00
+   baseline state, event's level       0.00       0.79       0.17
+   event state, baseline's pulse neurons       0.00       0.00       1.00
+   baseline state, event's pulse neurons       0.00       0.79       0.18
+
+3. Answer read at te + 2: share naming the old maximum / the old runner-up / the event input
+                             old max   old r-up    event x
+   event                        0.00       0.02       0.97
+   base                         0.00       0.76       0.02
+   event state, baseline's tape (4 modes)       0.01       0.59       0.06
+   baseline state, event's tape (4 modes)       0.04       0.06       0.82
+   event state, baseline's tape + trans + echo       0.00       0.85       0.10
+   baseline state, event's tape + trans + echo       0.00       0.02       0.88
+   event state, baseline's clock       0.00       0.02       0.97
+   baseline state, event's clock       0.00       0.77       0.02
+   event state, baseline's runner       0.00       0.02       0.92
+   baseline state, event's runner       0.00       0.84       0.12
+   event state, baseline's level       0.00       0.02       0.97
+   baseline state, event's level       0.00       0.81       0.04
+   event state, baseline's pulse neurons       0.00       0.02       0.96
+   baseline state, event's pulse neurons       0.00       0.77       0.02
+
+(row names of block 3 in full: 'event state, baseline's <part>' and 'baseline state, event's <part>', parts in the order tape (4 modes), tape + trans + echo, clock, runner, level, pulse neurons)
+
+4. Worked example x = 0.8 -0.5 0.3 1.2 -1 0.9 -0.7 1.6 -0.2 0.4
+   t    x_t   M_t   S_t | level  runner  |clock|  phase | h[4]   h[5]   h[9] | top score | top of tape piece (inputs >= 2 old) | top of six-mode piece
+   0    0.8   0.8   nan |  0.00   -0.03    0.00   -106 |  8.13   0.00   0.00 |    x0     |    -   |    -
+   1   -0.5   0.8  -0.5 |  0.81    0.72    0.80      0 |  0.00   9.91   1.31 |    x0     |    -   |    -
+   2    0.3   0.8   0.3 |  0.75    2.41    0.58     25 |  0.00   0.00   0.00 |    x2     |   x0   |   x0
+   3    1.2   1.2   0.8 |  0.74    5.22    0.31     -8 |  4.40   4.84   0.00 |    x0     |   x0   |   x0
+   4   -1.0   1.2   0.8 |  1.15    6.41    0.61      9 |  0.00  10.69   2.02 |    x0     |   x0   |   x0
+   5    0.9   1.2   0.9 |  1.07    7.86    0.44     31 |  0.00   0.00   0.00 |    x5     |   x3   |   x3
+   6   -0.7   1.2   0.9 |  1.08    7.58    0.42     75 |  0.00   4.82   0.00 |    x5     |   x3   |   x3
+   7    1.6   1.6   1.2 |  1.02    9.77    0.11     47 |  4.64   0.00   0.00 |    x3     |   x3   |   x3
+   8   -0.2   1.6   1.2 |  1.49    9.95    0.47     13 |  0.00  10.30   1.78 |    x3     |   x3   |   x3
+   9    0.4   1.6   1.2 |  1.42   10.89    0.50     39 |  0.00   0.00   0.00 |    x3     |   x3   |   x3

@@ -1,0 +1,56 @@
+case 2: 66832 candidate groups (products=True)
+   k = 1: best fit 9.3134%
+   k = 2: best fit 4.1802%
+   k = 3: best fit 1.8252%
+   k = 4: best fit 0.5588%
+   k = 5: best fit 0.4312%
+k=1: lead (refit on my fit) fit 9.3856% test 9.3780% | reported 9.3619%
+   grid fit 9.3134% test 9.3075% (3 nums) | refined fit 9.2972% test 9.2911% (3 nums)
+      grid: 6.743*1.01^a(S_{t-2})*(0.9735)^a(S_{t-1})*S_t+
+      ref:  6.606*1.015^a(S_{t-2})*(0.975)^a(S_{t-1})*S_t+
+   grid fit 9.3134% test 9.3075% (3 nums) | refined fit 9.2972% test 9.2911% (3 nums)
+      grid: 6.743*1.01^a(S_{t-2})*(0.9735)^a(S_{t-1})*x_t+
+      ref:  6.606*1.015^a(S_{t-2})*(0.975)^a(S_{t-1})*x_t+
+   grid fit 9.3177% test 9.3125% (2 nums) | refined fit 9.2989% test 9.2930% (2 nums)
+      grid: 6.586*(1.01)^(a(S_{t-2})-2a(S_{t-1}))*x_t+
+      ref:  6.65*(1.013)^(a(S_{t-2})-2a(S_{t-1}))*x_t+
+k=2: lead (refit on my fit) fit 4.4607% test 4.4621% | reported 4.4711%
+   grid fit 4.1802% test 4.1810% (7 nums) | refined fit 4.1592% test 4.1620% (7 nums)
+      grid: 4.802*1.01^a(S_{t-1})*(0.9735)^(a(S_{t-1})-a(S_{t-2}))*S_t+ + 0.7433*[1.1^a(S_{t-1})*COS(15deg*a(S_{t-1})) phase 40.5deg]*x_{t-1}+
+      ref:  4.769*1.014^a(S_{t-1})*(0.9778)^(a(S_{t-1})-a(S_{t-2}))*S_t+ + 0.9999*[1.009^a(S_{t-1})*COS(18.71deg*a(S_{t-1})) phase 68.0deg]*x_{t-1}+
+   grid fit 4.1802% test 4.1810% (7 nums) | refined fit 4.1592% test 4.1620% (7 nums)
+      grid: 4.802*1.01^a(S_{t-1})*(0.9735)^(a(S_{t-1})-a(S_{t-2}))*x_t+ + 0.7433*[1.1^a(S_{t-1})*COS(15deg*a(S_{t-1})) phase 40.5deg]*x_{t-1}+
+      ref:  4.769*1.014^a(S_{t-1})*(0.9778)^(a(S_{t-1})-a(S_{t-2}))*x_t+ + 0.9999*[1.009^a(S_{t-1})*COS(18.71deg*a(S_{t-1})) phase 68.0deg]*x_{t-1}+
+   grid fit 4.1802% test 4.1810% (7 nums) | refined fit 4.1592% test 4.1620% (7 nums)
+      grid: 0.7433*[1.1^a(S_{t-1})*COS(15deg*a(S_{t-1})) phase 40.5deg]*M_t+ + 4.802*1.01^a(S_{t-1})*(0.9735)^(a(S_{t-1})-a(S_{t-2}))*S_t+
+      ref:  0.9999*[1.009^a(S_{t-1})*COS(18.71deg*a(S_{t-1})) phase 68.0deg]*M_t+ + 4.769*1.014^a(S_{t-1})*(0.9778)^(a(S_{t-1})-a(S_{t-2}))*S_t+
+k=3: lead (refit on my fit) fit 2.1611% test 2.1491% | reported 2.1688%
+   grid fit 1.8252% test 1.8134% (10 nums) | refined fit 1.7874% test 1.7745% (10 nums)
+      grid: 1.361*[1.1^(a(S_{t-1})-2a(M_{t-2}))*COS(15deg*(a(S_{t-1})-2a(M_{t-2}))) phase -63.1deg]*M_t+ + 2.488*[0.9735^a(S_{t-1})*COS(15deg*a(S_{t-1})) phase 42.8deg]*M_{t-2}+ + 4.049*(1.01)^mn(a(S_{t-1}),a(S_{t-2}))*S_t+
+      ref:  1.052*[1.047^(a(S_{t-1})-2a(M_{t-2}))*COS(4.539e-05deg*(a(S_{t-1})-2a(M_{t-2}))) phase -0.0deg]*M_t+ + 2.658*[0.9726^a(S_{t-1})*COS(20.89deg*a(S_{t-1})) phase 69.3deg]*M_{t-2}+ + 4.095*(1.005)^mn(a(S_{t-1}),a(S_{t-2}))*S_t+
+   grid fit 1.8252% test 1.8134% (10 nums) | refined fit 1.7874% test 1.7745% (10 nums)
+      grid: 1.361*[1.1^(a(S_{t-1})-2a(M_{t-2}))*COS(15deg*(a(S_{t-1})-2a(M_{t-2}))) phase -63.1deg]*M_t+ + 2.488*[0.9735^a(S_{t-1})*COS(15deg*a(S_{t-1})) phase 42.8deg]*M_{t-2}+ + 4.049*(1.01)^mn(a(S_{t-1}),a(S_{t-2}))*S_t+
+      ref:  1.052*[1.047^(a(S_{t-1})-2a(M_{t-2}))*COS(4.539e-05deg*(a(S_{t-1})-2a(M_{t-2}))) phase -0.0deg]*M_t+ + 2.658*[0.9726^a(S_{t-1})*COS(20.89deg*a(S_{t-1})) phase 69.3deg]*M_{t-2}+ + 4.095*(1.005)^mn(a(S_{t-1}),a(S_{t-2}))*S_t+
+   grid fit 1.8252% test 1.8134% (10 nums) | refined fit 1.7874% test 1.7745% (10 nums)
+      grid: 1.361*[1.1^(a(S_{t-1})-2a(M_{t-2}))*COS(15deg*(a(S_{t-1})-2a(M_{t-2}))) phase -63.1deg]*M_t+ + 2.488*[0.9735^a(S_{t-1})*COS(15deg*a(S_{t-1})) phase 42.8deg]*M_{t-2}+ + 4.049*(1.01)^mn(a(S_{t-1}),a(S_{t-2}))*S_t+
+      ref:  1.052*[1.047^(a(S_{t-1})-2a(M_{t-2}))*COS(4.539e-05deg*(a(S_{t-1})-2a(M_{t-2}))) phase -0.0deg]*M_t+ + 2.658*[0.9726^a(S_{t-1})*COS(20.89deg*a(S_{t-1})) phase 69.3deg]*M_{t-2}+ + 4.095*(1.005)^mn(a(S_{t-1}),a(S_{t-2}))*S_t+
+k=4: lead (refit on my fit) fit 1.0980% test 1.0976% | reported 1.1007%
+   grid fit 0.5588% test 0.5603% (12 nums) | refined fit 0.5500% test 0.5514% (12 nums)
+      grid: 0.9432*(1.01)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.284*[0.837^(a(S_{t-1})-2a(M_{t-2}))*COS(25deg*(a(S_{t-1})-2a(M_{t-2}))) phase -45.4deg]*M_{t-2}+ + 4.414*1.01^a(S_{t-2})*(0.9735)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.5982*1.01^a(S_{t-2})*(0.735)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+      ref:  0.9438*(1.002)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.367*[0.84^(a(S_{t-1})-2a(M_{t-2}))*COS(22.68deg*(a(S_{t-1})-2a(M_{t-2}))) phase -31.7deg]*M_{t-2}+ + 4.383*0.9997^a(S_{t-2})*(0.9837)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.6353*1.012^a(S_{t-2})*(0.7435)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+   grid fit 0.5588% test 0.5603% (12 nums) | refined fit 0.5500% test 0.5514% (12 nums)
+      grid: 0.9432*(1.01)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.284*[0.837^(a(S_{t-1})-2a(M_{t-2}))*COS(25deg*(a(S_{t-1})-2a(M_{t-2}))) phase -45.4deg]*M_{t-2}+ + 4.414*1.01^a(S_{t-2})*(0.9735)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.5982*1.01^a(S_{t-2})*(0.735)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+      ref:  0.9438*(1.002)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.367*[0.84^(a(S_{t-1})-2a(M_{t-2}))*COS(22.68deg*(a(S_{t-1})-2a(M_{t-2}))) phase -31.7deg]*M_{t-2}+ + 4.383*0.9997^a(S_{t-2})*(0.9837)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.6353*1.012^a(S_{t-2})*(0.7435)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+   grid fit 0.5588% test 0.5603% (12 nums) | refined fit 0.5500% test 0.5514% (12 nums)
+      grid: 0.9432*(1.01)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.284*[0.837^(a(S_{t-1})-2a(M_{t-2}))*COS(25deg*(a(S_{t-1})-2a(M_{t-2}))) phase -45.4deg]*M_{t-2}+ + 4.414*1.01^a(S_{t-2})*(0.9735)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.5982*1.01^a(S_{t-2})*(0.735)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+      ref:  0.9438*(1.002)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.367*[0.84^(a(S_{t-1})-2a(M_{t-2}))*COS(22.68deg*(a(S_{t-1})-2a(M_{t-2}))) phase -31.7deg]*M_{t-2}+ + 4.383*0.9997^a(S_{t-2})*(0.9837)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.6353*1.012^a(S_{t-2})*(0.7435)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+k=5: lead (refit on my fit) fit 0.5065% test 0.5059% | reported 0.5088%
+   grid fit 0.4312% test 0.4325% (13 nums) | refined fit 0.4267% test 0.4281% (13 nums)
+      grid: 1.016*(1.01)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.185*[1.2^a(S_{t-1})*COS(25deg*a(S_{t-1})) phase 42.5deg]*M_{t-2}+ + 0.02612*sq(mx(a(S_{t-1}),a(S_{t-2})))*M_{t-2}- + 4.375*1.01^a(S_{t-2})*(0.9735)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.7448*0.9735^a(S_{t-1})*(0.735)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+      ref:  1.016*(1.003)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.244*[1.202^a(S_{t-1})*COS(23.28deg*a(S_{t-1})) phase 33.2deg]*M_{t-2}+ + 0.02592*sq(mx(a(S_{t-1}),a(S_{t-2})))*M_{t-2}- + 4.336*1.005^a(S_{t-2})*(0.9798)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.6879*1.005^a(S_{t-1})*(0.7491)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+   grid fit 0.4312% test 0.4325% (13 nums) | refined fit 0.4267% test 0.4281% (13 nums)
+      grid: 1.016*(1.01)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.185*[1.2^a(S_{t-1})*COS(25deg*a(S_{t-1})) phase 42.5deg]*M_{t-2}+ + 0.02612*sq(mx(a(S_{t-1}),a(S_{t-2})))*M_{t-2}- + 4.375*1.01^a(S_{t-2})*(0.9735)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.7448*0.9735^a(S_{t-1})*(0.735)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+      ref:  1.016*(1.003)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.244*[1.202^a(S_{t-1})*COS(23.28deg*a(S_{t-1})) phase 33.2deg]*M_{t-2}+ + 0.02592*sq(mx(a(S_{t-1}),a(S_{t-2})))*M_{t-2}- + 4.336*1.005^a(S_{t-2})*(0.9798)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.6879*1.005^a(S_{t-1})*(0.7491)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+   grid fit 0.4312% test 0.4325% (13 nums) | refined fit 0.4267% test 0.4281% (13 nums)
+      grid: 1.016*(1.01)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.185*[1.2^a(S_{t-1})*COS(25deg*a(S_{t-1})) phase 42.5deg]*M_{t-2}+ + 0.02612*sq(mx(a(S_{t-1}),a(S_{t-2})))*M_{t-2}- + 4.375*1.01^a(S_{t-2})*(0.9735)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.7448*0.9735^a(S_{t-1})*(0.735)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+
+      ref:  1.016*(1.003)^(a(S_{t-1})-a(S_{t-2}))*M_t+ + 1.244*[1.202^a(S_{t-1})*COS(23.28deg*a(S_{t-1})) phase 33.2deg]*M_{t-2}+ + 0.02592*sq(mx(a(S_{t-1}),a(S_{t-2})))*M_{t-2}- + 4.336*1.005^a(S_{t-2})*(0.9798)^mx(a(S_{t-1}),a(S_{t-2}))*S_t+ + 0.6879*1.005^a(S_{t-1})*(0.7491)^(a(S_{t-1})-2a(M_{t-2}))*S_{t-2}+

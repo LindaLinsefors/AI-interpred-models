@@ -1,0 +1,40 @@
+main-case states, t <= 8, S_t > 0, S_prev > 0: 559,972 (seed 1224); with both readouts and linear: 90.3%
+check: before the event the comparison value x*_before is S_prev within 10% of (M_old - S_prev) in 89.1% of states
+contribution of each mode part of S_prev's footprint (before the event) to the comparison value; means, e = 1..6
+
+== new runner-up: states per e  70187  72054  53733  32607  16481   5211
+   before the event (g_before . c_k)
+      runner                 +0.669  +0.421  +0.382  +0.384  +0.525  +0.577
+      level                  -2.416  +0.015  -0.000  +0.008  +0.012  +0.020
+      clock                  -0.051  +0.057  -0.203  -0.083  +0.059  +0.002
+      tape (4 modes)         +0.158  +0.005  -0.032  -0.090  +0.071  +0.143
+      fast (trans, echo)     +1.908  +0.467  +0.703  +0.544  +0.257  +0.208
+      pulse neurons          +0.651  +0.000  +0.163  +0.256  +0.121  +0.114
+      total                  +0.919  +0.964  +1.014  +1.019  +1.045  +1.064
+   after, at step t (G . c_k)
+      runner                 +0.704  -0.089  -0.086  -0.096  -0.034  -0.040
+      level                  +2.561  -0.000  -0.001  -0.002  -0.006  -0.004
+      clock                  -0.001  +0.054  +0.050  +0.059  +0.021  -0.007
+      tape (4 modes)         +0.052  +0.049  +0.055  +0.021  -0.000  +0.001
+      fast (trans, echo)     -3.368  -0.051  -0.004  -0.005  -0.010  -0.003
+      pulse neurons          +0.027  +0.002  -0.013  -0.017  -0.001  -0.002
+      total                  -0.025  -0.035  +0.003  -0.041  -0.030  -0.056
+
+== overtaking: states per e  71854  73403  55526  33328  16404   4604
+   before the event (g_before . c_k)
+      runner                 +0.603  +0.435  +0.401  +0.454  +0.580  +0.660
+      level                  -2.095  +0.018  +0.000  +0.003  +0.008  +0.020
+      clock                  -0.041  +0.042  -0.178  -0.098  +0.065  +0.008
+      tape (4 modes)         +0.122  +0.013  -0.041  -0.091  +0.025  +0.097
+      fast (trans, echo)     +1.741  +0.485  +0.643  +0.528  +0.252  +0.162
+      pulse neurons          +0.633  +0.002  +0.176  +0.229  +0.106  +0.116
+      total                  +0.963  +0.995  +1.001  +1.025  +1.036  +1.063
+   after, at step t (G . c_k)
+      runner                 -0.881  +0.119  +0.531  +0.449  +0.203  +0.094
+      level                  -2.234  -0.008  -0.002  -0.001  -0.026  -0.037
+      clock                  -0.020  -0.218  -0.818  -0.643  -0.240  -0.240
+      tape (4 modes)         -0.012  +0.152  +0.333  +0.226  +0.140  +0.257
+      fast (trans, echo)     +4.137  -0.045  -0.071  -0.060  -0.015  +0.027
+      pulse neurons          -0.969  -0.002  -0.007  -0.004  -0.002  -0.009
+      total                  +0.021  -0.002  -0.034  -0.033  +0.060  +0.091
+

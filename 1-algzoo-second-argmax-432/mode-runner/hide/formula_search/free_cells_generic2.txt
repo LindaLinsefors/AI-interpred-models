@@ -1,0 +1,17 @@
+main case, S_t > 0: free per cell, variance left within the group on the test set: M, S, S_prev+ | + pdf(S), S cdf(S)
+new runner-up, all: 0.590% | 0.542%
+new runner-up, e=1: 0.525% | 0.476%
+new runner-up, e=2: 0.489% | 0.443%
+new runner-up, e=3: 0.538% | 0.502%
+new runner-up, e=4: 0.540% | 0.499%
+new runner-up, e=5: 1.087% | 1.030%
+new runner-up, e=6: 2.506% | 2.348%
+new runner-up, e=7: 2.741% | 2.571%
+overtaking, all: 0.685% | 0.622%
+overtaking, e=1: 0.615% | 0.546%
+overtaking, e=2: 0.460% | 0.401%
+overtaking, e=3: 0.420% | 0.365%
+overtaking, e=4: 0.806% | 0.750%
+overtaking, e=5: 2.092% | 2.017%
+overtaking, e=6: 3.993% | 3.905%
+overtaking, e=7: 4.801% | 4.708%

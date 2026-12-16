@@ -1,0 +1,40 @@
+✓ Initialized. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-Nb0NzCUTciCAQnn4qKRTIB
+✓ Created objects.
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_modal.
+│   py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\spec.json
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_search
+│   .py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_common
+│   .py
+├── 🔨 Created function gram.
+└── 🔨 Created function search_case.
+case 0 seed 1: 1,000,820 of 20,000,000 states
+case 0 seed 2: 999,770 of 20,000,000 states
+case 0 seed 5: 999,608 of 20,000,000 states
+case 1 seed 1: 2,572,868 of 20,000,000 states
+case 1 seed 2: 2,573,982 of 20,000,000 states
+case 1 seed 5: 2,573,620 of 20,000,000 states
+case 2 seed 1: 999,309 of 20,000,000 states
+case 2 seed 2: 999,878 of 20,000,000 states
+case 2 seed 5: 999,354 of 20,000,000 states
+case 3 seed 1: 2,573,368 of 20,000,000 states
+case 3 seed 2: 2,571,883 of 20,000,000 states
+case 3 seed 5: 2,574,315 of 20,000,000 states
+case 4 seed 1: 2,572,949 of 20,000,000 states
+case 4 seed 2: 2,571,560 of 20,000,000 states
+case 4 seed 5: 2,574,422 of 20,000,000 states
+case 5 seed 1: 2,571,374 of 20,000,000 states
+case 5 seed 2: 2,573,526 of 20,000,000 states
+case 5 seed 5: 2,568,752 of 20,000,000 states
+case 6 seed 1: 7,709,312 of 20,000,000 states
+case 6 seed 2: 7,709,401 of 20,000,000 states
+case 6 seed 5: 7,709,929 of 20,000,000 states
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-Nb0NzCUTciCAQnn4qKRTIB

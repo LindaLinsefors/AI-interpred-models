@@ -1,0 +1,173 @@
+main case, S_t > 0, a_new = 2: 561,034 states (seed 1216).  Neuron 5 on at t_e+1 in 99.9957% of them.
+runner eigenvalue 0.9735, lambda^2 = 0.9477; neuron-5 route runner -> runner per unit of zeta(t_e): -0.4031 (weights: -0.403); carry two steps = 0.5445
+
+Coefficients on (M_t, S_t, S_prev+) of each term, per kind and e (zeta in units of w_4).
+
+-- new runner-up, e = 1 (95,748 states)
+   zeta(t_e)              +1.03   +4.06   +1.97
+   lambda^2 zeta(t_e)     +0.97   +3.85   +1.86
+   n5 <- runner           -0.41   -1.64   -0.79
+   n5 <- level            +0.89   +0.02   -0.07
+   n5 <- trans+echo       +0.46   +2.61   +0.04
+   n5 <- neuron 4         -0.00   +0.00   +0.00
+   n5 <- neurons 5, 9     -0.80   +0.01   +0.31
+   n5 <- tape+clock       +0.02   +0.32   -0.11
+   rest                   +1.18   +0.67   -0.71
+   zeta(t_e+2)            +2.30   +5.84   +0.53
+
+-- new runner-up, e = 2 (67,009 states)
+   zeta(t_e)              +1.62   +4.44   +1.98
+   lambda^2 zeta(t_e)     +1.53   +4.21   +1.88
+   n5 <- runner           -0.65   -1.79   -0.80
+   n5 <- level            +0.82   +0.01   -0.05
+   n5 <- trans+echo       +0.20   +2.91   -0.01
+   n5 <- neuron 4         -0.00   +0.00   +0.00
+   n5 <- neurons 5, 9     -0.02   +0.01   -0.19
+   n5 <- tape+clock       -0.06   +0.66   -0.33
+   rest                   -0.02   +0.53   -0.08
+   zeta(t_e+2)            +1.80   +6.54   +0.42
+
+-- new runner-up, e = 3 (46,992 states)
+   zeta(t_e)              +1.65   +5.21   +1.10
+   lambda^2 zeta(t_e)     +1.56   +4.94   +1.05
+   n5 <- runner           -0.66   -2.10   -0.44
+   n5 <- level            +0.82   -0.02   -0.02
+   n5 <- trans+echo       +0.04   +2.97   +0.09
+   n5 <- neuron 4         -0.00   +0.01   -0.00
+   n5 <- neurons 5, 9     -0.02   +0.00   -0.20
+   n5 <- tape+clock       -0.07   +0.46   -0.17
+   rest                   -0.10   +0.42   +0.22
+   zeta(t_e+2)            +1.57   +6.68   +0.52
+
+-- new runner-up, e = 4 (31,939 states)
+   zeta(t_e)              +1.73   +3.97   +2.50
+   lambda^2 zeta(t_e)     +1.64   +3.76   +2.37
+   n5 <- runner           -0.70   -1.60   -1.01
+   n5 <- level            +0.84   -0.04   -0.03
+   n5 <- trans+echo       +0.04   +2.94   +0.11
+   n5 <- neuron 4         -0.02   +0.07   -0.04
+   n5 <- neurons 5, 9     -0.01   +0.01   -0.11
+   n5 <- tape+clock       +0.06   -0.00   +0.06
+   rest                   -0.12   +0.61   -0.30
+   zeta(t_e+2)            +1.72   +5.75   +1.05
+
+-- new runner-up, e = 5 (20,801 states)
+   zeta(t_e)              +1.62   +1.31   +4.99
+   lambda^2 zeta(t_e)     +1.54   +1.24   +4.73
+   n5 <- runner           -0.65   -0.53   -2.01
+   n5 <- level            +0.85   -0.03   -0.05
+   n5 <- trans+echo       +0.14   +2.65   +0.27
+   n5 <- neuron 4         -0.08   +0.24   -0.13
+   n5 <- neurons 5, 9     -0.02   +0.01   -0.09
+   n5 <- tape+clock       +0.11   -0.16   +0.06
+   rest                   -0.10   +0.33   +0.01
+   zeta(t_e+2)            +1.80   +3.74   +2.78
+
+-- new runner-up, e = 6 (12,370 states)
+   zeta(t_e)              +2.28   -1.61   +6.68
+   lambda^2 zeta(t_e)     +2.16   -1.53   +6.33
+   n5 <- runner           -0.92   +0.65   -2.69
+   n5 <- level            +0.86   -0.01   -0.07
+   n5 <- trans+echo       +0.24   +2.32   +0.43
+   n5 <- neuron 4         -0.14   +0.43   -0.22
+   n5 <- neurons 5, 9     -0.02   -0.01   -0.11
+   n5 <- tape+clock       +0.13   -0.26   +0.16
+   rest                   -0.05   +0.19   +0.17
+   zeta(t_e+2)            +2.26   +1.79   +3.99
+
+-- new runner-up, e = 7 (5,534 states)
+   zeta(t_e)              +2.30   -1.67   +6.26
+   lambda^2 zeta(t_e)     +2.18   -1.58   +5.93
+   n5 <- runner           -0.93   +0.67   -2.52
+   n5 <- level            +0.86   +0.01   -0.09
+   n5 <- trans+echo       +0.28   +2.22   +0.45
+   n5 <- neuron 4         -0.14   +0.43   -0.21
+   n5 <- neurons 5, 9     -0.01   -0.01   -0.15
+   n5 <- tape+clock       +0.02   -0.17   +0.20
+   rest                   +0.01   -0.19   +0.52
+   zeta(t_e+2)            +2.26   +1.38   +4.13
+
+-- overtaking, e = 1 (95,720 states)
+   zeta(t_e)              -0.02   +5.38   +1.73
+   lambda^2 zeta(t_e)     -0.02   +5.10   +1.64
+   n5 <- runner           +0.01   -2.17   -0.70
+   n5 <- level            -0.00   +0.91   -0.07
+   n5 <- trans+echo       -0.01   +3.11   +0.03
+   n5 <- neuron 4         +2.05   -2.02   +0.00
+   n5 <- neurons 5, 9     +0.00   -0.80   +0.31
+   n5 <- tape+clock       +0.00   +0.43   -0.21
+   rest                   +0.10   +1.41   -0.60
+   zeta(t_e+2)            +2.13   +5.98   +0.40
+
+-- overtaking, e = 2 (67,168 states)
+   zeta(t_e)              -0.05   +6.52   +1.56
+   lambda^2 zeta(t_e)     -0.04   +6.18   +1.48
+   n5 <- runner           +0.02   -2.63   -0.63
+   n5 <- level            +0.00   +0.84   -0.06
+   n5 <- trans+echo       +0.00   +3.06   +0.05
+   n5 <- neuron 4         +2.05   -2.00   +0.01
+   n5 <- neurons 5, 9     +0.00   -0.02   -0.18
+   n5 <- tape+clock       +0.01   +0.66   -0.38
+   rest                   +0.06   +0.11   +0.05
+   zeta(t_e+2)            +2.09   +6.20   +0.34
+
+-- overtaking, e = 3 (46,903 states)
+   zeta(t_e)              -0.05   +7.07   +0.99
+   lambda^2 zeta(t_e)     -0.05   +6.70   +0.94
+   n5 <- runner           +0.02   -2.85   -0.40
+   n5 <- level            +0.00   +0.80   -0.01
+   n5 <- trans+echo       -0.01   +3.04   +0.07
+   n5 <- neuron 4         +2.04   -1.96   -0.04
+   n5 <- neurons 5, 9     -0.00   -0.02   -0.17
+   n5 <- tape+clock       +0.00   +0.43   -0.23
+   rest                   +0.05   +0.01   +0.25
+   zeta(t_e+2)            +2.06   +6.14   +0.41
+
+-- overtaking, e = 4 (31,797 states)
+   zeta(t_e)              -0.06   +5.46   +2.76
+   lambda^2 zeta(t_e)     -0.05   +5.17   +2.61
+   n5 <- runner           +0.02   -2.20   -1.11
+   n5 <- level            -0.00   +0.79   -0.01
+   n5 <- trans+echo       -0.00   +2.76   +0.32
+   n5 <- neuron 4         +2.05   -1.79   -0.20
+   n5 <- neurons 5, 9     +0.00   -0.01   -0.11
+   n5 <- tape+clock       -0.00   +0.00   +0.11
+   rest                   -0.01   +0.30   -0.23
+   zeta(t_e+2)            +2.00   +5.03   +1.39
+
+-- overtaking, e = 5 (21,113 states)
+   zeta(t_e)              -0.13   +2.51   +5.39
+   lambda^2 zeta(t_e)     -0.13   +2.38   +5.11
+   n5 <- runner           +0.05   -1.01   -2.17
+   n5 <- level            -0.00   +0.80   -0.02
+   n5 <- trans+echo       -0.01   +2.38   +0.64
+   n5 <- neuron 4         +2.05   -1.56   -0.39
+   n5 <- neurons 5, 9     -0.00   -0.01   -0.08
+   n5 <- tape+clock       -0.03   -0.30   +0.30
+   rest                   +0.03   +0.07   -0.11
+   zeta(t_e+2)            +1.97   +2.73   +3.28
+
+-- overtaking, e = 6 (12,416 states)
+   zeta(t_e)              -0.20   -0.31   +7.57
+   lambda^2 zeta(t_e)     -0.19   -0.29   +7.18
+   n5 <- runner           +0.08   +0.12   -3.05
+   n5 <- level            -0.00   +0.83   -0.05
+   n5 <- trans+echo       -0.00   +2.07   +0.88
+   n5 <- neuron 4         +2.04   -1.40   -0.51
+   n5 <- neurons 5, 9     +0.00   -0.03   -0.09
+   n5 <- tape+clock       -0.04   -0.33   +0.34
+   rest                   +0.05   -0.21   +0.24
+   zeta(t_e+2)            +1.94   +0.76   +4.93
+
+-- overtaking, e = 7 (5,524 states)
+   zeta(t_e)              -0.43   -0.96   +8.08
+   lambda^2 zeta(t_e)     -0.41   -0.91   +7.66
+   n5 <- runner           +0.18   +0.39   -3.26
+   n5 <- level            +0.01   +0.85   -0.06
+   n5 <- trans+echo       -0.00   +1.98   +0.93
+   n5 <- neuron 4         +2.04   -1.39   -0.51
+   n5 <- neurons 5, 9     -0.00   -0.02   -0.12
+   n5 <- tape+clock       -0.01   -0.31   +0.34
+   rest                   -0.01   -0.04   +0.25
+   zeta(t_e+2)            +1.79   +0.57   +5.23
+

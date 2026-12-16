@@ -1,0 +1,6 @@
+C:\Users\linda\VS Code Workspace\AI interpred models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_search.py:69: RuntimeWarning: divide by zero encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+C:\Users\linda\VS Code Workspace\AI interpred models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_search.py:69: RuntimeWarning: invalid value encountered in divide
+  g2 = (d2 * r1 ** 2 - 2 * off * r1 * r2 + d1 * r2 ** 2) / det
+case 0 k=4: lead best fit 0.54102%; mine: 0.54102% [229, 381, 384, 611]; 0.55169% [222, 387, 407, 611]; 0.56036% [279, 381, 387, 582]
+case 0 k=5: lead best fit 0.39320%; mine: 0.39320% [229, 381, 384, 569, 611]; 0.40992% [279, 381, 387, 569, 582]; 0.45462% [229, 381, 387, 600, 635]

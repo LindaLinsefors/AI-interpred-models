@@ -1,0 +1,63 @@
+300,000 sequences of N(0,1) inputs, all ten steps (seed 1226).
+
+A. Reads from (mode rows): share of each source in the step's change of the coordinate, steps t = 1..9
+mode                      input             neuron 4             neuron 5             neuron 9      comparators off  other non-pulse off
+level                     0.000                0.965                0.027                0.006                0.007               -0.004
+runner                    0.025                0.108                0.369               -0.011                0.579               -0.071
+clock                     0.002                0.816                0.019               -0.006                0.166                0.004
+h2                        0.001                0.380                0.580                0.033                0.103               -0.097
+alt                       0.001                0.272                0.725                0.123                0.077               -0.198
+h3                        0.002                0.348                0.696                0.067                0.065               -0.178
+short                     0.004                0.356                0.338               -0.036                0.394               -0.055
+trans                     0.034                0.892                0.080               -0.012                0.028               -0.022
+echo                      1.094               -0.000                0.002                0.000               -0.095               -0.001
+
+B. Reads from (pulse rows): share of each source in the variance of the neuron's pre-activation, steps 1..9;
+   first line all steps, second line only the steps on which the neuron fires
+neuron        input     level    runner     clock      tape transient      echo        n4        n5        n9
+n4 all       0.686     0.213     0.049     0.011    -0.004     0.000    -0.000     0.047    -0.000    -0.001
+n4 fires     0.793     0.141     0.033     0.005    -0.003     0.000    -0.000     0.031    -0.000    -0.000
+n5 all       0.000    -0.049     0.133    -0.002     0.005    -0.015     0.754     0.167     0.009    -0.001
+n5 fires     0.001    -0.026    -0.044    -0.002     0.024    -0.045     0.281     0.780     0.034    -0.004
+n9 all       0.000     0.296     0.069     0.013     0.001    -0.020     0.637     0.003    -0.001     0.001
+n9 fires     0.038   -13.765    -4.928    -0.321     0.276    -0.547    19.686     0.560     0.050    -0.049
+
+   neuron 9 by single neuron of h_(t-1): mean contribution W[9,n] h_(t-1)[n] on steps it fires / does not fire
+      neuron  0 (W[9,n] = -0.03): fires   -0.09   silent   -0.22
+      neuron  1 (W[9,n] = -0.36): fires   -0.01   silent   -4.55
+      neuron  4 (W[9,n] = +0.15): fires   +1.06   silent   +0.00
+      neuron  6 (W[9,n] = -0.09): fires   -0.00   silent   -1.17
+      neuron  7 (W[9,n] = -5.03): fires   -0.01   silent  -90.59
+      neuron  8 (W[9,n] = -1.09): fires   -0.00   silent  -13.62
+      neuron  9 (W[9,n] = -0.55): fires   -0.07   silent   -0.25
+      neuron 10 (W[9,n] = +0.03): fires   +0.18   silent   +0.44
+      neuron 11 (W[9,n] = +0.05): fires   +0.22   silent   +0.53
+      neuron 14 (W[9,n] = +0.11): fires   +0.32   silent   +1.17
+      input (w_9 = -0.23): fires   +0.01   silent   -0.00
+   neuron 9 fires on 23.6% of steps; when it fires, comparators 7 and 8 were both off one step before in 98.3%; when both were off, it fires in 97.4%
+   neuron 9 fires in 97.5% of the steps after a new maximum and in 0.6% of the others; 98.0% of its firings follow a new maximum
+   neuron 5 by single neuron of h_(t-1) (and the input): mean contribution on steps it fires / does not fire
+      neuron  0 (W[5,n] = +0.22): fires   +1.16   silent   +1.44
+      neuron  2 (W[5,n] = -0.03): fires   -0.41   silent   -0.56
+      neuron  3 (W[5,n] = -0.20): fires   -0.36   silent   -0.51
+      neuron  4 (W[5,n] = +1.19): fires   +5.15   silent   +0.00
+      neuron  5 (W[5,n] = -0.42): fires   -1.31   silent   -1.48
+      neuron  7 (W[5,n] = -0.59): fires   -1.87   silent  -12.34
+      neuron  8 (W[5,n] = -0.85): fires   -0.60   silent  -13.08
+      neuron 10 (W[5,n] = +0.12): fires   +1.33   silent   +1.49
+      neuron 11 (W[5,n] = +0.33): fires   +2.76   silent   +2.87
+      neuron 12 (W[5,n] = +0.26): fires   +1.78   silent   +1.89
+      neuron 14 (W[5,n] = +0.20): fires   +1.28   silent   +2.23
+      input (w_5 = -0.28): fires   +0.00   silent   -0.00
+
+C. Read by, the scores: final states with S_9 > 0: 296,752; accuracy 0.961
+   share of answers changed when the part's piece of the scores is removed | replaced by its mean over states
+      level       0.125 |  0.078
+      runner      0.449 |  0.127
+      clock       0.069 |  0.067
+      tape        0.767 |  0.747
+      transient   0.219 |  0.249
+      echo        0.137 |  0.137
+      n4          0.046 |  0.031
+      n5          0.105 |  0.180
+      n9          0.009 |  0.014

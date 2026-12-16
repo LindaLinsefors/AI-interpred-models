@@ -1,0 +1,18 @@
+main case, S_t > 0.  Free per cell (cell = the two ages) plus extra columns per cell; fit seed 51, test seed 52,
+8M states each (the samples of Runner's free_cells_generic2.py).  Variance left within the group, test set.
+In brackets: share closed of the gap between free per cell and the best possible (0.513 / 0.446 / 0.580%, best_possible_sv.txt).
+
+columns per cell                                  all main-case states     after a new runner-up       after an overtaking
+M, S, S_prev+ (free per cell)                        0.637% (   0%)         0.590% (   0%)         0.685% (   0%)
++ constant                                           0.585% (  42%)         0.546% (  31%)         0.624% (  58%)
++ S^2                                                0.615% (  18%)         0.569% (  15%)         0.662% (  22%)
++ constant, S^2                                      0.582% (  45%)         0.542% (  33%)         0.622% (  60%)
++ pdf(S), S cdf(S)  (Runner's)                       0.582% (  45%)         0.542% (  34%)         0.622% (  60%)
++ constant, pdf(S), S cdf(S)                         0.581% (  45%)         0.541% (  34%)         0.622% (  60%)
++ constant, S^2, pdf(S), S cdf(S)                    0.581% (  45%)         0.541% (  34%)         0.622% (  60%)
++ constant, all six squares and products             0.541% (  77%)         0.482% (  75%)         0.601% (  80%)
+
+The fitted constant per cell (fit '+ constant'), in the units of zeta_runner / w_4, and the cell's mean of zeta / w_4;
+cells with the newer input 2 steps old.  columns: e = 1..7
+new runner-up  constant:  -0.12  -0.12  -0.12  -0.15  -0.20  -0.28  -0.28   mean:   7.5   7.8   8.1   8.1   7.6   7.4   7.3
+overtaking     constant:  -0.16  -0.16  -0.17  -0.19  -0.23  -0.24  -0.30   mean:   7.3   7.9   8.3   8.0   7.1   6.4   6.4

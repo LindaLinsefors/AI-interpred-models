@@ -1,0 +1,47 @@
+✓ Initialized. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-wgbtPt5tgk5embm3Z5Yfm3
+✓ Created objects.
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_modal.
+│   py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\spec_pos.
+│   json
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\spec.json
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_search
+│   .py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_common
+│   .py
+├── 🔨 Created function gram.
+└── 🔨 Created function search_case.
+case 0 seed 1: 687,959 of 20,000,000 states
+case 0 seed 2: 686,511 of 20,000,000 states
+case 0 seed 5: 688,522 of 20,000,000 states
+Container terminated due to preemption. For more details, see https://modal.com/docs/guide/preemption
+Container terminated due to preemption. Your Function will be restarted with the same input. For more details, see https://modal.com/docs/guide/preemption
+Container terminated due to preemption. Your Function will be restarted with the same input. For more details, see https://modal.com/docs/guide/preemption
+case 1 seed 1: 2,093,038 of 20,000,000 states
+case 1 seed 2: 2,092,902 of 20,000,000 states
+case 1 seed 5: 2,091,371 of 20,000,000 states
+case 2 seed 1: 687,079 of 20,000,000 states
+case 2 seed 2: 687,746 of 20,000,000 states
+case 2 seed 5: 687,609 of 20,000,000 states
+case 3 seed 1: 2,093,221 of 20,000,000 states
+case 3 seed 2: 2,091,713 of 20,000,000 states
+case 3 seed 5: 2,092,492 of 20,000,000 states
+case 4 seed 1: 2,092,248 of 20,000,000 states
+case 4 seed 2: 2,091,129 of 20,000,000 states
+case 4 seed 5: 2,093,642 of 20,000,000 states
+case 5 seed 1: 2,091,584 of 20,000,000 states
+case 5 seed 2: 2,092,827 of 20,000,000 states
+case 5 seed 5: 2,089,252 of 20,000,000 states
+case 6 seed 1: 7,161,886 of 20,000,000 states
+case 6 seed 2: 7,163,030 of 20,000,000 states
+case 6 seed 5: 7,163,179 of 20,000,000 states
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-wgbtPt5tgk5embm3Z5Yfm3
+exit 0

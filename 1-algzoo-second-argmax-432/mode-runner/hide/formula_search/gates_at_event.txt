@@ -1,0 +1,17 @@
+share of states with the most common / two most common gate patterns of the 13 non-pulse neurons at the event step
+-- new runner-up
+e=1: 0.73 / 0.88  (29 patterns)
+e=2: 0.24 / 0.45  (37 patterns)
+e=3: 0.38 / 0.71  (34 patterns)
+e=4: 0.30 / 0.50  (48 patterns)
+e=5: 0.17 / 0.29  (40 patterns)
+e=6: 0.48 / 0.64  (23 patterns)
+e=7: 0.43 / 0.74  (18 patterns)
+-- overtaking
+e=1: 0.74 / 0.82  (64 patterns)
+e=2: 0.54 / 0.66  (56 patterns)
+e=3: 0.45 / 0.86  (44 patterns)
+e=4: 0.27 / 0.49  (54 patterns)
+e=5: 0.22 / 0.35  (61 patterns)
+e=6: 0.40 / 0.57  (41 patterns)
+e=7: 0.54 / 0.68  (24 patterns)

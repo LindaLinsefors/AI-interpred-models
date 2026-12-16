@@ -1,0 +1,2 @@
+case 3 k 1: fit 8.1833%  test 8.1679%  [4 fitted numbers]  15.241*1.1627^u*cos(11.18deg*u - -67.6deg)[u=d2aSaSp]*Mpp+
+case 3 k 2: fit 4.0374%  test 4.0132%  [8 fitted numbers]  7.679*0.9983^u*cos(16.76deg*u - -39.3deg)[u=d2aSaSp]*Mpp+ + 3761.774*0.8399^u*cos(-0.00deg*u - 90.0deg)[u=d2aSaSp]*Spp+

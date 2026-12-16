@@ -1,0 +1,10 @@
+case 3 k 1: lead test2 11.5138%; relaxed fit-set best 9.2802% (same terms, fixed 11.5162%) groups [196]
+     9.837*0.9234^u[u=aaS]*Mpp+
+case 3 k 2: lead test2 6.9024%; relaxed fit-set best 6.0854% (same terms, fixed 7.1616%) groups [27, 220]
+     1.234*1.0502^u*cos(26.70deg*u - -79.6deg)[u=daMaS]*M+ + 7.345*1.0664^u[u=daMaS]*Mpp+
+case 3 k 3: lead test2 4.2930%; relaxed fit-set best 4.0245% (same terms, fixed 4.3214%) groups [219, 223, 391]
+     6.913*0.7973^u[u=daMaS]*Mpp+ + -0.6536*(u-0.230)^2[u=daMaS]*Mpp+ + 0.1100*(u--0.312)^2[u=aaS]*Spp+
+case 3 k 4: lead test2 1.6920%; relaxed fit-set best 1.0198% (same terms, fixed 1.7275%) groups [65, 192, 195, 391]
+     0.928*0.9332^u[u=adaSaSpp]*M+ + 21.566*0.6965^u*cos(41.88deg*u - -117.1deg)[u=aaS]*Mpp+ + 9122.423*0.7474^u*cos(0.05deg*u - -89.7deg)[u=aaS]*Mpp+ + 0.0942*(u--0.918)^2[u=aaS]*Spp+
+case 3 k 5: lead test2 1.0669%; relaxed fit-set best 1.0189% (same terms, fixed 1.0902%) groups [65, 192, 195, 218, 391]
+     0.927*0.9332^u[u=adaSaSpp]*M+ + 0.094*1.8097^u*cos(28.00deg*u - -140.0deg)[u=aaS]*Mpp+ + 1092.962*0.0590^u*cos(-33.56deg*u - -5.2deg)[u=aaS]*Mpp+ + 4.289*0.8273^u*cos(25.74deg*u - -40.2deg)[u=daMaS]*Mpp+ + 0.0942*(u--0.917)^2[u=aaS]*Spp+

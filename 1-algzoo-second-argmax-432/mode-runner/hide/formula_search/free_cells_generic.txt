@@ -1,0 +1,17 @@
+main case, S_t > 0: free per cell, variance left within the group on the test set: M, S, S_prev+ | + S^2/M, S_prev+^2/M
+new runner-up, all: 0.590% | 0.553%
+new runner-up, e=1: 0.525% | 0.509%
+new runner-up, e=2: 0.489% | 0.460%
+new runner-up, e=3: 0.538% | 0.491%
+new runner-up, e=4: 0.540% | 0.538%
+new runner-up, e=5: 1.087% | 1.079%
+new runner-up, e=6: 2.506% | 1.895%
+new runner-up, e=7: 2.741% | 2.206%
+overtaking, all: 0.685% | 0.674%
+overtaking, e=1: 0.615% | 0.614%
+overtaking, e=2: 0.460% | 0.458%
+overtaking, e=3: 0.420% | 0.412%
+overtaking, e=4: 0.806% | 0.785%
+overtaking, e=5: 2.092% | 2.039%
+overtaking, e=6: 3.993% | 3.860%
+overtaking, e=7: 4.801% | 4.401%

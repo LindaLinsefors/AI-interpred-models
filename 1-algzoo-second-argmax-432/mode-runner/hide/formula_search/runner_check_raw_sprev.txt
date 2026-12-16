@@ -1,0 +1,10 @@
+main case, S_t > 0: free per cell, variance left (fit seed 51 / test seed 52)
+all, M_t, S_t, S_prev+: 0.635% / 0.637%
+all, M_t, S_t, S_prev+ and S_prev- (two columns): 0.628% / 0.630%
+all, M_t, S_t, plain S_prev (one column): 0.710% / 0.714%
+after a new runner-up, M_t, S_t, S_prev+: 0.586% / 0.590%
+after a new runner-up, M_t, S_t, S_prev+ and S_prev- (two columns): 0.580% / 0.584%
+after a new runner-up, M_t, S_t, plain S_prev (one column): 0.658% / 0.663%
+after an overtaking, M_t, S_t, S_prev+: 0.685% / 0.685%
+after an overtaking, M_t, S_t, S_prev+ and S_prev- (two columns): 0.676% / 0.676%
+after an overtaking, M_t, S_t, plain S_prev (one column): 0.763% / 0.765%

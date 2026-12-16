@@ -1,0 +1,12 @@
+main case, S_t > 0; variance left within the case (fit 8M states / test 8M others); best possible without S_prev 1.493%
+free per cell, M_t and S_t (112 numbers): 1.594% / 1.600%
+free per cell, M_t, S_t and S_prev (168 numbers): 0.635% / 0.637%
+
+1.605% / 1.611%  (28 numbers)  equation 1 (tables over e, o), without S_prev
+0.657% / 0.659%  (42 numbers)  equation 1 with S_prev, tables over e, o for all three
+1.266% / 1.272%  (7 numbers)  M_t constant; S_t and S_prev each level + clock cosine in e
+1.148% / 1.155%  (14 numbers)  the same, each split by which input is older
+1.260% / 1.266%  (8 numbers)  the 7-number form with S_prev's own decay since the event fitted: 1.0
+
+coefficients of that form: c_M = 2.10; c_S = 4.94 + 2.06 cos(42.75 (e - 1.92)); c_Sprev = 1.52 + 1.36 cos(42.75 (e - -2.47)); decay 0.9735^a_new for M_t, S_t and 1.0^a_new for S_prev
+sum c_S + c_Sprev at e = 1..7: 6.90 7.18 7.08 6.66 6.13 5.78 5.79

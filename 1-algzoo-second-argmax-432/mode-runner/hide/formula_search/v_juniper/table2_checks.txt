@@ -1,0 +1,10 @@
+level + cosine at 42.75 deg per step fitted on e = 2..7: level, amplitude, phase (steps) | largest error on e = 2..7 | error at e = 1
+new runner-up c_S: 4.36, 2.95, 2.71 | 0.15 | +1.13
+new runner-up c_prev: 2.38, 2.08, -1.58 | 0.21 | -1.16
+overtaking c_S: 3.68, 3.14, 2.61 | 0.16 | +1.67
+overtaking c_prev: 2.87, 2.63, -1.54 | 0.15 | -1.66
+
+what one unit of a pulse neuron's activity writes into zeta_runner / w_4 on the next step (neurons 4, 5, 9): +0.098 +0.170 -0.044   (times w_4 = 10.157: +1.000 +1.723 -0.443)
+input weights of neurons 4, 5, 9: +10.16 -0.28 -0.23
+row of W_hh into neuron 5, by source neuron 0..15: +0.22 -0.00 -0.03 -0.20 +1.19 -0.42 +0.02 -0.59 -0.85 +0.30 +0.12 +0.33 +0.26 -0.01 +0.20 +0.07
+row of W_hh into neuron 9, by source neuron 0..15: -0.03 -0.36 +0.00 -0.04 +0.15 +0.04 -0.09 -5.03 -1.09 -0.55 +0.03 +0.05 +0.02 -0.03 +0.11 -0.01

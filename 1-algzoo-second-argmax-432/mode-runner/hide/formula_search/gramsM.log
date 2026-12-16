@@ -1,0 +1,51 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-qMSwNVFZC4SvnKm2YSpF6Z
+✓ Created objects.
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_modal_
+│   main.py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\spec_main
+│   .json
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_search
+│   .py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_main.p
+│   y
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_common
+│   .py
+├── 🔨 Created function gram.
+└── 🔨 Created function search_variant.
+main seed 1: 7,161,886 states
+main seed 2: 7,163,030 states
+main seed 5: 7,163,179 states
+nru seed 1: 3,579,911 states
+nru seed 2: 3,581,977 states
+nru seed 5: 3,582,180 states
+ovt seed 1: 3,581,975 states
+ovt seed 2: 3,581,053 states
+ovt seed 5: 3,580,999 states
+main_sv seed 1: 7,161,886 states
+main_sv seed 2: 7,163,030 states
+main_sv seed 5: 7,163,179 states
+nru_sv seed 1: 3,579,911 states
+nru_sv seed 2: 3,581,977 states
+nru_sv seed 5: 3,582,180 states
+ovt_sv seed 1: 3,581,975 states
+ovt_sv seed 2: 3,581,053 states
+ovt_sv seed 5: 3,580,999 states
+main_ind seed 1: 7,161,886 states
+main_ind seed 2: 7,163,030 states
+main_ind seed 5: 7,163,179 states
+main_sv_ind seed 1: 7,161,886 states
+main_sv_ind seed 2: 7,163,030 states
+main_sv_ind seed 5: 7,163,179 states
+main_sva seed 1: 7,161,886 states
+main_sva seed 2: 7,163,030 states
+main_sva seed 5: 7,163,179 states
+✓ App completed. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-qMSwNVFZC4SvnKm2YSpF6Z
+exit 0

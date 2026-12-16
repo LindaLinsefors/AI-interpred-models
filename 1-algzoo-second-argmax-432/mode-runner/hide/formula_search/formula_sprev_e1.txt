@@ -1,0 +1,5 @@
+0.657% / 0.659% (42 numbers) tables (reference)
+1.266% / 1.272% (7 numbers) c_M const; S_t, S_prev level + clock cosine
+0.897% / 0.900% (9 numbers) ... + 1[e=1] on S_t and S_prev
+0.778% / 0.780% (18 numbers) ... all split by event type
+0.778% / 0.780% (18 numbers) c_M split; level + cosine + 1[e=1] split

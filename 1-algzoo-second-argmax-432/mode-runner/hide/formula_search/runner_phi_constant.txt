@@ -1,0 +1,13 @@
+main case, S_t > 0; free per cell plus extra columns per cell; fit seed 51, test seed 52 (8M each); variance left, test
+all                    free per cell (M, S, S_prev+)  0.637%
+all                    + constant                     0.585%
+all                    + 1/Phi(S_t)                   0.584%
+all                    + constant and 1/Phi(S_t)      0.582%
+after a new runner-up  free per cell (M, S, S_prev+)  0.590%
+after a new runner-up  + constant                     0.546%
+after a new runner-up  + 1/Phi(S_t)                   0.546%
+after a new runner-up  + constant and 1/Phi(S_t)      0.542%
+after an overtaking    free per cell (M, S, S_prev+)  0.685%
+after an overtaking    + constant                     0.624%
+after an overtaking    + 1/Phi(S_t)                   0.623%
+after an overtaking    + constant and 1/Phi(S_t)      0.622%

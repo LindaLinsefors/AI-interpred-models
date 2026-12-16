@@ -1,0 +1,27 @@
+New maxima: 116,562 events (handover.py, block A).  y = piece of the margin 'old maximum - old runner-up', event minus baseline, raw score units.
+
+A. One scale: sd / |mean| of y / scale over events        tape, step t   t+1    t+2   |  all parts, step t   t+1    t+2
+   y / old maximum M (the report's choice)      0.95     3.71     1.28   |           0.90     0.90     0.80
+   y / old gap M - S                           27.63  8542.29   161.86   |          37.03    40.28    33.29
+   y / new maximum x                            1.05     1.39     0.94   |           1.00     0.97     0.88
+   y / rise x - M                              93.12    91.79    79.32   |          91.84    87.81    87.18
+   y / x - S                                    1.09     1.34     1.08   |           1.06     1.04     1.01
+
+B. Linear law y = a M + b S + c x: share of the variance of y left | sd of what is left (raw score units; sd of y itself in the first row)
+                                                  tape, step t        t+1           t+2      |  all parts, step t        t+1           t+2
+   sd of y                                               26.1          42.4          31.4   |             25.5          27.9          26.8
+   one law for all events                        0.676 | 21.5  0.839 | 38.8  0.651 | 25.3   |     0.650 | 20.6  0.640 | 22.3  0.610 | 20.9
+   one law per age e of the old maximum          0.627 | 20.7  0.548 | 31.4  0.560 | 23.5   |     0.602 | 19.8  0.591 | 21.4  0.573 | 20.3
+   one law per (e, age of the old runner-up)     0.021 |  3.8  0.010 |  4.3  0.024 |  4.9   |     0.022 |  3.8  0.023 |  4.2  0.032 |  4.8
+
+C. One number per pair of ages: y = k(e, e_S) (M - S).  Share of the variance of y left, over events with both ages 2..7:
+   whole margin   k (M - S): 0.061, 0.065, 0.098   |   k1 (M - S) + k2 (x - M): 0.048, 0.055, 0.083   (steps t, t+1, t+2)
+   tape's piece   k (M - S): 0.057, 0.341, 0.166   |   k1 (M - S) + k2 (x - M): 0.047, 0.024, 0.071   (steps t, t+1, t+2)
+
+k(e, e_S) for the whole margin at step t, score units per unit of the old gap M - S; rows e = 2..7, columns e_S = 2..7; then events per pair
+   e = 2:       .    18.1    57.5   118.2   158.1   142.0    |      0  13145   7940   4743   2529   1026
+   e = 3:    24.6       .    14.9    74.1   139.0   174.1    |  13126      0   8158   4756   2408   1011
+   e = 4:    67.1    20.8       .    29.6    91.3   153.2    |   7954   7982      0   4600   2459   1048
+   e = 5:    96.9    50.1    18.3       .    32.8    94.5    |   4619   4652   4771      0   2486   1011
+   e = 6:   113.8    87.1    58.5    25.7       .    25.7    |   2478   2510   2498   2546      0   1027
+   e = 7:   130.8   130.2   110.5    69.0    25.8       .    |   1031   1002   1056    981   1009      0

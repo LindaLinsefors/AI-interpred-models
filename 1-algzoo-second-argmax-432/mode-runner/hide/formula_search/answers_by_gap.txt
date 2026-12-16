@@ -1,0 +1,18 @@
+main case, S_t > 0: share of states where the running answer is S_t (right) / S_prev / something else
+
+-- new runner-up
+e=1 (280,729): right 0.968, S_prev 0.022, other 0.009
+e=2 (185,336): right 0.975, S_prev 0.005, other 0.020
+e=3 (117,444): right 0.959, S_prev 0.015, other 0.026
+e=4 ( 70,961): right 0.975, S_prev 0.011, other 0.014
+e=5 ( 38,668): right 0.965, S_prev 0.009, other 0.026
+e=6 ( 17,574): right 0.945, S_prev 0.023, other 0.032
+e=7 (  5,579): right 0.849, S_prev 0.080, other 0.071
+-- overtaking
+e=1 (281,282): right 0.909, S_prev 0.022, other 0.069
+e=2 (184,914): right 0.977, S_prev 0.001, other 0.021
+e=3 (117,435): right 0.967, S_prev 0.004, other 0.029
+e=4 ( 70,970): right 0.972, S_prev 0.003, other 0.025
+e=5 ( 38,826): right 0.970, S_prev 0.008, other 0.021
+e=6 ( 17,770): right 0.969, S_prev 0.008, other 0.023
+e=7 (  5,585): right 0.929, S_prev 0.020, other 0.051

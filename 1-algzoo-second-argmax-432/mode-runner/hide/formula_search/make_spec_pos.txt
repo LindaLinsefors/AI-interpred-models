@@ -1,0 +1,14 @@
+case (0,1): 0.0343 of states; 1002 groups, 1302 columns
+   value parts: [('M', 1), ('Mp', 1), ('Mpp', -1), ('Mpp', 1), ('Spp', -1), ('Spp', 1)]
+case (0,>1): 0.1053 of states; 2292 groups, 3124 columns
+   value parts: [('M', 1), ('Mp', 1), ('Sp', -1), ('Sp', 1), ('Spp', -1), ('Spp', 1), ('x1', -1), ('x1', 1)]
+case (1,0): 0.0348 of states; 1002 groups, 1302 columns
+   value parts: [('M', 1), ('Mpp', -1), ('Mpp', 1), ('S', 1), ('Spp', -1), ('Spp', 1)]
+case (1,>1): 0.1046 of states; 930 groups, 1230 columns
+   value parts: [('M', 1), ('Mpp', 1), ('Spp', -1), ('Spp', 1), ('x0', -1), ('x0', 1)]
+case (>1,0): 0.1049 of states; 2292 groups, 3124 columns
+   value parts: [('M', 1), ('S', 1), ('Sp', -1), ('Sp', 1), ('Spp', -1), ('Spp', 1), ('x1', -1), ('x1', 1)]
+case (>1,1): 0.1045 of states; 930 groups, 1230 columns
+   value parts: [('M', 1), ('S', 1), ('Spp', -1), ('Spp', 1), ('x0', -1), ('x0', 1)]
+case (>1,>1): 0.3580 of states; 948 groups, 1312 columns
+   value parts: [('M', 1), ('S', 1)]

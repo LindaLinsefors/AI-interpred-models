@@ -1,0 +1,4 @@
+checks: largest change of a fixed quantity 0.0e+00; all drawn states in the main case: True; z of t -1.68, z of y +1.09
+all: V = 0.2032 (s.e. 0.0016); left within it 1.483%
+after a new runner-up: V = 0.1781 (s.e. 0.0019); left within it 1.293%
+after an overtaking: V = 0.2284 (s.e. 0.0026); left within it 1.676%

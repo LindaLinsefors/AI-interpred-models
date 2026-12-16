@@ -1,0 +1,21 @@
+main case, e = 2, 369,790 states; exact split error 1.2e-13. Complex coefficient of the clock coordinate on M_old:
+total z(s+1):  10.11 at     0.1 deg
+carried from before s:   0.04 at   -93.1 deg
+step s (old maximum arrives), pulses, carried one step:   0.03 at    41.5 deg
+step s (old maximum arrives), input, carried one step:   0.10 at    -8.8 deg
+step s (old maximum arrives), comp off, carried one step:   0.16 at     6.4 deg
+step s (old maximum arrives), wave off, carried one step:   0.24 at  -172.6 deg
+step s+1, pulses:  10.22 at     0.0 deg
+step s+1, input:   0.05 at   128.5 deg
+step s+1, comp off:   0.14 at   173.0 deg
+step s+1, wave off:   0.01 at    52.8 deg
+share of states with all four comparators off at step s: 0.995
+
+clock share of rho_n (n = 1, 6, 7, 8): from the weights alone | measured (threshold_law.txt)
+e=2:  -0.65   0.07   0.23  -0.42 |  -0.64   0.07   0.23  -0.42
+e=3:  -0.25   0.30   0.17  -0.67 |  -0.34   0.29   0.20  -0.69
+e=4:   0.23   0.36   0.03  -0.57 |   0.18   0.38   0.06  -0.64
+e=5:   0.55   0.22  -0.11  -0.18 |   0.57   0.26  -0.11  -0.25
+e=6:   0.56  -0.01  -0.19   0.26 |   0.63   0.02  -0.20   0.23
+e=7:   0.28  -0.22  -0.16   0.53 |   0.36  -0.22  -0.18   0.56
+A_n from the weights (at e = 2): 0.72 0.40 0.23 0.73 ; peak e_n: 5.61 3.86 2.09 7.50

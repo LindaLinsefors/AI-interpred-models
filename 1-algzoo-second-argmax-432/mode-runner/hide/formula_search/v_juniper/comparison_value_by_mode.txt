@@ -1,0 +1,150 @@
+main-case states at t <= 8, S_t > 0, with a crossing: 1,054,427.  Check: median |g . h - x*| = 5.0e-13, 99th percentile 2.6e-12
+the best other entry at x* is the runner-up S_t in 0.968 of states, the maximum in 0.006
+
+check: largest |sum of parts - h| = 1.8e-13
+
+-- new runner-up, e = 1 (222,173 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.04 +1.05 -0.02)
+       level: -0.25 +0.14 -0.10
+      runner: +0.30 +0.63 +0.21
+       clock: -0.11 +0.08 -0.02
+          h2: +0.01 +0.07 -0.02
+         alt: -0.00 +0.00 +0.01
+          h3: +0.02 +0.04 -0.02
+       short: -0.01 +0.10 -0.07
+       trans: +0.00 -0.01 -0.00
+
+-- new runner-up, e = 2-3 (221,287 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.04 +1.05 -0.01)
+       level: -0.42 +0.25 -0.12
+      runner: +0.28 +0.74 +0.16
+       clock: -0.00 -0.02 +0.02
+          h2: +0.02 +0.01 -0.00
+         alt: +0.01 +0.02 -0.02
+          h3: +0.05 +0.06 -0.04
+       short: +0.03 -0.01 -0.01
+
+-- new runner-up, e = 4 (43,754 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.01 +1.03 -0.03)
+       level: -0.43 +0.24 -0.14
+      runner: +0.26 +0.71 +0.21
+       clock: +0.04 -0.08 +0.04
+          h2: +0.03 +0.05 -0.04
+         alt: +0.01 -0.00 +0.01
+          h3: +0.04 +0.12 -0.10
+       short: +0.03 -0.01 -0.01
+
+-- new runner-up, e = 5 (20,248 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: +0.01 +0.97 +0.01)
+       level: -0.40 +0.33 -0.15
+      runner: +0.30 +0.38 +0.39
+       clock: +0.04 -0.11 +0.06
+          h2: -0.02 +0.07 +0.03
+         alt: +0.01 -0.02 +0.02
+          h3: +0.07 +0.25 -0.25
+       short: +0.04 +0.04 -0.08
+       trans: -0.01 +0.00 +0.01
+        echo: -0.01 +0.01 -0.01
+    neuron 5: -0.00 +0.01 -0.00
+
+-- new runner-up, e = 6 (5,917 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.02 +1.08 -0.05)
+       level: -0.27 -0.36 +0.02
+      runner: +0.28 +0.49 +0.53
+       clock: -0.01 +0.25 -0.19
+          h2: +0.06 -0.29 +0.31
+         alt: -0.02 +0.03 +0.03
+          h3: +0.01 +0.65 -0.56
+       short: -0.07 +0.33 -0.23
+       trans: +0.00 -0.02 +0.02
+
+-- overtaking, e = 1 (232,824 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.05 +1.05 +0.01)
+       level: -0.26 +0.09 -0.38
+      runner: +0.25 +0.71 +0.40
+       clock: -0.10 +0.05 +0.08
+          h2: +0.01 +0.06 -0.02
+         alt: -0.00 +0.01 -0.00
+          h3: +0.02 -0.02 +0.05
+       short: +0.01 +0.15 -0.10
+       trans: +0.01 -0.01 -0.00
+        echo: +0.01 -0.00 -0.00
+
+-- overtaking, e = 2-3 (233,758 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.03 +1.05 -0.01)
+       level: -0.53 +0.68 -0.12
+      runner: +0.40 +0.34 +0.15
+       clock: -0.12 +0.01 +0.04
+          h2: -0.00 +0.03 -0.00
+         alt: +0.02 +0.02 -0.03
+          h3: +0.02 +0.02 +0.00
+       short: +0.17 -0.04 -0.05
+       trans: +0.01 -0.01 +0.00
+
+-- overtaking, e = 4 (46,673 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: +0.00 +1.00 -0.01)
+       level: -0.21 +0.48 -0.07
+      runner: +0.25 +0.32 +0.12
+       clock: -0.33 +0.25 +0.05
+          h2: +0.05 +0.16 -0.11
+         alt: -0.00 +0.03 +0.00
+          h3: -0.01 -0.03 +0.02
+       short: +0.25 -0.20 -0.01
+       trans: +0.01 -0.01 +0.00
+        echo: +0.00 +0.01 -0.01
+
+-- overtaking, e = 5 (21,693 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.00 +0.93 +0.05)
+       level: -0.05 +0.27 -0.05
+      runner: +0.20 +0.17 +0.29
+       clock: -0.36 +0.31 +0.03
+          h2: +0.03 +0.14 -0.07
+         alt: +0.01 -0.04 +0.03
+          h3: -0.04 +0.15 -0.08
+       short: +0.19 -0.06 -0.06
+       trans: +0.02 -0.02 +0.00
+        echo: +0.00 +0.03 -0.03
+    neuron 5: +0.00 +0.00 -0.01
+
+-- overtaking, e = 6 (6,100 states): contribution to x*, coefficients on M_t, S_t, S_prev+   (x* itself: -0.05 +1.00 +0.05)
+       level: +0.25 -1.12 +0.46
+      runner: +0.08 +0.35 +0.50
+       clock: -0.36 +0.81 -0.33
+          h2: +0.18 -1.26 +1.00
+         alt: -0.05 +0.23 -0.12
+          h3: -0.06 +0.63 -0.45
+       short: -0.22 +1.60 -1.08
+       trans: +0.10 -0.21 +0.08
+        echo: +0.00 +0.01 -0.01
+    neuron 5: +0.02 -0.04 +0.01
+
+-- new runner-up, e = 2-3, a_new = 2, most common pattern only (24,534 of 56,508 states; 63 patterns in the group): coefficients on M_t, S_t, S_prev+   (x* itself: -0.00 +1.00 -0.01)
+       level: -0.28 +0.02 +0.00
+      runner: +0.21 +0.96 +0.04
+       clock: -0.09 +0.08 +0.00
+          h2: -0.00 -0.01 -0.00
+         alt: +0.01 +0.01 -0.01
+          h3: +0.09 +0.05 -0.03
+       short: +0.06 -0.08 -0.01
+       trans: -0.00 -0.01 +0.00
+
+-- new runner-up, e = 5, a_new = 2, most common pattern only (5,497 of 14,360 states; 53 patterns in the group): coefficients on M_t, S_t, S_prev+   (x* itself: -0.04 +1.17 -0.13)
+       level: -0.39 +0.04 +0.00
+      runner: +0.27 +0.48 +0.46
+       clock: +0.03 -0.00 -0.02
+          h2: +0.00 +0.08 -0.05
+         alt: +0.00 +0.04 -0.04
+          h3: +0.03 +0.41 -0.36
+       short: +0.01 +0.14 -0.14
+       trans: -0.00 -0.02 +0.01
+
+-- overtaking, e = 2-3, a_new = 2, most common pattern only (32,801 of 60,553 states; 77 patterns in the group): coefficients on M_t, S_t, S_prev+   (x* itself: -0.02 +1.02 +0.01)
+       level: -0.33 +0.02 +0.01
+      runner: +0.28 +0.82 +0.07
+       clock: -0.09 +0.06 +0.01
+         alt: +0.02 +0.07 -0.06
+          h3: +0.01 +0.04 -0.03
+       short: +0.10 +0.01 +0.01
+       trans: -0.00 +0.01 -0.00
+
+-- overtaking, e = 5, a_new = 2, most common pattern only (6,556 of 15,030 states; 42 patterns in the group): coefficients on M_t, S_t, S_prev+   (x* itself: +0.01 +0.90 +0.07)
+       level: +0.25 +0.03 -0.04
+      runner: +0.14 +0.20 +0.25
+       clock: -0.51 +0.49 +0.02
+          h2: +0.03 +0.08 -0.06
+         alt: +0.01 -0.03 +0.02
+          h3: -0.02 +0.10 -0.06
+       short: +0.12 -0.00 -0.06
+       trans: -0.01 +0.02 -0.01
+    neuron 5: -0.00 +0.01 -0.01

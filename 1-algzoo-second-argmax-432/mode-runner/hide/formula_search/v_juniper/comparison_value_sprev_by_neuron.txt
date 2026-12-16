@@ -1,0 +1,53 @@
+main-case states, t <= 8, S_t > 0, S_prev > 0: 559,999 (seed 1222); with a crossing before and after the change of S_prev by 0.0001: 0.924; of those, g . dh_t agrees with the redone bisection within 0.02 in 1.000
+d x* / d S_prev  (derivative with respect to the value of the input that is S_prev; means over states), e = 1..6
+
+== after a new runner-up   states per e:   70712   72118   53644   32414   16475    5196
+   x* itself (redone bisection)   -0.024  -0.036  +0.002  -0.042  -0.029  -0.056
+   split by part of h_t:
+      runner                      +0.082  +0.092  +0.116  +0.154  +0.323  +0.479
+      level                       +0.005  -0.005  +0.002  -0.007  +0.004  +0.029
+      clock                       -0.007  -0.000  -0.004  -0.000  -0.000  -0.074
+      tape (4 modes)              -0.107  -0.124  -0.114  -0.193  -0.364  -0.503
+      transient + echo            +0.002  +0.002  +0.002  +0.004  +0.007  +0.005
+      pulse neurons               +0.000  -0.000  -0.000  +0.000  +0.001  +0.008
+   split by neuron group of h_t:
+      comparators 1, 6, 7, 8      -0.052  +0.120  -0.012  -0.187  -0.246  -0.016
+      other nine non-pulse        +0.028  -0.156  +0.015  +0.144  +0.217  -0.048
+      pulse neurons               +0.000  -0.000  -0.000  +0.000  +0.001  +0.008
+         comparator 1             -0.026  +0.044  +0.000  -0.034  -0.037  +0.107
+         comparator 6             -0.009  +0.004  -0.007  +0.002  +0.025  +0.017
+         comparator 7             -0.005  +0.006  -0.023  -0.108  -0.175  -0.116
+         comparator 8             -0.013  +0.065  +0.017  -0.047  -0.060  -0.024
+   how much cancels: mean over states of the sum of the absolute shares (the shares themselves sum to d x*/d S_prev)
+      over the 16 neurons          0.350   0.711   0.541   0.802   1.160   1.060
+      over 9 modes + pulse group   0.327   0.379   0.379   0.507   0.858   1.417
+   for scale, mean size of the change of h_t per unit of S_prev (|dh| summed over the group), and mean |g| summed over the group:
+      comparators    |dh|    2.14    4.76    3.87    5.57    8.98    8.10    |g|   0.233   0.228   0.214   0.211   0.187   0.216
+      other nine     |dh|   24.89   26.60   25.07   33.89   52.55   60.21    |g|   0.160   0.167   0.164   0.159   0.152   0.169
+      pulse neurons  |dh|    0.16    0.14    0.14    0.22    0.71    0.94    |g|   0.054   0.044   0.034   0.046   0.042   0.061
+
+== after an overtaking   states per e:   75648   76242   56767   35161   17803    5245
+   x* itself (redone bisection)   +0.017  -0.003  -0.035  -0.041  +0.052  +0.094
+   split by part of h_t:
+      runner                      +0.061  +0.057  +0.040  +0.111  +0.252  +0.527
+      level                       +0.007  +0.003  +0.001  -0.004  -0.013  +0.057
+      clock                       -0.003  +0.018  +0.006  +0.034  +0.036  -0.111
+      tape (4 modes)              -0.054  -0.081  -0.084  -0.180  -0.219  -0.437
+      transient + echo            +0.004  +0.000  +0.001  -0.000  +0.000  +0.056
+      pulse neurons               +0.000  +0.000  -0.000  -0.001  -0.004  +0.001
+   split by neuron group of h_t:
+      comparators 1, 6, 7, 8      -0.041  -0.019  -0.027  -0.044  -0.003  +0.042
+      other nine non-pulse        +0.057  +0.015  -0.008  +0.004  +0.059  +0.050
+      pulse neurons               +0.000  +0.000  -0.000  -0.001  -0.004  +0.001
+         comparator 1             -0.010  -0.011  -0.020  -0.015  +0.040  +0.138
+         comparator 6             -0.004  -0.002  -0.001  -0.009  +0.003  +0.037
+         comparator 7             -0.003  -0.000  -0.002  -0.002  +0.004  -0.000
+         comparator 8             -0.024  -0.006  -0.004  -0.018  -0.051  -0.132
+   how much cancels: mean over states of the sum of the absolute shares (the shares themselves sum to d x*/d S_prev)
+      over the 16 neurons          0.509   0.369   0.336   0.473   0.984   2.170
+      over 9 modes + pulse group   0.404   0.349   0.359   0.572   0.860   3.099
+   for scale, mean size of the change of h_t per unit of S_prev (|dh| summed over the group), and mean |g| summed over the group:
+      comparators    |dh|    1.39    1.46    1.53    2.77    5.08    7.01    |g|   0.257   0.214   0.186   0.102   0.108   0.207
+      other nine     |dh|   24.36   22.07   21.28   29.71   49.75   69.84    |g|   0.205   0.168   0.169   0.153   0.184   0.265
+      pulse neurons  |dh|    0.17    0.12    0.08    0.26    1.08    2.24    |g|   0.053   0.053   0.042   0.021   0.037   0.099
+

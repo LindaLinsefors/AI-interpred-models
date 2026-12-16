@@ -1,0 +1,12 @@
+N(0,1), 400,000 sequences, seed 1233 (as clip_effect.py).  Answers changed at step 9 by un-clipping neuron 0 at t0,
+when neuron k also has no ReLU at the single step s = t0 + 3 (in both runs).
+
+   by j = 9 - t0 (j = 3: the cut step s is the last step; j = 4: neuron 10's step s + 1 is the last)
+   case                      j=3 j=4 j=5
+   none                      0.075 0.080 0.086
+   11 at s                   0.509 0.174 0.156
+   10 at s                   0.075 0.080 0.087
+   5 at s                    0.145 0.124 0.112
+   15 at s                   0.075 0.080 0.086
+   11 at s and 10 at s+1     0.509 0.471 0.359
+   11 at every step          0.509 0.175 0.157

@@ -1,0 +1,24 @@
+main case, S_t > 0: 1,075,843 states
+g_n = l_n |w_n| for comparators 1, 6, 7, 8: [ 1.409 -0.202 -5.385  4.098]; sum -0.080
+check: largest |piece - sum_off g_n (x - theta_n)| = 8.9e-15
+
+overtakings with all four comparators off (508,412 states): piece = (sum g) x - sum g theta; sd of (sum g) x = 0.048, sd of the piece = 1.985
+
+thresholds theta_n at the event step regressed on (S_t, S_prev+), per kind and e (no intercept)
+-- overtaking (S_t = previous maximum): e | theta_1 on S_t, S_prev+ | theta_6 on S_t, S_prev+ | theta_7 on S_t, S_prev+ | theta_8 on S_t, S_prev+ | -sum g theta on S_t, S_prev+
+e=1 |  0.84  0.17 | -0.04  1.01 |  1.02 -0.01 | -0.03  1.08 |  4.42 -4.48
+e=2 | -0.01  0.95 |  0.69  0.27 |  1.01 -0.00 |  0.31  0.73 |  4.35 -4.29
+e=3 |  0.30  0.62 |  1.05 -0.05 |  1.00 -0.00 |  0.05  0.96 |  5.01 -4.82
+e=4 |  0.84  0.15 |  1.17 -0.14 |  0.87  0.12 |  0.06  0.94 |  3.50 -3.44
+e=5 |  1.26 -0.21 |  1.07 -0.06 |  0.71  0.25 |  0.43  0.59 |  0.50 -0.80
+e=6 |  1.36 -0.30 |  0.83  0.12 |  0.61  0.32 |  0.95  0.12 | -2.35  1.68
+e=7 |  1.11 -0.12 |  0.58  0.31 |  0.61  0.32 |  1.34 -0.24 | -3.63  2.94
+-- new runner-up (M_t = maximum, S_t = new input): e | theta_1 on S_t, S_prev+ | theta_6 on S_t, S_prev+ | theta_7 on S_t, S_prev+ | theta_8 on S_t, S_prev+ | -sum g theta on S_t, S_prev+
+e=1 |  0.84  0.16 | -0.04  1.01 |  1.02 -0.00 | -0.03  1.08 |  4.42 -4.46
+e=2 | -0.01  0.95 |  0.69  0.27 |  1.01 -0.00 |  0.31  0.72 |  4.33 -4.26
+e=3 |  0.31  0.59 |  1.05 -0.06 |  1.01 -0.01 |  0.06  0.93 |  4.95 -4.67
+e=4 |  0.85  0.13 |  1.17 -0.13 |  0.88  0.11 |  0.08  0.88 |  3.42 -3.23
+e=5 |  1.26 -0.20 |  1.07 -0.05 |  0.72  0.23 |  0.45  0.55 |  0.47 -0.73
+e=6 |  1.34 -0.24 |  0.83  0.13 |  0.63  0.28 |  0.95  0.12 | -2.24  1.41
+e=7 |  1.09 -0.07 |  0.59  0.28 |  0.64  0.26 |  1.32 -0.18 | -3.37  2.28
+   (for new runner-ups the regressors are M_t and S_prev+: the state before the event holds M_t and S_prev)

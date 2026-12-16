@@ -1,0 +1,29 @@
+states with S_t > 0, 6M natural states; variance left within the case
+
+-- case (1,>1): S+ against u = aS (2..9); other value parts ['M', 'Spp'] as free tables
+   table (8 numbers): 1.146%
+   free damped cosine (4 numbers incl. r, w): 1.497% at r = 0.98, w = 20 deg
+   clock + short clock, fixed eigenvalues (4 numbers): 1.596%
+   clock cosine + free value at u = 2 (3 numbers): 1.894%
+   clock cosine alone (2 numbers): 6.057%
+   level + undamped clock cosine (3 numbers; Juniper 12-10): 1.976%; L = 3.39, A = 3.30, phase 3.10 steps
+   the same + free value at u = 2 (4 numbers): 1.150%
+   T(u): 2:6.41 3:5.42 4:6.08 5:4.86 6:2.05 7:-0.90 8:-1.68 9:-0.78
+-- case (>1,0): S+ against u = aM (2..9); other value parts ['M', 'Spp'] as free tables
+   table (8 numbers): 1.997%
+   free damped cosine (4 numbers incl. r, w): 2.129% at r = 0.78, w = 38 deg
+   clock + short clock, fixed eigenvalues (4 numbers): 2.158%
+   clock cosine + free value at u = 2 (3 numbers): 2.475%
+   clock cosine alone (2 numbers): 2.904%
+   level + undamped clock cosine (3 numbers; Juniper 12-10): 2.034%; L = 1.69, A = 3.44, phase 2.85 steps
+   the same + free value at u = 2 (4 numbers): 2.033%
+   T(u): 2:4.49 3:4.98 4:4.17 5:1.63 6:-1.24 7:-1.43 8:-0.51 9:0.85
+-- case (0,>1): S+ against u = aS (2..9); other value parts ['Spp', 'x1'] as free tables
+   table (8 numbers): 1.349%
+   free damped cosine (4 numbers incl. r, w): 1.605% at r = 0.74, w = 34 deg
+   clock + short clock, fixed eigenvalues (4 numbers): 1.789%
+   clock cosine + free value at u = 2 (3 numbers): 3.787%
+   clock cosine alone (2 numbers): 6.770%
+   level + undamped clock cosine (3 numbers; Juniper 12-10): 1.394%; L = 2.78, A = 4.36, phase 2.78 steps
+   the same + free value at u = 2 (4 numbers): 1.362%
+   T(u): 2:6.51 3:6.95 4:5.48 5:2.52 6:-0.45 7:-1.55 8:-0.62 9:1.29

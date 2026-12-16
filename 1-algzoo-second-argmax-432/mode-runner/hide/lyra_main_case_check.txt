@@ -1,0 +1,16 @@
+﻿eigenvalue, direct input, kappa: 0.973485776738105 0.1010495489008365 [ 1.40919122 -0.20237777 -5.38479892  4.09848051]
+gap, predicted, actual, first winning grid value: 2 9.618476537835 9.63897670791455 0.994
+gap, predicted, actual, first winning grid value: 6 5.953768799220001 5.868439408667443 0.8873000000000002
+All / new runner-up / overtaking. Test counts and MSE / Var.
+two values     2865724 1.59986%
+two values     1433790 1.41463%
+two values     1431934 1.78724%
+positive       2865724 0.63715%
+positive       1433790 0.59023%
+positive       1431934 0.68465%
+raw            2865724 0.71354%
+raw            1433790 0.66273%
+raw            1431934 0.76498%
+split          2865724 0.63000%
+split          1433790 0.58407%
+split          1431934 0.67649%

@@ -1,0 +1,8 @@
+(1,>1) k=5: refit 1.0709%; printed (my parse) 1.1455%
+term | printed A, phi | refit A, phi
+1 | 0.8800, None | 0.8784, None
+2 | 47.4800, -0.46 | 47.7538, -0.458
+3 | 79.0000, 3.91 | 79.3102, 3.908
+4 | 45.0400, 0.38 | 45.0671, 0.382
+5 | 0.1251, None | 0.1249, None
+refit + random rounding-size errors (20 draws): min 1.0719%, median 1.1429%, max 1.5281%

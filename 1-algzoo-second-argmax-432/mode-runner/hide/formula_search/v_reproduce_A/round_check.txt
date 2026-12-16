@@ -1,0 +1,8 @@
+case 01 k= 4: refit 0.5464%  rounded 0.5473%  phases only 0.5473%  amplitudes only 0.5465%  printed 0.5596%  lead test2 0.543%  max|coef| 24.5
+case 01 k= 5: refit 0.3993%  rounded 0.4034%  phases only 0.4033%  amplitudes only 0.3994%  printed 0.4057%  lead test2 0.396%  max|coef| 25.3
+case 01 k= 8: refit 0.1998%  rounded 0.2233%  phases only 0.2237%  amplitudes only 0.1999%  printed 0.2237%  lead test2 0.200%  max|coef| 77.1
+case 01 k= 9: refit 0.1795%  rounded 0.2118%  phases only 0.2088%  amplitudes only 0.1801%  printed 0.3205%  lead test2 0.180%  max|coef| 76.7
+case 01 k=21: refit 0.1419%  rounded 3.2186%  phases only 3.2213%  amplitudes only 0.1421%  printed 0.2489%  lead test2 0.143%  max|coef| 391.4
+case 10 k= 9: refit 0.2056%  rounded 0.3636%  phases only 0.3593%  amplitudes only 0.2063%  printed 0.2318%  lead test2 0.209%  max|coef| 204.7
+case 10 k=16: refit 0.1563%  rounded 0.2174%  phases only 0.2160%  amplitudes only 0.1566%  printed 1.0663%  lead test2 0.159%  max|coef| 348.1
+case 10 k=19: refit 0.1535%  rounded 0.2875%  phases only 0.2877%  amplitudes only 0.1537%  printed 0.9890%  lead test2 0.156%  max|coef| 333.1

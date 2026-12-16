@@ -1,0 +1,6 @@
+0.871% / 0.874% (16 numbers) share form: c_M const, c_S table(e,o), total K const
+   c_M [2.09]  K [6.93]
+   c_S new runner-up: [6.78 6.65 6.44 5.64 3.59 2.12 1.39]  overtaking: [ 6.64  6.71  6.64  5.31  2.68  0.29 -0.48]
+0.859% / 0.862% (18 numbers) share form: c_M split, c_S table(e,o), total K split
+   c_M [2.03 2.15]  K [7.07 6.79]
+   c_S new runner-up: [6.86 6.72 6.51 5.7  3.65 2.17 1.44]  overtaking: [ 6.56  6.63  6.57  5.24  2.62  0.24 -0.53]

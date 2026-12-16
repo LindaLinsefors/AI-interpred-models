@@ -1,0 +1,13 @@
+main case, S_t > 0; equation 6b with one coefficient per kink; columns M_old, S_prev+, x, constant, k_1, k_6, k_7, k_8
+weights predict k = +1.41 -0.20 -6.78 +2.22
+
+theta hat  | pooled                 | left 0.913% |  +2.46  +3.75  +2.95  -0.23  +1.51  +0.10  -5.46  +3.06
+theta hat  | new runner-up          | left 0.723% |  +2.35  +3.89  +2.99  -0.22  +2.01  +0.44  -4.16  +2.93
+theta hat  | overtaking             | left 0.816% | +17.38  +8.42 -16.70  -0.25  +4.20  +1.05  +7.35  +6.39
+theta hat  | new runner-up, e >= 4  | left 1.062% |  +2.21  +3.57  +3.16  -0.22  +2.65  -3.31  -3.88  +3.59
+
+theta true | pooled                 | left 0.835% |  +2.38  +3.53  +3.26  -0.24  +1.54  +0.53  -5.59  +2.43
+theta true | new runner-up          | left 0.744% |  +2.30  +3.63  +3.27  -0.23  +1.87  +0.83  -5.48  +2.36
+theta true | overtaking             | left 0.687% |  -4.31  +1.53 +11.93  -0.24  +0.35  -0.19 -10.98  +1.17
+theta true | new runner-up, e >= 4  | left 0.840% |  +2.07  +3.48  +3.42  -0.24  +0.85  -2.48  -4.33  +2.92
+

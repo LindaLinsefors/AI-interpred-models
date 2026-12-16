@@ -1,0 +1,31 @@
+main-case states, t <= 8, S_t > 0, S_prev > 0, a positive third input before the event: 319,444 (seed 1223)
+mean d x*/d v and its split by part, e = 1..6 (states where g . dh agrees with the redone bisection within 0.02)
+
+== v = S_prev
+   new runner-up: states per e  31489  31665  32217  25063  15093   5438
+      runner                       +0.077  +0.094  +0.115  +0.156  +0.318  +0.482
+      tape (4 modes)               -0.097  -0.131  -0.111  -0.192  -0.368  -0.497
+      everything else              +0.004  -0.006  +0.001  -0.004  +0.012  -0.039
+      x* itself                    -0.016  -0.042  +0.005  -0.040  -0.038  -0.054
+      |dh_t| summed over neurons  +31.843 +36.521 +32.369 +41.995 +62.643 +69.041
+   overtaking: states per e  34136  34928  34576  26544  16048   5255
+      runner                       +0.053  +0.047  +0.028  +0.107  +0.252  +0.523
+      tape (4 modes)               -0.039  -0.088  -0.086  -0.182  -0.219  -0.430
+      everything else              -0.004  +0.029  +0.016  +0.031  +0.020  +0.003
+      x* itself                    +0.010  -0.012  -0.042  -0.043  +0.052  +0.096
+      |dh_t| summed over neurons  +31.831 +29.632 +27.035 +35.819 +57.825 +79.396
+
+== v = bystander (third largest before the event)
+   new runner-up: states per e  31490  31668  32217  25063  15094   5441
+      runner                       +0.032  +0.028  +0.012  +0.042  +0.088  +0.161
+      tape (4 modes)               -0.055  -0.045  -0.030  -0.055  -0.109  -0.178
+      everything else              +0.003  +0.009  +0.000  +0.001  +0.005  -0.009
+      x* itself                    -0.021  -0.009  -0.017  -0.012  -0.016  -0.025
+      |dh_t| summed over neurons  +24.308 +17.149 +16.655 +20.371 +27.240 +35.426
+   overtaking: states per e  34138  34927  34578  26547  16050   5257
+      runner                       +0.032  +0.013  +0.019  +0.025  +0.050  +0.122
+      tape (4 modes)               -0.058  -0.040  -0.027  -0.032  -0.057  -0.116
+      everything else              +0.015  +0.006  +0.008  -0.003  -0.009  -0.040
+      x* itself                    -0.010  -0.021  +0.000  -0.009  -0.016  -0.034
+      |dh_t| summed over neurons  +22.535 +14.232 +13.537 +15.178 +21.015 +29.888
+

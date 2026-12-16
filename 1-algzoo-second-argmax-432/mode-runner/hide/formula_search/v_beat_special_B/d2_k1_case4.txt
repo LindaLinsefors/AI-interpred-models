@@ -1,0 +1,2 @@
+case 4 k 1: fit 21.0864%  test 21.0566%  [4 fitted numbers]  67653.015*0.8005^u*cos(-0.00deg*u - -90.0deg)[u=aaM]*S+
+case 4 k 2: fit 8.8917%  test 8.8330%  [8 fitted numbers]  21273.908*0.7074^u*cos(0.01deg*u - 90.0deg)[u=aaM]*S+ + 1.952*1.0744^u*cos(0.00deg*u - -12.2deg)[u=daSpaSpp]*M+

@@ -1,0 +1,11 @@
+C:\Users\linda\VS Code Workspace\AI interpred models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\v_best_possible\check_t.py:45: RuntimeWarning: invalid value encountered in divide
+  z_rb = (rb - exact) / se_rb
+C:\Users\linda\VS Code Workspace\AI interpred models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\v_best_possible\check_t.py:46: RuntimeWarning: invalid value encountered in divide
+  z_emp = (emp - exact) / np.sqrt(exact * (1 - exact) / s.sum())
+(0,1)    n=  200392  mean t: exact 3.5724  RB 3.5799  empirical 3.5788  | max |z| per t: RB 2.62  empirical 2.17
+(0,>1)   n=  514900  mean t: exact 4.9973  RB 4.9983  empirical 4.9983  | max |z| per t: RB 1.27  empirical 1.73
+(1,0)    n=  200470  mean t: exact 3.5724  RB 3.5695  empirical 3.5681  | max |z| per t: RB 1.11  empirical 1.47
+(1,>1)   n=  513108  mean t: exact 4.9973  RB 4.9954  empirical 4.9956  | max |z| per t: RB 1.16  empirical 1.53
+(>1,0)   n=  514688  mean t: exact 4.9973  RB 4.9996  empirical 4.9961  | max |z| per t: RB 1.67  empirical 2.65
+(>1,1)   n=  514303  mean t: exact 4.9973  RB 4.9967  empirical 4.9987  | max |z| per t: RB 1.59  empirical 0.85
+(>1,>1)  n= 1542139  mean t: exact 6.6709  RB 6.6700  empirical 6.6712  | max |z| per t: RB 1.29  empirical 1.63

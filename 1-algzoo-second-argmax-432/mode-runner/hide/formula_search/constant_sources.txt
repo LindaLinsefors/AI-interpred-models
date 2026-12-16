@@ -1,0 +1,13 @@
+main case, S_t > 0: 1,432,952 fit / 1,433,346 test states.  Variance left, relative to Var(original zeta) = 13.726
+version                             free per cell  + constant    gain   mean constant (a_new = 2 cells)
+
+original                                  0.635%      0.583%  0.052%   -0.193 (-0.29 to -0.12)
+G1 positive parts zeroed                  0.401%      0.347%  0.054%   -0.190 (-0.28 to -0.11)
+G2 positive parts zeroed                  0.725%      0.675%  0.050%   -0.176 (-0.27 to -0.11)
+both positive parts zeroed                0.490%      0.437%  0.053%   -0.173 (-0.27 to -0.11)
+G1 set to 0 (whole inputs)                0.268%      0.267%  0.001%   -0.068 (-0.19 to +0.01)
+G2 set to 0 where S_prev > 0              0.700%      0.653%  0.047%   -0.140 (-0.18 to -0.07)
+both set to 0                             0.339%      0.339%  0.000%   -0.015 (-0.08 to +0.03)
+
+mean effect on zeta of the positive parts of G1: +0.085, of G2: +0.021 (mean original zeta 7.906)
+effect of G1's negative parts on zeta: mean -0.160; the linear term c x (c = l . w = +0.101, carried by 0.9735 per step) predicts mean -0.165; regression of the effect on the linear term: slope 0.99, R2 0.96

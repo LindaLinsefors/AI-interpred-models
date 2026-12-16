@@ -1,0 +1,16 @@
+early and late 1.6 1.0
+old, hold, h5, h0, boundary, winner at 1.05 0.4 False 10.5743171 6.0787518 1.0011754 9
+old, hold, h5, h0, boundary, winner at 1.05 0.7 False 8.7099644 7.2411889 0.9910043 9
+old, hold, h5, h0, boundary, winner at 1.05 0.7 True 8.7099644 5.5382489 1.1053403 6
+early and late 1.0 1.6
+old, hold, h5, h0, boundary, winner at 1.05 0.4 False 16.2742622 0.0 1.0106577 9
+old, hold, h5, h0, boundary, winner at 1.05 0.7 False 14.743165 0.0 0.9916214 9
+old, hold, h5, h0, boundary, winner at 1.05 0.7 True 14.743165 0.0 0.9916214 9
+N carry False hold False 7964 within 1e-4 7964 worst 9.888987786421666e-07
+N carry False hold True 7964 within 1e-4 7964 worst 1.4985092104957687e-06
+N carry True hold False 7964 within 1e-4 7964 worst 3.260217477318861e-06
+N carry True hold True 7964 within 1e-4 7964 worst 3.260217477318861e-06
+O carry False hold False 8429 within 1e-4 8429 worst 1.5154091123070756e-06
+O carry False hold True 8429 within 1e-4 8429 worst 1.5154091123070756e-06
+O carry True hold False 8429 within 1e-4 8429 worst 3.127416157155949e-06
+O carry True hold True 8429 within 1e-4 8429 worst 3.127416157155949e-06

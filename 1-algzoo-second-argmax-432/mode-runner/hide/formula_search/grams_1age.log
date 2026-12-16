@@ -1,0 +1,35 @@
+✓ Initialized. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-m6lPQQe0cXiNHNSF1oNwI2
+✓ Created objects.
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_modal_
+│   main.py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\spec_main
+│   .json
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_search
+│   .py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_main.p
+│   y
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\mode-runner\hide\formula_search\fs_common
+│   .py
+├── 🔨 Created function gram.
+└── 🔨 Created function search_variant.
+nru_1age seed 1: 3,579,911 states
+nru_1age seed 2: 3,581,977 states
+nru_1age seed 5: 3,582,180 states
+ovt_1age seed 1: 3,581,975 states
+ovt_1age seed 2: 3,581,053 states
+ovt_1age seed 5: 3,580,999 states
+nru_sv_1age seed 1: 3,579,911 states
+nru_sv_1age seed 2: 3,581,977 states
+nru_sv_1age seed 5: 3,582,180 states
+ovt_sv_1age seed 1: 3,581,975 states
+ovt_sv_1age seed 2: 3,581,053 states
+ovt_sv_1age seed 5: 3,580,999 states
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-m6lPQQe0cXiNHNSF1oNwI2

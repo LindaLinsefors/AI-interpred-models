@@ -1,0 +1,15 @@
+main case, t <= 8, S_t > 0, S_prev > 0: 559,211 states (seed 1225); with a crossing and the runner-up as the best other entry: 90.3%
+mean d x*/d S_prev and its two parts, e = 1..6; last line: mean |through entry 9| for scale
+
+== new runner-up: states per e  70048  70922  51758  32082  15963   5078
+   through the new input's score    +0.204  +0.156  +0.084  +0.171  +0.392  +0.586
+   through the runner-up's score    -0.232  -0.198  -0.095  -0.224  -0.428  -0.661
+   total                            -0.028  -0.042  -0.010  -0.053  -0.037  -0.075
+   |through the new input's score|  +0.213  +0.194  +0.104  +0.181  +0.392  +0.587
+
+== overtaking: states per e  73511  74017  54811  34623  17173   5018
+   through the new input's score    +0.206  +0.110  +0.037  +0.072  +0.198  +0.583
+   through the runner-up's score    -0.198  -0.115  -0.075  -0.114  -0.149  -0.494
+   total                            +0.008  -0.005  -0.038  -0.042  +0.049  +0.088
+   |through the new input's score|  +0.214  +0.117  +0.060  +0.083  +0.202  +0.589
+

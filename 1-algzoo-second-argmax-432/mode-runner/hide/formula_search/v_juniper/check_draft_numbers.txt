@@ -1,0 +1,61 @@
+eq. 2: e | overtaking f_M f_S | new runner-up f_M f_S
+1 | 2.22 6.54 | 2.16 6.70
+2 | 2.16 6.74 | 2.05 7.04
+3 | 2.10 6.58 | 1.94 7.00
+4 | 2.05 5.98 | 1.84 6.54
+5 | 1.99 5.09 | 1.74 5.83
+6 | 1.94 4.24 | 1.65 5.18
+7 | 1.89 3.73 | 1.57 4.83
+
+results_pos_case6 k=2 entry keys: <class 'list'>
+
+factorised fit, shared rate r: variance left
+  r = 0.95: 2.198%
+  r = 0.96: 1.799%
+  r = 0.965: 1.680%
+  r = 0.97: 1.615%
+  r = 0.97349: 1.602%
+  r = 0.98: 1.648%
+  r = 0.985: 1.747%
+  r = 0.99: 1.900%
+  r = 1.0: 2.371%
+  r_M = 0.96, r_S = 0.98: 1.597%
+  r_M = 0.9735, r_S = 0.98: 1.621%;  r_M = 0.96, r_S = 0.9735: 1.618%
+  cells with a_new 2..4: best shared rate 0.975, best separate r_M = 0.965, r_S = 0.98
+  cells with a_new 5..8: best shared rate 0.97, best separate r_M = 0.965, r_S = 0.975
+
+case (1,>1), S+ against aS; counts per u: 2:206009 3:144220 4:100790 5:70355 6:47653 7:31510 8:18306 9:8340
+   table: 1.146%
+   clock + short clock (4): 1.596%
+   clock alone (2): 6.057%
+   constant alone (1): 4.878%
+   constant + undamped 42.75 cosine (3): 1.976%   level 3.39, amplitude 3.30, phase 3.10 steps
+   constant + clock cosine 0.951 (3): 2.049%
+   short clock alone (2): 4.091%
+   constant + short clock (3): 2.423%
+   runner power + undamped cosine (3): 1.886%
+   constant + undamped cosine + value at smallest u (4): 1.150%
+
+case (>1,0), S+ against aM; counts per u: 2:206608 3:143743 4:101214 5:70198 6:48122 7:31318 8:18658 9:8182
+   table: 1.997%
+   clock + short clock (4): 2.158%
+   clock alone (2): 2.904%
+   constant alone (1): 5.966%
+   constant + undamped 42.75 cosine (3): 2.034%   level 1.69, amplitude 3.44, phase 2.85 steps
+   constant + clock cosine 0.951 (3): 2.038%
+   short clock alone (2): 2.195%
+   constant + short clock (3): 2.147%
+   runner power + undamped cosine (3): 2.036%
+   constant + undamped cosine + value at smallest u (4): 2.033%
+
+case (0,>1), S+ against aS; counts per u: 2:206491 3:143483 4:100777 5:70757 6:48367 7:31372 8:18676 9:8273
+   table: 1.349%
+   clock + short clock (4): 1.789%
+   clock alone (2): 6.770%
+   constant alone (1): 15.408%
+   constant + undamped 42.75 cosine (3): 1.394%   level 2.78, amplitude 4.36, phase 2.78 steps
+   constant + clock cosine 0.951 (3): 1.395%
+   short clock alone (2): 2.469%
+   constant + short clock (3): 1.698%
+   runner power + undamped cosine (3): 1.371%
+   constant + undamped cosine + value at smallest u (4): 1.362%

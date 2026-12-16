@@ -1,0 +1,55 @@
+1. sum over the four comparators of kappa_n^k (units of w_4), and the four kappa_n^k (n = 1, 6, 7, 8):
+   level   sum =  0.000   |kappa_n| =  0.03  0.07  0.05  0.04
+   runner  sum =  0.080   |kappa_n| =  1.41  0.20  5.38  4.10
+   clock   sum =  0.019   |kappa_n| =  0.80  1.31  1.38  0.67
+   h2      sum =  0.026   |kappa_n| =  1.36  1.10  1.14  0.99
+   alt     sum =  0.111   |kappa_n| =  0.95  0.26  0.68  0.64
+   h3      sum =  0.040   |kappa_n| =  1.01  0.42  0.54  0.68
+   short   sum =  0.033   |kappa_n| =  1.34  1.79  2.73  1.01
+   trans   sum =  0.047   |kappa_n| =  0.04  0.90  1.15  0.25
+   echo    sum = 15.341   |kappa_n| =  0.47  0.98 16.24  0.39
+
+175,869 overtakings; all four comparators off in 0.888
+
+2. Write to each tape mode (units of w_4) = a M_old + b S_prev+ + c x.  |a|, |b|, |c| and the angle of a, by e
+   e=2 ( 37573): h2:  1.02  0.89  0.03 at   -14 deg, |a+b| 0.17 | alt:  0.73  0.50  0.11 at     0 deg, |a+b| 0.23 | h3:  0.62  0.47  0.04 at   -40 deg, |a+b| 0.15 | short:  1.95  1.81  0.03 at  -122 deg, |a+b| 0.22 | 
+   e=3 ( 37319): h2:  0.66  0.63  0.02 at    54 deg, |a+b| 0.09 | alt:  0.16  0.03  0.12 at    -0 deg, |a+b| 0.19 | h3:  0.12  0.10  0.04 at     8 deg, |a+b| 0.11 | short:  1.51  1.44  0.03 at   -89 deg, |a+b| 0.10 | 
+   e=4 ( 32133): h2:  1.05  1.03  0.01 at   114 deg, |a+b| 0.02 | alt:  0.45  0.58  0.12 at  -180 deg, |a+b| 0.13 | h3:  0.51  0.57  0.05 at   131 deg, |a+b| 0.06 | short:  1.11  1.10  0.04 at   -39 deg, |a+b| 0.02 | 
+   e=5 ( 25318): h2:  1.16  1.12  0.02 at   132 deg, |a+b| 0.04 | alt:  0.62  0.73  0.14 at  -180 deg, |a+b| 0.11 | h3:  0.65  0.69  0.07 at   135 deg, |a+b| 0.04 | short:  1.18  1.12  0.03 at    12 deg, |a+b| 0.08 | 
+   e=6 ( 19023): h2:  0.64  0.64  0.05 at   159 deg, |a+b| 0.02 | alt:  0.31  0.45  0.16 at  -180 deg, |a+b| 0.13 | h3:  0.34  0.40  0.09 at   141 deg, |a+b| 0.07 | short:  1.11  1.02  0.05 at    53 deg, |a+b| 0.11 | 
+   e=7 ( 12944): h2:  0.44  0.40  0.07 at  -142 deg, |a+b| 0.05 | alt:  0.03  0.14  0.09 at  -180 deg, |a+b| 0.11 | h3:  0.12  0.13  0.02 at  -171 deg, |a+b| 0.04 | short:  1.01  0.91  0.03 at    89 deg, |a+b| 0.10 | 
+   e=8 (  7882): h2:  0.78  0.70  0.08 at   -67 deg, |a+b| 0.08 | alt:  0.49  0.33  0.07 at    -0 deg, |a+b| 0.17 | h3:  0.43  0.34  0.01 at   -54 deg, |a+b| 0.09 | short:  0.88  0.78  0.04 at   152 deg, |a+b| 0.13 | 
+   e=9 (  3677): h2:  1.32  1.15  0.03 at   -45 deg, |a+b| 0.18 | alt:  0.94  0.70  0.11 at    -0 deg, |a+b| 0.24 | h3:  0.86  0.70  0.04 at   -44 deg, |a+b| 0.16 | short:  1.36  1.13  0.02 at  -165 deg, |a+b| 0.24 | 
+
+   closed form of rho_n(e) (constants c_n + clock share from the weights): largest entry is the old maximum, e = 2..9: 0.902 1.000 1.000 1.000 1.000 1.000 0.537 1.000
+   level share of rho_n per unit of level coordinate, n = 1, 6, 7, 8: 0.631 0.749 0.782 0.748
+   rho_n(e) from the weights (level share + clock share), e = 2..9, against the fitted rho_n(e):
+      e=2: -0.01  0.82  1.02  0.33 | -0.03  0.68  1.01  0.30
+      e=3:  0.33  0.99  0.89  0.01 |  0.32  1.05  1.01  0.06
+      e=4:  0.82  1.05  0.76  0.13 |  0.85  1.17  0.87  0.08
+      e=5:  1.14  0.93  0.62  0.52 |  1.28  1.07  0.71  0.43
+      e=6:  1.16  0.70  0.56  0.97 |  1.37  0.83  0.61  0.95
+      e=7:  0.89  0.50  0.59  1.24 |  1.12  0.57  0.61  1.34
+      e=8:  0.50  0.43  0.70  1.22 |  0.68  0.44  0.71  1.41
+      e=9:  0.20  0.52  0.83  0.95 |  0.25  0.47  0.86  1.16
+   level share + clock share, both from the weights: largest entry is the old maximum, e = 2..9: 0.902 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+   real write, one tape mode at a time: h2 0.451, alt 0.212, h3 0.313, short 0.525; short + h2 0.663
+3-4. The bump written by the comparators into the four tape modes, read as scores of the inputs before te
+   e | largest entry is the old maximum: actual write, write from the threshold law | is the old runner-up (actual) | lead of the old maximum's entry per unit of M_old - S_prev+: actual (median), law (median) | clock share of the thresholds alone, from the weights: largest entry is the old maximum, lead
+   2 |  0.841  0.902 |  0.030 |    75.1    53.6 |  0.902    48.9
+   3 |  0.827  1.000 |  0.010 |    59.3    51.8 |  0.139    40.0
+   4 |  0.779  1.000 |  0.005 |    47.0    41.7 |  1.000    37.4
+   5 |  0.878  1.000 |  0.003 |    72.1    60.4 |  1.000    62.6
+   6 |  0.810  1.000 |  0.001 |    79.4    65.5 |  1.000    71.3
+   7 |  0.874  1.000 |  0.002 |   102.4    80.7 |  1.000    74.5
+   8 |  0.715  1.000 |  0.017 |   124.3   107.3 |  1.000    87.0
+   9 |  0.992  1.000 |  0.001 |   222.6   141.0 |  1.000   108.5
+   all |  0.829  0.979 |  0.011
+   events with M_old - S_prev+ above 0.2 M_old (0.70 of all): actual 0.938, law 0.982
+   real change, largest entry is the old maximum, split by comparators and by the old gap (share of events | rate):
+      all four off      gap > 0.2 M_old     0.611 | 0.937
+      all four off      gap 0.05-0.2 M_old  0.205 | 0.644
+      all four off      gap < 0.05 M_old    0.072 | 0.342
+      one to three off  gap > 0.2 M_old     0.093 | 0.945
+      one to three off  gap 0.05-0.2 M_old  0.016 | 0.700
+      one to three off  gap < 0.05 M_old    0.004 | 0.382

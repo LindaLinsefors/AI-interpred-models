@@ -1,0 +1,2 @@
+case 5 k 1: fit 18.5220%  test 18.4601%  [4 fitted numbers]  15.801*1.1384^u*cos(6.67deg*u - -60.1deg)[u=d2aMaMp]*S+
+case 5 k 2: fit 6.2423%  test 6.2205%  [8 fitted numbers]  10.045*1.1348^u*cos(8.79deg*u - -65.9deg)[u=d2aMaMp]*S+ + 2.674*1.0708^u*cos(-0.00deg*u - -29.1deg)[u=d2aMaMp]*M+

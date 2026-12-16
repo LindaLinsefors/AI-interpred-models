@@ -1,0 +1,5 @@
+states at t = 2..9 with the maximum at least two steps old; coordinates in units of w_4 (seed 1230)
+group                                      states  median |M_t|   median of |coordinate| / |M_t|: level, runner, clock
+M_t < 0 (no positive input yet)             45452         0.189     0.100    1.609    0.098
+M_t > 0, S_t < 0 (one positive input)      194423         0.674     0.942    1.882    1.005
+M_t > 0, S_t > 0                          1814979         1.363     0.919    5.252    0.476

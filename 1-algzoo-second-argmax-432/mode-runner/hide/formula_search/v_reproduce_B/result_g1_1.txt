@@ -1,0 +1,21 @@
+case (>1,1): fit 2100000 states (seed 1106), test 2100000 states (seed 2106); share of population 0.1286; var y (test) 13.5104; generation 34 s
+identities (test set):
+  M_{t-1} = M_t: holds in 100.0000% of states
+  S_{t-1} = S_t: holds in 100.0000% of states
+  M_{t-2} = M_t: holds in 100.0000% of states
+  x_{t-1} = S_t: holds in 100.0000% of states
+  a(S_t) = 1: holds in 100.0000% of states
+  a(M_{t-1}) = a(M_t): holds in 100.0000% of states
+  a(S_{t-1}) = 1: holds in 100.0000% of states
+  a(M_{t-2}) = a(M_t): holds in 100.0000% of states
+k | fitted | lead test2 % | printed % | refit test % | refit fit % | rank/cols | flag | rules
+1 | 1 | 19.743 | 19.6950 | 19.6950 | 19.6811 | 1/1 | ok (-0.24% rel) | ok
+2 | 2 | 7.187 | 7.1489 | 7.1489 | 7.1566 | 2/2 | ok (-0.53% rel) | ok
+3 | 4 | 5.188 | 5.1620 | 5.1618 | 5.1691 | 4/4 | ok (-0.50% rel) | ok
+4 | 4 | 2.258 | 2.2483 | 2.2483 | 2.2537 | 4/4 | ok (-0.43% rel) | ok
+5 | 6 | 1.425 | 1.4168 | 1.4167 | 1.4207 | 6/6 | ok (-0.58% rel) | ok
+6 | 8 | 1.117 | 1.1124 | 1.1120 | 1.1165 | 8/8 | ok (-0.45% rel) | ok
+7 | 10 | 1.000 | 0.9943 | 0.9941 | 0.9976 | 10/10 | ok (-0.59% rel) | ok
+8 | 12 | 0.862 | 0.8592 | 0.8588 | 0.8603 | 12/12 | ok (-0.37% rel) | ok
+29 | 49 | 0.608 | 0.6080 | 0.6066 | 0.6072 | 49/49 | ok (-0.23% rel) | ok
+total time 64 s

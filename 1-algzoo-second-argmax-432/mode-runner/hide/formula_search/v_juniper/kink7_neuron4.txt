@@ -1,0 +1,22 @@
+main case, new runner-up two steps ago, e >= 4: 71480 states (seed 1220); no neuron flips under the step of 0.0001: 0.9990
+slopes d zeta_runner(t_e+2) / d x_te, zeta in units of w_4
+
+neuron 4 fires at the event step, share of states:      e = 4, 5, 6, 7, all
+  comparator 7 off (x above theta_7)   0.994  0.836  0.838  0.833  0.870   (states: 16403)
+  comparator 7 on                      0.018  0.002  0.000  0.001  0.010   (states: 55077)
+  (theta_7 - theta_4) / old maximum, median:        +0.003 -0.033 -0.046 -0.040
+
+mean slope by group, within one on/off pattern of comparators 1, 6, 8 (patterns with at least 300 states in the first group)
+ pattern 1,6,8        7 on, 4 silent       7 off, 4 silent        7 off, 4 fires  off-on, 4 silent  4 fires - silent
+   off on off      +6.445 (n   1607)          - (n     11)     +3.817 (n   2927)                 -                 -
+    on off on      +3.096 (n    417)     -3.126 (n    372)     -1.101 (n   3748)            -6.222            +2.025
+    on on off      +5.674 (n  29781)     -0.552 (n    887)     +1.831 (n   5010)            -6.226            +2.383
+     on on on      +3.069 (n  22672)     -3.331 (n    853)     -0.631 (n   2164)            -6.400            +2.700
+
+spread of the slope inside each group (all patterns pooled): mean, sd
+  7 on, 4 silent     n   54487    +4.593   1.417
+  7 off, 4 silent    n    2123    -2.113   1.436
+  7 off, 4 fires     n   14247    +1.035   2.506
+  7 on, 4 fires      n     548    +6.694   3.465
+
+from the weights: 0.9735^2 kappa_7 - 1.33 = -6.43 for (7 off) - (7 on) with nothing else changing

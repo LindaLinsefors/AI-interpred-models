@@ -1,0 +1,9 @@
+(>1,0) k=5: refit 1.4562%, refit rounded like the text 1.4564%
+   a(S_(t-2)) = 3 at t = 2: refit 1.4553%
+   a(S_(t-2)) = 0 at t = 2: refit 1.4550%
+(>1,0) k=8: refit 1.1562%, refit rounded like the text 1.1569%
+   a(S_(t-2)) = 3 at t = 2: refit 1.1477%
+   a(S_(t-2)) = 0 at t = 2: refit 1.1515%
+(>1,0) k=30: refit 0.8781%, refit rounded like the text 0.8825%
+   a(S_(t-2)) = 3 at t = 2: refit 0.8783%
+   a(S_(t-2)) = 0 at t = 2: refit 0.8815%

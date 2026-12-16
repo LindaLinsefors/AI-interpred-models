@@ -1,0 +1,19 @@
+N(0,1), 400,000 sequences, seed 1240, steps t = 1..9.  Cells at step t-1: A = comparators 7, 8 both off, B = neuron 4 fired.
+
+cell     share of steps  neuron 9 fires   would fire with h7=h8=0   would fire with h4=0   answers changed by removing the firing (share of the cell's steps)
+A&B            0.2378           0.976                   0.976                 0.756   0.1723
+A&~B           0.0004           0.280                   0.280                 0.280   0.0134
+~A&B           0.0076           0.479                   0.948                 0.446   0.1192
+~A&~B          0.7541           0.001                   0.153                 0.001   0.0000
+
+mean terms of neuron 9's pre-activation per cell (neuron basis): comparators 7+8, neuron 4, neuron 9 itself, input -0.23 x_t, all other neurons
+A&B       +0.000   +1.054   -0.065   -0.000   +0.619
+A&~B      +0.000   +0.000   -0.006   +0.001   -0.288
+~A&B      -2.318   +0.163   -0.109   -0.001   +1.449
+~A&~B    -105.499   +0.000   -0.251   -0.000   -3.781
+
+the 'all other neurons' + comparators 7+8 part split by mode instead (non-pulse neurons only): level, runner, clock, h2, alt, h3, short, trans, echo
+A&B      -22.036   -7.963   -0.405   -0.078   -0.004   -0.009   +0.561   -0.743  +31.235
+A&~B     -60.310  -16.090   +5.094   +0.118   +0.017   +0.158   +0.474   -1.058  +71.278
+~A&B     -69.357  -20.481   +1.366   -0.157   -0.014   -0.109   +0.536   -1.518  +88.739
+~A&~B    -63.033  -16.938   -2.264   -0.182   -0.019   -0.105   +0.627   +2.063  -29.600
