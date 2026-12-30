@@ -1,0 +1,10 @@
+100000 N(0,1) sequences. c = neuron 2 one step after a lone maximum of 1 = 17.61; lone profile / c: 1.00 0.98 1.04 0.99 0.86 0.72 0.65 0.68 0.78
+accuracy: all | runner-up came second, by its distance to the maximum 1-2, 3-4, 5-6, 7-9 | maximum came second, same bins
+   network                                        0.952 | 0.958 0.952 0.950 0.918 | 0.947 0.965 0.964 0.941
+   comparators read exact c M                     0.887 | 0.926 0.941 0.868 0.560 | 0.905 0.929 0.941 0.799
+   comparators read the lead dip                  0.925 | 0.923 0.944 0.937 0.866 | 0.907 0.934 0.962 0.908
+   comparators read the full dip                  0.882 | 0.839 0.855 0.876 0.809 | 0.886 0.931 0.944 0.933
+   comparators and neuron 4 read exact c M        0.878 | 0.923 0.926 0.861 0.571 | 0.898 0.921 0.927 0.766
+   comparators and neuron 4 read the lead dip     0.920 | 0.925 0.933 0.927 0.872 | 0.905 0.927 0.953 0.897
+   every neuron reads the lead dip for neuron 2   0.916 | 0.928 0.928 0.920 0.861 | 0.900 0.925 0.949 0.889
+neuron 2 itself (states with a positive maximum seen): variance left by c M: 0.035; by the lead dip: 0.007

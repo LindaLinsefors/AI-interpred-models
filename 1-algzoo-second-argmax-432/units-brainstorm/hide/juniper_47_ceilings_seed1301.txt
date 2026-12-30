@@ -1,0 +1,52 @@
+A. what each place of age a gets from each neuron, read against the newest place:  U[9-a, n] - U[9, n]
+   age a |  belt and neuron 2:       0       3      10      11      12      13      14      15       2  |  pulse 4, 5, 9          |  comparators 7, 1, 6, 8, times |w_n|, divided by beta(a)   (sum) | beta(a)
+       1 |                       -0.98   -0.01   -0.97   -0.60   -0.72   -0.19   -1.09   -0.06    0.40  |   5.49   3.82  -1.06  |   -0.26  -0.17   0.77   0.67   ( 1.02) |  61.0
+       2 |                       -3.59    0.02   -0.03    0.00   -0.01   -0.03    0.03    0.02   -0.02  |   5.41   0.05   0.82  |   -0.34   0.83   0.29   0.22   ( 1.00) |  62.1
+       3 |                        0.56    2.30    0.35   -0.33   -2.49   -1.65   -2.19   -0.10    0.91  |   5.45  -0.26   1.04  |    0.20   0.45  -0.43   0.81   ( 1.03) |  61.9
+       4 |                        1.28   -0.31   -0.57   -0.79   -3.06    1.83   -1.80    0.13    0.31  |   5.56  -0.22   2.56  |    1.00  -0.13  -0.88   1.03   ( 1.02) |  61.8
+       5 |                       -0.00    0.13   -0.01   -5.34    0.06   -0.08    0.05   -0.08    0.03  |   5.74  -0.09   2.20  |    2.06  -0.76  -0.87   0.55   ( 0.99) |  61.8
+       6 |                        0.09    0.06   -5.54   -0.49   -0.03   -0.01    0.13   -0.28    0.11  |   5.66   0.07   1.35  |    2.38  -0.92  -0.10  -0.36   ( 0.99) |  61.6
+       7 |                       -2.34    0.09   -4.48   -0.78    1.15   -2.49   -0.07    3.47   -0.57  |   5.57   0.34   1.02  |    1.81  -0.20   0.69  -1.30   ( 0.99) |  61.6
+       8 |                       -3.38    2.29   -3.34    0.48    1.44    0.11   -0.57    3.15   -2.40  |   5.42   0.34  -0.43  |    0.91   0.52   0.97  -1.40   ( 1.00) |  61.7
+       9 |                        1.28    1.27   -1.51    0.22    0.92   -0.02   -6.33    1.86   -1.09  |   4.84   0.19  -1.50  |    0.22   1.13   0.57  -0.78   ( 1.13) |  61.5
+   neuron 5's pulse reaches the place of age 2 through neuron 0: W[0,5] (U[7,0] - U[9,0]) = 3.28 points per unit of the pulse; times 18.62 (the pulse per unit of the input, juniper_17) = 61.1 points per unit of input (beta(2) = 62.1)
+   through every other neuron together: 11.3
+
+B. at the three ages with one belt neuron: remembered value against (mix of the four thresholds) - h_n / k_n
+C. the ceiling (remembered value + h_n / k_n) by what the input is; fit ceiling = S + pi (M - S) through zero
+   place of age 2 (neuron 0, k = 17.3 per unit of input): rms of [remembered value - (mix - h/k)] = 0.011 M;  rms of [ceiling - mix] = 0.011 M   (172870 states)
+      the input there is the maximum   : neuron off (input at the ceiling) in  99.6%;  mean (ceiling - remembered value) =  0.000 M;  mean (ceiling - S) = -0.106 M;  pi =  -0.21, variance of (ceiling - S) left 1.05;  mean (remembered value - S) = -0.106 M
+      the input there is the runner-up : neuron off (input at the ceiling) in   4.9%;  mean (ceiling - remembered value) =  0.273 M;  mean (ceiling - S) =  0.259 M;  pi =   0.72, variance of (ceiling - S) left 0.52;  mean (remembered value - S) = -0.015 M
+      the input there is another input : neuron off (input at the ceiling) in   0.1%;  mean (ceiling - remembered value) =  0.494 M;  mean (ceiling - S) =  0.230 M;  pi =   0.70, variance of (ceiling - S) left 0.55;  mean (remembered value - S) = -0.264 M
+   place of age 5 (neuron 11, k = 11.6 per unit of input): rms of [remembered value - (mix - h/k)] = 0.024 M;  rms of [ceiling - mix] = 0.024 M   (155613 states)
+      the input there is the maximum   : neuron off (input at the ceiling) in  93.1%;  mean (ceiling - remembered value) =  0.004 M;  mean (ceiling - S) = -0.136 M;  pi =  -0.29, variance of (ceiling - S) left 0.81;  mean (remembered value - S) = -0.139 M
+      the input there is the runner-up : neuron off (input at the ceiling) in   0.3%;  mean (ceiling - remembered value) =  0.416 M;  mean (ceiling - S) =  0.407 M;  pi =   1.09, variance of (ceiling - S) left 0.52;  mean (remembered value - S) = -0.009 M
+      the input there is another input : neuron off (input at the ceiling) in   0.0%;  mean (ceiling - remembered value) =  0.715 M;  mean (ceiling - S) =  0.368 M;  pi =   1.03, variance of (ceiling - S) left 0.60;  mean (remembered value - S) = -0.347 M
+   place of age 6 (neuron 10, k = 11.1 per unit of input): rms of [remembered value - (mix - h/k)] = 0.060 M;  rms of [ceiling - mix] = 0.060 M   (134437 states)
+      the input there is the maximum   : neuron off (input at the ceiling) in  92.2%;  mean (ceiling - remembered value) =  0.003 M;  mean (ceiling - S) = -0.194 M;  pi =  -0.40, variance of (ceiling - S) left 1.03;  mean (remembered value - S) = -0.197 M
+      the input there is the runner-up : neuron off (input at the ceiling) in  13.7%;  mean (ceiling - remembered value) =  0.465 M;  mean (ceiling - S) =  0.471 M;  pi =   1.30, variance of (ceiling - S) left 0.52;  mean (remembered value - S) =  0.006 M
+      the input there is another input : neuron off (input at the ceiling) in   1.0%;  mean (ceiling - remembered value) =  0.830 M;  mean (ceiling - S) =  0.392 M;  pi =   1.16, variance of (ceiling - S) left 0.60;  mean (remembered value - S) = -0.437 M
+
+D. neurons 3 and 15.  Share of states with the neuron off, by what the input of a given age is (maximum | runner-up | another input that was above the floor when it came | below the floor)
+   neuron  3, input 1 steps old:  31.8% |  38.4% |  27.7% |  21.5%
+   neuron  3, input 2 steps old:  41.7% |  44.0% |  35.1% |  15.3%
+   neuron  3, input 3 steps old:   2.9% |   0.6% |  26.1% |  40.7%
+   neuron  3, input 4 steps old:  40.5% |  45.7% |  32.8% |  17.1%
+   neuron  3, input 5 steps old:  29.5% |  30.1% |  24.7% |  19.2%
+   neuron  3, input 6 steps old:  20.3% |  16.1% |  16.2% |  19.8%
+   neuron  3, input 7 steps old:   4.1% |   4.5% |  16.5% |  18.2%
+   neuron  3, input 8 steps old:   0.7% |   0.2% |   7.3% |  21.3%
+   neuron 15, input 1 steps old:  28.2% |  31.1% |  29.5% |  31.5%
+   neuron 15, input 2 steps old:  48.7% |  54.8% |  48.7% |  15.9%
+   neuron 15, input 3 steps old:  46.7% |  34.3% |  43.0% |  22.2%
+   neuron 15, input 4 steps old:  29.5% |  24.7% |  29.7% |  24.8%
+   neuron 15, input 5 steps old:  22.7% |  30.8% |  22.0% |  15.5%
+   neuron 15, input 6 steps old:   0.6% |   7.7% |  19.6% |  17.3%
+   neuron 15, input 7 steps old:   0.0% |   0.0% |   7.9% |  20.0%
+   neuron 15, input 8 steps old:   0.0% |   0.0% |   6.9% |  16.5%
+   un-clip for one step (states where the neuron is off): mean change of the remembered value of the input that is a = 1..8 steps old, in units of M
+   neuron  3:  -0.001  -0.012  -0.109   0.003  -0.005   0.015   0.004  -0.084
+   neuron 15:  -0.002   0.011  -0.015  -0.016   0.006   0.020  -0.099  -0.109
+   neuron  0:   0.052   0.178  -0.012  -0.002  -0.007   0.028   0.145   0.174
+   neuron 11:   0.004   0.001  -0.003   0.008   0.006  -0.033  -0.026  -0.020
+   neuron 10:   0.007  -0.001  -0.005   0.001  -0.001   0.041   0.032   0.022

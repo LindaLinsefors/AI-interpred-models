@@ -1,0 +1,11 @@
+692,406 sequences, last input smaller than the top three, S > 0;  accuracy 0.9672
+
+made ideal                                   mistakes repaired  new mistakes (share of old)  accuracy
+(a) deficits of the top three without error              0.688                        1.777    0.9314
+    of the runner-up and third only                      0.782                        0.327    0.9821
+(b) ceiling cuts nothing but the maximum                 0.167                        0.141    0.9680
+(c) both                                                 0.781                        1.491    0.9439
+(d) maximum always hidden by 0.05 M or more              0.191                        0.000    0.9735
+
+runner-up's deficit error, quantiles 5/25/50/75/95% (M): -0.055, -0.019, -0.002, +0.016, +0.053
+what the ceiling cuts off the runner-up (M):              +0.000, +0.000, +0.000, +0.000, +0.028;  cut at all in 0.08

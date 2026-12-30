@@ -1,0 +1,10 @@
+fit on 28276 states (seed 1300), tested on 28249 (seed 1301); step 8 to step 9, S > 0.2 M.  rms error of the remembered value after the step, in units of M
+   age at step 8 |  no change   our marks (fitted K)   best linear rule over the units, by kind of x_9: below the floor | floor to runner-up | runner-up to top | above the top || all kinds: one fit | one fit per kind
+               1 |  0.105        0.052                           0.015 |           0.013 |           0.011 |           0.015 || 0.015 | 0.014
+               2 |  0.112        0.044                           0.030 |           0.030 |           0.029 |           0.040 || 0.032 | 0.031
+               3 |  0.111        0.040                           0.010 |           0.010 |           0.008 |           0.063 || 0.029 | 0.023
+               4 |  0.128        0.066                           0.014 |           0.012 |           0.020 |           0.025 || 0.021 | 0.016
+               5 |  0.156        0.071                           0.013 |           0.010 |           0.012 |           0.021 || 0.014 | 0.014
+               6 |  0.153        0.070                           0.049 |           0.042 |           0.045 |           0.080 || 0.052 | 0.053
+               7 |  0.163        0.091                           0.058 |           0.054 |           0.057 |           0.090 || 0.062 | 0.062
+               8 |  0.140        0.056                           0.035 |           0.037 |           0.031 |           0.041 || 0.036 | 0.036

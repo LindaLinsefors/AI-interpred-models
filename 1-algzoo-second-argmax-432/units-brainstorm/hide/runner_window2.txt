@@ -1,0 +1,18 @@
+M = 1;  top by the maximum's age 1..5: 0.976  0.971  0.935  0.883  0.831
+
+(1) length of the clock after a new maximum x = 1.05 to 2 M
+    1 step  after arrival, on x - M, M - top           coefficients +1.12 -0.27   rms error 0.108 (length itself 0.654), variance left 0.135
+    1 step  after arrival, on x - M, M - top, M - S    coefficients +1.00 -1.09 +0.39   rms error 0.060 (length itself 0.654), variance left 0.042
+    1 step  after arrival, on x - top alone            coefficients +0.96   rms error 0.144 (length itself 0.654), variance left 0.247
+    1 step  after arrival, on x - M alone              coefficients +1.09   rms error 0.110 (length itself 0.654), variance left 0.143
+    2 steps after arrival, on x - M, M - top           coefficients +1.14 +0.06   rms error 0.095 (length itself 0.687), variance left 0.104
+    2 steps after arrival, on x - M, M - top, M - S    coefficients +1.05 -0.54 +0.29   rms error 0.068 (length itself 0.687), variance left 0.054
+    2 steps after arrival, on x - top alone            coefficients +1.01   rms error 0.120 (length itself 0.687), variance left 0.172
+    2 steps after arrival, on x - M alone              coefficients +1.15   rms error 0.095 (length itself 0.687), variance left 0.104
+
+(2) a new runner-up around the top (maximum 3 to 5 steps old, S < top - 0.05)
+    x is                         n     remembered - x (mean, rms)   remembered - top (mean, rms)   named two steps later
+    up to 0.05 below the top     89,387        +0.004, 0.010                -0.021, 0.025                 0.998
+    top to halfway to M          89,387        -0.021, 0.035                +0.013, 0.021                 0.998
+    halfway to M, up to M - 0.01 89,387        -0.064, 0.084                +0.031, 0.036                 0.971
+    M + 0.01 to M + 0.05         89,387        -0.170, 0.187                -0.007, 0.030                 0.068

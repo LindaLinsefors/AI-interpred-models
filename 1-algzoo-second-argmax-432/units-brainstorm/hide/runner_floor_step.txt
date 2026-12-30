@@ -1,0 +1,5 @@
+147,604 states; median [10%, 90%]
+below the floor (0.712):      (F' - F) / M     -0.01 [-0.05, +0.03]
+floor to runner-up (0.055):   (F' - F)/(x - F) +0.50 [+0.04, +0.89]   least squares 0.44
+runner-up to maximum (0.105): (F' - F)/(x - F) +0.59 [+0.32, +0.72]   least squares 0.58
+above the maximum (0.127):    F' / old maximum +0.74 [+0.43, +0.84];   (F' - old M + 0.16 x) / x +0.01 [-0.16, +0.06];   x / old M +1.52 [+1.07, +3.27]

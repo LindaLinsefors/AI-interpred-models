@@ -1,0 +1,10 @@
+100,000 sequences; network 0.953 (S > 0.2 M: 0.963)
+arm             runner-up  negatives   accuracy  | S > 0.2 M | same answer as the network | share of edits with a negative activity
+mean            own        set to 0    0.678   |   0.683   |  0.683   |  0.55
+mean            own        left        0.684   |   0.688   |  0.689   |  0.56
+mean            task       set to 0    0.673   |   0.676   |  0.670   |  0.52
+shuffle         own        set to 0    0.451   |   0.455   |  0.454   |  0.63
+shuffle         own        left        0.430   |   0.432   |  0.433   |  0.65
+low             own        set to 0    0.169   |   0.170   |  0.171   |  0.77
+top swapped     own        set to 0    0.336   |   0.338   |  0.341   |  0.39
+no max          own        set to 0    0.643   |   0.647   |  0.647   |  0.47

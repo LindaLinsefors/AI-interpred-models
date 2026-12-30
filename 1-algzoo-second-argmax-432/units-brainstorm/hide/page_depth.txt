@@ -1,0 +1,33 @@
+178,406 final states
+(1) formula, noise 0.00 M:  beta     0.90  0.95  1.00  1.05  1.10  1.15  1.20  1.25  1.30  1.35  1.40  1.45  1.50  1.55  1.60
+                         right   0.000 0.000 0.499 1.000 1.000 1.000 1.000 1.000 1.000 1.000 0.994 0.986 0.978 0.971 0.964
+                         maximum 1.000 1.000 0.501 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+        wrong, runner-up next to it 0.250 0.250 0.126 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.006 0.014 0.022 0.029 0.036
+        best beta 1.05
+(1) formula, noise 0.02 M:  beta     0.90  0.95  1.00  1.05  1.10  1.15  1.20  1.25  1.30  1.35  1.40  1.45  1.50  1.55  1.60
+                         right   0.188 0.301 0.492 0.683 0.790 0.846 0.876 0.896 0.909 0.917 0.919 0.919 0.918 0.915 0.911
+                         maximum 0.808 0.692 0.493 0.296 0.186 0.128 0.098 0.078 0.065 0.056 0.050 0.046 0.042 0.038 0.036
+        wrong, runner-up next to it 0.203 0.174 0.127 0.079 0.052 0.038 0.031 0.026 0.023 0.021 0.023 0.030 0.035 0.042 0.048
+        best beta 1.40
+(1) formula, noise 0.04 M:  beta     0.90  0.95  1.00  1.05  1.10  1.15  1.20  1.25  1.30  1.35  1.40  1.45  1.50  1.55  1.60
+                         right   0.297 0.387 0.485 0.583 0.667 0.729 0.771 0.802 0.823 0.840 0.849 0.851 0.855 0.855 0.855
+                         maximum 0.690 0.593 0.487 0.381 0.291 0.225 0.181 0.149 0.126 0.109 0.097 0.089 0.081 0.076 0.070
+        wrong, runner-up next to it 0.176 0.154 0.128 0.103 0.083 0.066 0.057 0.050 0.044 0.040 0.041 0.047 0.051 0.056 0.062
+        best beta 1.55
+(2) network, comparators' share of the clock in the final scores times f:   0.6   0.8   0.9   1.0   1.1   1.2   1.4
+      right                                                          0.418 0.741 0.922 0.967 0.929 0.857 0.713
+      names the maximum                                              0.535 0.193 0.028 0.006 0.006 0.008 0.011
+      wrong, runner-up next to the maximum                           0.083 0.012 0.004 0.009 0.036 0.076 0.135
+(3) maximum's ceiling - S = -p M - q (M - S), by the maximum's age when read (states after 8 inputs plus one input 0; first version read it at the last step, which is wrong)
+    maximum's ceiling           age 3: p = +0.042, q = +0.054, rms error 0.052   (n 18,138)
+    maximum's ceiling           age 4: p = +0.035, q = +0.154, rms error 0.042   (n 18,832)
+    maximum's ceiling           age 5: p = +0.086, q = +0.103, rms error 0.038   (n 18,906)
+    maximum's ceiling           age 6: p = +0.121, q = +0.109, rms error 0.050   (n 18,818)
+    maximum's ceiling           age 7: p = +0.186, q = +0.268, rms error 0.096   (n 18,724)
+    maximum's ceiling           age 8: p = +0.219, q = +0.355, rms error 0.156   (n 18,533)
+    maximum's remembered value  age 3: p = +0.098, q = +0.056, rms error 0.047   (n 18,138)
+    maximum's remembered value  age 4: p = +0.074, q = +0.075, rms error 0.032   (n 18,832)
+    maximum's remembered value  age 5: p = +0.075, q = +0.099, rms error 0.034   (n 18,906)
+    maximum's remembered value  age 6: p = +0.098, q = +0.116, rms error 0.048   (n 18,818)
+    maximum's remembered value  age 7: p = +0.130, q = +0.098, rms error 0.078   (n 18,724)
+    maximum's remembered value  age 8: p = +0.167, q = +0.075, rms error 0.119   (n 18,533)

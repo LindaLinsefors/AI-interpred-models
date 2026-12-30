@@ -1,0 +1,26 @@
+30000 sequences, 29701 with a positive runner-up, network wrong in 1161.  Read-out at the last step from the network's units after step 8.
+   noise (sd, units of M) on              = network   same wrong input, of the network's errors   of the read-out's errors
+    0.00 on remembered values                                          0.992   0.918   0.874
+    0.01 on remembered values                                          0.977   0.779   0.662
+    0.02 on remembered values                                          0.953   0.691   0.422
+    0.03 on remembered values                                          0.925   0.617   0.279
+    0.05 on remembered values                                          0.854   0.536   0.137
+    0.10 on remembered values                                          0.675   0.415   0.049
+    0.00 on the maximum's and the runner-up's remembered values only   0.992   0.918   0.874
+    0.01 on the maximum's and the runner-up's remembered values only   0.981   0.818   0.729
+    0.02 on the maximum's and the runner-up's remembered values only   0.963   0.724   0.515
+    0.03 on the maximum's and the runner-up's remembered values only   0.938   0.640   0.338
+    0.05 on the maximum's and the runner-up's remembered values only   0.885   0.606   0.189
+    0.10 on the maximum's and the runner-up's remembered values only   0.763   0.495   0.080
+    0.00 on thresholds and top                                         0.992   0.918   0.874
+    0.01 on thresholds and top                                         0.988   0.885   0.815
+    0.02 on thresholds and top                                         0.984   0.876   0.751
+    0.03 on thresholds and top                                         0.980   0.850   0.690
+    0.05 on thresholds and top                                         0.970   0.829   0.567
+    0.10 on thresholds and top                                         0.945   0.799   0.390
+    0.00 on one common shift of all remembered values                  0.992   0.918   0.874
+    0.01 on one common shift of all remembered values                  0.989   0.886   0.839
+    0.02 on one common shift of all remembered values                  0.985   0.850   0.774
+    0.03 on one common shift of all remembered values                  0.981   0.837   0.714
+    0.05 on one common shift of all remembered values                  0.973   0.811   0.609
+    0.10 on one common shift of all remembered values                  0.954   0.784   0.441

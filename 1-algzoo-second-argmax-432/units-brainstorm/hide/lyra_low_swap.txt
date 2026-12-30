@@ -1,0 +1,16 @@
+﻿seed 3080 eligible before calm filter 5413
+pairs, gap change positive, both orderings right, target change beats control, ratio median absolute changes control/target
+ours [5.0450e+03 9.9742e-01 7.5560e-01 9.6056e-01 1.7884e-01]
+others min, median, max
+[[4.5460e+03 8.2994e-01 3.2461e-01 7.2241e-01 6.5570e-02]
+ [5.4055e+03 9.9935e-01 8.4862e-01 9.7380e-01 1.6351e-01]
+ [5.4130e+03 1.0000e+00 9.9797e-01 9.9963e-01 4.1599e-01]]
+others >90% on both orderings 25
+seed 3081 eligible before calm filter 5517
+pairs, gap change positive, both orderings right, target change beats control, ratio median absolute changes control/target
+ours [5.1370e+03 9.9747e-01 7.5530e-01 9.6515e-01 1.7910e-01]
+others min, median, max
+[[4.6730e+03 8.3759e-01 3.1688e-01 7.1939e-01 6.7900e-02]
+ [5.5130e+03 9.9946e-01 8.5783e-01 9.7493e-01 1.6426e-01]
+ [5.5170e+03 1.0000e+00 9.9819e-01 9.9982e-01 4.2390e-01]]
+others >90% on both orderings 25

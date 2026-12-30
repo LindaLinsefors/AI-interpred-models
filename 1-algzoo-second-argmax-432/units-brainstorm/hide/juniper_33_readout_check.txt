@@ -1,0 +1,14 @@
+t = 5: error of the rule's margin, (rule - real)/61.8 in units of M, by kind of x_t and age of the old input; 'nan' = share with no remembered value
+   below the floor       age 1: rms 0.015 nan 0.016  age 2: rms 0.005 nan 0.010  age 3: rms 0.008 nan 0.010  age 5: rms 0.009 nan 0.004  age 7: rms nan nan 1.000
+   floor to runner-up    age 1: rms 0.001 nan 0.000  age 2: rms 0.000 nan 0.000  age 3: rms 0.001 nan 0.000  age 5: rms 0.001 nan 0.000  age 7: rms nan nan 1.000
+   runner-up to top      age 1: rms 0.004 nan 0.007  age 2: rms 0.001 nan 0.005  age 3: rms 0.002 nan 0.005  age 5: rms 0.003 nan 0.001  age 7: rms nan nan 1.000
+   above the top         age 1: rms 0.052 nan 0.019  age 2: rms 0.005 nan 0.009  age 3: rms 0.095 nan 0.013  age 5: rms 0.010 nan 0.003  age 7: rms nan nan 1.000
+   answer at step t = input with the largest remembered value after the step: 0.9387 (S > 0.2 M); when it is not: the network's answer has no remembered value in 0.631
+   share of states where the answer at t is an old input but x_t > x* of the state before: 0.0000; answer is the newest but x_t < x*: 0.0000
+t = 9: error of the rule's margin, (rule - real)/61.8 in units of M, by kind of x_t and age of the old input; 'nan' = share with no remembered value
+   below the floor       age 1: rms 0.010 nan 0.019  age 2: rms 0.002 nan 0.015  age 3: rms 0.003 nan 0.008  age 5: rms 0.006 nan 0.003  age 7: rms 0.003 nan 0.002
+   floor to runner-up    age 1: rms 0.002 nan 0.000  age 2: rms 0.000 nan 0.000  age 3: rms 0.004 nan 0.000  age 5: rms 0.001 nan 0.000  age 7: rms 0.002 nan 0.000
+   runner-up to top      age 1: rms 0.004 nan 0.034  age 2: rms 0.001 nan 0.025  age 3: rms 0.004 nan 0.007  age 5: rms 0.002 nan 0.001  age 7: rms 0.002 nan 0.002
+   above the top         age 1: rms 0.022 nan 0.029  age 2: rms 0.003 nan 0.018  age 3: rms 0.020 nan 0.010  age 5: rms 0.007 nan 0.004  age 7: rms 0.007 nan 0.003
+   answer at step t = input with the largest remembered value after the step: 0.8266 (S > 0.2 M); when it is not: the network's answer has no remembered value in 0.797
+   share of states where the answer at t is an old input but x_t > x* of the state before: 0.0000; answer is the newest but x_t < x*: 0.0000

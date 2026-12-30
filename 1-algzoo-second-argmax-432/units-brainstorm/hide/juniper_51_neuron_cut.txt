@@ -1,0 +1,22 @@
+seed 1351: 59679 calm pairs (both top inputs at least 2 steps old, no pulse neuron active, S > 0.2 M); 9 inputs read
+   neurons taken from B               | next input 0: names A's answer | B's answer | next input 1.5 M: A's | B's | halfway input: it is named | A's maximum | A's runner-up | remembered value of the input named after 0, minus S (mean, in M)
+   nothing (A)                        |        0.98                  |    0.01    |        0.98           | 0.02 |        0.94                |    0.02      |     0.04       |   -0.003
+   comparators 1, 6, 7, 8             |        0.00                  |    0.63    |        0.97           | 0.02 |        0.14                |    0.67      |     0.00       |   +0.465
+   comparators and neuron 2           |        0.00                  |    0.62    |        0.97           | 0.02 |        0.17                |    0.64      |     0.00       |   +0.446
+   belt 0, 3, 10-15                   |        0.62                  |    0.00    |        0.02           | 0.97 |        0.17                |    0.00      |     0.64       |   +0.448
+   belt and neuron 2                  |        0.63                  |    0.00    |        0.02           | 0.97 |        0.14                |    0.00      |     0.67       |   +0.465
+   neuron 2 alone                     |        0.96                  |    0.00    |        0.95           | 0.03 |        0.77                |    0.10      |     0.14       |   +0.017
+   comparators and belt               |        0.00                  |    0.96    |        0.03           | 0.95 |        0.77                |    0.14      |     0.09       |   +0.018
+   all (B)                            |        0.01                  |    0.98    |        0.02           | 0.98 |        0.94                |    0.04      |     0.02       |   -0.003
+
+seed 1352: 59924 calm pairs (both top inputs at least 2 steps old, no pulse neuron active, S > 0.2 M); 9 inputs read
+   neurons taken from B               | next input 0: names A's answer | B's answer | next input 1.5 M: A's | B's | halfway input: it is named | A's maximum | A's runner-up | remembered value of the input named after 0, minus S (mean, in M)
+   nothing (A)                        |        0.98                  |    0.00    |        0.98           | 0.02 |        0.94                |    0.02      |     0.04       |   -0.003
+   comparators 1, 6, 7, 8             |        0.00                  |    0.63    |        0.97           | 0.02 |        0.14                |    0.67      |     0.00       |   +0.467
+   comparators and neuron 2           |        0.00                  |    0.63    |        0.97           | 0.02 |        0.17                |    0.65      |     0.00       |   +0.450
+   belt 0, 3, 10-15                   |        0.63                  |    0.00    |        0.02           | 0.97 |        0.17                |    0.00      |     0.64       |   +0.448
+   belt and neuron 2                  |        0.63                  |    0.00    |        0.02           | 0.97 |        0.14                |    0.00      |     0.67       |   +0.467
+   neuron 2 alone                     |        0.96                  |    0.00    |        0.95           | 0.03 |        0.77                |    0.09      |     0.14       |   +0.018
+   comparators and belt               |        0.00                  |    0.96    |        0.03           | 0.95 |        0.77                |    0.14      |     0.09       |   +0.018
+   all (B)                            |        0.00                  |    0.98    |        0.02           | 0.98 |        0.94                |    0.04      |     0.02       |   -0.003
+

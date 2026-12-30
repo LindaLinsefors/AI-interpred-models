@@ -1,0 +1,6 @@
+288,513 states, steps 3 to 8, S > 0.2 M; amounts in input units (as in runner_two_patterns.txt)
+    all ages                                   n 288,513   core: +0.64 M +0.35 S, left 0.141, |miss| < 0.092 M in 80%   belt: +0.83 M -0.43 S, left 0.351, |miss| < 0.204 M in 80%
+    maximum at least 1 step old                n 242,847   core: +0.76 M +0.23 S, left 0.004, |miss| < 0.021 M in 80%   belt: +0.99 M -0.60 S, left 0.147, |miss| < 0.130 M in 80%
+    maximum at least 1, runner-up at least 2   n 160,994   core: +0.77 M +0.23 S, left 0.001, |miss| < 0.012 M in 80%   belt: +0.99 M -0.64 S, left 0.134, |miss| < 0.112 M in 80%
+    both at least 1                            n 197,073   core: +0.76 M +0.23 S, left 0.002, |miss| < 0.016 M in 80%   belt: +0.98 M -0.62 S, left 0.136, |miss| < 0.117 M in 80%
+    both at least 2                            n 124,855   core: +0.77 M +0.23 S, left 0.001, |miss| < 0.012 M in 80%   belt: +0.94 M -0.64 S, left 0.050, |miss| < 0.070 M in 80%

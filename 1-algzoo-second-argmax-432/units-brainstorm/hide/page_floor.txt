@@ -1,0 +1,7 @@
+98,284 states after 6 inputs, S > 0.2 M; fraction of the way from the old floor to x: median (slope through 0), 0 to 4 steps after x has been read
+new runner-up, x = S + u (M - S)                   0.48 (0.50)   0.37 (0.43)   0.40 (0.46)   0.27 (0.36)   0.31 (0.42)
+   maximum 1 to 4 steps old before                 0.53 (0.58)   0.42 (0.51)   0.45 (0.54)   0.32 (0.44)   0.36 (0.49)
+   maximum 5 steps old before                      0.31 (0.26)   0.19 (0.17)   0.21 (0.21)   0.09 (0.11)   0.15 (0.19)
+between floor and runner-up                        0.37 (0.36)   0.21 (0.23)   0.11 (0.20)   -0.07 (-0.00)   -0.22 (-0.14)
+new maximum, 1.05 to 2 M: floor / old maximum      0.742   0.749   0.732   0.686   0.691
+low input (0): change of the floor / M             -0.011   -0.017   -0.033   -0.046   -0.077

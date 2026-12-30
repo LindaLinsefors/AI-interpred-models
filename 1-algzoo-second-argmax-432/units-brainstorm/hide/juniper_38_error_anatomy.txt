@@ -1,0 +1,25 @@
+30000 sequences; the network is wrong in 1161 of the 29701 with a positive runner-up.
+
+which input it names: the maximum 0.17, the third largest 0.75, another input 0.08
+
+where the named input got ahead of the true runner-up for good (share of all errors | of which it names: maximum, third, another)
+   0.153   last step: the last input is named                                                              | 0.00 0.87 0.13
+   0.148   last step: the last input is the maximum                                                        | 0.22 0.66 0.12
+   0.110   last step: the last input is the runner-up                                                      | 0.20 0.76 0.04
+   0.096   at a step with an input below the floor; one or two steps after an input above the top          | 0.34 0.52 0.14
+   0.072   at a step with an input below the floor; nothing in the two steps before                        | 0.13 0.77 0.10
+   0.062   at entry of the named input (runner-up to top)                                                  | 0.00 1.00 0.00
+   0.059   at entry of the runner-up (above the top)                                                       | 0.48 0.52 0.00
+   0.058   at a step with an input below the floor; one or two steps after an input between runner-up and top | 0.04 0.93 0.03
+   0.050   last step: order right after step 8, last input below the floor                                 | 0.17 0.81 0.02
+   0.046   at entry of the runner-up (runner-up to top)                                                    | 0.02 0.92 0.06
+   0.039   at entry of the runner-up (floor to runner-up)                                                  | 0.00 0.98 0.02
+   0.038   at entry of the named input (above the top)                                                     | 0.73 0.27 0.00
+   0.028   at entry of the named input (floor to runner-up)                                                | 0.00 0.97 0.03
+   0.015   at a step with an input above the top                                                           | 0.00 0.82 0.18
+   0.009   at a step with an input floor to runner-up                                                      | 0.30 0.50 0.20
+   0.008   at a step with an input runner-up to top                                                        | 0.67 0.33 0.00
+   0.005   at entry of the named input (below the floor)                                                   | 0.00 0.17 0.83
+   0.005   last step: order right after step 8, last input floor to runner-up                              | 0.17 0.33 0.50
+
+in six groups: at the last step 0.47; at entry 0.28; at a step with an input above the top 0.01; at a step with an input between runner-up and top 0.01; at a quiet or nearly quiet step, one or two steps after an input above the top 0.10; at a quiet or nearly quiet step, other 0.13

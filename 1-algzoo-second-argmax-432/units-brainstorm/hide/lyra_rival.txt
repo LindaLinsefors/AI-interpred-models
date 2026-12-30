@@ -1,0 +1,29 @@
+﻿exchange A/B/only p/only z: fractions matching B now and then
+[0. 0.]
+[1. 1.]
+[0. 1.]
+[1. 0.]
+move S A/B/only p/only z: fractions matching B now and then
+[0. 1.]
+[1. 1.]
+[0. 1.]
+[1. 1.]
+move M A/B/only p/only z: fractions matching B now and then
+[1. 0.]
+[1. 1.]
+[1.  0.4]
+[1.     0.2667]
+Recount. d, number, passed, passed with all regressions within 0.1 of 1, passed also requiring pointer alone moves maximum, median for that move
+2 68 42 42 0 0.32169999182224274
+3 68 49 49 0 0.4632999897003174
+4 68 44 44 0 0.5140999853610992
+centered rank of z 6
+d swap seed. z on exchange now, z on S move now, p on exchange then, p on M move then, wrong on exchange now and then
+2 False 41 [1.    1.    1.    0.367 0.    0.   ]
+2 False 42 [1.    1.    1.    0.333 0.    0.   ]
+1 False 41 [1.    1.    0.667 0.133 0.    0.238]
+1 False 42 [1.    1.    0.667 0.133 0.    0.238]
+2 True 41 [0.952 0.186 1.    0.833 0.048 0.   ]
+2 True 42 [1.    0.176 1.    1.    0.    0.   ]
+4 True 41 [1.    0.571 1.    0.657 0.    0.   ]
+4 True 42 [1.    0.571 1.    0.657 0.    0.   ]

@@ -1,0 +1,3 @@
+4 inputs read, n = 57,333: largest remembered value = running answer 0.983;  = true runner-up 0.988;  running answer right 0.982
+6 inputs read, n = 80,317: largest remembered value = running answer 0.980;  = true runner-up 0.983;  running answer right 0.978
+8 inputs read, n = 91,212: largest remembered value = running answer 0.978;  = true runner-up 0.978;  running answer right 0.974

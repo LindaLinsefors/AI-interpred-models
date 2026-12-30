@@ -1,0 +1,20 @@
+76,050 calm states after 7 inputs, S > 0.2 M, M = 1
+
+(1) share of the old pointer left directly after a new maximum: median 0.30 [10%, 90%: 0.09, 0.54];  by the maximum's age before x, 2..6: 0.14 0.18 0.24 0.35 0.41;  all four comparators off in 0.96
+
+(2) old maximum minus old runner-up, input units, mean over states (mean lead 0.35)                   values             list          pointer           newest  neurons 4, 5, 9            sum
+    before x                                                                                          +0.00            -0.12            +0.01            -0.00            +0.00          -0.11
+    one input 0 instead of x                                                                          +0.00            -0.15            +0.03            -0.00            +0.00          -0.12
+    x read                                                                                            +0.01            +0.37            +0.00            -0.01            +0.00          +0.37
+    x and one input 0                                                                                 +0.00            +0.38            +0.01            +0.01            +0.01          +0.42
+    x and two inputs 0                                                                                +0.00            +0.44            +0.01            -0.04            +0.00          +0.41
+    two more inputs 0 without x                                                                       +0.00            -0.18            +0.05            +0.00            -0.00          -0.12
+
+(3) new runner-up at S + u (M - S): share of the pointer left directly after it (median), by u
+    maximum's age before x:  u = 0.1   u = 0.3   u = 0.5   u = 0.7   u = 0.9   1.0
+    2 to 3:                   0.95      0.83      0.68      0.56      0.41      0.32
+    4 to 4:                   0.98      0.98      0.92      0.80      0.55      0.41
+    5 to 6:                   1.00      0.99      0.99      0.84      0.65      0.58
+
+(4) scores from the clock's part, root mean square over places, input units: from the comparators 0.357, from the other neurons 0.391, sum 0.042
+    the clock's length |z| / w4 against M - r_max (what is missing of the maximum), M - S: correlation 0.916, 0.938

@@ -1,0 +1,12 @@
+A. step 8 -> 9, rms error in units of M on the fresh sample: best linear rule over the units | the same with the clipped amounts of neurons 0, 3, 10-15, 2 added
+   age 1 at step 8:   0.015 | 0.013
+   age 2 at step 8:   0.032 | 0.010
+   age 3 at step 8:   0.029 | 0.018
+   age 4 at step 8:   0.021 | 0.013
+   age 5 at step 8:   0.014 | 0.008
+   age 6 at step 8:   0.052 | 0.015
+   age 7 at step 8:   0.062 | 0.016
+   age 8 at step 8:   0.036 | 0.009
+B. read-out at step 9 from the network's own remembered values after step 8: same answer 0.992; of the network's mistakes the same wrong input 0.922; of its own mistakes also the network's 0.873
+B. read-out at step 9 from predicted from the units after step 7 by the best linear rule: same answer 0.960; of the network's mistakes the same wrong input 0.673; of its own mistakes also the network's 0.495
+   rms error of the predicted remembered values after step 8 (units of M), by position 0..8: 0.075 0.101 0.068 0.034 0.069 0.051 0.055 0.035 0.087

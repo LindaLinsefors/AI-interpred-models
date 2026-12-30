@@ -1,0 +1,13 @@
+1,500,000 sequences, accuracy 0.9530; shares are of all 70,478 mistakes
+fewer than two positive inputs: 0.178 of the mistakes
+
+last input is    of sequences  wrong of mistakes | named: third  maximum  smaller last itself | wrong at distance to the nearest rival   < .01  .01-.02  .02-.05  .05-.1  .1-.2   > .2
+the maximum             0.099  0.057       0.119 |         0.69     0.22     0.09        0.22 |                                          0.405    0.216    0.104   0.036  0.011  0.002
+the runner-up           0.099  0.041       0.087 |         0.78     0.19     0.03        0.00 |                                          0.286    0.172    0.072   0.027  0.007  0.000
+the third               0.098  0.062       0.129 |         0.88     0.09     0.03        0.88 |                                          0.489    0.307    0.112   0.020  0.004  0.000
+smaller                 0.693  0.033       0.486 |         0.71     0.20     0.08        0.02 |                                          0.336    0.152    0.046   0.007  0.001  0.000
+all                     0.989  0.039       0.822 |         0.74     0.19     0.07        0.18 |                                          0.353    0.176    0.061   0.013  0.003  0.000
+
+share of the mistakes with S > 0 in which the nearest rival is closer than:  0.01 M: 0.46,  0.02 M: 0.69,  0.05 M: 0.91,  0.1 M: 0.98,  0.2 M: 1.00   (of all sequences: 0.05, 0.10, 0.24, 0.45, 0.75)
+the 1,441 mistakes (0.020) with no rival within 0.1 M: last input the maximum 0.38, the runner-up 0.23, the third 0.14, smaller 0.26;  S / M median 0.71;  named: third 0.73, maximum 0.04, smaller 0.23
+wrong where no rival is within 0.1 M: 0.0018 of 0.55 of the sequences;  of the mistakes with a rival within 0.05 M the rival is the third 0.74, zero (no third positive input) 0.02, the maximum 0.24

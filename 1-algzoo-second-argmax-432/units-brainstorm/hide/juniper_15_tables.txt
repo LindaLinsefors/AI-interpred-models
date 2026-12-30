@@ -1,0 +1,22 @@
+(A) rho_n(e), e = 1..7: lone maximum | my medians over real states with M - S > 0.2 M
+   n = 1: +0.84 +0.02 +0.35 +0.86 +1.24 +1.31 +1.06  |  +0.83 -0.07 +0.22 +0.80 +1.31 +1.43 +1.14   rms difference 0.087   largest 0.13
+   n = 6: -0.04 +0.70 +1.06 +1.16 +1.06 +0.83 +0.62  |  -0.07 +0.63 +1.05 +1.20 +1.08 +0.80 +0.50   rms difference 0.057   largest 0.12
+   n = 7: +1.02 +1.01 +1.01 +0.88 +0.74 +0.65 +0.67  |  +1.03 +1.02 +1.01 +0.87 +0.68 +0.55 +0.56   rms difference 0.061   largest 0.11
+   n = 8: -0.03 +0.33 +0.10 +0.14 +0.50 +0.97 +1.30  |  -0.01 +0.33 +0.05 +0.03 +0.41 +0.98 +1.42   rms difference 0.074   largest 0.12
+   neuron 4: +0.99 +0.98 +0.96 +0.88 +0.78 +0.72 +0.73  |  +0.98 +0.96 +0.94 +0.85 +0.72 +0.63 +0.62   rms difference 0.059
+
+(B) k(e, e_S), rows e = 2..7, columns e_S = 2..7: from the lone maximum | table A1
+   e = 2:       .    14.4    48.5   104.4   138.4   119.3  |        .    18.1    57.5   118.2   158.1   142.0
+   e = 3:    17.5       .     9.3    59.4   120.0   145.9  |     24.6       .    14.9    74.1   139.0   174.1
+   e = 4:    55.0    17.8       .    20.8    76.5   132.5  |     67.1    20.8       .    29.6    91.3   153.2
+   e = 5:    78.8    45.2    14.2       .    23.7    75.9  |     96.9    50.1    18.3       .    32.8    94.5
+   e = 6:    87.6    77.0    52.3    16.1       .    19.6  |    113.8    87.1    58.5    25.7       .    25.7
+   e = 7:    85.7   102.9    98.4    63.2    21.3       .  |    130.8   130.2   110.5    69.0    25.8       .
+   correlation 0.991; table = 1.20 x prediction (through 0); rms difference 16.6; after the factor 6.8; sd of the table 48.7
+   for comparison K (1 - cos(42.75 (e - e_S))): K = 73.6, correlation 0.946, rms difference 16.0
+   does the lone-maximum prediction beat the cosine form? rms 'after the factor' above against the cosine's rms.
+
+(C) kappa (neurons 1, 6, 7, 8) = [ 1.41 -0.2  -5.38  4.1 ], sum -0.08
+    c(e), e = 1..7, from the lone maximum: +4.42 +4.20 +4.74 +3.19 +0.37 -2.14 -3.07
+    measured (formula_main_case.md):       +4.40 +4.30 +5.00 +3.50 +0.50 -2.30 -3.60
+    rms difference 0.27

@@ -1,0 +1,80 @@
+﻿A lone 1: its proxy at ages 1 through 8
+[-0.4367  -0.07281 -0.07095 -0.07428 -0.06086 -0.07358 -0.0491  -0.02917] mean -0.10843239089180834
+[1, 1, 0] scores relative to appended 0 [[61.069 61.614 41.758]]
+[1, 0, 1] scores relative to appended 0 [[60.85  26.105 60.612]]
+[0, 1, 1] scores relative to appended 0 [[41.751 61.549 61.438]]
+[1, 1, 0, 0] scores relative to appended 0 [[62.19  63.315 41.036 44.757]]
+All marked entries, lengths 2..8, at least 2 marks; n, mean, sd 1757 0.9913258871211408 0.042070976251390085
+All old zeros in same; n, mean, sd, mean in score points 1589 0.6383344337853638 0.33572356173745277 39.44906800793548
+seed 3060 n 193137
+actual vs binary approximation: fit to 1, S/M and rms; M,S,third in descending order
+[[-0.2381  1.1394]
+ [-0.0194  1.0216]
+ [-0.1036  0.7915]] [0.09768699 0.04355054 0.19017254]
+[[-0.1332  1.1133]
+ [-0.0285  1.0072]
+ [-0.0464  0.7956]] [0.07407077 0.03900369 0.18076052]
+M proxy rms error vs exact network, vs binary sum
+constant c 0.1474 0.07721
+age c 0.13647 0.04067
+hold .11 below 0.11001 0.09181
+S at S, third at T+, rms error vs network 0.0441957247772391 0.2310058926694379
+All values normalized by M. Mean, median, RMS by rank [M,S,T].
+above S [[-0.0484 -0.0105 -0.0105]
+ [-0.0279 -0.0075 -0.0075]
+ [ 0.0826  0.0168  0.0167]]
+below S minus S [[-0.0134 -0.0135 -0.1648]
+ [-0.0028 -0.0028 -0.1092]
+ [ 0.0407  0.0407  0.2503]]
+height interactions [[-0.0801  0.0221 -0.0442]
+ [-0.0632  0.01   -0.0394]
+ [ 0.1031  0.044   0.0747]]
+negative inputs [[-0.0083 -0.004  -0.0157]
+ [-0.0034 -0.0007 -0.0052]
+ [ 0.0252  0.0323  0.0523]]
+all minus binary [[-0.0884  0.0182 -0.0598]
+ [-0.0713  0.0086 -0.054 ]
+ [ 0.1135  0.0544  0.0984]]
+Mean contributions to margin M minus S: above S, below S, interaction, negatives, actual
+all 193137 [-3.7840e-02  2.0000e-05 -1.0226e-01 -4.3200e-03 -1.4440e-01] rms error in margin, fixed c / binary 0.14736 0.13963
+age 1 32654 [-1.6402e-01  3.9300e-03 -7.2000e-02 -2.1000e-04 -2.3230e-01] rms error in margin, fixed c / binary 0.21251 0.09084
+age 2+ 160483 [-0.01217 -0.00077 -0.10842 -0.00516 -0.12651] rms error in margin, fixed c / binary 0.13017 0.14759
+S>.95 M 12979 [-0.00254  0.00022 -0.0491  -0.00234 -0.05376] rms error in margin, fixed c / binary 0.06744 0.0703
+median M prediction error divided by M 0.0763009599593889
+fraction where max beats S after a zero, network and exact binary sum 0.004230157867213429 0.21988018867436068
+seed 3061 n 192915
+actual vs binary approximation: fit to 1, S/M and rms; M,S,third in descending order
+[[-0.2374  1.1378]
+ [-0.019   1.0207]
+ [-0.1033  0.7896]] [0.12468237 0.06729967 0.19690043]
+[[-0.1331  1.1128]
+ [-0.028   1.0064]
+ [-0.0463  0.7943]] [0.07451951 0.03924197 0.18272572]
+M proxy rms error vs exact network, vs binary sum
+constant c 0.1667 0.07769
+age c 0.15693 0.04097
+hold .11 below 0.13458 0.092
+S at S, third at T+, rms error vs network 0.0677162609541044 0.23550606167244237
+All values normalized by M. Mean, median, RMS by rank [M,S,T].
+above S [[-0.0486 -0.0105 -0.0105]
+ [-0.028  -0.0075 -0.0076]
+ [ 0.0828  0.0167  0.0168]]
+below S minus S [[-0.0135 -0.0135 -0.1653]
+ [-0.0029 -0.0028 -0.1091]
+ [ 0.041   0.041   0.2521]]
+height interactions [[-0.0801  0.022  -0.0442]
+ [-0.063   0.0099 -0.0395]
+ [ 0.1029  0.0441  0.0747]]
+negative inputs [[-0.0085 -0.004  -0.0157]
+ [-0.0034 -0.0007 -0.0053]
+ [ 0.0815  0.0605  0.069 ]]
+all minus binary [[-0.0885  0.018  -0.0599]
+ [-0.0713  0.0085 -0.0542]
+ [ 0.1375  0.0746  0.1081]]
+Mean contributions to margin M minus S: above S, below S, interaction, negatives, actual
+all 192915 [-3.8080e-02 -2.0000e-05 -1.0207e-01 -4.4900e-03 -1.4466e-01] rms error in margin, fixed c / binary 0.14759 0.13966
+age 1 32685 [-1.6468e-01  3.9100e-03 -7.2510e-02 -1.4000e-04 -2.3342e-01] rms error in margin, fixed c / binary 0.21305 0.09076
+age 2+ 160230 [-0.01225 -0.00082 -0.1081  -0.00538 -0.12655] rms error in margin, fixed c / binary 0.13026 0.14766
+S>.95 M 13005 [-2.520e-03  2.000e-05 -4.904e-02 -2.470e-03 -5.402e-02] rms error in margin, fixed c / binary 0.06369 0.06651
+median M prediction error divided by M 0.07638435526415477
+fraction where max beats S after a zero, network and exact binary sum 0.004209107638078947 0.2177487494492393

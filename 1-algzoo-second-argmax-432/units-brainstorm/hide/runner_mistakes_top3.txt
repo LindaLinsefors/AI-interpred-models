@@ -1,0 +1,13 @@
+989,520 sequences with S > 0, seed 2302;  accuracy 0.9614;  38,193 mistakes:  third 0.747, maximum 0.185, smaller 0.068
+
+kept     the others   accuracy | mistakes kept, same input:    all  third   max. smaller | its own mistakes that were mistakes before | same answer
+top 2    0              0.9876 |                             0.081  0.008  0.350   0.155 |                                      0.254 |      0.9566
+top 2    drawn anew     0.9612 |                             0.085  0.018  0.342   0.122 |                                      0.085 |      0.9315
+top 3    0              0.9612 |                             0.582  0.601  0.607   0.315 |                                      0.580 |      0.9689
+top 3    drawn anew     0.9614 |                             0.542  0.574  0.542   0.197 |                                      0.542 |      0.9662
+top 4    0              0.9634 |                             0.743  0.747  0.752   0.677 |                                      0.785 |      0.9829
+top 4    drawn anew     0.9614 |                             0.713  0.733  0.699   0.532 |                                      0.713 |      0.9788
+top 5    0              0.9631 |                             0.847  0.849  0.851   0.813 |                                      0.886 |      0.9903
+top 5    drawn anew     0.9612 |                             0.807  0.822  0.798   0.671 |                                      0.804 |      0.9856
+top 6    0              0.9624 |                             0.921  0.924  0.917   0.895 |                                      0.946 |      0.9951
+top 6    drawn anew     0.9615 |                             0.857  0.867  0.849   0.759 |                                      0.858 |      0.9895

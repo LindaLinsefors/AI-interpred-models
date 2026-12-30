@@ -1,0 +1,5 @@
+197,888 sequences with S > 0; ours 0.9613, the 28 others 0.9564 to 0.9717
+both wrong, observed / expected from the tie alone:  ours with each other 1.20 [1.11, 1.47];  two others 1.40 [1.00, 2.11]
+when ours is wrong, another one is wrong too in 0.27 (median), with the same answer in 0.22;  expected from the tie alone 0.22
+majority of the 28 others on our 7,665 mistakes: right in 0.85, our wrong answer in 0.14
+accuracy of that majority on all of them: 0.9895;  its mistakes have a rival within 0.02 M in 0.90

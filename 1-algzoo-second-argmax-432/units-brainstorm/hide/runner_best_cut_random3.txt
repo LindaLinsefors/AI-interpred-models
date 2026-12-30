@@ -1,0 +1,15 @@
+start random, seed 3; share that follows B; columns: only values | pointer | list | newest | pointer + list
+                           learned cut                              modes
+maximum's value (x_max)     0.99 -0.00 -0.01  0.02 -0.01      |    1.02 -0.02  0.00  0.00 -0.02
+exchanged: now              0.00  0.00  0.98  0.00  0.98      |    0.00  0.00  0.91  0.01  0.92
+exchanged: then             0.02  0.99  0.00  0.02  0.97      |    0.02  1.00  0.00  0.02  0.98
+runner-up's place: now      0.00  0.00  0.97  0.00  0.97      |    0.00  0.00  0.92  0.00  0.91
+runner-up's place: then     0.97  0.91  0.91  0.97  0.96      |    0.97  0.84  0.83  0.97  0.96
+maximum's place: now        0.96  0.94  0.91  0.96  0.94      |    0.96  0.90  0.89  0.95  0.95
+maximum's place: then       0.00  0.41  0.13  0.00  0.95      |    0.00  0.44  0.15  0.00  0.97
+newest input's value        0.02  0.01  0.01  0.96  0.02      |    0.02  0.00 -0.00  0.99 -0.00
+overlap of the learned groups with the mode groups (patterns / readers; random = 0.15, 0.15, 0.54, 0.15)
+    values   0.51 / 0.50
+    pointer  0.38 / 0.93
+    list     0.78 / 0.83
+    newest   0.36 / 0.40

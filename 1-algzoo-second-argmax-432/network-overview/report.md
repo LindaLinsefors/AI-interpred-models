@@ -479,7 +479,7 @@ It is wrong on 4.7% of inputs (mechanistic report, section 10).
 | what each step adds to the tape, sorted by cause; the tape rebuilt from fitted thresholds (end of section 5.4; section 9 point 2) | `mechanistic-report/hide/notes/t1_C_writes.md`, scripts in `mechanistic-report/hide/t1_writes/` | one of the six tape investigations; it had its own verifier (`tv_C_writes.md`), whose note I have not read |
 | neuron 0's ReLU at step $t+2$ (section 5.5; section 9 point 2) | `relu-neurons-0-15/report.md` | my scripts, one seed each; Runner reran them and tested one claim with an intervention of their own |
 | clock's size; clock's share of the scores; the on/off pattern of the resting map (section 7 points 3, 4, 8) | `mechanistic-report/report_v2.md`, sections 3, 5 and 6 | as in the first row |
-| appendix A | `network-overview/hide/handover_normalise.py`, output `handover_normalise.txt` | mine, 16 December, one seed, same events as table 8; nobody has rerun it |
+| appendix A | `network-overview/hide/handover_normalise.py`, output `handover_normalise.txt` | mine, 16 December, same events as table 8. Checked 30 December: Runner reran the script (identical output); Lyra recomputed it with their own code on two fresh samples (rms difference from table A1 0.8 and 0.9, on numbers from 15 to 174; 6.0% of the variance left; notes in `units-brainstorm/hide/lyra_table_check.md`) |
 
 ## Appendix A. Why the numbers of table 8 vary so much between events
 

@@ -1,0 +1,42 @@
+﻿seed, n, 9 active, 0 active intact, 0 active if 9 silenced 3062 29366 0.9998297350677654 0.003439351631138051 0.31151672001634545
+median changes in maximum, runner-up, highest other; fraction naming maximum now
+real [0.     0.     0.     0.0076]
+9 off [ 0.1257 -0.0156  0.0271  0.8638]
+9 off, hold 0 [ 0.133  -0.016   0.0291  0.8685]
+0 linear [ 0.1858 -0.0042  0.0356  0.8376]
+both [ 0.1636 -0.0159  0.0338  0.9114]
+Nonadditivity of changes to maximum, median [10%,90%]
+[-0.1469 -0.1799 -0.1117]
+fraction naming maximum split by distance of two top inputs (1..5)
+real [0.0033 0.0077 0.0026 0.0242 0.0071]
+9 off [0.9588 0.9983 0.9973 0.6027 0.0235]
+9 off, hold 0 [0.9607 0.9999 0.9984 0.6233 0.0296]
+0 linear [0.9992 1.     0.91   0.5079 0.0225]
+both [0.9976 0.9984 0.9987 0.8485 0.0301]
+fraction in which largest other changes by > .05 M in either direction
+real 0.0
+9 off 0.1641
+9 off, hold 0 0.1636
+0 linear 0.2873
+both 0.285
+seed, n, 9 active, 0 active intact, 0 active if 9 silenced 3063 29208 0.9997603396329773 0.004176937825253356 0.30861407833470283
+median changes in maximum, runner-up, highest other; fraction naming maximum now
+real [0.    0.    0.    0.008]
+9 off [ 0.1255 -0.0157  0.0269  0.8632]
+9 off, hold 0 [ 0.133  -0.0161  0.029   0.8683]
+0 linear [ 0.1863 -0.0042  0.0355  0.8374]
+both [ 0.1641 -0.016   0.0338  0.9102]
+Nonadditivity of changes to maximum, median [10%,90%]
+[-0.1466 -0.1801 -0.1109]
+fraction naming maximum split by distance of two top inputs (1..5)
+real [0.0031 0.0075 0.0022 0.0258 0.0117]
+9 off [0.9596 0.9976 0.9974 0.6064 0.024 ]
+9 off, hold 0 [0.961  0.9999 0.9984 0.6277 0.0347]
+0 linear [0.9997 0.9999 0.908  0.5194 0.024 ]
+both [0.998  0.9978 0.999  0.8466 0.0281]
+fraction in which largest other changes by > .05 M in either direction
+real 0.0
+9 off 0.1675
+9 off, hold 0 0.1704
+0 linear 0.2894
+both 0.2861

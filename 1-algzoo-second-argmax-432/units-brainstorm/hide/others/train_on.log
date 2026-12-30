@@ -1,0 +1,99 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-3hcOs5KteS9Bd2iuIMHlNa
+✓ Created objects.
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\units-brainstorm\hide\others\train_on_ini
+│   ts.npz
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\units-brainstorm\hide\others\train_on.py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\replica\hide\batched.py
+└── 🔨 Created function job.
+lr 0.005  epoch 0  0 s  normal accuracy by start: Alder A=0.01 0.983, Alder A=0.03 0.975, Alder A=0.1 0.950, Alder A=0.3 0.890, ours 0.952, net 574 0.962
+lr 0.0015  epoch 0  0 s  normal accuracy by start: Alder A=0.01 0.983, Alder A=0.03 0.975, Alder A=0.1 0.950, Alder A=0.3 0.890, ours 0.952, net 574 0.962
+lr 0.005  epoch 1  1 s  normal accuracy by start: Alder A=0.01 0.143, Alder A=0.03 0.145, Alder A=0.1 0.331, Alder A=0.3 0.745, ours 0.824, net 574 0.738
+lr 0.0005  epoch 0  0 s  normal accuracy by start: Alder A=0.01 0.983, Alder A=0.03 0.975, Alder A=0.1 0.950, Alder A=0.3 0.890, ours 0.952, net 574 0.962
+lr 0.0015  epoch 1  1 s  normal accuracy by start: Alder A=0.01 0.481, Alder A=0.03 0.714, Alder A=0.1 0.845, Alder A=0.3 0.848, ours 0.918, net 574 0.913lr 0.005  epoch 2  1 s  normal accuracy by start: Alder A=0.01 0.158, Alder A=0.03 0.168, Alder A=0.1 0.292, Alder A=0.3 0.737, ours 0.822, net 574 0.826
+
+lr 0.0005  epoch 1  1 s  normal accuracy by start: Alder A=0.01 0.735, Alder A=0.03 0.894, Alder A=0.1 0.872, Alder A=0.3 0.884, ours 0.940, net 574 0.954
+lr 0.0015  epoch 2  1 s  normal accuracy by start: Alder A=0.01 0.397, Alder A=0.03 0.772, Alder A=0.1 0.842, Alder A=0.3 0.843, ours 0.905, net 574 0.925
+lr 0.005  epoch 3  2 s  normal accuracy by start: Alder A=0.01 0.142, Alder A=0.03 0.164, Alder A=0.1 0.276, Alder A=0.3 0.764, ours 0.809, net 574 0.818
+lr 0.0005  epoch 2  1 s  normal accuracy by start: Alder A=0.01 0.808, Alder A=0.03 0.881, Alder A=0.1 0.889, Alder A=0.3 0.887, ours 0.937, net 574 0.954
+lr 0.0015  epoch 3  2 s  normal accuracy by start: Alder A=0.01 0.325, Alder A=0.03 0.720, Alder A=0.1 0.817, Alder A=0.3 0.863, ours 0.911, net 574 0.929
+lr 0.0005  epoch 3  2 s  normal accuracy by start: Alder A=0.01 0.768, Alder A=0.03 0.882, Alder A=0.1 0.894, Alder A=0.3 0.902, ours 0.939, net 574 0.953
+lr 0.005  epoch 5  3 s  normal accuracy by start: Alder A=0.01 0.148, Alder A=0.03 0.167, Alder A=0.1 0.252, Alder A=0.3 0.728, ours 0.822, net 574 0.846
+lr 0.0015  epoch 5  3 s  normal accuracy by start: Alder A=0.01 0.269, Alder A=0.03 0.806, Alder A=0.1 0.796, Alder A=0.3 0.871, ours 0.910, net 574 0.920
+lr 0.0005  epoch 5  3 s  normal accuracy by start: Alder A=0.01 0.777, Alder A=0.03 0.889, Alder A=0.1 0.889, Alder A=0.3 0.906, ours 0.943, net 574 0.952
+lr 0.005  epoch 8  4 s  normal accuracy by start: Alder A=0.01 0.154, Alder A=0.03 0.172, Alder A=0.1 0.351, Alder A=0.3 0.750, ours 0.838, net 574 0.905
+lr 5e-05  epoch 0  0 s  normal accuracy by start: Alder A=0.01 0.983, Alder A=0.03 0.975, Alder A=0.1 0.950, Alder A=0.3 0.890, ours 0.952, net 574 0.962
+lr 0.0015  epoch 8  4 s  normal accuracy by start: Alder A=0.01 0.262, Alder A=0.03 0.783, Alder A=0.1 0.839, Alder A=0.3 0.875, ours 0.912, net 574 0.928
+lr 0.0005  epoch 8  4 s  normal accuracy by start: Alder A=0.01 0.769, Alder A=0.03 0.879, Alder A=0.1 0.901, Alder A=0.3 0.911, ours 0.940, net 574 0.957
+lr 5e-05  epoch 1  1 s  normal accuracy by start: Alder A=0.01 0.925, Alder A=0.03 0.932, Alder A=0.1 0.941, Alder A=0.3 0.906, ours 0.952, net 574 0.964
+lr 5e-05  epoch 2  1 s  normal accuracy by start: Alder A=0.01 0.935, Alder A=0.03 0.943, Alder A=0.1 0.942, Alder A=0.3 0.918, ours 0.952, net 574 0.963
+lr 5e-05  epoch 3  2 s  normal accuracy by start: Alder A=0.01 0.939, Alder A=0.03 0.946, Alder A=0.1 0.946, Alder A=0.3 0.919, ours 0.952, net 574 0.964
+lr 0.005  epoch 12  6 s  normal accuracy by start: Alder A=0.01 0.155, Alder A=0.03 0.170, Alder A=0.1 0.400, Alder A=0.3 0.800, ours 0.880, net 574 0.899
+lr 0.0015  epoch 12  6 s  normal accuracy by start: Alder A=0.01 0.230, Alder A=0.03 0.814, Alder A=0.1 0.859, Alder A=0.3 0.891, ours 0.914, net 574 0.936
+lr 0.0005  epoch 12  6 s  normal accuracy by start: Alder A=0.01 0.848, Alder A=0.03 0.880, Alder A=0.1 0.914, Alder A=0.3 0.907, ours 0.935, net 574 0.958
+lr 5e-05  epoch 5  3 s  normal accuracy by start: Alder A=0.01 0.938, Alder A=0.03 0.950, Alder A=0.1 0.942, Alder A=0.3 0.921, ours 0.951, net 574 0.963
+lr 0.00015  epoch 0  0 s  normal accuracy by start: Alder A=0.01 0.983, Alder A=0.03 0.975, Alder A=0.1 0.950, Alder A=0.3 0.890, ours 0.952, net 574 0.962
+lr 5e-05  epoch 8  4 s  normal accuracy by start: Alder A=0.01 0.936, Alder A=0.03 0.941, Alder A=0.1 0.944, Alder A=0.3 0.925, ours 0.952, net 574 0.963
+lr 0.00015  epoch 1  1 s  normal accuracy by start: Alder A=0.01 0.870, Alder A=0.03 0.929, Alder A=0.1 0.924, Alder A=0.3 0.913, ours 0.950, net 574 0.961
+lr 0.00015  epoch 2  1 s  normal accuracy by start: Alder A=0.01 0.888, Alder A=0.03 0.918, Alder A=0.1 0.927, Alder A=0.3 0.911, ours 0.949, net 574 0.960
+lr 0.00015  epoch 3  2 s  normal accuracy by start: Alder A=0.01 0.902, Alder A=0.03 0.924, Alder A=0.1 0.928, Alder A=0.3 0.908, ours 0.947, net 574 0.962
+lr 5e-05  epoch 12  6 s  normal accuracy by start: Alder A=0.01 0.934, Alder A=0.03 0.948, Alder A=0.1 0.942, Alder A=0.3 0.928, ours 0.952, net 574 0.963
+lr 0.005  epoch 20  11 s  normal accuracy by start: Alder A=0.01 0.173, Alder A=0.03 0.175, Alder A=0.1 0.464, Alder A=0.3 0.833, ours 0.894, net 574 0.896
+lr 0.0015  epoch 20  10 s  normal accuracy by start: Alder A=0.01 0.218, Alder A=0.03 0.825, Alder A=0.1 0.893, Alder A=0.3 0.896, ours 0.928, net 574 0.943
+lr 0.0005  epoch 20  10 s  normal accuracy by start: Alder A=0.01 0.831, Alder A=0.03 0.897, Alder A=0.1 0.924, Alder A=0.3 0.920, ours 0.946, net 574 0.958
+lr 0.00015  epoch 5  3 s  normal accuracy by start: Alder A=0.01 0.917, Alder A=0.03 0.934, Alder A=0.1 0.937, Alder A=0.3 0.907, ours 0.948, net 574 0.963
+lr 0.00015  epoch 8  4 s  normal accuracy by start: Alder A=0.01 0.909, Alder A=0.03 0.924, Alder A=0.1 0.932, Alder A=0.3 0.924, ours 0.950, net 574 0.961
+lr 5e-05  epoch 20  10 s  normal accuracy by start: Alder A=0.01 0.933, Alder A=0.03 0.953, Alder A=0.1 0.950, Alder A=0.3 0.929, ours 0.953, net 574 0.964
+lr 0.00015  epoch 12  6 s  normal accuracy by start: Alder A=0.01 0.902, Alder A=0.03 0.933, Alder A=0.1 0.942, Alder A=0.3 0.920, ours 0.950, net 574 0.962
+lr 0.005  epoch 30  16 s  normal accuracy by start: Alder A=0.01 0.180, Alder A=0.03 0.184, Alder A=0.1 0.488, Alder A=0.3 0.865, ours 0.886, net 574 0.914
+lr 0.0015  epoch 30  15 s  normal accuracy by start: Alder A=0.01 0.204, Alder A=0.03 0.870, Alder A=0.1 0.907, Alder A=0.3 0.914, ours 0.935, net 574 0.953
+lr 0.0005  epoch 30  15 s  normal accuracy by start: Alder A=0.01 0.867, Alder A=0.03 0.915, Alder A=0.1 0.929, Alder A=0.3 0.926, ours 0.943, net 574 0.958
+lr 0.00015  epoch 20  10 s  normal accuracy by start: Alder A=0.01 0.917, Alder A=0.03 0.942, Alder A=0.1 0.933, Alder A=0.3 0.927, ours 0.951, net 574 0.963
+lr 5e-05  epoch 30  15 s  normal accuracy by start: Alder A=0.01 0.941, Alder A=0.03 0.953, Alder A=0.1 0.948, Alder A=0.3 0.933, ours 0.953, net 574 0.964
+lr 0.0015  epoch 45  23 s  normal accuracy by start: Alder A=0.01 0.218, Alder A=0.03 0.871, Alder A=0.1 0.900, Alder A=0.3 0.899, ours 0.932, net 574 0.952
+lr 0.0005  epoch 45  23 s  normal accuracy by start: Alder A=0.01 0.884, Alder A=0.03 0.926, Alder A=0.1 0.927, Alder A=0.3 0.926, ours 0.946, net 574 0.962
+lr 0.005  epoch 45  23 s  normal accuracy by start: Alder A=0.01 0.181, Alder A=0.03 0.265, Alder A=0.1 0.551, Alder A=0.3 0.871, ours 0.910, net 574 0.926
+lr 0.00015  epoch 30  15 s  normal accuracy by start: Alder A=0.01 0.912, Alder A=0.03 0.940, Alder A=0.1 0.946, Alder A=0.3 0.935, ours 0.951, net 574 0.963
+lr 5e-05  epoch 45  23 s  normal accuracy by start: Alder A=0.01 0.953, Alder A=0.03 0.954, Alder A=0.1 0.953, Alder A=0.3 0.934, ours 0.953, net 574 0.964
+lr 0.0015  epoch 60  30 s  normal accuracy by start: Alder A=0.01 0.257, Alder A=0.03 0.907, Alder A=0.1 0.926, Alder A=0.3 0.913, ours 0.941, net 574 0.958
+lr 0.0005  epoch 60  30 s  normal accuracy by start: Alder A=0.01 0.925, Alder A=0.03 0.929, Alder A=0.1 0.939, Alder A=0.3 0.936, ours 0.950, net 574 0.963
+lr 0.00015  epoch 45  23 s  normal accuracy by start: Alder A=0.01 0.940, Alder A=0.03 0.948, Alder A=0.1 0.947, Alder A=0.3 0.936, ours 0.953, net 574 0.964
+lr 0.005  epoch 60  31 s  normal accuracy by start: Alder A=0.01 0.182, Alder A=0.03 0.312, Alder A=0.1 0.577, Alder A=0.3 0.894, ours 0.922, net 574 0.940
+lr 5e-05  epoch 60  30 s  normal accuracy by start: Alder A=0.01 0.956, Alder A=0.03 0.956, Alder A=0.1 0.952, Alder A=0.3 0.936, ours 0.953, net 574 0.964
+lr 0.00015  epoch 60  30 s  normal accuracy by start: Alder A=0.01 0.944, Alder A=0.03 0.954, Alder A=0.1 0.952, Alder A=0.3 0.938, ours 0.953, net 574 0.964
+lr 0.0005  epoch 80  40 s  normal accuracy by start: Alder A=0.01 0.921, Alder A=0.03 0.945, Alder A=0.1 0.949, Alder A=0.3 0.940, ours 0.952, net 574 0.964
+lr 0.0015  epoch 80  40 s  normal accuracy by start: Alder A=0.01 0.286, Alder A=0.03 0.926, Alder A=0.1 0.933, Alder A=0.3 0.928, ours 0.948, net 574 0.960
+lr 0.005  epoch 80  42 s  normal accuracy by start: Alder A=0.01 0.227, Alder A=0.03 0.320, Alder A=0.1 0.589, Alder A=0.3 0.909, ours 0.932, net 574 0.948
+lr 5e-05  epoch 80  40 s  normal accuracy by start: Alder A=0.01 0.957, Alder A=0.03 0.958, Alder A=0.1 0.954, Alder A=0.3 0.936, ours 0.953, net 574 0.964
+lr 0.00015  epoch 80  40 s  normal accuracy by start: Alder A=0.01 0.950, Alder A=0.03 0.956, Alder A=0.1 0.952, Alder A=0.3 0.940, ours 0.953, net 574 0.964
+lr 0.0005  epoch 100  50 s  normal accuracy by start: Alder A=0.01 0.938, Alder A=0.03 0.947, Alder A=0.1 0.949, Alder A=0.3 0.942, ours 0.953, net 574 0.964
+lr 0.0015  epoch 100  50 s  normal accuracy by start: Alder A=0.01 0.302, Alder A=0.03 0.937, Alder A=0.1 0.944, Alder A=0.3 0.937, ours 0.950, net 574 0.962
+lr 0.005  epoch 100  52 s  normal accuracy by start: Alder A=0.01 0.233, Alder A=0.03 0.350, Alder A=0.1 0.606, Alder A=0.3 0.921, ours 0.935, net 574 0.952
+lr 5e-05  epoch 100  50 s  normal accuracy by start: Alder A=0.01 0.958, Alder A=0.03 0.960, Alder A=0.1 0.955, Alder A=0.3 0.937, ours 0.953, net 574 0.964
+lr 0.00015  epoch 100  50 s  normal accuracy by start: Alder A=0.01 0.954, Alder A=0.03 0.957, Alder A=0.1 0.955, Alder A=0.3 0.942, ours 0.954, net 574 0.964
+lr 0.0005  epoch 130  65 s  normal accuracy by start: Alder A=0.01 0.948, Alder A=0.03 0.955, Alder A=0.1 0.953, Alder A=0.3 0.944, ours 0.953, net 574 0.965
+lr 0.0015  epoch 130  65 s  normal accuracy by start: Alder A=0.01 0.305, Alder A=0.03 0.939, Alder A=0.1 0.951, Alder A=0.3 0.940, ours 0.951, net 574 0.963
+lr 0.005  epoch 130  67 s  normal accuracy by start: Alder A=0.01 0.272, Alder A=0.03 0.389, Alder A=0.1 0.614, Alder A=0.3 0.930, ours 0.941, net 574 0.958
+lr 5e-05  epoch 130  65 s  normal accuracy by start: Alder A=0.01 0.959, Alder A=0.03 0.958, Alder A=0.1 0.956, Alder A=0.3 0.938, ours 0.954, net 574 0.964
+lr 0.00015  epoch 130  65 s  normal accuracy by start: Alder A=0.01 0.960, Alder A=0.03 0.960, Alder A=0.1 0.956, Alder A=0.3 0.942, ours 0.954, net 574 0.965
+lr 0.0005  epoch 160  80 s  normal accuracy by start: Alder A=0.01 0.954, Alder A=0.03 0.958, Alder A=0.1 0.957, Alder A=0.3 0.944, ours 0.954, net 574 0.965
+lr 0.0015  epoch 160  80 s  normal accuracy by start: Alder A=0.01 0.324, Alder A=0.03 0.951, Alder A=0.1 0.952, Alder A=0.3 0.943, ours 0.952, net 574 0.964
+lr 0.005  epoch 160  83 s  normal accuracy by start: Alder A=0.01 0.294, Alder A=0.03 0.399, Alder A=0.1 0.617, Alder A=0.3 0.936, ours 0.944, net 574 0.960
+lr 5e-05  epoch 160  80 s  normal accuracy by start: Alder A=0.01 0.960, Alder A=0.03 0.960, Alder A=0.1 0.956, Alder A=0.3 0.938, ours 0.954, net 574 0.965
+lr 0.00015  epoch 160  79 s  normal accuracy by start: Alder A=0.01 0.960, Alder A=0.03 0.960, Alder A=0.1 0.957, Alder A=0.3 0.942, ours 0.954, net 574 0.965
+lr 0.0005  epoch 200  100 s  normal accuracy by start: Alder A=0.01 0.958, Alder A=0.03 0.959, Alder A=0.1 0.957, Alder A=0.3 0.945, ours 0.954, net 574 0.965
+lr 0.0015  epoch 200  100 s  normal accuracy by start: Alder A=0.01 0.325, Alder A=0.03 0.954, Alder A=0.1 0.955, Alder A=0.3 0.944, ours 0.953, net 574 0.964
+lr 0.005  epoch 200  103 s  normal accuracy by start: Alder A=0.01 0.309, Alder A=0.03 0.410, Alder A=0.1 0.618, Alder A=0.3 0.938, ours 0.945, net 574 0.961
+lr 5e-05  epoch 200  99 s  normal accuracy by start: Alder A=0.01 0.960, Alder A=0.03 0.960, Alder A=0.1 0.956, Alder A=0.3 0.938, ours 0.954, net 574 0.964
+done /vol/train_on_0.005.npz
+done /vol/train_on_0.0015.npz
+done /vol/train_on_0.0005.npz
+lr 0.00015  epoch 200  99 s  normal accuracy by start: Alder A=0.01 0.961, Alder A=0.03 0.961, Alder A=0.1 0.957, Alder A=0.3 0.943, ours 0.954, net 574 0.965
+done /vol/train_on_0.00015.npz
+done /vol/train_on_5e-05.npz
+✓ App completed. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-3hcOs5KteS9Bd2iuIMHlNa

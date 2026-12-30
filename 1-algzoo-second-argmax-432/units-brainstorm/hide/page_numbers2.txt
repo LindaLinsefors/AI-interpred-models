@@ -1,0 +1,9 @@
+pointer 2: 68 networks, all four clean in 0.62;  list has 8 numbers in the median;  share failing: xmax 0.00, ex_now 0.00, ru_now 0.00, ex_then 0.21, new 0.19;  medians xmax 0.99, ex_now 0.97, ru_now 0.96, ex_then 0.98, new 0.99
+pointer 3: 68 networks, all four clean in 0.72;  list has 7 numbers in the median;  share failing: xmax 0.00, ex_now 0.00, ru_now 0.12, ex_then 0.03, new 0.19;  medians xmax 1.00, ex_now 0.97, ru_now 0.96, ex_then 0.99, new 1.00
+pointer 4: 68 networks, all four clean in 0.65;  list has 6 numbers in the median;  share failing: xmax 0.00, ex_now 0.03, ru_now 0.25, ex_then 0.03, new 0.21;  medians xmax 0.99, ex_now 0.97, ru_now 0.95, ex_then 0.99, new 1.00
+new maximum y, 1 step(s) after arrival: (r - old maximum) / y  mean -0.225, rms 0.241;   old maximum: mean +0.025, rms 0.043
+new maximum y, 2 step(s) after arrival: (r - old maximum) / y  mean -0.126, rms 0.139;   old maximum: mean +0.019, rms 0.050
+new maximum y, 3 step(s) after arrival: (r - old maximum) / y  mean -0.128, rms 0.138;   old maximum: mean +0.017, rms 0.055
+floor after a new maximum, over the old maximum: median 0.749
+new runner-up: floor's rise over (x - F), slope through 0 0.43
+input between floor and runner-up: slope 0.23

@@ -1,0 +1,8 @@
+58,487 calm states after 6 inputs; slope on the old wave A (deviations within a state over the 4 old places); all places | places other than the maximum's
+before:                       ceiling +1.00 | +1.00     deficit +0.99 | +0.96     remembered value +0.01 | +0.04
+larger input x   + 1 zeros:    ceiling -0.10 | -0.16     deficit +1.01 | +0.89     change of the remembered value -1.12 | -1.10
+larger input x   + 2 zeros:    ceiling -0.26 | -0.46     deficit +0.77 | +0.49     change of the remembered value -1.04 | -0.99
+larger input x   + 3 zeros:    ceiling -0.16 | -0.35     deficit +0.90 | +0.64     change of the remembered value -1.07 | -1.03
+a zero instead   + 1 zeros:    ceiling +1.12 | +1.10     deficit +1.12 | +1.07     change of the remembered value -0.01 | -0.00
+a zero instead   + 2 zeros:    ceiling +1.01 | +0.98     deficit +1.01 | +0.94     change of the remembered value -0.00 | -0.00
+a zero instead   + 3 zeros:    ceiling +0.88 | +0.90     deficit +0.89 | +0.87     change of the remembered value -0.02 | -0.01

@@ -1,0 +1,17 @@
+✓ Initialized. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-fxyPOw3t4Dz4i0cPBvqpnX
+✓ Created objects.
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\units-brainstorm\hide\others\o22_modal.py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\units-brainstorm\hide\others\cutlib_turn.
+│   py
+├── 🔨 Created mount C:\Users\linda\VS Code Workspace\AI interpred 
+│   models\1-algzoo-second-argmax-432\units-brainstorm\hide\others\nets.npz
+└── 🔨 Created function one.
+25 of 69 {'net': 654, 'acc': 0.9513, 'n': 12, 'dp': 2, 'demand': 0, 'seed': 7, 'xmax': 0.9993324875831604, 'xmax_o': 0.022021697834134102, 'ex_now': 0.9631999731063843, 'ex_now_o': 0.005799999926239252, 'ex_then': 0.9950000047683716, 'ex_then_o': 0.02280000038444996, 'ru_now': 0.9571999907493591, 'ru_now_p': 0.004399999976158142, 'max_then_p': 0.5288000106811523, 'max_then_l': 0.0982000008225441, 'max_then_both': 0.948199987411499, 'new': 0.9999538660049438, 'new_o': 0.00555463507771492, 'full': [0.9661999940872192, 0.9768000245094299, 0.9696000218391418, 0.9765999913215637], 'loss': 0.6876623034477234, 'later': {'ex_then: pointer': [[0.995, 1.0], [0.902, 0.691], [0.731, 0.197]], 'ex_then: list': [[0.004, 1.0], [0.028, 0.923], [0.023, 0.846]], 'ex_now: list': [[0.963, 1.0], [0.94, 0.923], [0.908, 0.846]], 'ex_now: pointer': [[0.005, 1.0], [0.044, 0.691], [0.151, 0.197]], 'ru_now: list': [[0.957, 1.0], [0.936, 0.967], [0.912, 0.885]], 'ru_now: pointer': [[0.004, 1.0], [0.026, 0.218], [0.057, 0.227]]}, 'turn': {'mod': [0.9838989756752257, 0.9838989756752257], 'ang': [36.74575377194361, -36.74575377194361], 'left': 0.010994483848285504}, 'detector': 6, 'det_err': 0.07867879549618116, 'secs': 8.00038456916809}
+50 of 69 {'net': 515, 'acc': 0.913525, 'n': 14, 'dp': 2, 'demand': 0, 'seed': 7, 'xmax': 0.9816464185714722, 'xmax_o': 0.02365928515791893, 'ex_now': 0.9485999941825867, 'ex_now_o': 0.009800000116229057, 'ex_then': 0.9814000129699707, 'ex_then_o': 0.03680000081658363, 'ru_now': 0.9434000253677368, 'ru_now_p': 0.00800000037997961, 'max_then_p': 0.4514000117778778, 'max_then_l': 0.1412000060081482, 'max_then_both': 0.9070000052452087, 'new': 0.989814043045044, 'new_o': 0.013074572198092937, 'full': [0.9354000091552734, 0.9440000057220459, 0.932200014591217, 0.9413999915122986], 'loss': 0.9263409376144409, 'later': {'ex_then: pointer': [[0.981, 1.0], [0.976, 0.986], [0.975, 0.979]], 'ex_then: list': [[0.014, 1.0], [0.047, 0.45], [0.11, 0.324]], 'ex_now: list': [[0.949, 1.0], [0.906, 0.45], [0.906, 0.324]], 'ex_now: pointer': [[0.008, 1.0], [0.105, 0.986], [0.249, 0.979]], 'ru_now: list': [[0.943, 1.0], [0.921, 0.813], [0.926, 0.69]], 'ru_now: pointer': [[0.008, 1.0], [0.02, 0.63], [0.046, 0.589]]}, 'turn': {'mod': [0.8917423214344007, 0.8917423214344007], 'ang': [155.88019516906598, -155.88019516906598], 'left': 0.003347056296427228}, 'detector': 3, 'det_err': 0.1226107572700136, 'secs': 7.226011514663696}
+done 69 errors 0
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/linda-linsefors/main/ap-fxyPOw3t4Dz4i0cPBvqpnX

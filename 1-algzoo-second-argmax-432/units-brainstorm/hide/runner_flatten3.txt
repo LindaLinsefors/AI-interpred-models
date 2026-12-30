@@ -1,0 +1,18 @@
+100,000 sequences; network 0.953
+(1) one edit; share of final answers changed (rms size of the edit / M; accuracy)
+    after step 7, mean      quiet: 0.054 (0.141; 0.931, network 0.968)    near an event: 0.120 (0.242; 0.865, network 0.956)
+    after step 7, permuted  quiet: 0.078 (0.199; 0.907, network 0.968)    near an event: 0.197 (0.342; 0.789, network 0.956)
+    after step 7, wave      quiet: 0.011 (0.041; 0.967, network 0.968)    near an event: 0.028 (0.052; 0.943, network 0.956)
+    after step 7, with top  quiet: 0.578 (0.239; 0.415, network 0.968)    near an event: 0.404 (0.373; 0.590, network 0.956)
+    after step 8, mean      quiet: 0.036 (0.160; 0.949, network 0.969)    near an event: 0.167 (0.271; 0.820, network 0.954)
+    after step 8, permuted  quiet: 0.093 (0.225; 0.894, network 0.969)    near an event: 0.253 (0.384; 0.735, network 0.954)
+    after step 8, wave      quiet: 0.029 (0.064; 0.952, network 0.969)    near an event: 0.068 (0.078; 0.910, network 0.954)
+    after step 8, with top  quiet: 0.712 (0.262; 0.280, network 0.969)    near an event: 0.526 (0.418; 0.472, network 0.954)
+(2) after every step 4..8: accuracy | same answer as the network
+    mean      always             0.875 | 0.888
+    mean      only quiet states  0.940 | 0.969
+    permuted  always             0.748 | 0.759
+    permuted  only quiet states  0.891 | 0.918
+    wave      always             0.919 | 0.944
+    wave      only quiet states  0.944 | 0.981
+    with top  only quiet states  0.550 | 0.567

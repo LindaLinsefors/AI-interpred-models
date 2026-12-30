@@ -1,0 +1,11 @@
+12000 sequences (11883 with a positive runner-up).  State after step 8 changed, then x_9 read.
+   pattern on        size   rms change of the remembered value (M): runner-up, maximum, others | of thresholds | answers changed | read-out = changed network | share clipped
+   nothing           0      -                                                                              0.000             0.9921
+   belt              0.10   0.008, 0.007, 0.008                                           | 0.001        | 0.012           | 0.9918                     | 0.050
+   belt              0.25   0.019, 0.017, 0.020                                           | 0.003        | 0.028           | 0.9932                     | 0.051
+   belt              0.50   0.038, 0.033, 0.039                                           | 0.005        | 0.067           | 0.9921                     | 0.056
+   belt              1.00   0.076, 0.067, 0.078                                           | 0.010        | 0.177           | 0.9908                     | 0.066
+   belt              2.00   0.148, 0.129, 0.150                                           | 0.020        | 0.356           | 0.9880                     | 0.090
+   comparators + 2   0.25   0.035, 0.038, 0.034                                           | 0.026        | 0.062           | 0.9907                     | 0.058
+   comparators + 2   0.50   0.071, 0.076, 0.068                                           | 0.051        | 0.165           | 0.9900                     | 0.060
+   comparators + 2   1.00   0.138, 0.150, 0.135                                           | 0.101        | 0.322           | 0.9889                     | 0.064

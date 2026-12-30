@@ -1,0 +1,15 @@
+Steps t+1 = 4..9 at which x_(t+1) is a new maximum (runner-up before it above 0.2 of the maximum).
+   which steps                 |  number | network names the smallest deficit | network names the old maximum (right answer) | smallest deficit is the old maximum
+   all new maxima              |   16986 | 0.933                              | 0.953                                        | 0.941
+   all four comparators off    |   15346 | 0.938                              | 0.960                                        | 0.937
+   not all four off            |    1640 | 0.890                              | 0.888                                        | 0.976
+   all four off, by the old maximum's age at step t:  names the smallest deficit | names the input with the largest remembered value (control) | number
+      0 steps old: 0.916 | 0.056 | 2772
+      1 steps old: 0.962 | 0.054 | 2756
+      2 steps old: 0.903 | 0.022 | 2761
+      3 steps old: 0.938 | 0.035 | 2444
+      4 steps old: 0.995 | 0.006 | 1827
+      5 steps old: 0.992 | 0.017 | 1244
+      6 steps old: 0.981 | 0.024 | 803
+      7 steps old: 0.985 | 0.025 | 479
+      8 steps old: 0.396 | 0.100 | 260

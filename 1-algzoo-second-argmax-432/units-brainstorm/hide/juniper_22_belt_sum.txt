@@ -1,0 +1,23 @@
+100000 N(0,1) sequences: accuracy | share of answers that differ from the network's.  Network: 0.953
+   rows 1, 6, 7, 8, 4      read from the belt: nothing  0.542 | 0.453
+   rows 1, 6, 7, 8, 4      read from the belt: uniform  0.439 | 0.558
+   rows 1, 6, 7, 8, 4      read from the belt: wave     0.586 | 0.409
+   rows 1, 6, 7, 8, 4      read from the belt: rest     0.702 | 0.288
+   rows 1, 6, 7, 8, 4, 2   read from the belt: nothing  0.508 | 0.487
+   rows 1, 6, 7, 8, 4, 2   read from the belt: uniform  0.444 | 0.553
+   rows 1, 6, 7, 8, 4, 2   read from the belt: wave     0.586 | 0.412
+   rows 1, 6, 7, 8, 4, 2   read from the belt: rest     0.723 | 0.265
+   rows 4 alone            read from the belt: nothing  0.925 | 0.046
+   rows 4 alone            read from the belt: uniform  0.943 | 0.022
+   rows 4 alone            read from the belt: wave     0.946 | 0.020
+   rows 4 alone            read from the belt: rest     0.931 | 0.039
+   rows 1, 6, 7, 8         read from the belt: nothing  0.546 | 0.449
+   rows 1, 6, 7, 8         read from the belt: uniform  0.441 | 0.556
+   rows 1, 6, 7, 8         read from the belt: wave     0.588 | 0.406
+   rows 1, 6, 7, 8         read from the belt: rest     0.706 | 0.283
+the rows' weights on the places 2..9 steps old, in units of threshold per unit of remembered value, and the share of their squared length that is the mean | mean + wave:
+   neuron 4: -0.131 -0.175 -0.155 -0.091 -0.125 -0.158 -0.013 -0.106   0.86 | 0.90
+   neuron 7: -0.058 -0.131 -0.138 -0.078 -0.054 -0.123 -0.047 -0.036   0.82 | 0.89
+   neuron 6: -0.029 -0.073 -0.130 -0.054 -0.079 -0.138 +0.052 -0.128   0.60 | 0.62
+   neuron 8: -0.220 -0.191 -0.243 -0.205 -0.200 -0.211 -0.128 -0.177   0.97 | 0.99
+   neuron 1: +0.018 -0.087 -0.055 -0.018 -0.082 -0.078 +0.087 -0.094   0.30 | 0.35

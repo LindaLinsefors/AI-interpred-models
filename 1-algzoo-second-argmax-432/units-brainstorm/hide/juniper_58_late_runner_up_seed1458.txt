@@ -1,0 +1,143 @@
+N(0,1), 1,000,000 sequences, seed 1458.  Event: a new runner-up x_t arrives when the maximum is e steps old; then j inputs of 0.
+
+A. Thresholds for the next input, one step after the event (j = 1):  threshold / M = a + b x_t/M + c S_prev+/M.
+   For each of comparators 7, 1, 6, 8 and neuron 4 (top):  b | c | what the law gives for b if the new runner-up is followed (1 - p_n); c would be 0.
+   e   which u            events |      7: b     c   law |      1: b     c   law |      6: b     c   law |      8: b     c   law |    top: b     c   law | lowest threshold at the event (share of the lead)
+   1   all                249932 |  -0.01  +0.00  -0.01 |  +0.70  -0.05  +0.65 |  -0.01  -0.03  -0.06 |  +0.90  +0.02  +0.90 |  +0.02  +0.00  +0.04 | -0.04
+   2   all                251051 |  +0.15  -0.02  +0.12 |  +0.08  +0.10  +0.14 |  -0.14  -0.00  -0.16 |  +0.91  +0.08  +0.86 |  +0.11  -0.01  +0.12 | 0.02
+   3   all                167490 |  +0.25  +0.02  +0.26 |  -0.23  +0.02  -0.24 |  -0.09  +0.01  -0.06 |  +0.65  +0.02  +0.50 |  +0.18  +0.02  +0.22 | 0.10
+   4   all                109980 |  +0.26  +0.09  +0.35 |  -0.29  -0.03  -0.31 |  +0.05  +0.10  +0.17 |  +0.18  -0.09  +0.03 |  +0.19  +0.09  +0.28 | 0.14
+   5   u < 0.45            38874 |  +0.01  +0.29  +0.33 |  +0.19  -0.24  -0.06 |  +0.06  +0.28  +0.38 |  -0.02  -0.21  -0.30 |  +0.00  +0.23  +0.27 | 0.50
+   5   u > 0.75            11869 |  +1.22  -0.01  +0.33 |  -1.10  +0.14  -0.06 |  +0.80  +0.09  +0.38 |  -1.03  -0.03  -0.30 |  +1.07  -0.02  +0.27 | 0.50
+   6   u < 0.60            27741 |  +0.01  +0.19  +0.23 |  +0.19  +0.10  +0.33 |  +0.07  +0.35  +0.48 |  -0.05  -0.25  -0.33 |  +0.00  +0.17  +0.21 | 0.65
+   6   u > 0.75             6715 |  +0.83  -0.00  +0.23 |  -0.00  +0.22  +0.33 |  +0.74  +0.17  +0.48 |  -0.66  +0.04  -0.33 |  +0.81  -0.02  +0.21 | 0.65
+   7   u < 0.57            11787 |  +0.00  +0.08  +0.10 |  +0.21  +0.39  +0.66 |  +0.07  +0.29  +0.42 |  -0.02  -0.06  -0.08 |  -0.00  +0.09  +0.11 | 0.62
+   7   u > 0.75             2831 |  +0.76  -0.06  +0.10 |  +0.48  +0.28  +0.66 |  +0.96  +0.10  +0.42 |  -0.51  +0.07  -0.08 |  +0.81  -0.06  +0.11 | 0.62
+   the same two steps after the event (j = 2), b and c only:
+   1   all                232708 |  +0.09  +0.02  +0.12 |  +0.22  -0.06  +0.14 |  -0.13  -0.02  -0.16 |  +0.92  -0.04  +0.86 |  +0.08  +0.01  +0.12
+   2   all                233722 |  +0.27  -0.00  +0.26 |  -0.25  +0.03  -0.24 |  -0.01  -0.04  -0.06 |  +0.50  +0.12  +0.50 |  +0.21  -0.00  +0.22
+   3   all                150309 |  +0.33  +0.03  +0.35 |  -0.33  -0.00  -0.31 |  +0.15  -0.01  +0.17 |  +0.13  +0.03  +0.03 |  +0.26  +0.02  +0.28
+   4   all                 92792 |  +0.27  +0.07  +0.33 |  -0.16  +0.06  -0.06 |  +0.28  +0.10  +0.38 |  -0.18  -0.10  -0.30 |  +0.20  +0.07  +0.27
+   5   u < 0.45            29214 |  -0.01  +0.21  +0.23 |  +0.19  +0.11  +0.33 |  +0.05  +0.38  +0.48 |  +0.06  -0.34  -0.33 |  -0.02  +0.20  +0.21
+   5   u > 0.75             8986 |  +1.03  -0.04  +0.23 |  +0.14  +0.16  +0.33 |  +1.55  +0.01  +0.48 |  -1.48  +0.03  -0.33 |  +0.97  -0.03  +0.21
+   6   u < 0.60            15629 |  -0.01  +0.09  +0.10 |  +0.20  +0.37  +0.66 |  +0.06  +0.31  +0.42 |  +0.04  -0.14  -0.08 |  -0.02  +0.12  +0.11
+   6   u > 0.75             3820 |  +0.69  -0.04  +0.10 |  +0.62  +0.27  +0.66 |  +1.05  +0.05  +0.42 |  -0.45  +0.11  -0.08 |  +0.72  -0.03  +0.11
+
+B. One step after the event (j = 1) a larger input, 1.5 M, arrives.  Who is named, by e and by the share u of the old lead that the late runner-up had closed.
+   Deficit = ceiling minus remembered value, read just before the larger input, in units of M.  'stale share' = c / (b + c) in  ceiling at the runner-up's place / M = a + b x_t/M + c S_prev+/M.
+   e   u-bin       events | old maximum (right)  late runner-up  newcomer  another | deficit of the maximum  of the late runner-up  share with the runner-up's smaller | runner-up remembered at x_t + ... | counterfactual: old maximum named, late runner-up named
+   1   0.0-0.2       65751 |      0.996             0.003        0.000    0.001  |        +0.062                +0.218                 0.027            |        -0.017              |   | named before the larger input: 0.858
+   1   0.2-0.4       58295 |      0.996             0.004        0.000    0.000  |        +0.066                +0.178                 0.041            |        -0.016              |   | named before the larger input: 1.000
+   1   0.4-0.6       49942 |      0.994             0.006        0.000    0.000  |        +0.069                +0.139                 0.078            |        -0.015              |   | named before the larger input: 1.000
+   1   0.6-0.8       41797 |      0.988             0.012        0.000    0.000  |        +0.072                +0.101                 0.175            |        -0.013              |   | named before the larger input: 1.000
+   1   0.8-1.0       34147 |      0.919             0.080        0.000    0.000  |        +0.078                +0.062                 0.682            |        -0.006              |   | named before the larger input: 0.991
+       e = 1: ceiling at the runner-up's place / M = +0.26 +0.78 x_t/M -0.05 S_prev+/M  (R2 1.00);  stale share -0.06
+   2   0.0-0.2       65453 |      1.000             0.000        0.000    0.000  |        -0.030                +0.601                 0.002            |        -0.027              |   | named before the larger input: 0.984
+   2   0.2-0.4       59055 |      1.000             0.000        0.000    0.000  |        -0.033                +0.457                 0.002            |        -0.009              |   | named before the larger input: 1.000
+   2   0.4-0.6       50180 |      1.000             0.000        0.000    0.000  |        +0.001                +0.275                 0.002            |        -0.003              |   | named before the larger input: 1.000
+   2   0.6-0.8       41766 |      0.999             0.000        0.000    0.000  |        +0.047                +0.119                 0.049            |        -0.002              |   | named before the larger input: 1.000
+   2   0.8-1.0       34597 |      0.929             0.070        0.000    0.000  |        +0.084                +0.084                 0.444            |        -0.013              |   | named before the larger input: 0.983
+       e = 2: ceiling at the runner-up's place / M = +0.76 +0.18 x_t/M +0.11 S_prev+/M  (R2 0.69);  stale share 0.38
+   3   0.0-0.2       44387 |      1.000             0.000        0.000    0.000  |        -0.014                +0.906                 0.000            |        -0.031              |   | named before the larger input: 0.893
+   3   0.2-0.4       39387 |      1.000             0.000        0.000    0.000  |        -0.015                +0.720                 0.000            |        -0.026              |   | named before the larger input: 1.000
+   3   0.4-0.6       33368 |      1.000             0.000        0.000    0.000  |        -0.014                +0.536                 0.000            |        -0.023              |   | named before the larger input: 1.000
+   3   0.6-0.8       27491 |      0.999             0.001        0.000    0.000  |        -0.014                +0.351                 0.001            |        -0.019              |   | named before the larger input: 1.000
+   3   0.8-1.0       22857 |      0.954             0.046        0.000    0.000  |        -0.009                +0.164                 0.056            |        -0.016              |   | named before the larger input: 0.966
+       e = 3: ceiling at the runner-up's place / M = +1.21 -0.15 x_t/M +0.02 S_prev+/M  (R2 0.81);  stale share -0.13
+   4   0.0-0.2       29338 |      1.000             0.000        0.000    0.000  |        -0.024                +0.961                 0.000            |        -0.017              |   | named before the larger input: 0.898
+   4   0.2-0.4       25960 |      1.000             0.000        0.000    0.000  |        -0.029                +0.782                 0.000            |        -0.012              |   | named before the larger input: 0.999
+   4   0.4-0.6       21766 |      1.000             0.000        0.000    0.000  |        -0.033                +0.602                 0.000            |        -0.008              |   | named before the larger input: 1.000
+   4   0.6-0.8       18110 |      1.000             0.000        0.000    0.000  |        -0.037                +0.416                 0.000            |        -0.004              |   | named before the larger input: 0.999
+   4   0.8-1.0       14806 |      0.995             0.002        0.000    0.002  |        -0.029                +0.165                 0.005            |        -0.011              |   | named before the larger input: 0.945
+       e = 4: ceiling at the runner-up's place / M = +1.39 -0.28 x_t/M -0.05 S_prev+/M  (R2 0.85);  stale share 0.14
+   5   0.0-0.2       18678 |      1.000             0.000        0.000    0.000  |        -0.176                +0.786                 0.000            |        -0.017              |      1.000        0.000   | cf: remembered at x_t -0.018, deficits max -0.171 runner-up +0.795, named before the larger input 0.896   | named before the larger input: 0.900
+   5   0.2-0.4       16537 |      1.000             0.000        0.000    0.000  |        -0.174                +0.650                 0.000            |        +0.002              |      1.000        0.000   | cf: remembered at x_t -0.008, deficits max -0.159 runner-up +0.655, named before the larger input 0.999   | named before the larger input: 0.999
+   5   0.4-0.6       13790 |      0.999             0.000        0.000    0.001  |        -0.177                +0.493                 0.000            |        +0.014              |      1.000        0.000   | cf: remembered at x_t -0.004, deficits max -0.144 runner-up +0.483, named before the larger input 0.999   | named before the larger input: 0.999
+   5   0.6-0.8       11288 |      0.998             0.000        0.000    0.002  |        -0.180                +0.317                 0.000            |        +0.001              |      0.999        0.000   | cf: remembered at x_t -0.003, deficits max -0.125 runner-up +0.311, named before the larger input 0.999   | named before the larger input: 0.996
+   5   0.8-1.0        9213 |      0.919             0.076        0.000    0.005  |        -0.085                +0.108                 0.092            |        -0.077              |      0.998        0.001   | cf: remembered at x_t -0.008, deficits max -0.104 runner-up +0.120, named before the larger input 0.909   | named before the larger input: 0.954
+       e = 5: ceiling at the runner-up's place / M = +1.24 -0.20 x_t/M -0.02 S_prev+/M  (R2 0.43);  stale share 0.07
+   6   0.0-0.2       10698 |      1.000             0.000        0.000    0.000  |        -0.222                +0.468                 0.000            |        -0.027              |      0.999        0.000   | cf: remembered at x_t -0.030, deficits max -0.217 runner-up +0.493, named before the larger input 0.917   | named before the larger input: 0.912
+   6   0.2-0.4        9289 |      0.999             0.000        0.000    0.000  |        -0.215                +0.336                 0.001            |        -0.010              |      0.998        0.001   | cf: remembered at x_t -0.016, deficits max -0.202 runner-up +0.387, named before the larger input 0.999   | named before the larger input: 0.999
+   6   0.4-0.6        7673 |      0.999             0.001        0.000    0.000  |        -0.209                +0.208                 0.001            |        +0.003              |      0.997        0.002   | cf: remembered at x_t -0.007, deficits max -0.172 runner-up +0.272, named before the larger input 0.999   | named before the larger input: 0.998
+   6   0.6-0.8        6377 |      0.998             0.002        0.000    0.000  |        -0.165                +0.084                 0.003            |        -0.040              |      0.996        0.004   | cf: remembered at x_t -0.001, deficits max -0.129 runner-up +0.147, named before the larger input 0.998   | named before the larger input: 0.995
+   6   0.8-1.0        5218 |      0.945             0.054        0.000    0.001  |        -0.039                +0.018                 0.113            |        -0.146              |      0.961        0.039   | cf: remembered at x_t -0.019, deficits max -0.059 runner-up +0.038, named before the larger input 0.919   | named before the larger input: 0.914
+       e = 6: ceiling at the runner-up's place / M = +0.79 -0.02 x_t/M +0.19 S_prev+/M  (R2 0.52);  stale share 1.13
+   7   0.0-0.2        4824 |      0.957             0.041        0.000    0.002  |        +0.126                +0.190                 0.350            |        -0.056              |      0.957        0.041   | cf: remembered at x_t -0.057, deficits max +0.125 runner-up +0.224, named before the larger input 0.627   | named before the larger input: 0.823
+   7   0.2-0.4        4089 |      0.888             0.110        0.000    0.002  |        +0.137                +0.077                 0.794            |        -0.047              |      0.932        0.068   | cf: remembered at x_t -0.044, deficits max +0.128 runner-up +0.153, named before the larger input 0.751   | named before the larger input: 0.998
+   7   0.4-0.6        3421 |      0.770             0.230        0.000    0.000  |        +0.127                +0.016                 0.995            |        -0.086              |      0.849        0.150   | cf: remembered at x_t -0.032, deficits max +0.134 runner-up +0.085, named before the larger input 0.971   | named before the larger input: 0.998
+   7   0.6-0.8        2845 |      0.734             0.266        0.000    0.000  |        +0.115                +0.015                 0.995            |        -0.152              |      0.556        0.443   | cf: remembered at x_t -0.032, deficits max +0.144 runner-up +0.030, named before the larger input 0.999   | named before the larger input: 0.989
+   7   0.8-1.0        2191 |      0.462             0.538        0.000    0.000  |        +0.131                +0.018                 0.997            |        -0.237              |      0.047        0.953   | cf: remembered at x_t -0.059, deficits max +0.148 runner-up +0.011, named before the larger input 0.954   | named before the larger input: 0.901
+       e = 7: ceiling at the runner-up's place / M = +0.32 +0.29 x_t/M +0.30 S_prev+/M  (R2 0.94);  stale share 0.51
+   the same with two inputs of 0 between (j = 2):
+   1   0.0-0.2       61078 |      0.995             0.005        0.000    0.000  |        -0.013                +0.178                 0.003            |        -0.030              |   | named before the larger input: 0.767
+   1   0.2-0.4       54207 |      0.993             0.007        0.000    0.000  |        -0.002                +0.147                 0.005            |        -0.017              |   | named before the larger input: 1.000
+   1   0.4-0.6       46566 |      0.988             0.012        0.000    0.000  |        +0.010                +0.120                 0.008            |        -0.007              |   | named before the larger input: 1.000
+   1   0.6-0.8       38957 |      0.976             0.024        0.000    0.000  |        +0.024                +0.096                 0.016            |        +0.003              |   | named before the larger input: 1.000
+   1   0.8-1.0       31900 |      0.892             0.108        0.000    0.000  |        +0.044                +0.079                 0.082            |        +0.018              |   | named before the larger input: 0.994
+       e = 1: ceiling at the runner-up's place / M = +0.17 +0.92 x_t/M -0.05 S_prev+/M  (R2 1.00);  stale share -0.06
+   2   0.0-0.2       60688 |      1.000             0.000        0.000    0.000  |        -0.018                +0.529                 0.000            |        -0.036              |   | named before the larger input: 0.880
+   2   0.2-0.4       55008 |      1.000             0.000        0.000    0.000  |        -0.022                +0.391                 0.000            |        -0.007              |   | named before the larger input: 1.000
+   2   0.4-0.6       46842 |      1.000             0.000        0.000    0.000  |        -0.023                +0.228                 0.000            |        +0.003              |   | named before the larger input: 1.000
+   2   0.6-0.8       38874 |      1.000             0.000        0.000    0.000  |        -0.023                +0.098                 0.000            |        +0.006              |   | named before the larger input: 1.000
+   2   0.8-1.0       32310 |      0.983             0.017        0.000    0.000  |        -0.020                +0.106                 0.002            |        -0.001              |   | named before the larger input: 0.998
+       e = 2: ceiling at the runner-up's place / M = +0.62 +0.35 x_t/M +0.13 S_prev+/M  (R2 0.83);  stale share 0.27
+   3   0.0-0.2       39677 |      1.000             0.000        0.000    0.000  |        -0.022                +0.886                 0.000            |        -0.033              |   | named before the larger input: 0.852
+   3   0.2-0.4       35360 |      1.000             0.000        0.000    0.000  |        -0.027                +0.695                 0.000            |        -0.024              |   | named before the larger input: 1.000
+   3   0.4-0.6       29886 |      1.000             0.000        0.000    0.000  |        -0.031                +0.524                 0.000            |        -0.017              |   | named before the larger input: 1.000
+   3   0.6-0.8       24802 |      1.000             0.000        0.000    0.000  |        -0.035                +0.356                 0.000            |        -0.009              |   | named before the larger input: 1.000
+   3   0.8-1.0       20584 |      0.979             0.021        0.000    0.000  |        -0.036                +0.187                 0.003            |        -0.002              |   | named before the larger input: 0.975
+       e = 3: ceiling at the runner-up's place / M = +1.13 -0.04 x_t/M +0.03 S_prev+/M  (R2 0.14);  stale share -1.95
+   4   0.0-0.2       24617 |      0.999             0.000        0.000    0.001  |        -0.166                +1.046                 0.000            |        -0.015              |   | named before the larger input: 0.937
+   4   0.2-0.4       21857 |      0.999             0.000        0.000    0.001  |        -0.160                +0.857                 0.000            |        -0.003              |   | named before the larger input: 1.000
+   4   0.4-0.6       18468 |      0.999             0.000        0.000    0.001  |        -0.151                +0.666                 0.000            |        +0.005              |   | named before the larger input: 1.000
+   4   0.6-0.8       15347 |      0.999             0.000        0.000    0.001  |        -0.137                +0.472                 0.000            |        +0.013              |   | named before the larger input: 1.000
+   4   0.8-1.0       12503 |      0.987             0.010        0.000    0.003  |        -0.096                +0.217                 0.001            |        +0.006              |   | named before the larger input: 0.994
+       e = 4: ceiling at the runner-up's place / M = +1.47 -0.28 x_t/M -0.08 S_prev+/M  (R2 0.86);  stale share 0.22
+   5   0.0-0.2       14099 |      1.000             0.000        0.000    0.000  |        -0.224                +0.954                 0.000            |        -0.013              |      1.000        0.000   | cf: remembered at x_t -0.018, deficits max -0.221 runner-up +0.964, named before the larger input 0.940   | named before the larger input: 0.919
+   5   0.2-0.4       12380 |      0.999             0.000        0.000    0.000  |        -0.218                +0.795                 0.000            |        +0.018              |      0.999        0.000   | cf: remembered at x_t -0.003, deficits max -0.208 runner-up +0.798, named before the larger input 0.999   | named before the larger input: 0.999
+   5   0.4-0.6       10324 |      0.999             0.000        0.000    0.000  |        -0.209                +0.628                 0.000            |        +0.031              |      1.000        0.000   | cf: remembered at x_t +0.001, deficits max -0.174 runner-up +0.602, named before the larger input 1.000   | named before the larger input: 0.999
+   5   0.6-0.8        8503 |      0.997             0.001        0.000    0.002  |        -0.189                +0.448                 0.000            |        +0.009              |      0.999        0.000   | cf: remembered at x_t -0.000, deficits max -0.128 runner-up +0.407, named before the larger input 0.999   | named before the larger input: 0.996
+   5   0.8-1.0        6982 |      0.845             0.148        0.000    0.007  |        -0.068                +0.178                 0.071            |        -0.048              |      0.990        0.009   | cf: remembered at x_t -0.005, deficits max -0.078 runner-up +0.193, named before the larger input 0.921   | named before the larger input: 0.963
+       e = 5: ceiling at the runner-up's place / M = +1.44 -0.28 x_t/M -0.09 S_prev+/M  (R2 0.60);  stale share 0.24
+   6   0.0-0.2        6007 |      0.999             0.001        0.000    0.000  |        +0.103                +0.667                 0.015            |        -0.031              |      0.998        0.002   | cf: remembered at x_t -0.039, deficits max +0.106 runner-up +0.689, named before the larger input 0.716   | named before the larger input: 0.829
+   6   0.2-0.4        5227 |      0.996             0.004        0.000    0.000  |        +0.103                +0.514                 0.028            |        -0.003              |      0.994        0.006   | cf: remembered at x_t -0.022, deficits max +0.101 runner-up +0.554, named before the larger input 0.952   | named before the larger input: 0.998
+   6   0.4-0.6        4347 |      0.992             0.007        0.000    0.000  |        +0.099                +0.375                 0.060            |        +0.008              |      0.988        0.012   | cf: remembered at x_t -0.010, deficits max +0.102 runner-up +0.407, named before the larger input 0.999   | named before the larger input: 0.997
+   6   0.6-0.8        3631 |      0.987             0.013        0.000    0.000  |        +0.089                +0.210                 0.222            |        -0.030              |      0.975        0.025   | cf: remembered at x_t -0.002, deficits max +0.113 runner-up +0.244, named before the larger input 1.000   | named before the larger input: 0.992
+   6   0.8-1.0        2946 |      0.905             0.095        0.000    0.000  |        +0.131                +0.084                 0.845            |        -0.114              |      0.733        0.267   | cf: remembered at x_t -0.019, deficits max +0.136 runner-up +0.096, named before the larger input 0.952   | named before the larger input: 0.948
+       e = 6: ceiling at the runner-up's place / M = +1.06 -0.15 x_t/M +0.10 S_prev+/M  (R2 0.26);  stale share -2.30
+
+C. The ramp at the maximum's own place, from the tables (K from the weights, p from a single 1):  lift / old lead = sum_n K_n(e) (u - p_n(e))+ ,  n = 7, 1, 6, 8, 4
+   e | starts at u = (lowest threshold with K > 0.15) | lift at u = 0.5 | at u = 1.0 | stops at u = (highest threshold with K < -0.15) | lift there | slope beyond
+   1 |        -0.04                               |     +0.43       |   +0.83    |           1.02                                  |   +0.85     |  -0.05
+   2 |         0.02                               |     +0.45       |   +1.10    |           1.01                                  |   +1.11     |  +0.07
+   3 |         0.10                               |     +0.42       |   +1.06    |           1.06                                  |   +1.09     |  +0.00
+   4 |         0.14                               |     +0.37       |   +0.86    |           1.16                                  |   +1.01     |  -0.03
+   5 |         0.50                               |     +0.00       |   +0.66    |           1.24                                  |   +0.95     |  -0.08
+   6 |         0.65                               |     +0.00       |   +0.55    |           1.31                                  |   +0.84     |  -0.14
+   7 |         0.62                               |     +0.00       |   +0.55    |           1.30                                  |   +0.95     |  -0.09
+
+D. Natural sequences whose last input is a new maximum (x_9 above everything before, old runner-up positive).  Right answer: the old maximum.
+   all sequences with a positive runner-up: 989,264, wrong 38,575 (0.0390); last input is a new maximum: 94,270, wrong 5,559 (0.144 of all mistakes)
+   old runner-up arrived d steps after (+) or before (-) the old maximum | cases | wrong | of which: old runner-up named, x_9 named, another | share of all the network's mistakes
+      d = -8       1303   0.214 |   0.78   0.21   0.00  |  0.0072
+      d = -7       2553   0.110 |   0.67   0.30   0.03  |  0.0073
+      d = -6       3801   0.104 |   0.62   0.30   0.08  |  0.0103
+      d = -5       5101   0.031 |   0.39   0.50   0.11  |  0.0041
+      d = -4       6615   0.037 |   0.58   0.35   0.07  |  0.0063
+      d = -3       7714   0.027 |   0.36   0.60   0.04  |  0.0054
+      d = -2       9120   0.042 |   0.63   0.33   0.05  |  0.0099
+      d = -1      10645   0.086 |   0.87   0.11   0.02  |  0.0237
+      d = +1      10525   0.067 |   0.81   0.15   0.05  |  0.0182
+      d = +2       9288   0.036 |   0.74   0.19   0.07  |  0.0087
+      d = +3       7926   0.039 |   0.62   0.29   0.09  |  0.0080
+      d = +4       6526   0.044 |   0.37   0.22   0.41  |  0.0075
+      d = +5       5222   0.052 |   0.60   0.19   0.21  |  0.0071
+      d = +6       3965   0.056 |   0.68   0.15   0.17  |  0.0057
+      d = +7       2620   0.206 |   0.94   0.02   0.04  |  0.0140
+      d = +8       1346   0.022 |   0.17   0.10   0.73  |  0.0008
+   the cell d = +7 split by the share u of the old lead that the late runner-up had closed (old maximum at x_0, runner-up at x_7, x_8 anything, x_9 the new maximum):
+      u 0.0-0.2:    281 cases, wrong 0.135, old runner-up named 0.128
+      u 0.2-0.4:    267 cases, wrong 0.277, old runner-up named 0.266
+      u 0.4-0.6:    289 cases, wrong 0.509, old runner-up named 0.505
+      u 0.6-0.8:    271 cases, wrong 0.469, old runner-up named 0.458
+      u 0.8-1.0:    212 cases, wrong 0.608, old runner-up named 0.557

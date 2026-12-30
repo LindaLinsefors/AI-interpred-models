@@ -1,0 +1,8 @@
+x = [0.8, -0.5, 0.3, 1.2, -1.0, 0.9, -0.7, 1.6, -0.2, 0.4]; the network's final answer: x_3 = 1.2
+after x_2 = +0.3  new runner-up         0.169 -0.049  0.396   | maximum x_0 released: 0.805
+after x_3 = +1.2  new maximum           0.803  0.599  0.584  0.574   | maximum x_3 released: 1.226
+after x_4 = -1.0  below the floor       0.784  0.550  0.564  0.693  0.556   | maximum x_3 released: 1.211
+after x_5 = +0.9  new runner-up         0.675  0.538  0.613  0.815  0.581  0.912   | maximum x_3 released: 1.214
+after x_6 = -0.7  below the floor       0.674  0.458  0.616  0.791  0.671  0.901  0.773   | maximum x_3 released: 1.211
+after x_7 = +1.6  new maximum           0.210  0.332  0.843  1.210  1.018  0.971  0.912  0.953   | maximum x_7 released: 1.656
+after x_8 = -0.2  below the floor       0.183  0.308  0.819  1.215  1.011  0.930  0.820  1.063  1.017   | maximum x_7 released: 1.578

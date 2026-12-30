@@ -1,0 +1,19 @@
+A. accuracy with a random relative error in every weight
+ error    ours   Alder   28 best others: median [lowest, highest]
+ 0.000   0.953   0.984   0.954 [0.949, 0.966]
+ 0.001   0.951   0.471   0.953 [0.945, 0.964]
+ 0.003   0.935   0.245   0.941 [0.919, 0.957]
+ 0.010   0.789   0.134   0.865 [0.767, 0.914]
+ 0.030   0.501   0.105   0.597 [0.358, 0.736]
+
+B.                                      ours   Alder   68 other trained networks: median [10%, 90%], extremes
+   comparators                            4.00    4.00   4.00 [2.70, 5.00], extremes 1.00, 6.00
+   half range of the thresholds (leads)   0.43    0.07   0.51 [0.29, 7.61], extremes 0.11, 10.04
+   largest read weight |G|                2.37   54.00   1.44 [0.95, 2.50], extremes 0.84, 17.53
+   median |G|                             0.72   37.83   0.53 [0.16, 1.01], extremes 0.10, 7.53
+   sum of G over the comparators          1.00    1.00   0.99 [0.93, 1.03], extremes -0.07, 1.19
+
+C. do larger read weights make a trained network less tolerant?  38 of the 68 with a clean set of comparators (G adds up to 0.9 to 1.1, half range below 1.5)
+   half range 0.43 [0.28, 0.52], extremes 0.11, 0.55;  largest |G| 1.53 [1.04, 2.42], extremes 0.84, 2.99
+   loss of accuracy at 1% error 0.08 [0.05, 0.12], extremes 0.03, 0.13;  rank correlation of the loss with the largest |G| -0.13, with the half range +0.33;  of the largest |G| with the half range -0.59
+   the networks with the largest |G| (net, accuracy, comparators, half range, |G|, loss): 230 0.947 3 1.99 17.5 0.02;  146 0.938 4 1.73 15.0 0.06;  596 0.943 5 5.38 3.4 0.06;  598 0.901 3 0.11 3.0 0.11;  40 0.933 5 7.80 2.8 0.07;  566 0.934 4 0.36 2.6 0.07

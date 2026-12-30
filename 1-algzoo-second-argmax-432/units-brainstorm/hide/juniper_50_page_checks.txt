@@ -1,0 +1,50 @@
+a. linear reading minus crossing value, in units of M (inputs at least one step old, steps 3..9, S > 0.2 M)
+   maximum   : crossing exists in 0.968;  |difference| below 0.01 M in 0.966, below 0.03 M in 0.996;  mean -0.0021, rms 0.0106, 5% and 95%: -0.009, +0.000
+   runner-up : crossing exists in 0.948;  |difference| below 0.01 M in 0.649, below 0.03 M in 0.859;  mean +0.0059, rms 0.0274, 5% and 95%: -0.019, +0.048
+
+b. a new runner-up x (S < x < neuron 4's level) at step t+1: rise of the maximum's remembered value against the rise x - S; slope through zero
+   maximum's age at that step |  one step after  |  two steps after (next input below the floor)  |  pairs
+          1 steps old        |   1.74           |   1.74                                         |  2020, 1540
+          2 steps old        |   1.02           |   0.94                                         |  1952, 1493
+          3 steps old        |   0.97           |   0.85                                         |  1955, 1496
+          4 steps old        |   0.73           |   0.51                                         |  1855, 1402
+          5 steps old        |   0.03           |   0.06                                         |  1235, 927
+          6 steps old        |   0.25           |   0.45                                         |  765, 564
+     7 to 8 steps old        |   0.36           |    nan                                         |  743, 548
+     1 to 3 steps old        |   1.27           |   1.20                                         |  5927, 4529
+     4 to 8 steps old        |   0.43           |    nan                                         |  4598, 3441
+     5 to 8 steps old        |   0.18           |    nan                                         |  2743, 2039
+
+c. next input halfway between S and M after a transplant (calm pairs, 9 inputs read).  Share of pairs: the new input is named | the input the pointer points at is named | the other of the two
+   only the pointer from B; the pointer then points at A's runner-up
+      all calm pairs, negative activities set to 0 (59917): 0.73 | 0.26 | 0.00
+         pointed-at input 3 steps old at the probe: 0.98 | 0.02 | 0.01   (8456)
+         pointed-at input 4 steps old at the probe: 0.60 | 0.40 | 0.00   (8504)
+         pointed-at input 5 steps old at the probe: 0.94 | 0.05 | 0.00   (8752)
+         pointed-at input 6 steps old at the probe: 0.97 | 0.03 | 0.00   (8672)
+         pointed-at input 7 steps old at the probe: 0.96 | 0.04 | 0.00   (8816)
+         pointed-at input 8 steps old at the probe: 0.48 | 0.52 | 0.00   (8567)
+         pointed-at input 9 steps old at the probe: 0.17 | 0.82 | 0.00   (8150)
+      pairs whose mixed state has no negative activity (20937): 0.43 | 0.57 | 0.00
+         pointed-at input 4 steps old at the probe: 0.45 | 0.55 | 0.00   (4613)
+         pointed-at input 5 steps old at the probe: 0.89 | 0.11 | 0.00   (2994)
+         pointed-at input 6 steps old at the probe: 0.48 | 0.50 | 0.02   (218)
+         pointed-at input 8 steps old at the probe: 0.54 | 0.46 | 0.00   (4976)
+         pointed-at input 9 steps old at the probe: 0.18 | 0.82 | 0.00   (8064)
+   only the list from B; the pointer then points at A's maximum
+      all calm pairs, negative activities set to 0 (59917): 0.73 | 0.26 | 0.01
+         pointed-at input 3 steps old at the probe: 0.91 | 0.06 | 0.03   (8389)
+         pointed-at input 4 steps old at the probe: 0.65 | 0.34 | 0.00   (8454)
+         pointed-at input 5 steps old at the probe: 0.94 | 0.05 | 0.00   (8780)
+         pointed-at input 6 steps old at the probe: 0.97 | 0.02 | 0.00   (8786)
+         pointed-at input 7 steps old at the probe: 0.94 | 0.05 | 0.00   (8602)
+         pointed-at input 8 steps old at the probe: 0.48 | 0.52 | 0.00   (8632)
+         pointed-at input 9 steps old at the probe: 0.17 | 0.83 | 0.00   (8274)
+      pairs whose mixed state has no negative activity (21290): 0.49 | 0.51 | 0.00
+         pointed-at input 3 steps old at the probe: 0.94 | 0.04 | 0.01   (605)
+         pointed-at input 4 steps old at the probe: 0.58 | 0.42 | 0.00   (4462)
+         pointed-at input 5 steps old at the probe: 0.91 | 0.09 | 0.00   (3131)
+         pointed-at input 6 steps old at the probe: 0.82 | 0.15 | 0.03   (346)
+         pointed-at input 8 steps old at the probe: 0.56 | 0.44 | 0.00   (4906)
+         pointed-at input 9 steps old at the probe: 0.18 | 0.82 | 0.00   (7822)
+   nothing exchanged: 0.94 | maximum 0.02 | runner-up 0.04;  by the maximum's age at the probe: 3: 0.97 4: 0.97 5: 0.94 6: 0.91 7: 0.91 8: 0.94 9: 0.93

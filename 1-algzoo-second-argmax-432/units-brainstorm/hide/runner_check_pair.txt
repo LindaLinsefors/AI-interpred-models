@@ -1,0 +1,2 @@
+M = 1.00000000, S = 0.43156756: level 0.923824, runner 3.453984 (units of w_4); answer now: position 6 (S is at 6);  next input 0.7: its score minus S's +10.97, named position 9, true runner-up 9
+M = 0.89284161, S = 0.80355745: level 0.923824, runner 3.453984 (units of w_4); answer now: position 6 (S is at 6);  next input 0.7: its score minus S's -3.45, named position 6, true runner-up 6

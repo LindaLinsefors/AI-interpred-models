@@ -1,0 +1,3 @@
+share of states in which the largest remembered value among the OTHER old inputs is above the maximum's | above the runner-up's;  and the maximum's above the runner-up's
+   all states                                          : 0.445 | 0.018;  0.006   (167508 states)
+   calm (maximum and runner-up at least 2 steps old)   : 0.382 | 0.021;  0.005   (75742 states)

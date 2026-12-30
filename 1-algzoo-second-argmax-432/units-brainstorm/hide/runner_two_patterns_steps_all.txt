@@ -1,0 +1,18 @@
+(1) resting map in the plane, input units
+    first'  = 0.994 first +0.010 second
+    second' = +0.034 first +0.989 second
+
+(2) n = 74,339; changes in units of the maximum after the step
+    kind of x             first: at the step         one step later             second: at the step        one step later
+    below the floor       -0.000 [-0.007, +0.016]  +0.000 [-0.007, +0.016]  +0.018 [-0.202, +0.042]  +0.035 [-0.180, +0.068]   n 53463
+    floor to runner-up    +0.001 [-0.004, +0.019]  +0.003 [-0.005, +0.019]  +0.004 [-0.223, +0.019]  +0.025 [-0.201, +0.048]   n 3857
+    runner-up to maximum  +0.016 [+0.000, +0.078]  +0.022 [+0.003, +0.086]  -0.091 [-0.307, +0.016]  -0.064 [-0.277, +0.042]   n 7677
+    above the maximum     +0.017 [-0.028, +0.081]  +0.325 [+0.131, +0.559]  -0.093 [-0.291, +0.047]  +0.358 [-0.058, +0.760]   n 9342
+    the measured floor F, and first - second, change over the step:
+    below the floor       F -0.007 [-0.051, +0.028]   first - second, one step later -0.033 [-0.070, +0.184]
+    floor to runner-up    F +0.036 [-0.009, +0.094]   first - second, one step later -0.024 [-0.048, +0.210]
+    runner-up to maximum  F +0.166 [+0.066, +0.376]   first - second, one step later +0.096 [-0.039, +0.344]
+    above the maximum     F +0.112 [-0.017, +0.351]   first - second, one step later -0.043 [-0.267, +0.266]
+    new runner-up: change of second = -0.34 (x - S), variance left 0.93;   of first = +0.16 (x - S)
+    new maximum, one step later: first = +0.24 M_old +0.76 x, variance left 0.06
+    new maximum, one step later: second = -0.60 M_old +1.11 x, variance left 0.53

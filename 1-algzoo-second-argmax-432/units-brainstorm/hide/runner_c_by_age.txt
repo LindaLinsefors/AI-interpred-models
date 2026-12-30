@@ -1,0 +1,5 @@
+(1) 4 inputs read, new maximum x = 1.5 M: slope -56.5 points per unit (all comparators off in 1.00), so c = 1.91;  own minus old maximum's score: -0.45 M (c = 1.9 with lead 0.5 M alone gives -0.45 M)
+(1) 6 inputs read, new maximum x = 1.5 M: slope -56.8 points per unit (all comparators off in 1.00), so c = 1.92;  own minus old maximum's score: -0.47 M (c = 1.9 with lead 0.5 M alone gives -0.45 M)
+(1) 8 inputs read, new maximum x = 1.5 M: slope -56.5 points per unit (all comparators off in 1.00), so c = 1.91;  own minus old maximum's score: -0.53 M (c = 1.9 with lead 0.5 M alone gives -0.45 M)
+(2) lone 1, c = 1 - remembered value, by age at the reading 1..8: 1.44 1.07 1.07 1.07 1.06 1.07 1.05 1.03
+(3) two or more 1s, remembered value of a 1 by its age at the reading: 1: +0.99 (sd 0.06)  2: +1.00 (sd 0.03)  3: +0.99 (sd 0.02)  4: +0.99 (sd 0.03)  5: +1.00 (sd 0.03)  6: +0.99 (sd 0.05)  7: +0.98 (sd 0.06)  8: +0.97 (sd 0.06)

@@ -1,0 +1,19 @@
+share of pairs with B's answer, k low inputs after the swap (after 7 inputs)
+                              k   everything from B |   values   pointer   list    newest   pointer + list
+exchanged: now                0        0.98          |    0.00     0.00     0.90     0.01     0.94
+exchanged: now                1        0.99          |    0.00     0.14     0.77     0.00     0.98
+exchanged: now                2        0.99          |    0.00     0.27     0.62     0.00     0.98
+exchanged: then               0        0.99          |    0.01     1.00     0.00     0.01     0.99
+exchanged: then               1        0.99          |    0.01     0.99     0.00     0.01     0.99
+exchanged: then               2        0.98          |    0.02     0.99     0.01     0.01     0.98
+runner-up's place: now        0        0.98          |    0.00     0.00     0.96     0.00     0.96
+runner-up's place: now        1        0.99          |    0.00     0.01     0.95     0.00     0.98
+runner-up's place: now        2        0.99          |    0.00     0.01     0.93     0.00     0.98
+maximum's place: then         0        0.99          |    0.00     0.47     0.18     0.00     0.99
+maximum's place: then         1        0.99          |    0.00     0.46     0.16     0.00     0.99
+maximum's place: then         2        0.98          |    0.00     0.40     0.19     0.00     0.96
+
+exchanged: is a part that was swapped in still itself later? kept (1 = part of B, 0 = part of A), and leaking (change of the other parts / change of this part, in the state's length)
+    k = 0:  values 1.00 (leak 0.00)   pointer 1.00 (leak 0.00)   list 1.00 (leak 0.00)   newest 1.00 (leak 0.00)
+    k = 1:  values 0.98 (leak 0.20)   pointer 1.00 (leak 0.08)   list 0.90 (leak 0.15)   newest 0.96 (leak 0.18)
+    k = 2:  values 0.95 (leak 0.28)   pointer 1.00 (leak 0.13)   list 0.78 (leak 0.17)   newest 0.50 (leak 1.12)

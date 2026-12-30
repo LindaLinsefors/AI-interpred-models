@@ -1,0 +1,19 @@
+(1) 45 pairs: centred scores rms error 0.56; older minus newer 0.55  (Lyra: 0.56 and 0.55)
+    all 1023 zero-one histories: centred scores rms error 2.36
+
+(2), (3) natural sequences, both top inputs at least two steps old, S > 0: accuracy | agreement with the network
+  seed 1370, n = 92,335
+    the network                                                    0.964 | 1.000
+    slice sum replaced by the rule's, everything else real          0.951 | 0.976      (Lyra 0.951 | 0.977)
+    slice sum alone, real zero-one states                           0.554 | 0.558      (Lyra 0.551-0.557)
+    slice sum alone, the rule's                                     0.544 | 0.551      (Lyra 0.546)
+    + tie-break, neurons 0, 3, 15          clipped: real slices 0.925 | 0.910;  the rule throughout 0.915 | 0.905
+    + tie-break, neurons 0, 3, 10, 11, 15  clipped: real slices 0.957 | 0.943;  the rule throughout 0.942 | 0.934
+  seed 1371, n = 92,406
+    the network                                                    0.963 | 1.000
+    slice sum replaced by the rule's, everything else real          0.950 | 0.976      (Lyra 0.951 | 0.977)
+    slice sum alone, real zero-one states                           0.553 | 0.557      (Lyra 0.551-0.557)
+    slice sum alone, the rule's                                     0.544 | 0.551      (Lyra 0.546)
+    + tie-break, neurons 0, 3, 15          clipped: real slices 0.923 | 0.909;  the rule throughout 0.915 | 0.904
+    + tie-break, neurons 0, 3, 10, 11, 15  clipped: real slices 0.957 | 0.943;  the rule throughout 0.942 | 0.934
+    (Lyra: real slices 0.924, with 10 and 11 clipped 0.959; the rule throughout 0.916)

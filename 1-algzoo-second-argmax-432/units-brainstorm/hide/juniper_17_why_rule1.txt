@@ -1,0 +1,10 @@
+196712 steps with x_t below S (S > 0.2 M).  Fit of neuron 5's pre-activation at t+1 on x_t and E:
+   pre_5 = 18.62 x_t -0.3109 E;   R2 0.9981;   sd of the residual 0.63 (sd of pre_5 14.38);  in input units 0.034 (median M = 1.34)
+   so k = 0.3109, g = coefficient on x_t / k = 59.9 score units per unit of input
+   (ii): k (U[8,5] - U[9,5]) = 1.187   (1 would make the remembered value follow the input exactly)
+   steps where neuron 4 did not fire at t and neuron 9 not at t+1 (196674): pre_5 = 18.62 x_t -0.3109 E; R2 0.9981; residual in input units 0.034
+
+W[5] as a combination of b, echo reading: b -0.261  echo reading -0.113;  share of neuron 5's pre-activation (second moment over real states) explained 0.968
+W[5] as a combination of b, echo reading, h_4, h_5, h_9: b -0.315  echo reading -0.119  h_4 -1.159  h_5 -0.004  h_9 +0.522;  share of neuron 5's pre-activation (second moment over real states) explained 0.998
+   echo reading alone: 0.675
+   b alone: 0.343

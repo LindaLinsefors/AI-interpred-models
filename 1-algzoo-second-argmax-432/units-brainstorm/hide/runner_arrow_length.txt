@@ -1,0 +1,5 @@
+n = 131,609; best c in k (M - c S), share of variance left at best c | at c = 1 | at c = 0.75
+clock mode                                 pooled: c = 0.81, 0.084 | 0.180 | 0.089
+    by age of the maximum 2..8: 2: c 0.81 (0.047)  3: c 0.81 (0.058)  4: c 0.83 (0.038)  5: c 0.81 (0.083)  6: c 0.79 (0.133)  7: c 0.76 (0.197)  8: c 0.74 (0.232)
+comparators' + neuron 2's own rotation     pooled: c = 0.84, 0.154 | 0.216 | 0.165
+    by age of the maximum 2..8: 2: c 0.91 (0.036)  3: c 1.01 (0.052)  4: c 0.88 (0.075)  5: c 0.73 (0.093)  6: c 0.66 (0.093)  7: c 0.65 (0.119)  8: c 0.70 (0.133)

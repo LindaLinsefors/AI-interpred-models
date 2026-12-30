@@ -1,0 +1,40 @@
+network as it is: remembered value minus S, units of M, median [10%, 90%]; maximum named
+   age of the maximum |      the maximum      |     the runner-up     |  the largest other    | names the maximum
+          1           | -0.10 [-0.15, -0.07] | -0.00 [-0.05, +0.03] | -0.14 [-0.25, -0.05] | 0.002
+          2           | -0.11 [-0.16, -0.07] | -0.01 [-0.05, +0.04] | -0.14 [-0.24, -0.06] | 0.006
+          3           | -0.12 [-0.17, -0.08] | -0.01 [-0.05, +0.05] | -0.14 [-0.24, -0.07] | 0.004
+          4           | -0.13 [-0.19, -0.08] | +0.00 [-0.04, +0.06] | -0.15 [-0.24, -0.07] | 0.002
+          5           | -0.14 [-0.20, -0.09] | -0.01 [-0.06, +0.04] | -0.17 [-0.26, -0.08] | 0.001
+
+9 off, once, when the maximum is 1 step(s) old: change of r
+   read at age        |      the maximum      |     the runner-up     |  the largest other    | names the maximum (was)
+          1           | +0.11 [+0.09, +0.14] | -0.04 [-0.07, +0.04] | +0.02 [-0.06, +0.06] | 0.077 (0.002)
+          2           | +0.13 [+0.10, +0.16] | -0.02 [-0.08, +0.05] | +0.03 [-0.05, +0.05] | 0.878 (0.006)
+          3           | +0.14 [+0.10, +0.17] | -0.02 [-0.09, +0.05] | +0.04 [-0.05, +0.06] | 0.871 (0.004)
+          4           | +0.14 [+0.11, +0.17] | -0.03 [-0.10, +0.05] | +0.03 [-0.06, +0.06] | 0.915 (0.002)
+          5           | +0.12 [+0.10, +0.15] | -0.04 [-0.11, +0.02] | +0.03 [-0.03, +0.07] | 0.846 (0.001)
+     read one step later, by e = age of the runner-up when the maximum arrived; maximum's change | names the maximum: e=1: +0.14|0.97  e=2: +0.13|1.00  e=3: +0.12|1.00  e=4: +0.12|0.66  e=5: +0.13|0.02
+
+5 off, once, when the maximum is 1 step(s) old: change of r
+   read at age        |      the maximum      |     the runner-up     |  the largest other    | names the maximum (was)
+          1           | -0.46 [-0.58, -0.34] | +0.04 [-0.02, +0.07] | +0.05 [-0.01, +0.08] | 0.000 (0.002)
+          2           | -0.40 [-0.49, -0.27] | +0.09 [+0.01, +0.16] | +0.08 [+0.02, +0.16] | 0.000 (0.006)
+          3           | -0.41 [-0.52, -0.28] | +0.12 [+0.02, +0.18] | +0.12 [+0.02, +0.21] | 0.000 (0.004)
+          4           | -0.37 [-0.48, -0.24] | +0.12 [+0.04, +0.19] | +0.12 [+0.04, +0.21] | 0.000 (0.002)
+          5           | -0.37 [-0.49, -0.21] | +0.12 [+0.05, +0.22] | +0.12 [+0.04, +0.24] | 0.000 (0.001)
+     read one step later, by e = age of the runner-up when the maximum arrived; maximum's change | names the maximum: e=1: -0.30|0.00  e=2: -0.42|0.00  e=3: -0.42|0.00  e=4: -0.43|0.00  e=5: -0.48|0.00
+
+0 open, once, when the maximum is 2 step(s) old: change of r
+   read at age        |      the maximum      |     the runner-up     |  the largest other    | names the maximum (was)
+          2           | +0.20 [+0.13, +0.26] | -0.00 [-0.02, +0.02] | +0.04 [-0.00, +0.07] | 0.856 (0.006)
+          3           | +0.15 [+0.11, +0.22] | -0.01 [-0.03, +0.02] | +0.04 [-0.01, +0.08] | 0.838 (0.004)
+          4           | +0.02 [+0.01, +0.03] | -0.03 [-0.05, -0.00] | +0.03 [-0.02, +0.07] | 0.756 (0.002)
+          5           | +0.02 [+0.01, +0.03] | -0.05 [-0.07, -0.01] | +0.03 [-0.02, +0.07] | 0.022 (0.001)
+     read one step later, by e = age of the runner-up when the maximum arrived; maximum's change | names the maximum: e=1: +0.14|1.00  e=2: +0.13|1.00  e=3: +0.15|0.97  e=4: +0.21|0.41  e=5: +0.24|0.01
+
+11 open, once, when the maximum is 5 step(s) old: change of r
+   read at age        |      the maximum      |     the runner-up     |  the largest other    | names the maximum (was)
+          5           | +0.00 [+0.00, +0.01] | -0.03 [-0.05, -0.01] | -0.00 [-0.03, +0.00] | 0.007 (0.001)
+
+10 open, once, when the maximum is 6 step(s) old: change of r
+   read at age        |      the maximum      |     the runner-up     |  the largest other    | names the maximum (was)

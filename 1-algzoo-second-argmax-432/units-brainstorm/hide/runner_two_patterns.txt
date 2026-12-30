@@ -1,0 +1,19 @@
+level pattern = +2.11 c +3.80 b (length missed 0.14);   runner pattern = +0.131 c -0.301 b (missed 0.21)
+
+(1) n = 101,992
+    u_c (core pattern): = +22.59 M +7.08 S = +22.59 (M +0.31 S), left 0.002 | 0.091;   on M, F: ratio +0.34, left 0.002 | 0.094;   on M, S, F left 0.001 | 0.058
+    u_b (belt pattern): = +32.27 M -20.55 S = +32.27 (M -0.64 S), left 0.114 | 0.414;   on M, F: ratio -0.84, left 0.068 | 0.223;   on M, S, F left 0.063 | 0.204
+
+(2) weights: coefficient on the core pattern | on the belt pattern, in input units (u_c = 1 for M = S = 1; u_b = 1 for M = 1, S = 0)
+    threshold of 4                   +0.93 | +0.11
+    threshold of 7                   +0.98 | +0.08
+    threshold of 6                   +0.95 | +0.06
+    threshold of 8                   +0.81 | +0.17
+    threshold of 1                   +0.88 | +0.04
+    neuron 9 (drive / -84)           +0.99 | -0.02
+    neuron 5 (as a floor)            +0.96 | -0.92
+    newest place vs old (as a bar)   +0.98 | -0.99
+
+(3) the measured floor F against first - second:  corr 0.908 raw;  (F - first + second) / M: median +0.118 [+0.069, +0.297]
+    fit F / M = +0.99 first -0.72 second: 0.127 left;  with a constant +2.53 -0.31 -1.66: 0.068 left;  S alone: 0.148
+    level / w4 = +0.77 first +0.37 second;   runner / w4 = +9.78 first -5.91 second

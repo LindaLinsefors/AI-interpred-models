@@ -1,0 +1,13 @@
+90,742 calm pairs;  share in which the new input S + u (M - S) is named  (all pairs, unclipped | all, clipped | pairs without negatives)
+from B                  u = 0.25                   u = 0.50                   u = 0.75                no negatives in
+nothing           0.96 | 0.96 | 0.96      0.98 | 0.98 | 0.98      0.96 | 0.96 | 0.96         1.00
+values            0.91 | 0.94 | 0.94      0.92 | 0.96 | 0.96      0.91 | 0.95 | 0.95         0.63
+newest            0.95 | 0.95 | 0.95      0.97 | 0.97 | 0.97      0.95 | 0.95 | 0.95         0.53
+pointer           0.60 | 0.75 | 0.45      0.61 | 0.76 | 0.45      0.51 | 0.71 | 0.37         0.34
+list              0.62 | 0.75 | 0.52      0.64 | 0.76 | 0.52      0.54 | 0.71 | 0.45         0.34
+pointer + list    0.92 | 0.94 | 0.93      0.93 | 0.96 | 0.96      0.92 | 0.95 | 0.95         0.57
+values + pointer + list + newest0.96 | 0.96 | 0.96      0.98 | 0.98 | 0.98      0.96 | 0.96 | 0.96         1.00
+
+pairs without negatives, u = 0.5: by how far the two largest are apart (steps) and who is named instead of the new input (A's maximum / A's runner-up)
+    pointer  from B:  1: 0.71 (0.00 / 0.29, n 9,870)   2: 0.43 (0.00 / 0.57, n 5,186)   3: 0.33 (0.00 / 0.67, n 4,948)   4: 0.44 (0.00 / 0.56, n 5,518)   5: 0.16 (0.00 / 0.84, n 3,342)   6: 0.02 (0.00 / 0.98, n 1,697)
+    list     from B:  1: 0.74 (0.26 / 0.00, n 10,360)   2: 0.42 (0.58 / 0.00, n 5,137)   3: 0.25 (0.75 / 0.00, n 4,697)   4: 0.57 (0.43 / 0.00, n 5,463)   5: 0.45 (0.55 / 0.00, n 3,526)   6: 0.31 (0.69 / 0.00, n 1,952)

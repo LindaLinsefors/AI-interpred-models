@@ -1,0 +1,8 @@
+67,574 states;  ceiling at the places of the 7 inputs that are 2 or more steps old
+    values         share of the ceiling's variation over the places -0.013   (own size 0.049 M, whole 0.355 M;  left if only this is kept 1.046)
+    short clock    share of the ceiling's variation over the places -0.014   (own size 0.093 M, whole 0.355 M;  left if only this is kept 1.096)
+    2nd harmonic   share of the ceiling's variation over the places +0.001   (own size 0.031 M, whole 0.355 M;  left if only this is kept 1.005)
+    alternating    share of the ceiling's variation over the places -0.000   (own size 0.003 M, whole 0.355 M;  left if only this is kept 1.000)
+    3rd harmonic   share of the ceiling's variation over the places +0.001   (own size 0.009 M, whole 0.355 M;  left if only this is kept 0.998)
+    clock          share of the ceiling's variation over the places +1.015   (own size 0.372 M, whole 0.355 M;  left if only this is kept 0.069)
+    newest         share of the ceiling's variation over the places +0.010   (own size 0.017 M, whole 0.355 M;  left if only this is kept 0.983)

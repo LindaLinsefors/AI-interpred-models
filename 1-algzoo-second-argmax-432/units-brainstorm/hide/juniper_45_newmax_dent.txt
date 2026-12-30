@@ -1,0 +1,11 @@
+11449 new maxima (above the old maximum, S > 0.2 M, next input below the floor).  Everything divided by the new maximum x.
+A. at arrival: remembered value of the newcomer.  mean (old maximum released - newcomer) 0.212; rms error of 'old maximum - that mean': 0.115; of x + sum K_n(0) k_n (nothing fitted): 0.070, mean error -0.067; variance left 0.373
+   age-0 column of K (comparators 7, 1, 6, 8, neuron 4): -0.93 -0.08 -0.11 -0.02 -0.47
+   fitted instead (x, five kicks, height above the floor): +1.02 -0.60 -0.06 -0.06 +0.02 -0.85 +0.02; variance left 0.002
+B. one step later: mean (old maximum - newcomer) 0.107, sd 0.053; rms error of 'old maximum - that mean' 0.053
+   fitted (x, kicks 7, 1, 6, 8, 4, height above the floor): +0.97 -0.28 +0.01 -0.06 +0.01 -0.76 -0.03; rms error 0.017; variance left 0.098
+   the newcomer rises by +0.090 x from the step it arrives to the next (sd 0.095); A carried one step with that mean rise: rms error 0.127
+C. dent one step later, left by a constant: 1.000
+C. dent one step later, left by A carried one step: 5.788
+C. dent one step later, left by B: 0.098
+   mean dent one step later by age e of the old maximum, measured | from B: 1: 0.065 | 0.061  2: 0.078 | 0.080  3: 0.101 | 0.102  4: 0.145 | 0.149  5: 0.161 | 0.155  6: 0.145 | 0.144  7: 0.130 | 0.137

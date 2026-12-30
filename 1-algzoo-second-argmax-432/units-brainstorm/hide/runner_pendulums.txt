@@ -1,0 +1,15 @@
+pair                 on the core        on the belt        difference of the two angles
+level / runner       0.98 at   -0       0.93 at +180       180
+clock / short        0.95 at  -91       0.71 at -172       80
+clock / h2           0.80 at  -45       0.13 at -115       70
+clock / h3           0.54 at  -57       0.06 at -109       52
+short / h2           0.81 at  +35       0.60 at  +38       357
+short / h3           0.51 at  +39       0.31 at  +93       306
+level / trans        0.13 at -180       0.63 at -180       0
+runner / trans       0.03 at   +0       0.63 at   +0       0
+
+share of the pattern's squared length on the core; |cosine| of its core part with the core's own eigenvector, of its belt part with the belt's own
+level    0.23   core 1.00   belt 0.99
+runner   0.15   core 0.99   belt 0.97
+clock    0.13   core 0.99   belt 0.83
+short    0.06   core 0.95   belt 0.90

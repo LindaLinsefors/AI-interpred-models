@@ -1,0 +1,33 @@
+page: rms of (program - network) in units of M, states with S > 0.2 M
+   after step   maximum  runner-up  third   others |  floor    top  | share of states where the program's largest remembered value is the network's
+            2    0.071    0.035    0.230      nan |  0.059  0.015 | 0.988
+            3    0.069    0.037    0.242    0.294 |  0.069  0.018 | 0.980
+            4    0.075    0.043    0.220    0.289 |  0.088  0.026 | 0.974
+            5    0.105    0.039    0.191    0.267 |  0.075  0.036 | 0.966
+            6    0.126    0.042    0.190    0.258 |  0.089  0.042 | 0.958
+            7    0.133    0.046    0.179    0.247 |  0.104  0.042 | 0.950
+            8    0.131    0.044    0.161    0.232 |  0.105  0.038 | 0.939
+   page program wrong, network right: 1845 sequences.  The program names: the maximum 0.60, the third 0.37, the last input 0.00, another 0.03
+   by what the program took the last input for: below the floor 0.49 (of all sequences 0.74), floor to runner-up 0.03 (of all sequences 0.06), runner-up to top 0.03 (of all sequences 0.09), above the top 0.45 (of all sequences 0.11)
+   share of these with an input the program took for a new maximum though it was below the maximum: 0.49 (of all sequences 0.06)
+
+marks from the weights: rms of (program - network) in units of M, states with S > 0.2 M
+   after step   maximum  runner-up  third   others |  floor    top  | share of states where the program's largest remembered value is the network's
+            2    0.162    0.136    0.067      nan |  0.059  0.014 | 0.704
+            3    0.140    0.118    0.097    0.115 |  0.069  0.018 | 0.737
+            4    0.126    0.113    0.117    0.133 |  0.088  0.026 | 0.749
+            5    0.119    0.117    0.106    0.129 |  0.076  0.035 | 0.750
+            6    0.118    0.130    0.113    0.133 |  0.089  0.040 | 0.746
+            7    0.121    0.144    0.118    0.145 |  0.104  0.040 | 0.735
+            8    0.123    0.149    0.114    0.144 |  0.105  0.037 | 0.726
+
+marks fitted: rms of (program - network) in units of M, states with S > 0.2 M
+   after step   maximum  runner-up  third   others |  floor    top  | share of states where the program's largest remembered value is the network's
+            2    0.222    0.125    0.078      nan |  0.061  0.100 | 0.639
+            3    0.188    0.110    0.098    0.110 |  0.070  0.087 | 0.698
+            4    0.173    0.105    0.118    0.129 |  0.089  0.082 | 0.721
+            5    0.162    0.102    0.107    0.123 |  0.077  0.081 | 0.736
+            6    0.155    0.106    0.112    0.129 |  0.091  0.079 | 0.740
+            7    0.151    0.114    0.109    0.134 |  0.106  0.074 | 0.740
+            8    0.144    0.117    0.097    0.126 |  0.107  0.068 | 0.732
+

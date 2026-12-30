@@ -1,0 +1,9 @@
+(1) lone 1, remembered value by its age at the reading: -0.44 -0.07 -0.07 -0.07 -0.06 -0.07 -0.05 -0.03   mean -0.11, so c = 1.11
+    two or more 1s, remembered value of each 1: mean +0.99, sd 0.04
+
+(2) natural states, n = 463,409; fits r = a M + b S; variance left; rms error in units of M
+    runner-up  all ages: a = -0.019, b = +1.022;  variance left 0.0090, rms error 0.034
+    maximum    all ages: a = -0.238, b = +1.139;  variance left 0.1135, rms error 0.098
+    maximum, formula S - (c - 1)(M - S) with c = 1.11 from (1): rms error 0.148, median error +0.077;  minus d M, d = 0.077: rms error 0.103
+    for comparison, maximum held at S - 0.11 M: rms error 0.110;  runner-up at S: rms error 0.035
+    maximum by its age:   1: a -0.49 b +1.43   2: a -0.12 b +1.04   3: a -0.14 b +1.07   4: a -0.19 b +1.12   5: a -0.22 b +1.12   6: a -0.28 b +1.10   7: a -0.29 b +1.08   8: a -0.27 b +1.06

@@ -1,0 +1,5 @@
+49 other networks with a turning pointer; ours 44.2 degrees
+6 places (at best 60 apart): ours 44;  others median 36 [16, 51];  random angles median 29 [6, 49];  chance of a random median this large 0.021;  below 10 degrees: others 0.06, random 0.16
+7 places (at best 51 apart): ours 44;  others median 32 [16, 47];  random angles median 26 [6, 45];  chance of a random median this large 0.025;  below 10 degrees: others 0.06, random 0.18
+8 places (at best 45 apart): ours 44;  others median 22 [5, 37];  random angles median 22 [4, 37];  chance of a random median this large 0.474;  below 10 degrees: others 0.20, random 0.23
+9 places (at best 40 apart): ours 6;  others median 21 [4, 35];  random angles median 19 [4, 33];  chance of a random median this large 0.226;  below 10 degrees: others 0.22, random 0.26

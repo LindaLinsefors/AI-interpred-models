@@ -1,0 +1,28 @@
+
+net 574 (0.963), 109,256 quiet states; share of each group in score(place) - mean of the other old places, = a (M - S) + b S, units of 62 points
+   group                    maximum:  a     b   (rms left)     runner-up:  a     b   (rms left)
+   13 (M)                     -0.00  +0.00  (0.30 M)        -0.00  -0.00  (0.30 M)    
+   4 (S)                      -0.00  +0.00  (0.10 M)        -0.00  +0.00  (0.10 M)    
+   wiped: 1 5 6 10 11         -0.24  -0.14  (0.11 M)        +0.03  +0.09  (0.17 M)    
+   clock of M: 8 9            +0.21  +0.20  (0.35 M)        +0.02  +0.06  (0.29 M)    
+   places: 2 7 12 14          +0.06  +0.14  (0.16 M)        +0.07  +0.19  (0.16 M)    
+   all                        +0.03  +0.21  (0.06 M)        +0.11  +0.35  (0.05 M)    
+   best old place, all neurons: runner-up 0.993, maximum 0.003, other 0.004
+      13 (M) set to 0:  runner-up 0.145, maximum 0.143, other 0.712
+      4 (S) set to 0:  runner-up 0.675, maximum 0.170, other 0.155
+      wiped: 1 5 6 10 11 set to 0:  runner-up 0.239, maximum 0.703, other 0.058
+      clock of M: 8 9 set to 0:  runner-up 0.285, maximum 0.026, other 0.689
+      places: 2 7 12 14 set to 0:  runner-up 0.255, maximum 0.112, other 0.633
+   after a new maximum 1.5 M, at once: runner-up 0.027, maximum 0.965, other 0.008;  one step later: runner-up 0.064, maximum 0.852, other 0.083
+
+net 0 (0.953), 100,691 quiet states; share of each group in score(place) - mean of the other old places, = a (M - S) + b S, units of 62 points
+   group                    maximum:  a     b   (rms left)     runner-up:  a     b   (rms left)
+   comparators 1 6 7 8        -1.25  -0.11  (0.13 M)        +0.05  +0.06  (0.35 M)    
+   neuron 2                   +0.05  +0.01  (0.30 M)        +0.00  +0.01  (0.31 M)    
+   belt: 0 3 10-15            +1.13  +0.41  (0.36 M)        +0.06  +0.36  (0.44 M)    
+   all                        -0.07  +0.31  (0.14 M)        +0.11  +0.43  (0.14 M)    
+   best old place, all neurons: runner-up 0.981, maximum 0.005, other 0.014
+      comparators 1 6 7 8 set to 0:  runner-up 0.027, maximum 0.970, other 0.003
+      neuron 2 set to 0:  runner-up 0.253, maximum 0.175, other 0.572
+      belt: 0 3 10-15 set to 0:  runner-up 0.170, maximum 0.018, other 0.812
+   after a new maximum 1.5 M, at once: runner-up 0.020, maximum 0.978, other 0.001;  one step later: runner-up 0.062, maximum 0.844, other 0.094

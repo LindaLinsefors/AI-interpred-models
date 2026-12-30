@@ -1,0 +1,18 @@
+(A) net 574, errors / M (one factor per neuron); 'delivered' = one quiet step later
+    13 delivered = M     median -0.003 [-0.045, +0.047], rms 0.033   R2 of value / M: -inf
+    4 delivered = S      median -0.002 [-0.008, +0.009], rms 0.007   R2 of value / M: 0.9989;  4: right after an event rms 0.010, else 0.005
+    15 = (x - M)+        median +0.000 [+0.000, +0.000], rms 0.001   R2 of value / M: 0.9999
+    0 = (x - S)+         median +0.000 [+0.000, +0.005], rms 0.004   R2 of value / M: 0.9998
+    weights in these units:  M' = 0.991 M +1.265 (x - M)+ -0.153 (x - S)+ +0.002 S;   S' = 0.995 S +1.030 (x - S)+ -0.995 (x - M)+ -0.007 M
+
+(B) rms error / M, one quiet step after the 7th input; median [10%, 90%] over networks
+band          n       M, best neuron          M, best reading           S, best neuron          S, best reading    
+ours          1   0.100 [0.100, 0.100]   0.021 [0.021, 0.021]   0.201 [0.201, 0.201]   0.077 [0.077, 0.077]
+0.85-0.90   186   0.116 [0.032, 0.214]   0.035 [0.008, 0.070]   0.213 [0.188, 0.230]   0.151 [0.100, 0.190]
+0.90-0.93   211   0.075 [0.015, 0.153]   0.022 [0.005, 0.056]   0.209 [0.151, 0.220]   0.132 [0.067, 0.183]
+0.93-0.95   134   0.038 [0.006, 0.131]   0.008 [0.002, 0.037]   0.204 [0.124, 0.218]   0.100 [0.026, 0.159]
+0.95-1.00    28   0.011 [0.004, 0.056]   0.003 [0.001, 0.023]   0.032 [0.011, 0.198]   0.021 [0.009, 0.078]
+rank correlation with accuracy: M, best neuron -0.46  M, best reading -0.50  S, best neuron -0.32  S, best reading -0.45
+accuracy >= 0.9: one neuron holds M within 0.03 M in 0.37 of the networks, S within 0.03 M in 0.04, within 0.06 M in 0.08;  S readable within 0.05 M in 0.13
+accuracy >= 0.95: one neuron holds M within 0.03 M in 0.68 of the networks, S within 0.03 M in 0.46, within 0.06 M in 0.57;  S readable within 0.05 M in 0.75
+networks with one neuron for S within 0.05 M: 574 (0.963; 0.007), 10 (0.962; 0.012), 486 (0.960; 0.016), 666 (0.960; 0.023), 594 (0.958; 0.016), 449 (0.957; 0.009), 455 (0.957; 0.020), 465 (0.956; 0.028), 543 (0.955; 0.021), 224 (0.955; 0.018), 5 (0.953; 0.011), 326 (0.953; 0.029), 166 (0.952; 0.033), 623 (0.952; 0.032)

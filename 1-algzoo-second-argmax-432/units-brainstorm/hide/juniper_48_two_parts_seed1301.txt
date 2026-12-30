@@ -1,0 +1,43 @@
+1233455 (state, old input) pairs; steps 3..9; runner-up above 0.2 of the maximum.  Units of M.  'age' = age at the reading (the input is one step younger in the state).
+mean over states of:  comparators' mix - S  |  belt's part  |  pulse neurons' part  |  remembered value - S   (sd of the belt's part in brackets)
+   the maximum
+      age 1:  -0.186 |  -0.620 (0.162) |   0.588 |  -0.218     (25787 states)
+      age 2:  -0.092 |  -0.015 (0.005) |   0.001 |  -0.106     (25640 states)
+      age 3:  -0.041 |  -0.056 (0.021) |  -0.006 |  -0.103     (25566 states)
+      age 4:  -0.090 |  -0.021 (0.036) |  -0.003 |  -0.114     (25846 states)
+      age 5:  -0.149 |   0.010 (0.023) |  -0.001 |  -0.139     (21322 states)
+      age 6:  -0.219 |   0.020 (0.023) |   0.002 |  -0.197     (17157 states)
+      age 7:  -0.335 |   0.112 (0.070) |   0.007 |  -0.217     (13188 states)
+      age 8:  -0.361 |   0.137 (0.086) |   0.006 |  -0.217     (9394 states)
+      age 9:  -0.097 |  -0.130 (0.039) |   0.003 |  -0.223     (6083 states)
+   the runner-up
+      age 1:   0.236 |  -0.591 (0.176) |   0.356 |   0.001     (25442 states)
+      age 2:   0.262 |  -0.282 (0.246) |   0.006 |  -0.015     (25681 states)
+      age 3:   0.252 |  -0.258 (0.216) |  -0.004 |  -0.010     (25869 states)
+      age 4:   0.303 |  -0.318 (0.235) |   0.005 |  -0.010     (25739 states)
+      age 5:   0.388 |  -0.403 (0.332) |   0.006 |  -0.009     (21327 states)
+      age 6:   0.470 |  -0.471 (0.430) |   0.006 |   0.006     (17079 states)
+      age 7:   0.494 |  -0.506 (0.460) |   0.013 |   0.001     (13152 states)
+      age 8:   0.417 |  -0.431 (0.402) |   0.009 |  -0.005     (9581 states)
+      age 9:   0.414 |  -0.424 (0.305) |   0.002 |  -0.007     (6079 states)
+   another input
+      age 1:   0.245 |  -0.467 (0.159) |   0.009 |  -0.212     (121641 states)
+      age 2:   0.230 |  -0.500 (0.252) |   0.005 |  -0.264     (121549 states)
+      age 3:   0.247 |  -0.526 (0.281) |  -0.007 |  -0.285     (121435 states)
+      age 4:   0.282 |  -0.599 (0.332) |   0.001 |  -0.317     (121285 states)
+      age 5:   0.352 |  -0.703 (0.426) |   0.004 |  -0.347     (112964 states)
+      age 6:   0.415 |  -0.859 (0.552) |   0.007 |  -0.437     (100201 states)
+      age 7:   0.402 |  -0.898 (0.587) |   0.015 |  -0.481     (84078 states)
+      age 8:   0.330 |  -0.833 (0.521) |   0.010 |  -0.493     (65447 states)
+      age 9:   0.360 |  -0.881 (0.429) |   0.002 |  -0.519     (44923 states)
+
+how far the maximum is remembered below the runner-up's value S:  S - remembered value = a S + b (M - S), least squares, no constant
+   age 1: a =  0.063, b =  0.498; variance left 0.17;   one number c M: c = 0.234, variance left 0.52;   the same for the comparators' mix alone (S - mix): a =  0.034, b =  0.464
+   age 2: a =  0.097, b =  0.121; variance left 0.55;   one number c M: c = 0.106, variance left 0.55;   the same for the comparators' mix alone (S - mix): a =  0.088, b =  0.098
+   age 3: a =  0.082, b =  0.132; variance left 0.47;   one number c M: c = 0.102, variance left 0.50;   the same for the comparators' mix alone (S - mix): a =  0.017, b =  0.080
+   age 4: a =  0.075, b =  0.168; variance left 0.41;   one number c M: c = 0.112, variance left 0.50;   the same for the comparators' mix alone (S - mix): a =  0.014, b =  0.218
+   age 5: a =  0.101, b =  0.195; variance left 0.48;   one number c M: c = 0.138, variance left 0.54;   the same for the comparators' mix alone (S - mix): a =  0.108, b =  0.210
+   age 6: a =  0.161, b =  0.242; variance left 0.72;   one number c M: c = 0.192, variance left 0.73;   the same for the comparators' mix alone (S - mix): a =  0.183, b =  0.265
+   age 7: a =  0.194, b =  0.244; variance left 0.74;   one number c M: c = 0.213, variance left 0.74;   the same for the comparators' mix alone (S - mix): a =  0.245, b =  0.494
+   age 8: a =  0.211, b =  0.220; variance left 0.75;   one number c M: c = 0.214, variance left 0.75;   the same for the comparators' mix alone (S - mix): a =  0.259, b =  0.558
+   age 9: a =  0.213, b =  0.237; variance left 0.72;   one number c M: c = 0.222, variance left 0.72;   the same for the comparators' mix alone (S - mix): a =  0.071, b =  0.147

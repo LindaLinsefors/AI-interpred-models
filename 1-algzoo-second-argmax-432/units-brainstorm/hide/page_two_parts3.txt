@@ -1,0 +1,11 @@
+690,865 places of old inputs; mean square of (ceiling - M): 0.160
+    dip at the maximum's place only                            left 0.628  (rms 0.317 M)   coefficients [-1.33]
+    cosine                                                     left 0.126  (rms 0.142 M)   coefficients [-1.26]
+    constant + cosine                                          left 0.121  (rms 0.139 M)   coefficients [-0.08, -1.22]
+    constant + cosine with a free phase                        left 0.093  (rms 0.122 M)   coefficients [-0.08, -1.23, 0.23]
+    table(age, maximum's age)                                  left 0.043  (rms 0.083 M)   coefficients 
+
+with the curve C_i = M + (M - S)(alpha + beta cos): deficit against (C_i - x_i)+, x_i at least the floor; mean (sd)
+    maximum    deficit -0.02 (sd 0.07);  (C - x)+ +0.00;  difference -0.02 (sd 0.07);  correlation nan
+    runner-up  deficit +0.34 (sd 0.35);  (C - x)+ +0.29;  difference +0.06 (sd 0.12);  correlation 0.94
+    other      deficit +0.58 (sd 0.40);  (C - x)+ +0.45;  difference +0.12 (sd 0.20);  correlation 0.87

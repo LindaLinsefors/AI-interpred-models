@@ -1,0 +1,12 @@
+seed 1401;  share of the behaviour that follows B
+changed in B               pairs   only this group from B:                |  all but this group from B:            |    all   none   |  smallest set with 90% of 'all'
+                                   values   pointer  list     newest     |  values   pointer  list     newest 
+1 runner-up's value       22,047    +0.64    +0.11    +0.29    +0.00    |   +0.36    +0.89    +0.72    +1.00    |   1.00   0.00   |  values + pointer + list (1.00)
+2 maximum's value         34,889    +1.02    -0.02    +0.00    +0.00    |   -0.02    +1.02    +1.00    +1.00    |   1.00   0.00   |  values (1.02)
+3 exchanged: now          34,807    +0.00    +0.00    +0.90    +0.01    |   +0.97    +0.96    +0.01    +0.92    |   0.97   0.00   |  list (0.90)
+3 exchanged: then         34,807    +0.02    +1.00    +0.00    +0.02    |   +0.98    +0.00    +0.99    +0.98    |   0.98   0.02   |  pointer (1.00)
+4 runner-up's place: now  34,521    +0.00    +0.00    +0.92    +0.00    |   +0.96    +0.97    +0.00    +0.93    |   0.97   0.00   |  list (0.92)
+4 runner-up's place: then  34,521    +0.97    +0.84    +0.82    +0.97    |   +0.97    +0.84    +0.83    +0.97    |   0.98   0.98   |   (0.98)
+5 maximum's place: now    34,546    +0.96    +0.90    +0.88    +0.96    |   +0.96    +0.90    +0.88    +0.95    |   0.97   0.97   |   (0.97)
+5 maximum's place: then   34,546    +0.00    +0.43    +0.15    +0.00    |   +0.97    +0.15    +0.43    +0.98    |   0.98   0.00   |  pointer + list (0.97)
+6 newest input            35,278    +0.01    +0.00    -0.00    +0.99    |   +0.99    +1.00    +1.00    +0.01    |   1.00   0.00   |  newest (0.99)

@@ -1,0 +1,19 @@
+1. One resting step on the plane, in the readers' basis (input units):
+   top'   = +1.0066 top -0.0091 floor
+   floor' = -0.0121 top +0.9768 floor
+   with floor = 0.3 top: top changes by +0.38% per step, floor by -6.36%
+   with floor = 0.5 top: top changes by +0.20% per step, floor by -4.74%
+   with floor = 0.7 top: top changes by +0.02% per step, floor by -4.05%
+   with floor = 0.85 top: top changes by -0.12% per step, floor by -3.75%
+   level coordinate = +11.60 top -3.18 floor;  runner coordinate = +26.34 top +71.84 floor   (in the modes' own scales)
+   floor without the top: zero of the level coordinate is at floor = 3.64 top; zero of the runner coordinate at floor = -0.37 top
+
+2. The two patterns, half by half (cosines):
+   on comparators + neuron 2: level half vs runner half +0.981; level half vs the block's own slow pattern -0.995; runner half vs it -0.993
+   on the belt:               level half vs runner half -0.933; level half vs the block's own slow pattern -0.988; runner half vs it +0.975
+   c, b = the level pattern's own halves: level = +2.123 c +3.851 b, runner = +0.130 c -0.289 b; share of length missed 0.00, 0.34
+      one resting step in the amounts: c' = +0.9935 c +0.0090 b;  b' = +0.0364 c +0.9898 b
+      readers' weights on (c, b), each scaled to its weight on c: thr 4 1 : +0.08; thr 7 1 : +0.06; thr 6 1 : +0.04; thr 8 1 : +0.07; thr 1 1 : -0.07; floor 1 : -0.76
+   c, b = the blocks' own slow patterns: level = +2.113 c +3.804 b, runner = +0.131 c -0.301 b; share of length missed 0.14, 0.21
+      one resting step in the amounts: c' = +0.9939 c +0.0089 b;  b' = +0.0367 c +0.9895 b
+      readers' weights on (c, b), each scaled to its weight on c: thr 4 1 : +0.08; thr 7 1 : +0.06; thr 6 1 : +0.04; thr 8 1 : +0.07; thr 1 1 : -0.06; floor 1 : -0.77

@@ -1,0 +1,8 @@
+controls for o19_summary.txt; median [10%, 90%]
+                                                                  exchanged: now              exchanged: then             runner-up's place: now      worst other
+pointer of ONE number, list 8                      ours         0.98 [0.98, 0.98]      0.59 [0.59, 0.59]      0.96 [0.96, 0.96]      0.12 [0.12, 0.12]
+pointer of ONE number, list 8                      68 others    0.97 [0.96, 0.98]      0.58 [0.52, 0.75]      0.96 [0.93, 0.98]      0.12 [0.07, 0.18]
+jobs swapped: 2 numbers for 'now', 7 for 'then'    ours         0.80 [0.80, 0.80]      0.99 [0.99, 0.99]      0.27 [0.27, 0.27]      0.03 [0.03, 0.03]
+jobs swapped: 2 numbers for 'now', 7 for 'then'    68 others    0.77 [0.65, 0.92]      0.99 [0.97, 1.00]      0.22 [0.16, 0.30]      0.05 [0.02, 0.09]
+jobs swapped: 4 numbers for 'now', 5 for 'then'    ours         0.95 [0.95, 0.95]      1.00 [1.00, 1.00]      0.66 [0.66, 0.66]      0.02 [0.02, 0.02]
+jobs swapped: 4 numbers for 'now', 5 for 'then'    68 others    0.95 [0.90, 0.97]      0.99 [0.98, 1.00]      0.62 [0.47, 0.71]      0.03 [0.01, 0.06]

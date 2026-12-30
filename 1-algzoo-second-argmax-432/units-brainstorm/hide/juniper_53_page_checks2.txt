@@ -1,0 +1,20 @@
+a. natural new maxima (steps 4..9, runner-up before above 0.2 of the maximum)
+   all four comparators off (and the input above neuron 4's level): 0.903 of 16986
+   of those, the network does not name the smallest deficit in 0.062; then it names the new maximum itself in 0.07, the old maximum in 0.68, the old runner-up in 0.24
+   by how far the new maximum exceeds the old one:  share naming the smallest deficit | the new maximum itself | the old maximum (right) | steps
+      excess under 0.05 M   : 0.835 | 0.142 | 0.820 | 472
+      0.05 to 0.2 M         : 0.947 | 0.000 | 0.962 | 2253
+      0.2 to 0.5 M          : 0.954 | 0.000 | 0.973 | 4238
+      over 0.5 M            : 0.933 | 0.000 | 0.961 | 8381
+
+b. at those steps, old inputs other than the old maximum: change of the remembered value against what the ceiling was below a level
+   M - ceiling                             : correlation 0.949, slope 1.08, offset -0.017 M;  rms of [change - (M - ceiling)] = 0.112 M;  sd of the change 0.345 M   (51973 inputs)
+   top - ceiling (top = neuron 4's level)  : correlation 0.957, slope 1.11, offset +0.044 M;  rms of [change - (top - ceiling (top = neuron 4's level))] = 0.113 M;  sd of the change 0.345 M   (51973 inputs)
+   the old runner-up alone: correlation with M - ceiling 0.979, rms of the difference 0.078 M
+
+c. ceiling - M = -A (M - S) cos(42.75 deg d), d = place's age minus the maximum's age; maxima at least 2 steps old; reading ages 2..8
+   all places                        : A = 1.21, mean square of (ceiling - M) left 0.188, rms error 0.168 M   (727823)
+   places other than the maximum's   : A = 1.14, mean square of (ceiling - M) left 0.241, rms error 0.166 M   (615205)
+   younger than the maximum (d < 0)  : A = 0.99, mean square of (ceiling - M) left 0.314, rms error 0.173 M   (394111)
+   older (d > 0)                     : A = 1.40, mean square of (ceiling - M) left 0.107, rms error 0.126 M   (221094)
+   the maximum's own (d = 0)         : A = 1.37, mean square of (ceiling - M) left 0.075, rms error 0.161 M   (112618)

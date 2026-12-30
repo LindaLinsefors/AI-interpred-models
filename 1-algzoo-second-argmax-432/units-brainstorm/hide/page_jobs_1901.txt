@@ -1,0 +1,11 @@
+seed 1901;  share that follows B (number of pairs);  only pairs whose mixed state has no negative activity
+changed in B: what is looked at                                                 values              list           pointer            newest    list + pointer      all of B
+the maximum's value (1 -> 1.25): threshold of neuron 4                  1.02 (123,923)     0.00 (97,955)     0.05 (17,739)    0.00 (100,723)     0.04 (17,741)    1.00 (124,105)
+the runner-up's value (+-0.15): smallest next input that is named        0.60 (39,218)     0.29 (45,426)     0.10 (49,834)     0.00 (52,456)     0.40 (43,251)     1.00 (78,096)
+the two exchanged: named now                                             0.00 (78,075)     0.94 (43,822)     0.01 (43,265)     0.01 (65,779)     0.94 (71,066)    0.97 (123,807)
+the two exchanged: named after a next input 1.5 M                        0.01 (78,075)     0.01 (43,822)     0.99 (43,265)     0.02 (65,779)     0.98 (71,066)    0.98 (123,807)
+runner-up moved to another place: named now                              0.00 (74,724)     0.93 (67,712)     0.00 (73,392)     0.00 (79,957)     0.92 (73,983)    0.97 (122,672)
+maximum moved to another place: named after 1.5 M                        0.00 (76,359)     0.15 (79,178)     0.43 (80,701)     0.00 (76,865)     0.98 (76,531)    0.98 (122,754)
+the newest input's value: its remembered value one step later            0.01 (82,644)    -0.00 (85,145)     0.00 (87,074)     0.99 (79,241)    -0.00 (82,602)    1.00 (125,466)
+the two exchanged: a next input halfway between S and M is named         0.96 (71,531)     0.52 (38,826)     0.46 (38,202)     0.97 (59,755)     0.96 (64,796)    0.98 (113,180)
+   the same in A itself                                             0.98

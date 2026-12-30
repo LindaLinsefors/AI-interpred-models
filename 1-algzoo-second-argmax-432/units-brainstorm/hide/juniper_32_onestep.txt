@@ -1,0 +1,33 @@
+30000 N(0,1) sequences.  beta(a), the score an input unit is worth against an old input a = 1..9 steps old: 61.0 62.1 61.9 61.8 61.8 61.6 61.6 61.7 61.5
+
+0. Read-out from the measured units before x_t: share of states where it names the input the network names
+   t = 2: all states 0.9809; with S > 0.2 M 0.9689;   without the kink terms (largest remembered value, or the newest if above all) 0.8233;   x_t above the top: 0.9212 against 0.0584
+   t = 3: all states 0.9395; with S > 0.2 M 0.9790;   without the kink terms (largest remembered value, or the newest if above all) 0.8417;   x_t above the top: 0.9296 against 0.0679
+   t = 4: all states 0.9805; with S > 0.2 M 0.9877;   without the kink terms (largest remembered value, or the newest if above all) 0.8499;   x_t above the top: 0.9568 against 0.0668
+   t = 5: all states 0.9824; with S > 0.2 M 0.9905;   without the kink terms (largest remembered value, or the newest if above all) 0.8644;   x_t above the top: 0.9702 against 0.0868
+   t = 6: all states 0.9889; with S > 0.2 M 0.9924;   without the kink terms (largest remembered value, or the newest if above all) 0.8687;   x_t above the top: 0.9782 against 0.1119
+   t = 7: all states 0.9916; with S > 0.2 M 0.9935;   without the kink terms (largest remembered value, or the newest if above all) 0.8862;   x_t above the top: 0.9810 against 0.1311
+   t = 8: all states 0.9927; with S > 0.2 M 0.9939;   without the kink terms (largest remembered value, or the newest if above all) 0.8937;   x_t above the top: 0.9842 against 0.1425
+   t = 9: all states 0.9914; with S > 0.2 M 0.9921;   without the kink terms (largest remembered value, or the newest if above all) 0.9007;   x_t above the top: 0.9676 against 0.1452
+
+1. Old inputs: rms error of the predicted remembered value after x_t, in units of M (t = 3..9, S > 0.2 M)
+   x_t is               old input     cases            no change         marks fitted   marks from weights    weights + eq. (2)        ages reversed
+   below the floor      maximum      109730                0.062                0.062                0.062                0.062                0.062
+   below the floor      runner-up    109780                0.030                0.030                0.030                0.030                0.030
+   below the floor      others       490735                0.068                0.068                0.068                0.068                0.068
+   floor to runner-up   maximum        8451                0.083                0.077                0.079                0.082                0.082
+   floor to runner-up   runner-up      8367                0.029                0.029                0.029                0.030                0.035
+   floor to runner-up   others        39389                0.066                0.063                0.064                0.066                0.067
+   runner-up to top     maximum       14445                0.287                0.056                0.120                0.128                0.427
+   runner-up to top     runner-up     14524                0.139                0.032                0.038                0.047                0.318
+   runner-up to top     others        61625                0.155                0.055                0.064                0.080                0.306
+   above the top        maximum       20478                0.574                0.095                0.210                0.273                0.909
+   above the top        runner-up     20459                0.287                0.098                0.143                0.145                0.688
+   above the top        others        85319                0.323                0.081                0.178                0.204                0.650
+
+2. The newest input one step after it arrives, the floor and the top (units of M before x_t; above the top: of x_t)
+   below the floor      newest: r - max(x, F) -0.039 [-0.071, -0.012] sd 0.042;   floor - rule -0.005 [-0.054, +0.036] sd 0.042;   top - old top -0.010 [-0.053, +0.015] sd 0.028
+   floor to runner-up   newest: r - max(x, F) -0.010 [-0.036, +0.015] sd 0.020;   floor - rule +0.010 [-0.040, +0.052] sd 0.035;   top - old top -0.010 [-0.052, +0.018] sd 0.029
+   runner-up to top     newest: r - max(x, F) +0.013 [-0.012, +0.029] sd 0.016;   floor - rule -0.001 [-0.067, +0.055] sd 0.049;   top - old top -0.015 [-0.052, +0.007] sd 0.028
+   above the top        newest: r - new runner-up -0.204 [-0.376, -0.046] sd 0.121;   floor - rule +0.027 [-0.113, +0.076] sd 0.085;   top - x -0.012 [-0.017, -0.001] sd 0.010
+   a new maximum's remembered value minus the runner-up's value, in units of the new maximum: at once -0.204 [-0.376, -0.046]; one step later (next input below the runner-up) -0.101 [-0.198, -0.063]

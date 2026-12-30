@@ -1,0 +1,26 @@
+155,938 natural states, 3..9 inputs read, S > 0.2 M; age 1 = the newest input
+
+ridge 0.003:  c(S) = [-13.03   0.73   0.55  12.07   0.68], sum c p(a) = [-0.02  0.1   0.51  0.53  0.54  0.6   0.63  0.66  0.66];   c(M) = [ 3.6  -0.02 -0.06 -2.49 -0.03], [1.01 0.95 0.89 0.89 0.87 0.85 0.85 0.85 0.87]   (order [4, 1, 6, 7, 8])
+    S: error / M median +0.266 [+0.049, +0.405], rms 0.287;  share of the variance of S / M left 0.531
+    M: error / M median -0.085 [-0.121, -0.027], rms 0.089
+    S, rms by age of the maximum 1..8: 0.234 0.262 0.328 0.336 0.276 0.301 0.291 0.239;  newest input is the new maximum median +0.162 [-0.124, +0.337], rms 0.234;  is the new runner-up median +0.286 [+0.136, +0.399], rms 0.299
+
+ridge 0.03:  c(S) = [-1.95  0.17  0.53  1.75  0.5 ], sum c p(a) = [-0.04  0.41  0.56  0.66  0.79  0.89  0.91  0.85  0.76];   c(M) = [ 0.9   0.11 -0.05  0.02  0.02], [1.   0.87 0.88 0.85 0.82 0.78 0.78 0.8  0.84]   (order [4, 1, 6, 7, 8])
+    S: error / M median +0.180 [+0.004, +0.435], rms 0.262;  share of the variance of S / M left 0.612
+    M: error / M median -0.067 [-0.136, -0.004], rms 0.086
+    S, rms by age of the maximum 1..8: 0.070 0.184 0.238 0.284 0.331 0.375 0.372 0.318;  newest input is the new maximum median +0.012 [-0.102, +0.059], rms 0.070;  is the new runner-up median +0.216 [+0.076, +0.421], rms 0.271
+
+ridge 0.1:  c(S) = [-0.61  0.11  0.5   0.53  0.47], sum c p(a) = [-0.01  0.45  0.56  0.68  0.82  0.93  0.94  0.88  0.77];   c(M) = [ 0.57  0.13 -0.03  0.31  0.02], [0.98 0.86 0.87 0.85 0.81 0.78 0.77 0.79 0.83]   (order [4, 1, 6, 7, 8])
+    S: error / M median +0.171 [+0.005, +0.444], rms 0.264;  share of the variance of S / M left 0.658
+    M: error / M median -0.066 [-0.137, -0.010], rms 0.087
+    S, rms by age of the maximum 1..8: 0.056 0.184 0.230 0.280 0.340 0.386 0.384 0.330;  newest input is the new maximum median +0.009 [-0.085, +0.031], rms 0.056;  is the new runner-up median +0.211 [+0.049, +0.429], rms 0.273
+
+for comparison, readings of S (error / M; share of the variance of S / M left)
+    runner coordinate, best factor             median +0.009 [-0.188, +0.136], rms 0.149; 0.458
+    runner - 2.19 level, best factor           median -0.041 [-0.302, +0.119], rms 0.214; 0.828
+    best linear reading, comparators + 2 + 4   median -0.012 [-0.142, +0.178], rms 0.138; 0.394
+    best linear reading, all 16                median +0.014 [-0.115, +0.115], rms 0.106; 0.235
+
+the arrow: combinations with sum c = 0 and sum c p(a) = cos / sin(42.75 deg a), ridge 0.03, against (M - S) cos / sin
+    cos: c = [ 0.42 -0.34 -1.45  0.52  0.85], sum c p(a) = [ 0.69  0.19 -0.64 -1.03 -0.83 -0.18  0.5   0.88  0.8 ];  error / M median +0.021 [-0.102, +0.162], rms 0.111, share of variance left 0.146
+    sin: c = [ 0.13 -0.89 -0.08  1.23 -0.38], sum c p(a) = [ 0.65  1.17  0.93  0.28 -0.39 -0.72 -0.58 -0.09  0.46];  error / M median +0.053 [-0.064, +0.171], rms 0.112, share of variance left 0.110

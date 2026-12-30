@@ -1,0 +1,13 @@
+373,387 sequences, third named in 0.0265;  near ties (S - T < 0.15 M): 164,841, error sd 0.059 M
+
+prediction from                              mistakes found false alarms  variance of the error left
+slices: ones and zeros, nothing fitted                0.436        0.861                       1.548
+table per triple of places, linear in S, T            0.399        0.287                       0.155
+
+near ties (S - T < 0.05 M): share wrong, and share of all these mistakes, by which of the two came first and where the maximum lies
+  S older, both older than M        12,840  wrong 0.109   share of mistakes 0.159   mean error of S - T +0.032, sd 0.047
+  S older, M between                 9,161  wrong 0.147   share of mistakes 0.154   mean error of S - T +0.012, sd 0.031
+  S older, both younger than M       8,997  wrong 0.142   share of mistakes 0.146   mean error of S - T +0.007, sd 0.026
+  T older, both older than M        12,852  wrong 0.129   share of mistakes 0.189   mean error of S - T +0.028, sd 0.046
+  T older, M between                 8,973  wrong 0.153   share of mistakes 0.156   mean error of S - T +0.013, sd 0.034
+  T older, both younger than M       8,934  wrong 0.193   share of mistakes 0.196   mean error of S - T +0.002, sd 0.028

@@ -1,0 +1,9 @@
+372,934 sequences (S > 0.1 M, S and T old and positive, network names one of them); third named in 0.0259
+where S - T < 0.15 M: error of the difference, (g_S - g_T) - (S - T): mean +0.025, sd 0.059 M
+
+prediction from                              mistakes found false alarms accuracy it predicts  variance of the error left
+the network itself                                    1.000        0.000               0.9741                       0.000
+top three alone, rest 0                               0.584        0.378               0.9756                       0.179
+two separate runs: (M, S) and (M, T)                  0.526        0.917               0.8359                       3.308
+table by age and maximum's age (linear)               0.449        0.916               0.8604                       1.842
+noise of the same size (sd above)                     0.379        0.870               0.9244                       1.834
