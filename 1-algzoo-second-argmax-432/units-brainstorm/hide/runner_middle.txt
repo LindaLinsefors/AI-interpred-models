@@ -1,0 +1,12 @@
+57,036 prefixes, seed 3031
+then x = (M + S)/2:   names new | j | i | other    margin new - j (units of M): mean, sd;   j now and after 1.25 M
+   no edit                                          0.942 | 0.038 | 0.019 | 0.001     +13.5  10.9    0.016
+   donor's clock                                    0.587 | 0.411 | 0.002 | 0.001      +3.8  12.6    0.942
+   lone mark moved from i to j                      0.882 | 0.109 | 0.008 | 0.001      +8.4   7.9    0.862
+   lone mark moved + (donor's clock - its clock)    0.620 | 0.377 | 0.002 | 0.001      +5.5  11.8    0.941
+   no edit + (donor's clock - lone mark's clock)    0.827 | 0.170 | 0.003 | 0.000      +9.2  10.1    0.505
+   true exchange of the two inputs                  0.943 | 0.019 | 0.037 | 0.001     +12.4   9.8    0.002
+
+size of the extra clock |z| / (w4 M): mean 0.188; of the lone mark's move 0.406
+   runner-up came second: donor's clock names new 0.676, j 0.321; lone mark moved: new 0.908
+   runner-up was overtaken: donor's clock names new 0.497, j 0.501; lone mark moved: new 0.856

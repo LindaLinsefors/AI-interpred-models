@@ -1,0 +1,55 @@
+60000 N(0,1) sequences, states before steps t = 3..9 with S > 0 (346128 states).
+1. Levels in bracket coordinates rho = (level - S) / (M - S): 0 = at the runner-up, 1 = at the maximum.
+   median [10%, 90%], over states whose gap M - S is above 0.2 M
+   L4      0.91 [  0.63,   0.98]
+   L7      1.00 [  0.57,   1.03]
+   L1      0.78 [ -0.09,   1.36]
+   L6      0.76 [ -0.06,   1.19]
+   L8      0.17 [ -0.05,   1.30]
+   L9      0.97 [  0.79,   1.03]
+   L5     -0.28 [ -0.76,  -0.08]
+   xs     -0.02 [ -0.08,   0.05]
+   the same by the age of the maximum (median only)
+   aM          1      2      3      4      5      6      7      8      9
+   L4       0.98   0.96   0.94   0.85   0.72   0.63   0.62   0.70   0.82
+   L7       1.03   1.02   1.01   0.87   0.68   0.55   0.56   0.66   0.84
+   L1       0.83  -0.07   0.22   0.80   1.31   1.43   1.14   0.59   0.09
+   L6      -0.07   0.63   1.05   1.20   1.08   0.80   0.50   0.33   0.37
+   L8      -0.01   0.33   0.05   0.03   0.41   0.98   1.42   1.48   1.16
+   L5      -0.30  -0.23  -0.24  -0.25  -0.28  -0.35  -0.38  -0.38  -0.45
+   xs       0.02  -0.04  -0.02  -0.02  -0.03  -0.04  -0.03  -0.01  -0.03
+
+2. xstar and neuron 5's level against S, as a ratio to S (states with S > 0.2 M): median [10%, 90%]
+   xstar / S   0.99 [  0.91,   1.04]     share of states with no xstar below L4: 0.050
+   L5 / S      0.74 [  0.54,   0.84]
+   (xstar - S) / M:  -0.01 [ -0.04,   0.02]   sd 0.033
+   by age of the runner-up, (xstar - S)/M median and sd:
+      aS = 1: -0.001  sd 0.045   n 48714
+      aS = 2: -0.009  sd 0.027   n 49547
+      aS = 3: -0.005  sd 0.027   n 51057
+      aS = 4: -0.013  sd 0.024   n 44218
+      aS = 5: -0.017  sd 0.024   n 36693
+      aS = 6: -0.009  sd 0.029   n 27883
+      aS = 7: -0.007  sd 0.034   n 19934
+      aS = 8: -0.005  sd 0.039   n 12618
+      aS = 9: -0.004  sd 0.055   n 5737
+
+3. Claimed values of the old inputs, states with S > 0.2 M. (c - x)/M for an input of true value x.
+   runner-up     n  311853  never beaten below L4: 0.041   (c - x)/M  -0.01 [ -0.04,   0.02]   (c - S)/M  -0.01 [ -0.04,   0.02]
+   third         n  237985  never beaten below L4: 0.001   (c - x)/M   0.02 [ -0.09,   0.29]   (c - S)/M  -0.17 [ -0.40,  -0.05]
+   third, T < 0  n   73868  never beaten below L4: 0.000   (c - x)/M   0.59 [  0.13,   1.66]   (c - S)/M  -0.28 [ -0.58,  -0.16]
+   rank 4+       n 1084062  never beaten below L4: 0.000   (c - x)/M   0.66 [  0.05,   1.80]   (c - S)/M  -0.27 [ -0.69,  -0.15]
+   maximum       n  311853  never beaten below L4: 0.015   (c - x)/M  -0.51 [ -0.88,  -0.17]   (c - S)/M  -0.12 [ -0.30,  -0.06]
+   by age of the input (median of (c - S)/M), ages 1..9:
+   runner-up      -0.00  -0.01  -0.01  -0.01  -0.02  -0.01  -0.01  -0.01  -0.00
+   third          -0.19  -0.22  -0.21  -0.19  -0.18  -0.20  -0.21  -0.23  -0.26
+   rank 4+        -0.19  -0.23  -0.25  -0.28  -0.29  -0.36  -0.41  -0.46  -0.54
+   maximum        -0.23  -0.09  -0.09  -0.10  -0.12  -0.17  -0.19  -0.18  -0.20
+
+4. Do the claimed values of inputs outside the top two follow their true values?  states with S > 0.2 M, age >= 2
+   third    n  258094: corr 0.35, slope 0.05, intercept -0.23
+      median (c - S)/M by (x - S)/M: [-9.00,-2.00):  -0.36  [-2.00,-1.00):  -0.33  [-1.00,-0.50):  -0.30  [-0.50,-0.30):  -0.25  [-0.30,-0.20):  -0.20  [-0.20,-0.10):  -0.15  [-0.10,-0.05):  -0.10  [-0.05, 0.00):  -0.05
+   rank 4   n  242480: corr 0.26, slope 0.03, intercept -0.31
+      median (c - S)/M by (x - S)/M: [-9.00,-2.00):  -0.33  [-2.00,-1.00):  -0.31  [-1.00,-0.50):  -0.29  [-0.50,-0.30):  -0.24  [-0.30,-0.20):  -0.21  [-0.20,-0.10):  -0.16  [-0.10,-0.05):  -0.11  [-0.05, 0.00):  -0.07
+   rank 5+  n  690385: corr 0.21, slope 0.03, intercept -0.36
+      median (c - S)/M by (x - S)/M: [-9.00,-2.00):  -0.36  [-2.00,-1.00):  -0.32  [-1.00,-0.50):  -0.28  [-0.50,-0.30):  -0.23  [-0.30,-0.20):  -0.19  [-0.20,-0.10):  -0.16  [-0.10,-0.05):  -0.12

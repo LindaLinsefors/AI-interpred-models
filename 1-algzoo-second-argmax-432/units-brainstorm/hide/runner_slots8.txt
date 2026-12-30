@@ -1,0 +1,24 @@
+183,318 states, t = 4..8, S > 0.  Parts of each threshold in units of M: mean (sd)
+
+threshold           level          clock           tape          trans           echo             n4             n5             n9          total
+theta_1      +0.55 (0.10)   +0.01 (0.25)   +0.24 (0.14)   +0.01 (0.04)   +0.00 (0.00)   +0.06 (0.15)   +0.03 (0.04)   -0.02 (0.04)   +0.89 (0.25)
+theta_6      +0.66 (0.12)   +0.06 (0.12)   +0.18 (0.07)   -0.00 (0.02)   +0.00 (0.00)   -0.00 (0.01)   +0.01 (0.01)   -0.01 (0.03)   +0.88 (0.21)
+theta_7      +0.68 (0.13)   +0.01 (0.09)   +0.17 (0.07)   +0.00 (0.00)   +0.00 (0.00)   +0.07 (0.19)   +0.00 (0.00)   +0.00 (0.00)   +0.93 (0.09)
+theta_8      +0.65 (0.12)   -0.11 (0.25)   +0.25 (0.13)   -0.02 (0.07)   +0.00 (0.00)   -0.00 (0.01)   -0.00 (0.01)   -0.00 (0.00)   +0.78 (0.29)
+theta_4      +0.70 (0.13)   +0.01 (0.06)   +0.16 (0.06)   +0.00 (0.00)   +0.00 (0.00)   +0.07 (0.18)   -0.00 (0.00)   -0.00 (0.00)   +0.93 (0.07)
+
+theta_n / M against simple rules: rms error (sd of theta_n / M for comparison)
+threshold    sd     level+clock   + c*tape total   S + rho_n(e)(M - S), rho from neuron 4's pattern alone, no fit | same, maximum >= 1 old
+theta_1     0.25      0.166        0.164           0.072  (mean -0.010)           0.077
+theta_6     0.21      0.096        0.049           0.065  (mean -0.030)           0.063
+theta_7     0.09      0.167        0.167           0.042  (mean -0.021)           0.046
+theta_8     0.29      0.130        0.074           0.061  (mean -0.002)           0.063
+theta_4     0.07      0.161        0.160           0.043  (mean -0.032)           0.046
+
+rule S + rho_n(e)(M - S): rms error of theta_n / M by order of arrival
+              runner-up older (was overtaken)     runner-up younger (came second), by e_S = steps between them 1..7
+  theta_1         0.062  (mean -0.033)             0.049  0.080  0.072  0.088  0.122  0.093  0.139
+  theta_6         0.057  (mean -0.029)             0.034  0.042  0.042  0.065  0.125  0.175  0.205
+  theta_7         0.016  (mean -0.001)             0.025  0.037  0.046  0.075  0.115  0.106  0.084
+  theta_8         0.053  (mean -0.019)             0.049  0.063  0.067  0.069  0.099  0.109  0.112
+  theta_4         0.019  (mean -0.015)             0.030  0.041  0.048  0.074  0.104  0.102  0.083

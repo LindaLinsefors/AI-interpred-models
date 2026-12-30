@@ -1,0 +1,8 @@
+state after 7 inputs; pushes on remembered values, unclipped states only; share of answers changed at once, 1, 2, 3 steps later
+
+   below the floor only                       rms 0.023 M, n = 14,601:  0.002  0.003  0.004  0.006    kept after 1, 2 steps: 1.04, 1.08    accuracy at the end 0.963 (untouched 0.964)
+   below the floor only                       rms 0.042 M, n = 12,203:  0.004  0.006  0.008  0.011    kept after 1, 2 steps: 1.02, 1.06    accuracy at the end 0.960 (untouched 0.963)
+   below the floor only                       rms 0.070 M, n =  7,917:  0.004  0.009  0.013  0.022    kept after 1, 2 steps: 0.96, 0.98    accuracy at the end 0.955 (untouched 0.961)
+   control: all old inputs, top two included  rms 0.026 M, n = 20,485:  0.061  0.053  0.045  0.048    kept after 1, 2 steps: 1.01, 1.01    accuracy at the end 0.934 (untouched 0.963)
+   control: all old inputs, top two included  rms 0.052 M, n = 18,210:  0.160  0.136  0.119  0.122    kept after 1, 2 steps: 1.02, 1.03    accuracy at the end 0.866 (untouched 0.962)
+   control: all old inputs, top two included  rms 0.100 M, n = 14,101:  0.340  0.309  0.277  0.271    kept after 1, 2 steps: 1.02, 1.02    accuracy at the end 0.724 (untouched 0.964)

@@ -1,0 +1,26 @@
+(1) participation (share of the mode; pairs divided by 2): comparators | neuron 2 | belt
+   level   -0.00 | +0.52 | +0.49
+   runner  -0.00 | +0.46 | +0.54
+   clock   +0.81 | +0.00 | +0.18
+   h2      -0.07 | +0.00 | +1.07
+   alt     -0.00 | +0.01 | +0.99
+   h3      -0.01 | +0.00 | +1.01
+   short   +0.38 | -0.00 | +0.62
+   trans   +0.79 | -0.02 | +0.23
+   echo    +1.00 | +0.01 | -0.01
+
+(2) eigenvalues (length @ angle) as the couplings between the groups go from 0 to 1
+   0.00: 1.025@0  0.996@84  0.969@0  0.937@43  0.918@180  0.858@127  0.815@38  0.043@17
+   0.25: 1.023@0  0.993@83  0.970@0  0.938@43  0.919@180  0.857@126  0.811@38  0.055@0  0.034@0
+   0.50: 1.017@0  0.984@83  0.974@0  0.940@43  0.921@180  0.854@126  0.799@39  0.089@0  0.019@0
+   0.75: 1.010@0  0.978@0  0.967@83  0.944@43  0.924@180  0.847@126  0.774@40  0.140@0  0.009@0
+   1.00: 1.010@0  0.973@0  0.951@43  0.937@83  0.928@180  0.837@125  0.735@43  0.231@0  0.001@0
+
+(3) total participation in the assigned group (of 13): this cut 10.87, modes -> group {'level': 'L', 'runner': 'B', 'clock': 'C', 'h2': 'B', 'alt': 'B', 'h3': 'B', 'short': 'B', 'trans': 'C', 'echo': 'C'}
+    rank among 6435 cuts into 4 + 1 + 8: 6; best five:
+      11.10  comparators' place [0, 2, 3, 12], level's place 7  {'level': 'C', 'runner': 'C', 'clock': 'B', 'h2': 'B', 'alt': 'B', 'h3': 'C', 'short': 'B', 'trans': 'B', 'echo': 'L'}
+      11.07  comparators' place [0, 2, 3, 14], level's place 7  {'level': 'C', 'runner': 'C', 'clock': 'B', 'h2': 'B', 'alt': 'B', 'h3': 'C', 'short': 'B', 'trans': 'B', 'echo': 'L'}
+      11.06  comparators' place [2, 11, 13, 15], level's place 7  {'level': 'C', 'runner': 'B', 'clock': 'B', 'h2': 'C', 'alt': 'C', 'h3': 'B', 'short': 'B', 'trans': 'B', 'echo': 'L'}
+      10.93  comparators' place [1, 6, 7, 8], level's place 13  {'level': 'B', 'runner': 'B', 'clock': 'C', 'h2': 'B', 'alt': 'L', 'h3': 'B', 'short': 'B', 'trans': 'C', 'echo': 'C'}
+      10.93  comparators' place [7, 11, 13, 15], level's place 2  {'level': 'L', 'runner': 'B', 'clock': 'B', 'h2': 'C', 'alt': 'C', 'h3': 'B', 'short': 'B', 'trans': 'B', 'echo': 'C'}
+    median cut 8.54

@@ -1,0 +1,22 @@
+46,346 states with 4..8 inputs read, S > 0.2 M, N(0,1), seeds 1324..1328; median [10%, 90%], units of M
+
+(1) x* - S: -0.011 [-0.043, +0.018], sd 0.049;  both top inputs 2+ old: sd 0.036
+
+(2) rule 1, remembered value one step after arrival minus max(x, L5): all below L4 -0.034 [-0.067, -0.004]
+      x < L5       0.72 of steps   -0.039 [-0.070, -0.012]
+      L5 < x < S   0.06 of steps   -0.019 [-0.041, +0.003]
+      S < x < L4   0.09 of steps   +0.001 [-0.019, +0.029]
+      L5 / S: +0.748 [+0.558, +0.841];  for x < L5 in five equal groups of L5 / S:
+         L5/S -2.34..0.67: remembered - L5 -0.056 [-0.094, -0.032]
+         L5/S 0.67..0.73: remembered - L5 -0.043 [-0.071, -0.019]
+         L5/S 0.73..0.77: remembered - L5 -0.037 [-0.062, -0.013]
+         L5/S 0.77..0.82: remembered - L5 -0.031 [-0.057, -0.008]
+         L5/S 0.82..1.02: remembered - L5 -0.026 [-0.053, -0.004]
+      slope of the remembered value on x: below L5 +0.019, above L5 +nan
+
+(3) rule 2, change of the runner-up's remembered value over a step with a low input: -0.003 [-0.032, +0.018]
+
+(4) rule 3, the maximum's remembered value minus S: -0.113 [-0.291, -0.064];  after a new maximum, minus its true value: +0.001 [-0.024, +0.034]
+
+(5) remembered values from the slices alone (score differences of the zero-one runs / 61.8), minus the measured one:
+      runner-up -0.007 [-0.053, +0.018];  maximum +0.070 [+0.027, +0.167]   (slices put the maximum at S -0.037 [-0.177, -0.004])

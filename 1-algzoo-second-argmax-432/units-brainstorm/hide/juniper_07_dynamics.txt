@@ -1,0 +1,69 @@
+40000 N(0,1) sequences, steps t = 3..8, states with S > 0.2 M: 170354 steps. All in units of the old maximum M.
+change of an old input's claimed value over the step: median [10%, 90%]; in brackets the share with no value after
+--- low (x_t < L5, < S): 121396 steps (71.3%)
+    old maximum        change -0.002 [-0.035,  0.087]   (0.008)
+    old runner-up      change -0.003 [-0.036,  0.018]   (0.013)
+    old third          change -0.014 [-0.050,  0.030]   (0.000)
+    rank 4+, age >= 2  change -0.016 [-0.060,  0.042]   (0.000)
+    old maximum        after the step, claimed - true value: -0.488 [-0.828, -0.167]
+    old runner-up      after the step, claimed - true value: -0.014 [-0.042,  0.010]
+    old third          after the step, claimed - true value:  0.087 [-0.076,  0.738]
+    the new input, one step later: claimed - true value  0.710 [ 0.138,  1.861]   (no value: 0.000)
+        its claimed value against L5 before the step: -0.038 [-0.071, -0.012]; against S: -0.193 [-0.304, -0.121]
+    neuron 5's level: before/S  0.749 [ 0.591,  0.843]  after/(new S)  0.744 [ 0.565,  0.833]
+--- contender (L5 < x_t < S): 9966 steps (5.9%)
+    old maximum        change  0.011 [-0.017,  0.155]   (0.017)
+    old runner-up      change  0.003 [-0.034,  0.029]   (0.019)
+    old third          change -0.007 [-0.043,  0.039]   (0.000)
+    rank 4+, age >= 2  change -0.013 [-0.066,  0.044]   (0.000)
+    old maximum        after the step, claimed - true value: -0.513 [-0.843, -0.183]
+    old runner-up      after the step, claimed - true value: -0.009 [-0.038,  0.018]
+    old third          after the step, claimed - true value:  0.104 [-0.097,  0.751]
+    the new input, one step later: claimed - true value -0.019 [-0.040,  0.003]   (no value: 0.007)
+    neuron 5's level: before/S  0.714 [ 0.439,  0.816]  after/(new S)  0.788 [ 0.544,  0.882]
+--- new runner-up (S < x_t < M, neuron 4 silent): 15506 steps (9.1%)
+    old maximum        change  0.149 [ 0.001,  0.530]   (0.003)
+    old runner-up      change  0.008 [-0.098,  0.156]   (0.000)
+    old third          change  0.015 [-0.115,  0.231]   (0.000)
+    rank 4+, age >= 2  change -0.011 [-0.195,  0.177]   (0.000)
+    old maximum        after the step, claimed - true value: -0.490 [-0.808, -0.170]
+    old runner-up      after the step, claimed - true value: -0.003 [-0.111,  0.153]
+    old third          after the step, claimed - true value:  0.127 [-0.125,  0.793]
+    the new input, one step later: claimed - true value  0.000 [-0.019,  0.030]   (no value: 0.065)
+    neuron 5's level: before/S  0.718 [ 0.528,  0.825]  after/(new S)  0.806 [ 0.672,  0.880]
+--- false firing (S < x_t < M, neuron 4 fires): 2058 steps (1.2%)
+    old maximum        change  0.295 [ 0.103,  0.593]   (0.059)
+    old runner-up      change  0.008 [-0.200,  0.255]   (0.003)
+    old third          change  0.032 [-0.201,  0.333]   (0.000)
+    rank 4+, age >= 2  change  0.009 [-0.259,  0.301]   (0.000)
+    old maximum        after the step, claimed - true value: -0.268 [-0.584, -0.048]
+    old runner-up      after the step, claimed - true value: -0.001 [-0.209,  0.248]
+    old third          after the step, claimed - true value:  0.154 [-0.202,  0.750]
+    the new input, one step later: claimed - true value -0.059 [-0.206, -0.010]   (no value: 0.411)
+    neuron 5's level: before/S  0.723 [ 0.506,  0.832]  after/(new S)  0.710 [ 0.437,  0.859]
+--- new maximum (x_t > M): 21428 steps (12.6%)
+    old maximum        change  0.499 [ 0.168,  0.873]   (0.024)
+    old runner-up      change  0.077 [-0.293,  0.392]   (0.000)
+    old third          change  0.097 [-0.321,  0.496]   (0.000)
+    rank 4+, age >= 2  change  0.025 [-0.449,  0.481]   (0.000)
+    old maximum        after the step, claimed - true value:  0.003 [-0.048,  0.064]
+    old runner-up      after the step, claimed - true value:  0.057 [-0.301,  0.371]
+    old third          after the step, claimed - true value:  0.345 [-0.292,  1.571]
+    the new input, one step later: claimed - true value -0.873 [-3.503, -0.186]   (no value: 0.030)
+        its claimed value against the new runner-up (= old maximum): -0.342 [-1.208, -0.079]
+    neuron 5's level: before/S  0.728 [ 0.531,  0.831]  after/(new S)  0.736 [ 0.413,  0.835]
+
+new input below S: its claimed value one step later, minus L5, against its own value minus L5 (units of M)
+   x_t - L5 in [-9.00, -1.50): median claimed - L5 = -0.066   [-0.112, -0.038]  n 21086
+   x_t - L5 in [-1.50, -1.00): median claimed - L5 = -0.044   [-0.069, -0.023]  n 22226
+   x_t - L5 in [-1.00, -0.60): median claimed - L5 = -0.036   [-0.060, -0.015]  n 28672
+   x_t - L5 in [-0.60, -0.30): median claimed - L5 = -0.031   [-0.054, -0.008]  n 25865
+   x_t - L5 in [-0.30, -0.15): median claimed - L5 = -0.027   [-0.049, -0.004]  n 12270
+   x_t - L5 in [-0.15, -0.05): median claimed - L5 = -0.025   [-0.046, -0.001]  n 7488
+   x_t - L5 in [-0.05,  0.00): median claimed - L5 = -0.023   [-0.045,  0.000]  n 3576
+   x_t - L5 in [ 0.00,  0.05): median claimed - L5 = -0.000   [-0.030,  0.028]  n 3363
+   x_t - L5 in [ 0.05,  0.10): median claimed - L5 =  0.055   [ 0.026,  0.084]  n 2883
+   x_t - L5 in [ 0.10,  0.15): median claimed - L5 =  0.108   [ 0.080,  0.138]  n 1911
+   x_t - L5 in [ 0.15,  0.20): median claimed - L5 =  0.162   [ 0.132,  0.189]  n 885
+   x_t - L5 in [ 0.20,  0.30): median claimed - L5 =  0.227   [ 0.188,  0.277]  n 546
+   x_t - L5 in [ 0.30,  0.50): median claimed - L5 =  0.373   [ 0.296,  0.470]  n 248

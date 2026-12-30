@@ -1,0 +1,33 @@
+184,752 quiet final states, seed 1310; votes minus the mean over the inputs of age >= 2, units of M: mean (sd)
+
+                                        belt       comparators          neuron 2            pulses               all
+   maximum                     +33.9 (18.2)     -26.2 (14.7)      +0.9 (15.7)      -0.0 ( 0.2)      +8.7 ( 8.6)
+   runner-up                   +11.6 (24.4)      +6.1 (19.0)      -0.2 (16.2)      +0.0 ( 0.2)     +17.6 ( 8.4)
+   third (age >= 2)             -0.9 (25.5)      +4.2 (19.7)      -0.1 (16.3)      -0.0 ( 0.1)      +3.1 ( 9.5)
+   a small old input            -8.9 (26.4)      +3.3 (20.7)      -0.1 (16.2)      -0.0 ( 0.2)      -5.7 (11.6)
+   newest input                +29.0 (12.9)     -76.2 (51.6)      +5.8 ( 0.6)      -0.0 ( 0.0)     -41.4 (50.5)
+
+by the lead (M - S)/M: maximum's votes from the belt | from the comparators | sum;   runner-up's from the belt | comparators | sum
+   0.0-0.1:  +23.6 |   -8.1 |  +15.8       +18.6 |   +2.8 |  +21.5
+   0.1-0.2:  +27.1 |  -16.3 |  +11.4       +15.7 |   +5.1 |  +20.8
+   0.2-0.3:  +30.7 |  -22.7 |   +8.9       +13.5 |   +6.0 |  +19.3
+   0.3-0.4:  +34.5 |  -28.5 |   +7.3       +11.2 |   +6.6 |  +17.6
+   0.4-0.5:  +38.6 |  -33.9 |   +5.8        +8.7 |   +7.5 |  +15.8
+   0.5-0.6:  +42.5 |  -39.4 |   +4.4        +6.1 |   +8.3 |  +14.0
+   0.6-0.8:  +48.0 |  -46.5 |   +2.9        +3.2 |   +8.5 |  +11.5
+   0.8-1.0:  +55.6 |  -56.3 |   +0.9        -2.7 |  +10.1 |   +7.1
+
+least squares on (M - S) and S:
+   maximum    belt        :  +59.1 (M - S)  +21.2 S     R2 0.84 (through 0)
+   maximum    comparators :  -65.3 (M - S)   -7.3 S     R2 0.96 (through 0)
+   maximum    all         :   -4.2 (M - S)  +14.4 S     R2 0.61 (through 0)
+   runner-up  belt        :   -5.8 (M - S)  +19.6 S     R2 0.19 (through 0)
+   runner-up  comparators :  +11.6 (M - S)   +3.5 S     R2 0.10 (through 0)
+   runner-up  all         :   +5.1 (M - S)  +23.1 S     R2 0.86 (through 0)
+
+largest entry among ages >= 2 when only one part is read: share that is the maximum | runner-up | third
+   belt         0.410 | 0.171 | 0.072
+   comparators  0.005 | 0.149 | 0.109
+   all          0.006 | 0.974 | 0.018
+   belt, with the maximum struck out: runner-up 0.276, third 0.124
+   comparators: smallest entry is the maximum's in 0.736 (within one place: 0.953)

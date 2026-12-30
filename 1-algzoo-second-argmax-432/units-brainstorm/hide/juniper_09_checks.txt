@@ -1,0 +1,39 @@
+1. 16 readings (9 score differences, reading rows of neurons 4, 7, 1, 6, 8, 5, 9), each scaled to unit sd on real states.
+   singular values: 3.018 2.082 0.868 0.759 0.707 0.541 0.483 0.287 0.221 0.167 0.134 0.106 0.083 0.062 0.033 0.003
+   determinant of the 16 x 16 matrix of rows is non-zero: rank 16, condition number 794
+
+2. worked sequence x =   0.8  -0.5   0.3   1.2  -1.0   0.9  -0.7   1.6  -0.2   0.4
+   state before step t.  M, S = top two so far.  Then the levels, then the claimed value of every old input
+   (in the column of the step at which that input arrived; '--' = the next input never outscores it below L4).
+    t  x_t |    M     S |    L4    L7    L1    L6    L8    L9 |    L5  xstar | claimed value of x_0 ... x_(t-1)
+    1  -0.5 |  0.80   nan |  0.79  0.81  0.67 -0.03 -0.03  0.79 | -0.05   0.05 | -0.39
+    2   0.3 |  0.80 -0.50 |  0.78  0.81 -0.01  0.55  0.24  0.79 | -0.02   0.01 | -0.10 -0.11
+    3   1.2 |  0.80  0.30 |  0.77  0.79  0.36  0.80  0.26  0.77 |  0.20   0.40 |  0.17 -0.05  0.40
+    4  -1.0 |  1.20  0.80 |  1.18  1.22  1.16  0.77  0.83  1.19 |  0.63   0.80 |  0.80  0.60  0.58  0.57
+    5   0.9 |  1.20  0.80 |  1.17  1.21  0.74  1.00  0.97  1.18 |  0.64   0.78 |  0.78  0.55  0.56  0.69  0.56
+    6  -0.7 |  1.20  0.90 |  1.17  1.20  0.87  1.19  0.92  1.18 |  0.80   0.91 |  0.67  0.54  0.61  0.82  0.58  0.91
+    7   1.6 |  1.20  0.90 |  1.14  1.16  1.12  1.28  0.87  1.15 |  0.72   0.90 |  0.67  0.46  0.62  0.79  0.67  0.90  0.77
+    8  -0.2 |  1.60  1.20 |  1.59  1.62  1.54  1.14  1.18  1.60 |  1.06   1.21 |  0.21  0.33  0.84  1.21  1.02  0.97  0.91  0.95
+    9   0.4 |  1.60  1.20 |  1.58  1.62  1.13  1.42  1.30  1.59 |  0.99   1.21 |  0.18  0.31  0.82  1.21  1.01  0.93  0.82  1.06  1.02
+   true values:                                                                     0.80 -0.50  0.30  1.20 -1.00  0.90 -0.70  1.60 -0.20
+
+4. normal inputs, steps 3..7, states with S > 0.2 M (133526 steps)
+   (xstar - S)/M: -0.010 [-0.037,  0.021]  sd 0.032;  L5/S:  0.742 [ 0.587,  0.838]
+   new input below S: (claimed value one step later - max(x_t, L5)) / M: -0.036 [-0.070, -0.009]  sd 0.048
+      x_t < L5      : -0.037 [-0.071, -0.011]  sd 0.049  n 94522
+      L5 < x_t < S  : -0.017 [-0.039,  0.004]  sd 0.017  n 7200
+      S < x_t < L4  : claimed - x_t:  0.001 [-0.018,  0.029]  sd 0.021  n 11952
+
+4. uniform inputs, steps 3..7, states with S > 0.2 M (139336 steps)
+   (xstar - S)/M: -0.008 [-0.036,  0.021]  sd 0.032;  L5/S:  0.754 [ 0.615,  0.849]
+   new input below S: (claimed value one step later - max(x_t, L5)) / M: -0.033 [-0.066, -0.005]  sd 0.035
+      x_t < L5      : -0.035 [-0.067, -0.008]  sd 0.035  n 97069
+      L5 < x_t < S  : -0.010 [-0.033,  0.008]  sd 0.017  n 8429
+      S < x_t < L4  : claimed - x_t:  0.003 [-0.014,  0.023]  sd 0.018  n 11996
+
+3. hand-over from neuron 5 to the satellites: the input x_(t-1), one step old before step t, two steps old after.
+   change of its claimed value over step t when x_t is low (below L5 and below S); units of M
+   it was below its L5 (unmarked)          : -0.024 [-0.052, -0.000]  n 49702
+   it was a contender (above L5, below S)  : -0.013 [-0.032,  0.004]  n 3828
+   it is the runner-up                     : -0.012 [-0.064,  0.007]  n 15381
+   it is the maximum                       :  0.098 [-0.011,  0.230]  n 15063

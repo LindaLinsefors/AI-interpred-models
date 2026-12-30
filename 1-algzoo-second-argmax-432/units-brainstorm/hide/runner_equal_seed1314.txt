@@ -1,0 +1,24 @@
+(1) zero-one histories, all ages 0..9, weighted by how often the set occurs as a slice: mean over sets
+   marks  sets   weight |  bonus (marked - unmarked)  sd over sets |  spread among the marked (sd within a set) |  lowest marked - highest unmarked
+     1     10   0.348  |        -9.2                 17.1       |         0.00                            |       -11.6
+     2     45   0.219  |       +42.6                 15.0       |         0.60                            |       +12.2
+     3    120   0.165  |       +35.4                 17.3       |         1.18                            |       +10.7
+     4    210   0.122  |       +27.3                 13.9       |         1.19                            |        +7.2
+     5    252   0.080  |       +22.3                 11.3       |         1.22                            |        +4.8
+     6    210   0.043  |       +18.9                  9.8       |         1.20                            |        +3.5
+     7    120   0.017  |       +16.5                 10.1       |         1.20                            |        +3.1
+   all sets with 2+ marks: spread 1.00, bonus 32.9, sd of the bonus between sets 17.0;  range of the bonus 0.3 .. 85.2
+
+(2) two marks: bonus | difference first - second mark, by distance e (rows) and age of the second mark 0..6 (columns)
+   e = 1:     67 | -1.7      70 | +0.1      58 | -0.5      52 | -1.1      42 | -0.8      35 | -0.6      26 | -0.0
+   e = 2:     67 | -0.5      77 | +0.2      54 | -2.3      42 | -0.6      35 | +1.1      28 | +1.3      22 | +1.9
+   e = 3:     68 | -0.9      67 | -0.4      43 | -1.3      30 | -1.7      24 | -1.1      21 | -0.9      21 | -0.3
+   e = 4:     61 | +1.3      52 | -0.7      38 | -2.6      29 | -1.0      28 | -0.3      32 | -1.4               
+   e = 5:     44 | -1.9      43 | -1.8      40 | -1.2      40 | -0.2      46 | -1.2                              
+   e = 6:     33 | -0.4      40 | +1.5      46 | -0.6      55 | -3.0                                             
+   e = 7:     34 | +3.9      42 | +0.6      49 | +1.7                                                            
+
+(3) bonuses rescaled by random factors 2^u, u uniform in (-1, 1); conflicts and the rest kept: right answers | same answer, quiet final states
+   nothing                                    0.964 | 1.000
+   same factor for all marks of a slice       0.950 | 0.976
+   own factor for every mark of every slice   0.766 | 0.773

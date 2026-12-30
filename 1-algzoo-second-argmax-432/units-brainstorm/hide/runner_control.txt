@@ -1,0 +1,13 @@
+own share of the score pattern on the one entry that moves along (1 = perfectly one entry; 0.1 = no entry stands out)
+   neuron 5       0.60   (offset 2, followed entry last/first +1.12)
+   neuron 4       0.61   (offset 1, followed entry last/first +0.48)
+   neuron 9       0.11   (offset 2, followed entry last/first +3.03)
+   comparator 1   0.40   (offset 2, followed entry last/first +1.12)
+   comparator 6   0.17   (offset 2, followed entry last/first +2.52)
+   comparator 7   0.31   (offset 2, followed entry last/first +0.86)
+   comparator 8   0.08   (offset 2, followed entry last/first -1.24)
+   random, 13 neurons     median 0.21, 99th percentile 0.51, largest 0.67
+   random, register only  median 0.20, 99th percentile 0.51, largest 0.71
+
+runner coordinate of one unit in each cell (ages 2..9): 1.72 1.68 1.63 1.59 1.55 1.51 1.47 1.43
+   so  runner coordinate = sum over cells of these weights times the cell's content (exact identity; largest error 2.0e-14)

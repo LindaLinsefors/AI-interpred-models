@@ -1,0 +1,29 @@
+share of each neuron's next pre-activation (variance over real states, t >= 2, about zero) that is a combination of the ten scores
+   neuron  0:  0.704
+   neuron  1:  0.894
+   neuron  2:  0.831
+   neuron  3:  0.892
+   neuron  4:  0.828
+   neuron  5:  0.770
+   neuron  6:  0.895
+   neuron  7:  0.815
+   neuron  8:  0.946
+   neuron  9:  0.918
+   neuron 10:  0.487
+   neuron 11:  0.435
+   neuron 12:  0.668
+   neuron 13:  0.854
+   neuron 14:  0.864
+   neuron 15:  0.858
+
+neuron 5: share 0.770. coefficients on the scores by age of the input (age 0 = newest):
+   age          0       1       2       3       4       5       6       7       8       9
+   coef     0.337   0.089   0.031   0.119   0.143  -0.016   0.103   0.164   0.081   0.101
+   sum of the coefficients: 1.150;  mean over ages 2..9: 0.091
+
+neuron 5 with + neuron 4's reading row: share 0.871; score coefficients by age:  0.628  0.497  0.288  0.431  0.465  0.382  0.543  0.542  0.401  0.556; extra: -1.098
+neuron 5 with + neuron 4's row and h_5 itself: share 0.896; score coefficients by age:  0.651  0.566  0.318  0.443  0.466  0.430  0.574  0.568  0.395  0.626; extra: -1.309 -0.552
+
+   k (s_newest - mean of old scores): share 0.690, coefficients  0.2736
+   the same + neuron 4's reading row: share 0.700, coefficients  0.2617  0.1499
+   the same + neuron 4's row + h_5: share 0.717, coefficients  0.2667  0.0160 -0.4387

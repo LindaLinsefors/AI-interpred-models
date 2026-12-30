@@ -1,0 +1,24 @@
+(A) rho_n(e), e = 1..7: from neuron 4's pattern | measured
+   n = 1: +0.84 -0.05 +0.34 +0.88 +1.21 +1.25 +1.04  | +0.84 -0.01 +0.30 +0.84 +1.26 +1.36 +1.11   rms difference 0.059
+   n = 6: -0.04 +0.74 +1.08 +1.15 +1.06 +0.83 +0.64  | -0.04 +0.69 +1.05 +1.17 +1.07 +0.83 +0.58   rms difference 0.033
+   n = 7: +1.02 +1.01 +1.01 +0.89 +0.76 +0.69 +0.68  | +1.02 +1.01 +1.00 +0.87 +0.71 +0.61 +0.61   rms difference 0.045
+   n = 8: -0.03 +0.33 +0.09 +0.12 +0.50 +0.97 +1.27  | -0.03 +0.31 +0.05 +0.06 +0.43 +0.95 +1.34   rms difference 0.048
+
+(B) k(e, e_S), rows e = 2..7, columns e_S = 2..7: predicted from the weights | Juniper's fitted table
+   e = 2:      .    14.9    50.7   109.4   145.5   124.3  |      .    18.1    57.5   118.2   158.1   142.0 
+   e = 3:   18.5       .     9.0    59.9   122.1   149.2  |   24.6       .    14.9    74.1   139.0   174.1 
+   e = 4:   55.5    18.0       .    21.2    77.4   134.5  |   67.1    20.8       .    29.6    91.3   153.2 
+   e = 5:   71.6    39.8    11.4       .    24.2    73.8  |   96.9    50.1    18.3       .    32.8    94.5 
+   e = 6:   74.9    67.1    46.5    14.9       .    15.4  |  113.8    87.1    58.5    25.7       .    25.7 
+   e = 7:   79.7    95.6    91.2    58.4    19.7       .  |  130.8   130.2   110.5    69.0    25.8       . 
+   correlation 0.982, slope of table on prediction 1.13, rms difference 18.7 (table's sd 48.7)
+
+(C) c(e), e = 1..9 from neuron 4's pattern: +4.42 +4.29 +4.81 +3.30 +0.54 -1.87 -2.86 -2.01 +0.13
+    measured (e = 1..7):                     +4.40 +4.30 +5.00 +3.50 +0.50 -2.30 -3.60
+    kappa = [ 1.41 -0.2  -5.38  4.1 ] (sum -0.08);  windows K_n = 1 - rho_n, area over e = 1..9: [2.45 2.42 1.21 3.32]
+
+(D) quiet final states; entries of marked inputs (neuron 5 fired) minus the runner-up's entry
+   the maximum's entry            n = 185,023:  wave part m on (x_a - S): slope +69.3 (R2 through 0: 0.69);  comparators' part V on (T_a - M) = -(M - S): slope +87.4 (R2 0.72)
+        whole score difference / M: mean -9.0, sd 6.1
+   other marked inputs' entries   n = 271,059:  wave part m on (x_a - S): slope +47.4 (R2 through 0: 0.25);  comparators' part V: mean -2.0 M, sd 28.3 M (law: 0)
+        whole score difference / M: mean -19.2, sd 15.6

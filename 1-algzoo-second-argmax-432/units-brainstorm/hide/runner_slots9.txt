@@ -1,0 +1,12 @@
+60,000 sequences, seed 1235; quiet final states (third largest not the newest): 32,182
+derivative of score(A) - score(B): mean (sd over states)
+
+                                                                          wrt M            wrt S            wrt T       wrt newest   wrt all others              sum
+runner-up - maximum; runner-up came second                        +28.7 ( 66.4)     -6.2 ( 77.3)    -11.6 ( 22.4)     -0.4 (  1.6)     -3.4 ( 13.0)     +7.2 ( 10.9)
+runner-up - maximum; runner-up was overtaken                      +19.1 ( 57.0)     +0.1 ( 71.8)    -11.3 ( 40.1)     -0.1 (  2.3)     -2.6 ( 11.4)     +5.1 (  9.8)
+runner-up - third; third was marked, came second                   +5.9 ( 40.9)    +59.9 ( 55.9)    -65.8 ( 35.7)     -0.2 (  1.2)     +1.4 ( 15.0)     +1.2 ( 10.5)
+runner-up - third; third was marked, was overtaken                 +7.3 ( 31.7)    +63.7 ( 77.3)    -66.5 ( 72.4)     -0.0 (  2.0)     -0.0 ( 17.4)     +4.3 ( 11.6)
+runner-up - third; third never marked                              +9.4 ( 37.5)    +14.7 ( 41.6)     -1.0 (  1.1)     -0.1 (  0.6)     -6.1 (  8.5)    +16.9 ( 16.8)
+runner-up - newest input                                           +3.3 ( 31.2)    +62.7 ( 39.2)     -2.9 ( 21.0)    -61.8 (  1.2)     -0.3 (  6.3)     +0.9 (  5.2)
+runner-up - an input that was never marked                         +9.8 ( 38.4)    +35.4 ( 58.1)    -14.4 ( 40.1)     -0.0 (  1.7)     -9.0 ( 19.6)    +21.7 ( 21.1)
+maximum - an input that was never marked                          -13.4 ( 51.2)    +38.0 ( 66.4)     -3.3 ( 36.4)     +0.2 (  1.8)     -6.3 ( 18.8)    +15.2 ( 20.6)

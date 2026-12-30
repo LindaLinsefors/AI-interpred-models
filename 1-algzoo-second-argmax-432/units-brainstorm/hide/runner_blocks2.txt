@@ -1,0 +1,41 @@
+(1) eigenvalues of each group's own block (length @ angle)
+   comparators 1,6,7,8            0.937@43  0.043@17
+   neuron 2 alone                 0.969
+   eight ring neurons             1.025@0  0.996@84  0.918@180  0.858@127  0.815@38
+   (a ring of 8 would have        1@0  1@45  1@90  1@135  1@180)
+   controls: the nine wave neurons without neuron ...
+      without  0:                1.006@0  0.916@88  0.831@180  0.748@36  0.045@180  0.005@0
+      without  3:                1.084@94  1.039@180  1.027@0  0.992@0  0.789@39  0.157@180
+      without 10:                1.006@0  0.950@77  0.882@0  0.783@0  0.783@180  0.759@120
+      without 11:                1.001@0  0.763@126  0.703@0  0.630@60  0.333@180  0.259@0
+      without 12:                0.998@0  0.963@75  0.939@180  0.718@22  0.622@140
+      without 13:                1.019@0  0.965@0  0.940@125  0.784@36  0.454@90
+      without 14:                0.998@0  0.984@85  0.824@13  0.671@143  0.513@180
+      without 15:                1.012@0  0.999@0  0.727@180  0.709@115  0.705@61  0.029@180
+   smallest eigenvalue length of the eight: 0.815; among all 1287 groups of eight non-pulse neurons 0 have a larger one; best 0.815 (0, 3, 10, 11, 12, 13, 14, 15)
+   groups of four whose two smallest eigenvalues are smallest (forget two directions at once): (6, 10, 11, 14) 0.026; (1, 7, 12, 15) 0.031; (2, 7, 10, 12) 0.031; (7, 10, 12, 14) 0.032
+(2) ring neurons only, scores of ages 1..9 -> next step: weight age a -> a+1: [-1.57  3.14  1.53  1.16  1.18 -0.07  0.15  1.63];  all other weights: rms 1.83, last column (age 9 -> ?): [ 0.38  0.49  0.62  0.66 -0.19  0.3  -0.72 -1.02 -0.51]
+(2) ring neurons only, scores of ages 2..9 -> next step: weight age a -> a+1: [0.88 0.9  0.96 1.05 0.85 0.79 0.77];  all other weights: rms 0.17, last column (age 9 -> ?): [ 0.32  0.09 -0.02 -0.35 -0.02 -0.06 -0.05  0.08]
+    neuron 5's write into the eight ring neurons, per unit, scores by age 0..9 after 0, 1, 2, ... steps of the ring alone:
+      0:   -0.4    +1.1  [ +2.8]   -0.7    -0.4    -0.1    -0.3    -0.5    -0.6    -0.9 
+      1:   -0.5    +0.5    +0.9  [ +3.0]   -0.7    -0.4    -0.4    -0.8    -0.8    -0.8 
+      2:   -0.7    +0.5    +0.3    +0.8  [ +3.1]   -0.7    -0.7    -0.7    -1.0    -0.9 
+      3:   -0.9    +0.2    +0.3    +0.2    +0.8  [ +3.4]   -0.9    -0.9    -0.9    -1.3 
+      4:   -1.4    +0.5    -0.4    +0.1    +0.2    +1.2  [ +4.0]   -1.2    -1.5    -1.5 
+      5:   -1.4    +0.7    +0.5    -0.5    -0.1    -0.6    +1.1  [ +3.5]   -1.4    -1.8 
+      6:   -1.4    -0.4    +0.8    +0.7    -0.6    -0.4    -0.9    +0.9  [ +3.0]   -1.6 
+      7:   -2.1    -0.5    -1.4    +0.5    +0.9    +1.1    -0.5    -1.0    +0.7  [ +2.3]
+      8:   -1.7    +0.5    -0.1    -1.1    +0.9    +0.9    +1.7    -0.5    -1.2    +0.7 
+
+(3) what each group sends to each group, quiet states at step 8 (57,291), per unit of M: mean over states of the length of (mean part | varying part)
+      from:             comparators          neuron 2         ring
+      to comparators       0.5 |   4.7     19.9 |   2.2      2.0 |   0.9
+      to neuron 2          0.1 |   0.6     16.4 |   1.8      0.5 |   0.5
+      to ring              1.0 |   6.6     11.7 |   1.3     19.7 |  14.4
+
+    comparators' input in units of |w_n| (their threshold / M): mean (sd) from each group
+      from comparators  n = 1: +0.00 (0.22)   n = 6: -0.01 (0.07)   n = 7: -0.00 (0.05)   n = 8: -0.04 (0.32)
+      from neuron 2     n = 1: +0.81 (0.09)   n = 6: +0.82 (0.09)   n = 7: +0.87 (0.09)   n = 8: +0.86 (0.09)
+      from ring         n = 1: +0.10 (0.04)   n = 6: +0.10 (0.03)   n = 7: +0.05 (0.04)   n = 8: +0.09 (0.04)
+    neuron 4's threshold / M: from comparators -0.00 (0.03)   from neuron 2 +0.82 (0.09)   from ring +0.10 (0.04)
+    neuron 2's next value / 17.3 M: from comparators -0.00 (0.03)   from neuron 2 +0.95 (0.10)   from ring +0.03 (0.03)

@@ -1,0 +1,19 @@
+288491 states before steps 4..9 with S > 0.2 M.  Everything divided by M.
+fits of L5/M:
+   on S/M only:            S +0.730   R2 0.777   sd of residual 0.094
+   on T+/M only:           T+ +1.064   R2 -0.660   sd of residual 0.224
+   on S/M and T+/M:        S +0.656  T+ +0.147   R2 0.803   sd of residual 0.088
+   on S/M, T+/M, 4th+/M:   S +0.657  T+ +0.131  4th+ +0.031   R2 0.804   sd of residual 0.088
+   on S/M, T+/M, 1:        S +0.723  T+ +0.141  1 -0.046   R2 0.809   sd of residual 0.087
+   quiet states (top three all at least 3 steps old, 72027):
+   on S/M and T+/M:        S +0.658  T+ +0.146   R2 0.861   sd of residual 0.071
+   on S/M, T+/M, 4th+/M:   S +0.660  T+ +0.120  4th+ +0.046   R2 0.862   sd of residual 0.071
+
+phi = (L5 - T+) / (S - T+), states with S - T+ > 0.15 M (205770):  0.554 [ 0.037,  0.734]
+   by age of the maximum:   1: 0.52  2: 0.62  3: 0.62  4: 0.62  5: 0.58  6: 0.43  7: 0.32  8: 0.27  9: 0.14
+   by age of the runner-up: 1: 0.60  2: 0.54  3: 0.61  4: 0.62  5: 0.60  6: 0.48  7: 0.21  8: 0.11  9: -0.10
+   by age of the third:     1: 0.60  2: 0.59  3: 0.57  4: 0.57  5: 0.54  6: 0.52  7: 0.43  8: 0.40  9: 0.31
+   by the newest of the three ages (steps since the top three last changed): 1: 0.57  2: 0.56  3: 0.54  4: 0.46  5: 0.46  6: 0.38  7: 0.27
+
+L5 against the third and the runner-up, in units of M: median [10%, 90%]
+   L5 - T+:  0.104 [-0.084,  0.458]      S - L5:  0.157 [ 0.089,  0.278]      L5/S:  0.743 [ 0.534,  0.840]      T+/S:  0.525 [ 0.000,  0.915]

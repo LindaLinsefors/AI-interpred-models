@@ -1,0 +1,38 @@
+share of answers (argmax over the entries that exist) that name ...
+
+t = 5: 23,654 pairs
+                                                         A's max     A's 2nd     B's max     B's 2nd   new input       other
+  C: bar memory of B, marks of A   read at once                       0.004       0.941       0.023       0.012       0.000       0.020   
+  C: bar memory of B, marks of A   then a new maximum 1.5 M           0.195       0.316       0.418       0.035       0.002       0.034   
+  C: bar memory of B, marks of A   then 1.5 M and two small inputs    0.152       0.198       0.349       0.016       0.270       0.016   
+  D: bar memory of A, marks of B   read at once                       0.023       0.012       0.004       0.938       0.000       0.022   
+  D: bar memory of A, marks of B   then a new maximum 1.5 M           0.419       0.038       0.193       0.316       0.002       0.033   
+  D: bar memory of A, marks of B   then 1.5 M and two small inputs    0.349       0.018       0.148       0.199       0.272       0.015   
+  (control) all of A               read at once                       0.003       0.959       0.010       0.009       0.000       0.019   
+  (control) all of A               then a new maximum 1.5 M           0.992       0.008       0.000       0.000       0.000       0.000   
+  (control) all of A               then 1.5 M and two small inputs    0.996       0.004       0.000       0.000       0.000       0.000   
+
+t = 6: 53,340 pairs
+                                                         A's max     A's 2nd     B's max     B's 2nd   new input       other
+  C: bar memory of B, marks of A   read at once                       0.007       0.927       0.021       0.011       0.000       0.035   
+  C: bar memory of B, marks of A   then a new maximum 1.5 M           0.159       0.285       0.446       0.036       0.003       0.070   
+  C: bar memory of B, marks of A   then 1.5 M and two small inputs    0.117       0.185       0.372       0.019       0.266       0.041   
+  D: bar memory of A, marks of B   read at once                       0.020       0.012       0.007       0.925       0.000       0.036   
+  D: bar memory of A, marks of B   then a new maximum 1.5 M           0.447       0.036       0.157       0.285       0.003       0.072   
+  D: bar memory of A, marks of B   then 1.5 M and two small inputs    0.372       0.018       0.117       0.183       0.270       0.041   
+  (control) all of A               read at once                       0.004       0.962       0.005       0.006       0.000       0.023   
+  (control) all of A               then a new maximum 1.5 M           0.991       0.008       0.000       0.000       0.000       0.000   
+  (control) all of A               then 1.5 M and two small inputs    0.995       0.005       0.000       0.000       0.000       0.000   
+
+t = 7: 82,553 pairs
+                                                         A's max     A's 2nd     B's max     B's 2nd   new input       other
+  C: bar memory of B, marks of A   read at once                       0.008       0.910       0.020       0.012       0.000       0.049   
+  C: bar memory of B, marks of A   then a new maximum 1.5 M           0.141       0.273       0.424       0.040       0.006       0.117   
+  C: bar memory of B, marks of A   then 1.5 M and two small inputs    0.168       0.166       0.165       0.167       0.000       0.334   
+  D: bar memory of A, marks of B   read at once                       0.020       0.012       0.008       0.911       0.000       0.049   
+  D: bar memory of A, marks of B   then a new maximum 1.5 M           0.423       0.040       0.142       0.269       0.006       0.119   
+  D: bar memory of A, marks of B   then 1.5 M and two small inputs    0.168       0.166       0.165       0.167       0.000       0.334   
+  (control) all of A               read at once                       0.004       0.967       0.003       0.004       0.000       0.021   
+  (control) all of A               then a new maximum 1.5 M           0.989       0.010       0.000       0.000       0.000       0.000   
+  (control) all of A               then 1.5 M and two small inputs    0.168       0.166       0.165       0.167       0.000       0.334   
+

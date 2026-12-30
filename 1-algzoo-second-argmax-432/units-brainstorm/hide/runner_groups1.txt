@@ -1,0 +1,25 @@
+accuracy, untouched: 0.953
+
+(1) the core (2, 4, 1, 6, 7, 8) made to run on its own: belt and neurons 5, 9 -> core cut
+   nothing put back                                    0.508
+   a multiple of neuron 2 put back (6 numbers)         0.719
+   multiples of neurons 2 and 4 (12 numbers)           0.724
+   a fit on all six core neurons (36 numbers)          0.744
+      only belt -> comparators       nothing 0.549;  multiple of 2: 0.824;  six core: 0.869
+      only belt -> neuron 4          nothing 0.924;  multiple of 2: 0.943;  six core: 0.948
+      only belt -> neuron 2          nothing 0.765;  multiple of 2: 0.884;  six core: 0.929
+      only 5, 9 -> core              nothing 0.846;  multiple of 2: 0.816;  six core: 0.838
+
+(2) other routes: nothing put back | multiple of neuron 2 | multiples of the six core neurons
+   comparators -> belt            0.527 | 0.476 | 0.481
+   neuron 2 -> belt               0.388 | 0.388 | 0.533
+   belt -> neuron 5               0.465 | 0.687 | 0.706
+   comparators -> neuron 5        0.207 | 0.441 | 0.453
+   belt -> neuron 9               0.826 | 0.947 | 0.949
+   comparators -> neuron 9        0.610 | 0.687 | 0.562
+   neuron 4 -> belt               0.282 | 0.378 | 0.325
+   neuron 5 -> belt               0.294 | 0.359 | 0.533
+   neuron 9 -> belt               0.888 | 0.885 | 0.907
+   neuron 4 -> comparators        0.143 | 0.174 | 0.225
+   comparators -> comparators     0.115 | 0.190 | 0.268
+   belt -> belt                   0.148 | 0.283 | 0.377

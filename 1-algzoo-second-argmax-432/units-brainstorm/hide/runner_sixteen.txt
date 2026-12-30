@@ -1,0 +1,9 @@
+(1) readings scaled to sd 1, neurons scaled to sd 1: singular values [12.141  9.87   3.848  3.144  2.324  1.25   1.099  1.046  1.     0.999  0.754  0.606  0.58   0.525  0.27   0.215], condition number 57, rank 16
+(2) share of each reading's variance NOT predictable from the other 15: neuron 2 0.047, lead cos 0.499, lead sin 0.323, forgotten 1 0.139, forgotten 2 0.034, score age 2 0.110, score age 3 0.164, score age 4 0.133, score age 5 0.092, score age 6 0.058, score age 7 0.047, score age 8 0.027, score age 9 0.029, neuron 4 0.376, neuron 5 0.093, neuron 9 0.171
+
+(3) state after 7 inputs, 24,873 states; push scores of some old inputs, run the last three inputs: accuracy | same answer as untouched | share of states clipped
+   untouched                                         0.962 | 1.000
+   inputs below the floor                     rms push 0.06 M   0.930 | 0.949 | 0.49
+   inputs below the floor                     rms push 0.11 M   0.854 | 0.868 | 0.51
+   inputs above the floor except the maximum  rms push 0.00 M   0.932 | 0.962 | 0.11
+   inputs above the floor except the maximum  rms push 0.00 M   0.913 | 0.942 | 0.12
