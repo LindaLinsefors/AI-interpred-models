@@ -262,3 +262,43 @@ why zero is the right floor (d two to four steps later in the sweep); neuron 0 a
   part even if near zero; means over events need the spread and what they are divided by; a concrete forward-pass figure with
   colour-coded vectors was 'pretty much exactly what I asked for'; explain a fit by quantity, variables, one equation, then a
   worked number). New science for Runner: Appendix A (k grows with the distance between old maximum and old runner-up).
+
+12-31 01:59, state (written during housekeeping at night; Linda has not come back to this report since 12-16 18:52):
+- Reading status: by her comments Linda has read the Summary and sections 1 to 5.3 (through table 8). Unread: sections 5.4
+  to 10 and Appendix A. She has not said she has finished. reading-list.md (Runner's file) says the same.
+- Since 12-16 18:01 the report changed in two places only: one sentence of Appendix A corrected against bump_shape.txt (the
+  differences read off table 12 are 22, 2, 52, 114, 146; the measured k are 25, 15, 74, 139, 174), and on 12-30 the sources
+  row for Appendix A (Runner reran handover_normalise.py, identical; Lyra recomputed it on two fresh samples, 6.0% left).
+  report.md is 12,649 words, last saved 12-30 14:24. The writing lessons of 12-16 went to Runner on 12-16 (to_runner_1216.md).
+- Logged in linda-reader/hide/feedback.jsonl: her question of 12-16 18:52 on plots/synthesis_matrix.png (the right panel
+  times the clipped amount says how a neuron's ReLU cut-off changes a mode), and, on 12-31 from the saved transcript, her
+  three reactions of 12-18 about the other two case-study folders.
+- Section 8 cites Runner's result that a negative input leaves 0.10 x in the runner coordinate. Recomputed by me on 12-31
+  with separate code and other seeds (mode-runner/hide/formula_search/v_juniper/constant_sources_check.py/.txt): it holds,
+  and for every later input below neuron 5's level, positive ones too. Runner was told at 01:58.
+- OUTDATED SINCE THE UNITS WORK OF 12-30 (Runner's page for her: units-brainstorm/what_it_remembers.md; my notes:
+  units-brainstorm/hide/angle_juniper.md). Not to be edited before she says so. When she comes back to this report, tell
+  her this list first and ask whether to update, as on 12-16:
+  1. Open question 2 ("What has no law is the size of neuron 5's pulse after an event and the zeros of the other nine
+     neurons"). Neuron 5's pre-activation is 0.311 (59.9 x_t - E), R2 0.998, E = the score its place would inherit
+     (juniper_17). The zeros are one switch per place: neurons 0, 11, 10 are ceilings that only the maximum reaches, 3 and
+     15 are floors for low inputs (angle_juniper.md section 5d).
+  2. Open question 3 (why almost no S_prev reaches the comparison after a new runner-up). Lyra, 12-16,
+     mode-runner/previous_runner_up.md: the connection from neuron 5 to neuron 0 two steps after the event. And the entry
+     rule of 12-30: a newcomer is remembered at max(x, neuron 5's level) whatever its place held.
+  3. Open question 4 and section 7 point 2 (what the level holds besides the law). Neuron 2 is 17.6 [S + (M - S) p(a_M)],
+     p = the response to a single 1 (0.7% of its variance left), and the comparators need that dip: with the exact maximum
+     in its place accuracy falls from 0.95 to 0.88-0.89 (juniper_19; Runner's runner_dip.txt).
+  4. Open question 1 (the size of what the comparators add). Appendix A, and Runner's law that after a larger input every
+     other old input changes by M minus the comparators' level at its place (what_it_remembers.md section 3).
+  5. Section 7 point 3 ("A runner-up that arrives five or more steps after the maximum often does not change it").
+     Measured 12-30 (juniper_58 to 60): from 5 steps on the thresholds keep following the previous runner-up; the lift of
+     the maximum is a ramp between the lowest and the highest threshold; the threshold at the runner-up during the first
+     four steps is needed for the newcomer itself.
+  6. Section 8, last bullet ("Whether that is why the errors concentrate there is not tested"). The mistakes were
+     analysed on 12-30 (Runner, compare_1230.md section 4; mine: a new maximum at the last step is answered wrongly in 21%
+     when the old runner-up came 7 steps after or 8 steps before the old maximum, 2 to 6% at most other distances).
+  7. A pointer near the top to what_it_remembers.md, which describes the same network by groups of neurons (what the four
+     comparators hold against what the other neurons hold) and is a third of the length (3,950 words against 12,649).
+- Pending edits from her reading: unchanged, the lists of 12-14 and of 12-16 18:01 above.
+- Owed to her: the reminder about summary feedback when she finishes this report.

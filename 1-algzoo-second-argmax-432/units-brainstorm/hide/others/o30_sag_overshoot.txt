@@ -1,0 +1,9 @@
+ours:  overshoot +0.02 +0.01 +0.06 +0.16 +0.24 +0.31 +0.30 +0.33
+       sag       +0.01 +0.02 +0.04 +0.12 +0.22 +0.28 +0.27 +0.21   correlation 0.96, slope through zero 0.82
+
+77 other networks at 0.93 or better with a clear detector and comparators
+  mean over ages: overshoot +0.09 [-0.01, +0.22], sag +0.03 [+0.00, +0.19];  correlation of the two means over networks +0.31
+  correlation over the 8 ages within a network +0.40 [-0.40, +0.87];  above 0.5 in 0.44, below 0 in 0.25
+  controls: overshoot shifted in age -0.06 [-0.12, +0.06];  overshoot of another network +0.04 [-0.54, +0.66]
+  all ages and networks together: correlation +0.27, sag = 0.21 overshoot +0.04
+  the 16 at 0.95 or better: correlation within a network +0.38 [-0.55, +0.86]

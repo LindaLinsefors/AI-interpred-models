@@ -1,0 +1,18 @@
+accuracy 0.9529
+neuron 4 exact at                                              accuracy   change
+every step                                                       0.9314    -2.15
+    its 11,354 new mistakes name: the maximum 0.54, the third 0.43, others 0.03
+every step, last step only                                       0.9499    -0.31
+    its 1,808 new mistakes name: the maximum 0.98, the third 0.02, others 0.00
+inputs below the maximum only (no false alarms)                  0.9565    +0.35
+inputs below the maximum only (no false alarms), last step only   0.9542    +0.13
+new maxima only                                                  0.9240    -2.89
+new maxima only, last step only                                  0.9486    -0.43
+  new maxima, old one at least 3 steps old                       0.9285    -2.45
+  new maxima, old one at least 3 steps old, last step only       0.9489    -0.41
+  new maxima, old one 1 or 2 steps old                           0.9497    -0.33
+  new maxima, old one 1 or 2 steps old, last step only           0.9527    -0.03
+  new maxima by less than 0.5 leads, old one >= 3 steps old      0.9346    -1.83
+  new maxima by less than 0.5 leads, old one >= 3 steps old, last step only   0.9489    -0.40
+  new maxima by 0.5 leads or more, old one >= 3 steps old        0.9467    -0.62
+  new maxima by 0.5 leads or more, old one >= 3 steps old, last step only   0.9529    -0.00

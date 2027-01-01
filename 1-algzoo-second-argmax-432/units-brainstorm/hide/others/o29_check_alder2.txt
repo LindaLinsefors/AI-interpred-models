@@ -1,0 +1,4 @@
+second hand-built: normal 0.9168, uniform 0.8928;  every weight off by 0.1% 0.872, 0.3% 0.781, 1% 0.608
+switching point by age of the maximum 1..7:   second hand-built  -0.01  +0.18  +0.01  +0.17  +0.00  +0.17  +0.00
+                                             trained            +0.05  -0.00  +0.04  +0.02  +0.01  +0.02  -0.02
+                                             trained, no sag    +0.09  +0.04  +0.09  +0.10  +0.14  +0.22  +0.14

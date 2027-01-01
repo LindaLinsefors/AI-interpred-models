@@ -1,0 +1,11 @@
+162 networks at 0.93 or better;  tolerance at 0.3% 0.991 [0.984, 0.994], at 1% 0.927 [0.887, 0.953]   (ours 0.985, 0.861)
+
+margin at a tie        0.106 [0.051, 0.478] (ours 0.083);  rank correlation with the tolerance at 0.3% +0.53, at 1% +0.58   (n 162)
+cancel                 1.649 [0.832, 5.499] (ours 2.159);  rank correlation with the tolerance at 0.3% +0.43, at 1% +0.41   (n 162)
+largest read weight    1.497 [1.013, 2.759] (ours 2.370);  rank correlation with the tolerance at 0.3% +0.34, at 1% +0.22   (n 141)
+accuracy itself        0.939 [0.931, 0.952] (ours 0.951);  rank correlation with the tolerance at 0.3% -0.26, at 1% -0.17   (n 162)
+
+margin with cancel held fixed +0.35, +0.49;  cancel with the margin held fixed -0.03, -0.19   (0.3%, 1%);  chance level for |correlation| at this n: 0.16
+
+is the margin paid for in accuracy? (Alder, 01:50)  rank correlation of the margin at a tie with the accuracy (40,000 other sequences) -0.34;  among the 53 networks at 0.945 or better -0.21
+   accuracy by margin, five equal groups from small to large: 0.05 M: 0.9488,  0.07 M: 0.9411,  0.11 M: 0.9365,  0.19 M: 0.9375,  0.52 M: 0.9388

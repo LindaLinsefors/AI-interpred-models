@@ -1,0 +1,30 @@
+main case, S_t > 0: 1,432,992 fit (seed 1501) / 1,431,536 test (seed 1502) states.  Variance of the original zeta / w_4 = 13.725, mean 7.904
+runner mode: eigenvalue 0.9735;  c = l . w / w_4 = +0.1010
+
+A. Variance left, relative to the variance of the original zeta (test set); constant = one per cell
+version                            free per cell  + constant     gain   constant in the cells with the newer input 2 steps old: mean (min to max)
+original                                  0.634%      0.581%   0.052%   -0.191 (-0.29 to -0.12)
+G1 positive parts zeroed                  0.401%      0.346%   0.054%   -0.189 (-0.29 to -0.11)
+G2 positive parts zeroed                  0.724%      0.673%   0.051%   -0.176 (-0.26 to -0.11)
+both positive parts zeroed                0.489%      0.436%   0.053%   -0.174 (-0.26 to -0.11)
+G1 set to 0 (whole inputs)                0.268%      0.267%   0.001%   -0.068 (-0.20 to +0.00)
+G2 set to 0 where S_prev > 0              0.699%      0.651%   0.047%   -0.139 (-0.17 to -0.11)
+both set to 0                             0.338%      0.338%   0.000%   -0.015 (-0.08 to +0.01)
+
+mean effect on zeta of the positive parts of G1: +0.085, of G2: +0.021
+
+B. Effect of G1's negative parts on zeta, against the linear term c L-  (L- = sum over G1 of min(x, 0) 0.9735^age)
+  original minus (G1 negative parts zeroed)        mean -0.157; linear term mean -0.165; slope 0.968, slope through 0 0.957, R2 0.941
+  (G1 positive parts zeroed) minus (G1 set to 0)   mean -0.160; linear term mean -0.165; slope 0.994, slope through 0 0.981, R2 0.959
+
+C. Second route, original inputs only: L- and L+ as columns per cell (one coefficient per cell each)
+columns per cell                        left  + constant     gain
+M, S, P                               0.634%      0.581%   0.052%
+M, S, P, L-                           0.445%      0.441%   0.004%
+M, S, P, L+                           0.467%      0.424%   0.042%
+M, S, P, L-, L+                       0.373%      0.372%   0.001%
+  coefficient of L- per cell, columns M S P L- L+         : weighted mean +0.093, 5% +0.081, median +0.090, 95% +0.111   (56 cells, c = +0.101)
+  coefficient of L- per cell, columns M S P 1 L- L+       : weighted mean +0.089, 5% +0.079, median +0.085, 95% +0.102   (56 cells, c = +0.101)
+  coefficient of L+ per cell, columns M S P L- L+         : weighted mean +0.179, 5% +0.083, median +0.176, 95% +0.276   (56 cells, c = +0.101)
+  coefficient of L+ per cell, columns M S P 1 L- L+       : weighted mean +0.182, 5% +0.088, median +0.176, 95% +0.278   (56 cells, c = +0.101)
+  share of the states in cells where the coefficient of L- is within 0.015 of c: 49.7%
